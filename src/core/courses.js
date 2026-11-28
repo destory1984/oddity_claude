@@ -301,6 +301,36 @@ export const COURSES = [
     { at: 238, text: t('2024년 3월, 퍼서비어런스가 화성 땅에서 초록빛 오로라를 처음 관측했습니다.') },
     { at: 245.5, text: t('빛깔에는 어떤 기체가 어디서 빛나는지 단서가 담겨 있습니다. 초록 커튼은 하늘 높은 곳의 산소가 보낸 빛이었습니다.') },
   ] }, name: t('오로라는 왜 초록빛일까'), todo: t('오로라의 빛깔이 하늘 높은 곳 어떤 기체에서, 어느 높이에서 나오는지 대기를 잘라 봅니다.') },
+  // Does the full Moon make people strange? (the user, 2026-11-29: "루나 얘기 .. 만들자", "그대로
+  // 만들어", "넣고 반복 플레이해"): drawn by render/lunaticStage.js, whose PARTS its seconds keep to.
+  // Checked by GPT 2026-11-29: lunatic from Latin lunaticus (now a slur); tides from the Moon's
+  // pull differing across the Earth's 12,700 km, across a body 2 m tall about 3e-13 m/s^2, a 1 kg
+  // book 3 m over the head about 1e-11 (30 times); Thompson and Adams 1996 (one emergency
+  // department, 4 years, 150,999 visits, no rise on full Moon days); Rotton and Kelly 1985 (37
+  // studies); Arliss et al. 2005 (564,039 North Carolina births, 1997-2001); Casiraghi et al. 2021
+  // (sleep later and shorter 3 to 5 days before the full Moon, more so without electric light;
+  // not repeated by Cordi et al. 2014).
+  { id: 'lunatic', learn: true, body: 'moon', lapS: 164, rail: { voice: ['ko'], lunatic: true, stage: [[-2, 174]], latDeg: 0, atKm: 0, sunwardKm: 0, highKm: 2000, rangeKm: 300, cabin: 'assets/tours/none.webp', cabins: [{ at: -100, cabin: 'assets/tours/none.webp', captionY: 76 }], floaters: [], loops: true, startS: -1, fades: [0, 163.9], still: [[-60, 174]], phases: [[-1, t('루나틱')], [40, t('달이 당기는 힘')], [82, t('응급실과 출생')], [116, t('기억의 장난')], [124, t('잠과 달빛')]], captions: [
+    { at: 0, text: t('영어에는 사람을 ‘미쳤다’고 낮춰 부르는 ‘루나틱’이라는 말이 있습니다.') },
+    { at: 8, text: t('달을 뜻하는 라틴어 ‘루나’에서 나온 말입니다.') },
+    { at: 16, text: t('옛날에는 보름달이 사람을 미치거나 거칠어지게 한다는 믿음이 있었습니다.') },
+    { at: 24, text: t('보름달이 뜨면 늑대인간으로 변한다는 이야기도 있지요.') },
+    { at: 32, text: t('정말 보름달은 사람을 이상하게 만들까요? 하나씩 따져 봅시다.') },
+    { at: 40, text: t('첫째, 달이 바닷물을 당기듯 우리 몸속 물도 당긴다는 생각입니다.') },
+    { at: 48, text: t('밀물과 썰물은 달이 지구의 가까운 쪽과 먼 쪽을 다르게 당겨서 생깁니다. 지구는 지름이 1만 3천 km나 되어 그 차이가 큽니다.') },
+    { at: 56, text: t('사람 몸은 2m 남짓입니다. 달이 머리와 발을 다르게 당기는 정도는 아주 작습니다.') },
+    { at: 64, text: t('머리 위 3m에 놓인 책 한 권이 머리와 발을 다르게 당기는 정도가, 달의 서른 배쯤 됩니다.') },
+    { at: 72, text: t('그리고 달은 보름달일 때나 보이지 않을 때나 늘 당기고 있습니다. 보름달이라고 더 세게 당기지 않습니다.') },
+    { at: 82, text: t('둘째, 보름달 밤에는 응급실이 붐비고 범죄가 늘어난다는 이야기입니다.') },
+    { at: 90, text: t('한 응급실의 4년 치 환자 약 15만 명을 살펴보니, 보름달이 뜬 날이라고 환자가 늘지 않았습니다.') },
+    { at: 98, text: t('연구 37편을 모아 봐도 달의 모양과 범죄나 사고 사이에 뚜렷한 관계는 나오지 않았습니다.') },
+    { at: 106, text: t('셋째, 보름달에 아기가 많이 태어난다는 이야기입니다. 미국 노스캐롤라이나의 출생 약 56만 건에서도 그런 차이는 없었습니다.') },
+    { at: 116, text: t('그런데 왜 이런 믿음이 오래갈까요? 보름달 밤의 일만 “역시 보름달이네” 하고 더 잘 기억하기 때문일 수 있습니다.') },
+    { at: 124, text: t('다만 잠은 조금 다를지도 모릅니다.') },
+    { at: 132, text: t('2021년 한 연구에서는 보름달 며칠 전에 더 늦게 잠들고 덜 자는 경향이 보였습니다.') },
+    { at: 140, text: t('전깃불이 없는 마을에서 더 뚜렷했고, 연구진은 이른 저녁의 밝은 달빛을 한 이유로 봅니다. 같은 결과가 나오지 않은 연구도 있습니다.') },
+    { at: 148, text: t('보름달이 사람을 미치게 한다는 근거는 찾지 못했습니다. 다만 밝은 달빛이 잠을 조금 늦출 수는 있습니다.') },
+  ] }, name: t('보름달이 뜨면 사람이 이상해질까'), todo: t('루나틱이라는 말에서 시작해, 보름달에 얽힌 믿음을 연구로 하나씩 따져 봅니다.') },
   { id: 'starship', body: 'earth', lapS: 440, rail: { starship: true, stage: [[-20, 30], [372, 460]], hotStage: { from: 158, to: 178, nearKm: 11, farKm: 400, sizeKm: 30, sideKm: 6, aimKm: 9 }, cabin: 'assets/tours/none.webp', cabins: [{ at: -100, cabin: 'assets/tours/none.webp', captionY: 76 }, { at: 30, cabin: 'assets/tours/booster-up.webp' }, { at: 184, cabin: 'assets/tours/booster-down.webp' }, { at: 372, cabin: 'assets/tours/none.webp', captionY: 76 }], stageShakes: [{ from: 0.5, peak: 2.5, to: 9, power: 1 }, { from: 407.8, peak: 408.2, to: 410.5, power: 0.6 }], floaters: [], loops: true, fades: [30, 372, 439.2], startS: -44, burns: [{ from: -3, to: 20, power: 0.9, buzz: true }, { from: 20, to: 158, power: 0.55 }, { from: 188, to: 226, power: 0.6, buzz: true }, { from: 381, to: 407, power: 0.75, buzz: true }], shakes: [{ from: -3, peak: 2, to: 30 }, { from: 158, peak: 159, to: 163 }, { from: 406.8, peak: 407, to: 409 }], still: [[-60, 30], [372, 460]], photos: [{ from: -44, to: -32, src: 'assets/tours/starbase-sat.webp', pan: [60, 76], zoom: [1, 2.4], origin: '74% 90%', credit: 'SpaceFrom.Space, CC BY 2.0' }, { from: -32, to: -20, src: 'assets/tours/starship-pad.webp', pan: [57, 57], zoom: [1.1, 1.4], origin: '50% 12%', credit: 'Steve Jurvetson, CC BY 2.0' }], sounds: [[1.3, 'liftoff'], [158, 'staging'], [408.1, 'capture']], countdowns: [{ at: 0, from: 20, beeps: 10, said: t('발사까지'), go: t('이륙!') }], phases: [[-44, t('발사대')], [0, t('발사')], [158, t('단 분리')], [184, t('돌아오는 길')], [381, t('착륙')], [407, t('붙잡음')]], captions: [{ at: -43, text: t('2024년 10월 13일 아침, 미국 텍사스 남쪽 바닷가의 발사장. 높이 121m, 지금까지 만든 가장 큰 로켓입니다.') }, { at: -31, text: t('전날 밤의 발사대. 불 밝힌 탑 옆에서 로켓이 기다립니다.') }, { at: -19, text: t('아래는 1단 슈퍼 헤비, 위는 2단 스타십. 둘 다 다시 쓰려고 만든 로켓입니다.') }, { at: 2, text: t('1단 바닥의 엔진 33개에 불이 붙습니다.') }, { at: 34, text: t('1단 옆에 붙은 카메라로 봅니다. 하늘이 점점 검어집니다.') }, { at: 70, text: t('가장 큰 공기의 힘을 견디고 지나갑니다. 곧 소리보다 몇 배 빨라집니다.') }, { at: 120, text: t('2분 반 동안 연료 3,400톤을 태웠습니다.') }, { at: 158, text: t('2단이 1단에 붙은 채로 엔진을 켜고 떨어져 나갑니다. 핫 스테이징이라고 합니다.') }, { at: 186, text: t('1단은 몸을 돌려 엔진을 다시 켜고, 떠나온 발사장으로 되돌아갑니다.') }, { at: 232, text: t('고도 약 95km. 이제 떨어지며 격자 날개로 방향을 잡습니다.') }, { at: 300, text: t('1단에서 떨어져 나간 2단은 우주로 올라가 지구를 3분의 2 바퀴쯤 돌고, 1시간 남짓 뒤 인도양에 내렸습니다.') }, { at: 374, text: t('다시 발사장. 1단이 하늘에서 내려옵니다.') }, { at: 383, text: t('엔진 13개를 켜고 속도를 줄입니다.') }, { at: 394, text: t('마지막엔 엔진 세 개만 켜고 탑 옆으로 내려옵니다.') }, { at: 407, text: t('탑의 두 팔이 70m 높이의 1단을 공중에서 붙잡았습니다. 처음 해낸 일이었습니다.') }, { at: 420, text: t('발사부터 7분 만의 일이었습니다.') }], track: { alt: [[30, 2.5], [60, 12], [100, 35], [158, 65], [200, 92], [215, 95], [260, 82], [320, 40], [372, 3]], down: [[30, 0.3], [60, 3], [100, 20], [158, 62], [200, 86], [215, 88], [260, 70], [320, 26], [372, 1]], tilt: [[30, 0], [60, 14], [100, 34], [158, 52], [176, 60], [190, -60], [226, -55], [300, -15], [372, 0]] } }, name: t('스타십, 하늘에서 붙잡은 로켓'), todo: t('2024년 거대한 로켓이 날아올랐다 돌아와, 발사탑의 두 팔에 붙잡히기까지를 땅과 로켓에서 봅니다.') },
   // A walk on Mars along Perseverance's tracks, landing site to Van Zyl Overlook (the user,
   // 2026-11-23: "화성 산책하는 것 같은 3D 모션", "가+나로 만들어"): drawn on the ground

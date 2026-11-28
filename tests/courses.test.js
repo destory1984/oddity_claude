@@ -8,6 +8,7 @@ import { GALACTIC_POLE, GALAXIES, NEBULAE, fromEquatorial } from '../src/core/sk
 import { right, up } from '../src/core/orientation.js';
 import { FIGURES } from '../src/render/moonFigures.js';
 import { FIGS, END } from '../src/render/moonFiguresStage.js';
+import { PARTS as LUNATIC_PARTS, END as LUNATIC_END } from '../src/render/lunaticStage.js';
 import { PARTS as AURORA_PARTS, END as AURORA_END, KNOTS as AURORA_KNOTS, COURSE_END as AURORA_COURSE_END } from '../src/render/auroraColorsStage.js';
 
 const body = (id) => BODIES.find((b) => b.id === id);
@@ -21,11 +22,11 @@ const velocity = ({ orientation, slide }) => {
   return r.map((n, i) => n * slide.sideSpeed * slide.sideSign + u[i] * slide.riseSpeed * slide.riseSign);
 };
 
-test('twenty-seven rounds, the aurora first, then the one the user was flying, each of a known body', () => {
-  assert.equal(COURSES.length, 27);
+test('twenty-eight rounds, the aurora first, then the one the user was flying, each of a known body', () => {
+  assert.equal(COURSES.length, 28);
   assert.equal(COURSES[0].id, 'auroraDrift');
   assert.equal(COURSES[1].id, 'earthRound');
-  assert.equal(new Set(COURSES.map((c) => c.id)).size, 27);
+  assert.equal(new Set(COURSES.map((c) => c.id)).size, 28);
   for (const c of COURSES) {
     assert.ok(body(c.body), c.id);
     assert.ok(c.name && c.todo, c.id);
@@ -233,4 +234,19 @@ test('the aurora colours: its parts follow one another inside the lap, captions 
   const at = c.rail.captions.map((x) => x.at);
   assert.deepEqual(at, [...at].sort((a, b) => a - b));
   assert.ok(at.at(-1) < AURORA_COURSE_END - 4);
+});
+
+test('the full Moon course: its parts follow one another inside the lap, captions in order', () => {
+  const c = courseById('lunatic');
+  assert.ok(c.learn);
+  const parts = Object.values(LUNATIC_PARTS);
+  parts.forEach(([a, b], i) => {
+    assert.ok(b > a);
+    if (i) assert.equal(a, parts[i - 1][1]);
+  });
+  assert.equal(parts.at(-1)[1], LUNATIC_END);
+  assert.ok(c.lapS >= LUNATIC_END);
+  const at = c.rail.captions.map((x) => x.at);
+  assert.deepEqual(at, [...at].sort((a, b) => a - b));
+  assert.ok(at.at(-1) < c.lapS - 4);
 });

@@ -3584,7 +3584,8 @@ ${STORY_MORE[target.id]}` : told) };
   // (the user, 2026-11-19, Apollo's first minute and a half going round the Earth: "그냥 지구만
   // 뺑뺑이 도는거야?", "카운트다운해줘").
   // Words now and then at the foot of the window, on what is happening and what happened
-  // (rail.captions: from `at` course seconds, each for CAPTION_S) (the user, 2026-11-19:
+  // (rail.captions: from `at` course seconds, each for CAPTION_S, or `s` where a line read
+  // aloud runs longer) (the user, 2026-11-19:
   // "중간 중간 설명 있으면 덜 지루할 것 같아").
   const CAPTION_S = 10;
   let captionShown = null;
@@ -3670,7 +3671,7 @@ ${STORY_MORE[target.id]}` : told) };
   function cabinCaption(chosen) {
     const list = chosen?.rail?.captions;
     let box = document.getElementById('cabinCaption');
-    const now = list && captionsOn ? [...list].reverse().find((c) => courseTime >= c.at && courseTime < c.at + CAPTION_S) : null;
+    const now = list && captionsOn ? [...list].reverse().find((c) => courseTime >= c.at && courseTime < c.at + (c.s ?? CAPTION_S)) : null;
     if (!now) {
       if (box && captionShown) box.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 600, fill: 'forwards' });
       captionShown = null;
@@ -3716,7 +3717,7 @@ ${STORY_MORE[target.id]}` : told) };
     }
     let i = -1;
     for (let k = list.length - 1; k >= 0; k--) if (courseTime >= list[k].at) { i = k; break; }
-    const now = i >= 0 && courseTime < list[i].at + CAPTION_S ? list[i] : null;
+    const now = i >= 0 && courseTime < list[i].at + (list[i].s ?? CAPTION_S) ? list[i] : null;
     if (now === voiceSaid) return;
     voiceSaid = now;
     // (Only a line just begun: a course entered or wound partway through a line waits for the

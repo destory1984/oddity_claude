@@ -7,16 +7,18 @@
 //            gives back the light of its kind at its height (oxygen green, oxygen red high
 //            up where a slow glow is not knocked out of it, nitrogen violet low down).
 //   curtain: one curtain, red over green over violet, named.
-//   korea:   May 2024: the oval spreads south; from Korea the high red top shows best over
-//            the northern horizon.
+//   korea:   May 2024: the Earth as a globe seen from over the north, the oval spreading
+//            south toward Korea; then the side view: from Korea the high red top shows
+//            best over the northern horizon (the user, 2026-11-28: "먼저 지구를 구 형태로
+//            해놓고 보여준 후에 -> 네가 만든 동그라미 모양으로 바꿔").
 //   planets: Jupiter's aurora (ultraviolet, painted to be seen) and Mars's green sky.
 // Course seconds (core/courses.js keeps its captions to these).
 export const PARTS = {
   sky: [0, 13],
   sun: [13, 39],
   cut: [39, 120],
-  curtain: [120, 129],
-  korea: [129, 153],
+  curtain: [120, 129.5],
+  korea: [129.5, 153],
   planets: [153, 175],
   end: [175, 186],
 };
@@ -29,31 +31,31 @@ export const KNOTS = [
   [1, 1],
   [7.5, 7.5],
   [13.5, 13.5],
-  [21.2, 20],
-  [28.8, 27],
-  [35.2, 33],
-  [41.7, 39.5],
-  [49.5, 46],
-  [55, 51.5],
-  [61, 57.5],
-  [66.7, 63],
-  [74.4, 69.5],
-  [83.1, 77.5],
-  [88.6, 83],
-  [98, 90],
-  [104, 96],
-  [110.5, 102.5],
-  [116.5, 108.5],
-  [123.9, 115],
-  [129.4, 120.5],
-  [138.9, 129.5],
-  [148.4, 137],
-  [159, 145],
-  [167.5, 153.5],
-  [175.5, 161.5],
-  [182.3, 168],
-  [189.8, 175.5],
-  [201.3, 186],
+  [22.2, 20],
+  [29.8, 27],
+  [36.2, 33],
+  [48, 39.5],
+  [55.8, 46],
+  [64.3, 51.5],
+  [70.4, 57.5],
+  [76.1, 63],
+  [83.8, 69.5],
+  [92.5, 77.5],
+  [98, 83],
+  [107.4, 90],
+  [114.1, 96],
+  [120.6, 102.5],
+  [129.2, 108.5],
+  [136.6, 115],
+  [142.1, 120.5],
+  [151.6, 129.5],
+  [161.1, 137],
+  [171.7, 145],
+  [180.2, 153.5],
+  [188.2, 161.5],
+  [195, 168],
+  [202.5, 175.5],
+  [214, 186],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {
@@ -78,6 +80,46 @@ const COL = { green: [120, 255, 150], red: [255, 70, 70], violet: [190, 110, 255
 const rgba = ([r, g, b], a) => `rgba(${r}, ${g}, ${b}, ${a})`;
 
 // maxDpr: the most screen pixels to a page pixel (2 in the game; the Shorts draw at 8 / 3).
+// The globe in the korea part: its centre (lat, lon), Korea, the north magnetic pole (2024),
+// and the oval's distance from that pole: as most nights, and in May 2024's storm.
+const GLOBE = [52, 127];
+const KOREA = [37.5, 127.5];
+const MAG_POLE = [80.8, -72.6];
+const OVAL_DEG = [23, 51];
+// The globe until it gives way to the side view.
+const GLOBE_END = [141.5, 143.5];
+const deg = Math.PI / 180;
+// The lit field line in the sun part (how far out it reaches, in Earth radii).
+const FOOT_L = 5;
+function vec([lat, lon]) {
+  return [Math.cos(lat * deg) * Math.cos(lon * deg), Math.cos(lat * deg) * Math.sin(lon * deg), Math.sin(lat * deg)];
+}
+// A world point → the globe's view: x right, y up, z toward the eye.
+function view(p) {
+  const f0 = GLOBE[0] * deg, l0 = GLOBE[1] * deg;
+  const C = [Math.cos(f0) * Math.cos(l0), Math.cos(f0) * Math.sin(l0), Math.sin(f0)];
+  const E = [-Math.sin(l0), Math.cos(l0), 0];
+  const N = [-Math.sin(f0) * Math.cos(l0), -Math.sin(f0) * Math.sin(l0), Math.cos(f0)];
+  const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+  return [dot(p, E), dot(p, N), dot(p, C)];
+}
+// The ring of points at an angle (degrees) from the magnetic pole.
+function ring(angle, wobble = 0) {
+  const P = vec(MAG_POLE);
+  const A = [-P[2] * P[0], -P[2] * P[1], P[0] * P[0] + P[1] * P[1]];
+  const la = Math.hypot(...A);
+  A.forEach((_, i) => (A[i] /= la));
+  const B = [P[1] * A[2] - P[2] * A[1], P[2] * A[0] - P[0] * A[2], P[0] * A[1] - P[1] * A[0]];
+  const out = [];
+  for (let k = 0; k <= 160; k++) {
+    const ph = (k / 160) * Math.PI * 2;
+    const th = (angle + wobble * Math.sin(ph * 3 + k * 0)) * deg;
+    const d = [0, 1, 2].map((i) => Math.cos(th) * P[i] + Math.sin(th) * (Math.cos(ph) * A[i] + Math.sin(ph) * B[i]));
+    out.push(view(d));
+  }
+  return out;
+}
+
 export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
   const ctx = canvas.getContext('2d');
   const base = import.meta.env?.BASE_URL ?? './';
@@ -91,7 +133,12 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
 
   // Planet discs made once from their maps (equirectangular, as the game's).
   const discs = {};
-  function disc(name, size = 512) {
+  // (lat0, lon0: the point at the disc's centre, in degrees; 0, 0 = Africa.)
+  function disc(name, size = 512, key = name, lat0 = 0, lon0 = 0, night = false) {
+    const f0 = (lat0 * Math.PI) / 180, l0 = (lon0 * Math.PI) / 180;
+    const C = [Math.cos(f0) * Math.cos(l0), Math.cos(f0) * Math.sin(l0), Math.sin(f0)];
+    const E = [-Math.sin(l0), Math.cos(l0), 0];
+    const N = [-Math.sin(f0) * Math.cos(l0), -Math.sin(f0) * Math.sin(l0), Math.cos(f0)];
     const img = new Image();
     img.onload = () => {
       const mw = 1024, mh = 512;
@@ -111,21 +158,24 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
           const r2 = x * x + y * y;
           if (r2 >= 1) continue;
           const z = Math.sqrt(1 - r2);
-          const lat = Math.asin(y), lon = Math.atan2(x, z);
+          const X = x * E[0] + y * N[0] + z * C[0], Y = x * E[1] + y * N[1] + z * C[1], Z = x * E[2] + y * N[2] + z * C[2];
+          const lat = Math.asin(Math.max(-1, Math.min(1, Z))), lon = Math.atan2(Y, X);
           const u = Math.min(mw - 1, Math.floor((0.5 + lon / (2 * Math.PI)) * mw));
           const v = Math.min(mh - 1, Math.floor((0.5 - lat / Math.PI) * mh));
           const k = (v * mw + u) * 4, o = (j * size + i) * 4;
-          const lit = name === 'earth' ? Math.min(1.35, 0.85 + 0.6 * z) : 0.25 + 0.75 * z;
+          const lit = night ? 0.3 + 0.45 * z : name === 'earth' ? Math.min(1.35, 0.85 + 0.6 * z) : 0.25 + 0.75 * z;
           out.data[o] = Math.min(255, from[k] * lit); out.data[o + 1] = Math.min(255, from[k + 1] * lit); out.data[o + 2] = Math.min(255, from[k + 2] * lit);
           out.data[o + 3] = 255 * Math.min(1, (1 - Math.sqrt(r2)) * 200);
         }
       }
       d.putImageData(out, 0, 0);
-      discs[name] = c;
+      discs[key] = c;
     };
     img.src = `${base}assets/${name === 'earth' ? 'earth-day.webp' : `planets/${name}.webp`}`;
   }
   disc('earth');
+  // Over the north, Korea below the middle: the globe the May 2024 oval spreads on.
+  disc('earth', 512, 'north', GLOBE[0], GLOBE[1], true);
   disc('jupiter');
 
   let seed = 5;
@@ -255,6 +305,36 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
         }
       }
       if (field > 0.5) label(1, w.field, ex - R * 1.6, cy + R * 2.7, '#9cc6ff');
+      // Why a ring (the user, 2026-11-28: "극지방을 둘러싼 동그라미로 생기는 이유를 아직 모르겠어"):
+      // one far-reaching line on the night side lit up, electrons running down it; it lands
+      // not on the pole but a little away from it, and that landing place, carried round the
+      // pole, draws the ring.
+      const hl = smooth(32.5, 33.5, T);
+      const L = FOOT_L, foot = Math.acos(Math.sqrt(1 / L));
+      const along = (lat) => { const r = L * Math.cos(lat) ** 2; return [ex + r * R * Math.cos(lat), cy - r * R * Math.sin(lat)]; };
+      if (hl > 0) {
+        ctx.save();
+        ctx.globalCompositeOperation = 'lighter';
+        ctx.strokeStyle = `rgba(255, 210, 120, ${0.85 * hl})`;
+        ctx.shadowColor = `rgba(255, 210, 120, ${hl})`; ctx.shadowBlur = 8 * dpr;
+        ctx.lineWidth = 2 * dpr;
+        ctx.beginPath();
+        for (let k = 0; k <= 60; k++) {
+          const [x, y] = along(-foot + (k / 60) * 2 * foot);
+          k ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+        }
+        ctx.stroke();
+        ctx.shadowBlur = 0;
+        for (const pole of [-1, 1]) {
+          for (let i = 0; i < 7; i++) {
+            const k = (T * 0.35 + i / 7) % 1;
+            const [x, y] = along(pole * foot * k);
+            ctx.fillStyle = `rgba(255, 240, 200, ${hl * Math.sin(Math.PI * k) ** 0.5})`;
+            ctx.beginPath(); ctx.arc(x, y, 2.2 * dpr, 0, Math.PI * 2); ctx.fill();
+          }
+        }
+        ctx.restore();
+      }
       // The wind: straight on, then round the field; a few slide down to the poles.
       for (const p of wind) {
         const k = (T * 0.25 * p.v + p.ph) % 1;
@@ -281,7 +361,21 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
       halo.addColorStop(0, 'rgba(110, 170, 255, 0.55)'); halo.addColorStop(1, 'rgba(110, 170, 255, 0)');
       ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(ex, cy, R * 1.35, 0, Math.PI * 2); ctx.fill();
       if (discs.earth) ctx.drawImage(discs.earth, ex - R, cy - R, 2 * R, 2 * R);
-      const oval = smooth(32.5, 35.5, T);
+      // Where the lit line lands (both ends), then that place carried round the pole: the ring.
+      const landed = smooth(35, 36, T);
+      const fx = Math.cos(foot) * R, fy = Math.sin(foot) * R;
+      if (landed > 0) {
+        ctx.save();
+        ctx.globalCompositeOperation = 'lighter';
+        for (const pole of [-1, 1]) {
+          const g = ctx.createRadialGradient(ex + fx, cy - pole * fy, 0, ex + fx, cy - pole * fy, 9 * dpr);
+          g.addColorStop(0, rgba(COL.green, landed)); g.addColorStop(1, rgba(COL.green, 0));
+          ctx.fillStyle = g; ctx.beginPath(); ctx.arc(ex + fx, cy - pole * fy, 9 * dpr, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.restore();
+      }
+      const oval = smooth(36.2, 36.6, T);
+      const round = smooth(36.3, 38.2, T);
       if (oval > 0) {
         ctx.save();
         ctx.globalCompositeOperation = 'lighter';
@@ -290,7 +384,8 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
           ctx.shadowColor = rgba(COL.green, oval); ctx.shadowBlur = 12 * dpr;
           ctx.lineWidth = 3 * dpr;
           ctx.beginPath();
-          ctx.ellipse(ex, cy - pole * R * 0.86, R * 0.42, R * 0.13, 0, 0, Math.PI * 2);
+          // (From the landing place at the right, round the front and the back.)
+          ctx.ellipse(ex, cy - pole * fy, fx, fx * 0.31, 0, 0, Math.max(0.01, Math.PI * 2 * round));
           ctx.stroke();
         }
         ctx.restore();
@@ -380,8 +475,8 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
           label(21, w.knocked, lx, ly - 22 * dpr, '#ffb3b3', 11);
         }
       }
-      if (show.green > 0.3) label(22, `${w.oxygen} · ${w.green} 557.7nm`, x1 - 6 * dpr, yOf(150), rgba(COL.green, 1), 13, 'right');
-      if (show.red > 0.3) label(23, `${w.oxygen} · ${w.red} 630nm`, x1 - 6 * dpr, yOf(385), rgba(COL.red, 1), 13, 'right');
+      if (show.green > 0.3) label(22, `${w.oxygen} · ${w.green}`, x1 - 6 * dpr, yOf(150), rgba(COL.green, 1), 13, 'right');
+      if (show.red > 0.3) label(23, `${w.oxygen} · ${w.red}`, x1 - 6 * dpr, yOf(385), rgba(COL.red, 1), 13, 'right');
       if (show.violet > 0.3) label(24, `${w.nitrogen} · ${w.violet}`, x1 - 6 * dpr, yOf(85), rgba(COL.violet, 1), 13, 'right');
     } else if (inside(PARTS.curtain, T)) {
       sky(W, H, T, fade, false);
@@ -392,6 +487,60 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
       label(32, w.violet, W * 0.5, foot + 14 * dpr, rgba(COL.pink, 1), 15);
     } else if (inside(PARTS.korea, T)) {
       sky(W, H, T, fade, false);
+      // First the globe over the north, the oval spreading south toward Korea; it swells and
+      // fades as the side view comes in.
+      const side = smooth(GLOBE_END[0], GLOBE_END[1], T);
+      if (side < 1) {
+        const R = S * 0.33 * (1 + 0.5 * side), gx = W / 2, gy = H * 0.37;
+        ctx.globalAlpha = fade * (1 - side);
+        const halo = ctx.createRadialGradient(gx, gy, R * 0.92, gx, gy, R * 1.2);
+        halo.addColorStop(0, 'rgba(110, 170, 255, 0.4)'); halo.addColorStop(1, 'rgba(110, 170, 255, 0)');
+        ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(gx, gy, R * 1.2, 0, Math.PI * 2); ctx.fill();
+        if (discs.north) ctx.drawImage(discs.north, gx - R, gy - R, 2 * R, 2 * R);
+        const at = ([x, y]) => [gx + x * R, gy - y * R];
+        const line = (pts) => {
+          ctx.beginPath();
+          let on = false;
+          for (const p of pts) {
+            if (p[2] < 0.02) { on = false; continue; }
+            const [x, y] = at(p);
+            on ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+            on = true;
+          }
+          ctx.stroke();
+        };
+        const grow = smooth(137, 140.5, T);
+        const show = smooth(130.5, 132.5, T);
+        // Where the oval is on most nights, left as a dashed line once it has moved.
+        if (grow > 0.05) {
+          ctx.strokeStyle = `rgba(255, 255, 255, ${0.45 * grow})`;
+          ctx.lineWidth = 1.2 * dpr;
+          ctx.setLineDash([5 * dpr, 5 * dpr]);
+          line(ring(OVAL_DEG[0]));
+          ctx.setLineDash([]);
+        }
+        const oval = ring(OVAL_DEG[0] + (OVAL_DEG[1] - OVAL_DEG[0]) * grow, 1.2);
+        ctx.save();
+        ctx.globalCompositeOperation = 'lighter';
+        ctx.strokeStyle = rgba(COL.red, 0.35 * show * (0.4 + 0.6 * grow));
+        ctx.lineWidth = 10 * dpr;
+        line(oval);
+        ctx.strokeStyle = rgba(COL.green, 0.95 * show);
+        ctx.shadowColor = rgba(COL.green, show); ctx.shadowBlur = 12 * dpr;
+        ctx.lineWidth = 3.2 * dpr;
+        line(oval);
+        ctx.restore();
+        const [kx, ky] = at(view(vec(KOREA)));
+        ctx.fillStyle = '#ffd98a'; ctx.beginPath(); ctx.arc(kx, ky, 4 * dpr, 0, Math.PI * 2); ctx.fill();
+        if (side < 0.5) {
+          label(44, w.korea, kx, ky + 16 * dpr, '#ffd98a');
+          if (show > 0.5) label(45, w.oval, gx, gy - R * 1.08 - 12 * dpr, rgba(COL.green, 1));
+        }
+        ctx.globalAlpha = fade * side;
+      }
+      if (side <= 0) {
+        // (Nothing of the side view yet.)
+      } else {
       // The Earth's curve, seen from the side: the far north at the left, Korea at the right
       // (heights drawn far taller than they are, so that the horizon's cut shows).
       const R = W * 0.75, cx = W / 2, cy = H * 0.56 + R;
@@ -400,7 +549,7 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
       ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.fill();
       ctx.strokeStyle = 'rgba(140, 170, 220, 0.5)'; ctx.lineWidth = 1.2 * dpr; ctx.stroke();
       // The aurora: over the far north at first, then spreading south toward Korea.
-      const spread = smooth(136, 141, T);
+      const spread = 1;
       const ta = -0.5 + 0.4 * spread, tk = 0.5;
       ctx.save(); ctx.globalCompositeOperation = 'lighter';
       for (const [a, b, col] of [[200, 400, COL.red], [100, 200, COL.green], [80, 100, COL.violet]]) {
@@ -415,7 +564,7 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
       }
       ctx.restore();
       const [nx, ny] = on(ta, 0);
-      label(40, w.north, nx, ny + 16 * dpr, '#c9d4ea');
+      if (side > 0.5) label(40, w.north, nx, ny + 16 * dpr, '#c9d4ea');
       // Korea, and its horizon: what is over the line is seen, what is under it is hidden.
       const [px, py] = on(tk, 0);
       const look = smooth(145, 148, T);
@@ -425,11 +574,13 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
         ctx.setLineDash([6 * dpr, 6 * dpr]);
         ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(px + tx * W * 1.4, py + ty * W * 1.4); ctx.stroke();
         ctx.setLineDash([]);
-        label(41, w.horizon, px + tx * W * 0.3, py + ty * W * 0.3 + 12 * dpr, '#ffffff', 11);
+        if (side > 0.5) label(41, w.horizon, px + tx * W * 0.3, py + ty * W * 0.3 + 12 * dpr, '#ffffff', 11);
         if (T > 147) { const [sx2, sy2] = on(ta, 360); label(42, w.seen, sx2, sy2 - 14 * dpr, rgba(COL.red, 1), 12); }
       }
       ctx.fillStyle = '#ffd98a'; ctx.beginPath(); ctx.arc(px, py, 4 * dpr, 0, Math.PI * 2); ctx.fill();
-      label(43, w.korea, px, py + 16 * dpr, '#ffd98a');
+      if (side > 0.5) label(43, w.korea, px, py + 16 * dpr, '#ffd98a');
+      }
+      ctx.globalAlpha = fade;
     } else if (inside(PARTS.planets, T)) {
       sky(W, H, T, fade, false);
       if (inside(JUPITER, T) && discs.jupiter) {

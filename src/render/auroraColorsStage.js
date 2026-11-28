@@ -7,13 +7,20 @@
 //            gives back the light of its kind at its height (oxygen green, oxygen red high
 //            up where a slow glow is not knocked out of it, nitrogen violet low down).
 //   curtain: one curtain, red over green over violet, named.
+//   race:    why each height has its colour (the user, 2026-11-28: "높이에 따라서 색이 달라지는
+//            것도 그렇고" → "그 장면 만들어"): three lights in a row (oxygen red waits
+//            nearly 2 minutes, oxygen green under a second, nitrogen's light at once) and
+//            three heights, the air thin, middling, thick; where the air is thick a knock
+//            comes before the long waits are over, so lower down the slow lights go out first.
 //   korea:   May 2024: the Earth as a globe seen from over the north, the oval spreading
 //            south toward Korea; then the side view: from Korea the high red top shows
 //            best over the northern horizon (the user, 2026-11-28: "먼저 지구를 구 형태로
 //            해놓고 보여준 후에 -> 네가 만든 동그라미 모양으로 바꿔").
 //   planets: Jupiter's aurora (ultraviolet, painted to be seen) and Mars's green sky.
 // Course seconds (core/courses.js keeps its captions to these).
-export const PARTS = {
+// (The korea, planets and end parts are drawn in the seconds they had before the race was put
+// in ahead of them: DRAWN; the stage's own seconds, PARTS, have them RACE_S later.)
+const DRAWN = {
   sky: [0, 13],
   sun: [13, 39],
   cut: [39, 120],
@@ -22,7 +29,21 @@ export const PARTS = {
   planets: [153, 175],
   end: [175, 186],
 };
-export const END = 186;
+const DRAWN_END = 186;
+const RACE = [129.5, 169.5];
+const RACE_S = RACE[1] - RACE[0];
+const later = ([a, b]) => [a + RACE_S, b + RACE_S];
+export const PARTS = {
+  sky: DRAWN.sky,
+  sun: DRAWN.sun,
+  cut: DRAWN.cut,
+  curtain: DRAWN.curtain,
+  race: RACE,
+  korea: later(DRAWN.korea),
+  planets: later(DRAWN.planets),
+  end: later(DRAWN.end),
+};
+export const END = DRAWN_END + RACE_S;
 // The course's seconds → the stage's own: the captions moved later where 하린's lines (the
 // longest of the four languages) needed more room, the stage kept as it was drawn and
 // stretched between them. [course, stage] pairs.
@@ -49,13 +70,18 @@ export const KNOTS = [
   [136.6, 115],
   [142.1, 120.5],
   [151.6, 129.5],
-  [161.1, 137],
-  [171.7, 145],
-  [180.2, 153.5],
-  [188.2, 161.5],
-  [195, 168],
-  [202.5, 175.5],
-  [214, 186],
+  [160.1, 137.5],
+  [168.6, 145.5],
+  [177.1, 153.5],
+  [185.6, 161.5],
+  [194.6, 169.5],
+  [204.1, 177],
+  [214.7, 185],
+  [223.2, 193.5],
+  [231.2, 201.5],
+  [238, 208],
+  [245.5, 215.5],
+  [257, 226],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {
@@ -216,7 +242,7 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
     used.add(i);
   }
   const used = new Set();
-  const WORDS = { solarWind: '태양풍', sun: '태양', earth: '지구', field: '자기장', oval: '오로라 고리', km: 'km', oxygen: '산소', nitrogen: '질소', green: '초록', red: '빨강', violet: '보라 · 분홍', knocked: '부딪혀 빛을 잃음', waiting: '빛을 내기까지 기다리는 중', korea: '한국', north: '북쪽', horizon: '지평선', seen: '높은 곳이 먼저 보임', jupiter: '목성', jupiterNote: '자외선 사진에 색을 입힘', mars: '화성', marsNote: '하늘 전체가 엷은 초록' };
+  const WORDS = { solarWind: '태양풍', sun: '태양', earth: '지구', field: '자기장', oval: '오로라 고리', km: 'km', oxygen: '산소', nitrogen: '질소', green: '초록', red: '빨강', violet: '보라 · 분홍', knocked: '부딪혀 빛을 잃음', waiting: '빛을 내기까지 기다리는 중', korea: '한국', north: '북쪽', horizon: '지평선', seen: '높은 곳이 먼저 보임', jupiter: '목성', jupiterNote: '자외선 사진에 색을 입힘', mars: '화성', marsNote: '하늘 전체가 엷은 초록', redWait: '2분 가까이', greenWait: '1초 안', violetWait: '곧바로', high: '높은 곳', middle: '가운데', low: '낮은 곳', thin: '공기가 드묾', some: '조금 붐빔', thick: '빽빽함' };
 
   // A curtain: rays along a wavy line, red at the top, green, violet at the foot.
   function curtain(x0, x1, foot, tall, T, mix = { red: 1, green: 1, violet: 1 }, alpha = 1, rays = 90) {
@@ -258,6 +284,128 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
     ctx.fill();
   }
 
+  // The race: three lights (columns) at three heights (rows). Each atom struck at once in its
+  // row's turn; its ring fills while it waits (shown faster than it is: red 6 s for nearly
+  // 2 minutes, green 1.4 s for under one, nitrogen at once); a knock from the crowd before the
+  // ring is full puts it out. u: seconds into the race (captions at 0, 8, 16, 24, 32).
+  const RACE_WAIT = [6, 1.4, 0.25];
+  const RACE_ROWS = [
+    { start: 17, crowd: 6, knock: [null, null, null] },
+    { start: 25, crowd: 18, knock: [2.2, null, null] },
+    { start: 33, crowd: 46, knock: [0.7, 0.7, null] },
+  ];
+  // (The crowd's places, fixed: x, y in the row, speed, phase.)
+  const crowd = RACE_ROWS.map((r, ri) => Array.from({ length: r.crowd }, (_, k) => {
+    const h = (n) => { const x = Math.sin((ri * 97 + k * 13.7 + n * 7.1) * 12.9898) * 43758.5453; return x - Math.floor(x); };
+    return { x: h(1), y: h(2), v: 0.3 + h(3), ph: h(4) * 6.28 };
+  }));
+  function race(W, H, u, w) {
+    const g = ctx.createLinearGradient(0, 0, 0, H);
+    g.addColorStop(0, '#02040a'); g.addColorStop(1, '#0a1424');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    const cols = [COL.red, COL.green, COL.violet];
+    const cx = [0.45, 0.66, 0.87].map((k) => W * k);
+    const rowY = [0.41, 0.53, 0.65].map((k) => H * k), rowH = H * 0.11;
+    const x0 = W * 0.34, x1 = W * 0.98;
+    const head = smooth(0.5, 2, u);
+    // The column heads: which atom, which light, how long it waits.
+    const elems = [w.oxygen, w.oxygen, w.nitrogen], lights = [w.red, w.green, w.violet], waits = [w.redWait, w.greenWait, w.violetWait];
+    if (head > 0.3) {
+      for (let c = 0; c < 3; c++) {
+        label(60 + c, elems[c], cx[c], H * 0.19, '#aab4c8', 11);
+        label(63 + c, lights[c], cx[c], H * 0.225, rgba(c === 2 ? COL.pink : cols[c], 1), 13);
+      }
+    }
+    // The waits shown in the heads (the second caption): each ring fills at its own speed.
+    const demo = u - 9;
+    for (let c = 0; c < 3; c++) {
+      const y = H * 0.285, r = 11 * dpr;
+      ctx.strokeStyle = `rgba(200, 210, 230, ${0.25 * head})`; ctx.lineWidth = 2 * dpr;
+      ctx.beginPath(); ctx.arc(cx[c], y, r, 0, Math.PI * 2); ctx.stroke();
+      if (demo > 0) {
+        const k = Math.min(1, demo / RACE_WAIT[c]);
+        ctx.strokeStyle = rgba(cols[c], 0.95); ctx.lineWidth = 2.5 * dpr;
+        ctx.beginPath(); ctx.arc(cx[c], y, r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * k); ctx.stroke();
+        if (k >= 1) {
+          const gg = ctx.createRadialGradient(cx[c], y, 0, cx[c], y, r);
+          gg.addColorStop(0, rgba(cols[c], 0.9)); gg.addColorStop(1, rgba(cols[c], 0));
+          ctx.fillStyle = gg; ctx.beginPath(); ctx.arc(cx[c], y, r, 0, Math.PI * 2); ctx.fill();
+        }
+        label(66 + c, waits[c], cx[c], y + r + 11 * dpr, '#d8deea', 11);
+      }
+    }
+    // The rows.
+    const rowNames = [w.high, w.middle, w.low], rowNotes = [w.thin, w.some, w.thick];
+    RACE_ROWS.forEach((row, ri) => {
+      const y = rowY[ri], t = u - row.start, on = t > -0.5;
+      // The row's band, tinted with the slowest light left once its turn is over.
+      const left = [0, 1, 2].filter((c) => row.knock[c] == null);
+      const last = Math.max(...left.map((c) => RACE_WAIT[c]));
+      const settled = smooth(last + 0.3, last + 1.3, t);
+      ctx.fillStyle = `rgba(150, 170, 210, ${0.06 * head})`;
+      ctx.fillRect(x0, y - rowH / 2, x1 - x0, rowH - 4 * dpr);
+      if (settled > 0) {
+        ctx.fillStyle = rgba(cols[left[0]], 0.1 * settled);
+        ctx.fillRect(x0, y - rowH / 2, x1 - x0, rowH - 4 * dpr);
+      }
+      label(70 + ri, rowNames[ri], W * 0.04, y - 9 * dpr, on ? '#e8ecf4' : '#8a93a6', 13, 'left');
+      label(73 + ri, rowNotes[ri], W * 0.04, y + 9 * dpr, '#9aa6bd', 11, 'left');
+      // The crowd: the other air, drifting (more of it lower down).
+      ctx.fillStyle = `rgba(200, 210, 230, ${0.4 * head})`;
+      for (const d of crowd[ri]) {
+        const px = x0 + 6 * dpr + (x1 - x0 - 12 * dpr) * ((d.x + 0.02 * Math.sin(u * d.v + d.ph) + 1) % 1);
+        const py = y - rowH / 2 + 6 * dpr + (rowH - 16 * dpr) * (0.5 + 0.45 * Math.sin(u * d.v * 0.7 + d.ph * 2 + d.y * 6));
+        ctx.beginPath(); ctx.arc(px, py, 1.6 * dpr, 0, Math.PI * 2); ctx.fill();
+      }
+      for (let c = 0; c < 3; c++) {
+        const x = cx[c], r = 12 * dpr, knock = row.knock[c];
+        const stop = knock ?? Infinity;
+        const k = t > 0 ? Math.min(1, Math.min(t, stop) / RACE_WAIT[c]) : 0;
+        const out = knock != null && t >= knock;
+        // The atom.
+        ctx.fillStyle = out ? 'rgba(120, 128, 145, 0.8)' : `rgba(210, 218, 235, ${0.5 + 0.3 * head})`;
+        ctx.beginPath(); ctx.arc(x, y, 4 * dpr, 0, Math.PI * 2); ctx.fill();
+        if (c === 2) { ctx.beginPath(); ctx.arc(x + 6 * dpr, y, 4 * dpr, 0, Math.PI * 2); ctx.fill(); }
+        // Struck: a short streak as the row's turn begins.
+        if (t > 0 && t < 0.4) {
+          ctx.strokeStyle = `rgba(255, 230, 170, ${1 - t / 0.4})`; ctx.lineWidth = 1.6 * dpr;
+          ctx.beginPath(); ctx.moveTo(x - 2 * dpr, y - 30 * dpr * (1 - t / 0.4) - 10 * dpr); ctx.lineTo(x, y - 4 * dpr); ctx.stroke();
+        }
+        if (k > 0) {
+          ctx.strokeStyle = out ? 'rgba(150, 158, 175, 0.6)' : rgba(cols[c], 0.95);
+          ctx.lineWidth = 2.5 * dpr;
+          ctx.beginPath(); ctx.arc(x, y, r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * k); ctx.stroke();
+        }
+        // The knock: one of the crowd comes in and the wait is over, with no light.
+        if (knock != null && t > knock - 0.6) {
+          const a = Math.min(1, (t - (knock - 0.6)) / 0.6);
+          if (a < 1) {
+            ctx.fillStyle = 'rgba(235, 240, 250, 0.95)';
+            ctx.beginPath(); ctx.arc(x + 38 * dpr * (1 - a), y - 22 * dpr * (1 - a), 2.4 * dpr, 0, Math.PI * 2); ctx.fill();
+          } else {
+            const b = Math.max(0, 1 - (t - knock) / 0.5);
+            if (b > 0) {
+              ctx.strokeStyle = `rgba(255, 255, 255, ${b})`; ctx.lineWidth = 2 * dpr;
+              ctx.beginPath(); ctx.arc(x, y, r + 6 * dpr * (1 - b), 0, Math.PI * 2); ctx.stroke();
+            }
+            label(76 + ri * 3 + c, '✕', x + r + 5 * dpr, y - r, '#c8cede', 12);
+          }
+        }
+        // The light given back, when the wait is over and nothing knocked it.
+        if (k >= 1 && !out) {
+          const since = t - RACE_WAIT[c];
+          const pulse = 0.75 + 0.25 * Math.sin(u * 2.2 + c + ri);
+          const big = 1 + 0.6 * Math.max(0, 1 - since / 0.6);
+          const gg = ctx.createRadialGradient(x, y, 0, x, y, r * 1.6 * big);
+          gg.addColorStop(0, rgba(cols[c], 0.9 * pulse)); gg.addColorStop(1, rgba(cols[c], 0));
+          ctx.save(); ctx.globalCompositeOperation = 'lighter';
+          ctx.fillStyle = gg; ctx.beginPath(); ctx.arc(x, y, r * 1.6 * big, 0, Math.PI * 2); ctx.fill();
+          ctx.restore();
+        }
+      }
+    });
+  }
+
   function update(T, words) {
     T = stageTime(T);
     const w = { ...WORDS, ...(words ?? {}) };
@@ -266,13 +414,23 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.fillStyle = '#000';
     ctx.fillRect(0, 0, W, H);
-    // Dips to black between the parts.
-    let fade = smooth(-1, 0.6, T) * (1 - smooth(END - 1.5, END, T));
-    for (const d of [PARTS.sun[0], PARTS.cut[0], PARTS.curtain[0], PARTS.korea[0], PARTS.planets[0], MARS[0], PARTS.end[0]]) fade *= 1 - smooth(d - 0.8, d, T) * (1 - smooth(d, d + 1, T));
-    ctx.globalAlpha = fade;
     const S = Math.min(W, H * 0.62);
+    if (inside(RACE, T)) {
+      const fade = smooth(RACE[0], RACE[0] + 1, T) * (1 - smooth(RACE[1] - 0.8, RACE[1], T));
+      ctx.globalAlpha = fade;
+      race(W, H, T - RACE[0], w);
+      ctx.globalAlpha = 1;
+      for (const [i, el] of pool.entries()) if (el && !used.has(i)) el.style.opacity = '0';
+      names.style.opacity = String(fade);
+      return;
+    }
+    if (T >= RACE[1]) T -= RACE_S;
+    // Dips to black between the parts.
+    let fade = smooth(-1, 0.6, T) * (1 - smooth(DRAWN_END - 1.5, DRAWN_END, T));
+    for (const d of [DRAWN.sun[0], DRAWN.cut[0], DRAWN.curtain[0], DRAWN.korea[0], DRAWN.planets[0], MARS[0], DRAWN.end[0]]) fade *= 1 - smooth(d - 0.8, d, T) * (1 - smooth(d, d + 1, T));
+    ctx.globalAlpha = fade;
 
-    if (inside(PARTS.sky, T) || inside(PARTS.end, T)) {
+    if (inside(DRAWN.sky, T) || inside(DRAWN.end, T)) {
       // (A dark blue night, the curtain over the hills.)
       const g = ctx.createLinearGradient(0, 0, 0, H);
       g.addColorStop(0, '#02040a'); g.addColorStop(1, '#0a1424');
@@ -280,7 +438,7 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
       sky(W, H, T, fade);
       curtain(-W * 0.1, W * 1.1, H * 0.55, H * 0.42, T, { red: 0.55, green: 1, violet: 0.6 }, fade);
       sky(W, H, T, 0, true);
-    } else if (inside(PARTS.sun, T)) {
+    } else if (inside(DRAWN.sun, T)) {
       sky(W, H, T, fade, false);
       const cy = H * 0.4, sx = W * -0.05, ex = W * 0.68, R = S * 0.13;
       // The Sun at the left edge.
@@ -392,7 +550,7 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
         label(3, w.oval, ex, cy - R * 1.45, rgba(COL.green, 1));
       }
       label(4, w.earth, ex, cy + R * 1.4);
-    } else if (inside(PARTS.cut, T)) {
+    } else if (inside(DRAWN.cut, T)) {
       // The air cut open: 0 km at the foot, 400 km at the top.
       // (The top clear of the game's clock and date at the upper left.)
       const top = H * 0.17, foot = H * (LOW - 0.02), x0 = W * 0.2, x1 = W * 0.95;
@@ -478,14 +636,14 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
       if (show.green > 0.3) label(22, `${w.oxygen} · ${w.green}`, x1 - 6 * dpr, yOf(150), rgba(COL.green, 1), 13, 'right');
       if (show.red > 0.3) label(23, `${w.oxygen} · ${w.red}`, x1 - 6 * dpr, yOf(385), rgba(COL.red, 1), 13, 'right');
       if (show.violet > 0.3) label(24, `${w.nitrogen} · ${w.violet}`, x1 - 6 * dpr, yOf(85), rgba(COL.violet, 1), 13, 'right');
-    } else if (inside(PARTS.curtain, T)) {
+    } else if (inside(DRAWN.curtain, T)) {
       sky(W, H, T, fade, false);
       const foot = H * (LOW - 0.06), tall = H * 0.5;
       curtain(W * 0.08, W * 0.92, foot, tall, T, { red: 1, green: 1, violet: 1 }, fade, 70);
       label(30, w.red, W * 0.5, foot - tall * 0.85, rgba(COL.red, 1), 15);
       label(31, w.green, W * 0.5, foot - tall * 0.45, '#eaffef', 15);
       label(32, w.violet, W * 0.5, foot + 14 * dpr, rgba(COL.pink, 1), 15);
-    } else if (inside(PARTS.korea, T)) {
+    } else if (inside(DRAWN.korea, T)) {
       sky(W, H, T, fade, false);
       // First the globe over the north, the oval spreading south toward Korea; it swells and
       // fades as the side view comes in.
@@ -581,7 +739,7 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
       if (side > 0.5) label(43, w.korea, px, py + 16 * dpr, '#ffd98a');
       }
       ctx.globalAlpha = fade;
-    } else if (inside(PARTS.planets, T)) {
+    } else if (inside(DRAWN.planets, T)) {
       sky(W, H, T, fade, false);
       if (inside(JUPITER, T) && discs.jupiter) {
         const R = S * 0.34, cx = W / 2, cy = H * 0.38;

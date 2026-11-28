@@ -146,7 +146,8 @@ function ring(angle, wobble = 0) {
   return out;
 }
 
-export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
+// skyMix: the opening and closing curtain's colours (a Short of the red aurora asks a redder one).
+export function createAuroraColorsStage(canvas, { maxDpr = 2, skyMix = { red: 0.55, green: 1, violet: 0.6 } } = {}) {
   const ctx = canvas.getContext('2d');
   const base = import.meta.env?.BASE_URL ?? './';
   let dpr = 1;
@@ -436,7 +437,7 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2 } = {}) {
       g.addColorStop(0, '#02040a'); g.addColorStop(1, '#0a1424');
       ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
       sky(W, H, T, fade);
-      curtain(-W * 0.1, W * 1.1, H * 0.55, H * 0.42, T, { red: 0.55, green: 1, violet: 0.6 }, fade);
+      curtain(-W * 0.1, W * 1.1, H * 0.55, H * 0.42, T, skyMix, fade);
       sky(W, H, T, 0, true);
     } else if (inside(DRAWN.sun, T)) {
       sky(W, H, T, fade, false);

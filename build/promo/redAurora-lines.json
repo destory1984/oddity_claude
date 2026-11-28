@@ -1,0 +1,155 @@
+{
+ "_": "The Short of 한국 하늘의 붉은 오로라, from the course 오로라는 왜 초록빛일까 (build/promo/redAurora.cjs, tour.py): each line as 하린 reads it (say) and as the caption shows it (show, \n where it breaks, <em> in gold). The last line is read over the end card. Korean storyboard agreed with the user 2026-11-29 (\"그 방향으로 콘티 만들어\", \"그대로 만들어\"): the hard parts (atoms, waits) left to the game, only Korea's red aurora of May 2024 and why it was red. Captions cut to two lines each so they stand clear of the stage (the first cut ran to five lines over the Earth). English, Japanese and Chinese from the Korean once the Korean film was made (the user, 2026-11-29: \"다른 언어도 만들고, 오늘 밤에 올려\"), names as the game's own translation has them (Auroral oval, Hwacheon, Gangwon Province).",
+ "ko": [
+  [
+   "한국 하늘에 오로라가 떴습니다.",
+   "한국 하늘에\n<em>오로라</em>가 떴습니다"
+  ],
+  [
+   "2024년 5월 12일 새벽, 강원도 화천에서 붉은 오로라가 찍혔습니다.",
+   "2024년 5월 강원도 화천\n<em>붉은 오로라</em>"
+  ],
+  [
+   "20여 년 만에 가장 강한 태양 폭풍이 지구에 닿았기 때문입니다.",
+   "20여 년 만의\n가장 강한 <em>태양 폭풍</em>"
+  ],
+  [
+   "오로라는 보통 북극 둘레에 고리처럼 생깁니다.",
+   "보통은 북극 둘레에\n<em>고리</em> 모양으로"
+  ],
+  [
+   "그날은 이 고리가 훨씬 남쪽까지 넓어졌습니다.",
+   "그날은 고리가\n<em>남쪽</em>까지 넓어졌습니다"
+  ],
+  [
+   "그런데 왜 초록이 아니라 빨강이었을까요? 오로라는 높은 곳일수록 붉습니다.",
+   "왜 <em>빨강</em>이었을까?\n높을수록 붉습니다"
+  ],
+  [
+   "멀리 있는 오로라는 둥근 지구에 가려 아래가 숨습니다.",
+   "멀리 있는 오로라는\n<em>아래가</em> 지구에 가려지고"
+  ],
+  [
+   "그래서 가장 높은 빨간 부분만 지평선 위로 고개를 내밉니다.",
+   "높은 <em>빨간 부분</em>만\n지평선 위로"
+  ],
+  [
+   "오로라는 왜 초록빛일까? 게임 스페이스 오디티에서 만나 보세요.",
+   "오로라는 왜 <em>초록빛</em>일까?\n게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "An aurora appeared over Korea.",
+   "An <em>aurora</em>\nover Korea"
+  ],
+  [
+   "At dawn on 12 May 2024, a red aurora was photographed in Hwacheon, Gangwon Province.",
+   "12 May 2024, Hwacheon, Korea\na <em>red aurora</em>"
+  ],
+  [
+   "The strongest solar storm in over twenty years had reached the Earth.",
+   "The strongest <em>solar storm</em>\nin over 20 years"
+  ],
+  [
+   "Auroras usually form in a ring around the North Pole.",
+   "Usually a <em>ring</em>\naround the North Pole"
+  ],
+  [
+   "That night, the ring spread much further south.",
+   "That night the ring\nspread far <em>south</em>"
+  ],
+  [
+   "But why red, not green? The higher the aurora, the redder it is.",
+   "Why <em>red</em>, not green?\nHigher means redder"
+  ],
+  [
+   "From far away, the curve of the Earth hides the aurora's lower part.",
+   "From far away, the Earth\n<em>hides</em> the lower part"
+  ],
+  [
+   "So only its highest, red part rises above the horizon.",
+   "Only the high <em>red part</em>\nrises over the horizon"
+  ],
+  [
+   "Why is the aurora green? Find out in the game Space Oddity.",
+   "Why is the aurora <em>green</em>?\nFind out in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "韓国の空にオーロラが現れました。",
+   "韓国の空に\n<em>オーロラ</em>が現れました"
+  ],
+  [
+   "2024年5月12日の明け方、江原道の華川で赤いオーロラが撮影されました。",
+   "2024年5月 江原道・華川\n<em>赤いオーロラ</em>"
+  ],
+  [
+   "20年あまりで最も強い太陽嵐が、地球に届いたのです。",
+   "20年あまりで最強の\n<em>太陽嵐</em>"
+  ],
+  [
+   "オーロラはふだん、北極のまわりに輪のようにできます。",
+   "ふだんは北極のまわりに\n<em>輪</em>のように"
+  ],
+  [
+   "その日は、この輪がずっと南まで広がりました。",
+   "その日は輪が\nずっと<em>南</em>まで"
+  ],
+  [
+   "では、なぜ緑ではなく赤だったのでしょう？オーロラは高いところほど赤いのです。",
+   "なぜ緑でなく<em>赤</em>？\n高いところほど赤い"
+  ],
+  [
+   "遠くのオーロラは、丸い地球に隠れて下の方が見えません。",
+   "遠くのオーロラは\n<em>下の方</em>が地球に隠れる"
+  ],
+  [
+   "だから、いちばん高い赤い部分だけが地平線の上に顔を出すのです。",
+   "高い<em>赤い部分</em>だけが\n地平線の上に"
+  ],
+  [
+   "オーロラはなぜ緑色？ゲーム『Space Oddity』で確かめてみてください。",
+   "オーロラはなぜ<em>緑色</em>？\nゲームで確かめてみて"
+  ]
+ ],
+ "zh": [
+  [
+   "韩国的夜空出现了极光。",
+   "韩国的夜空\n出现了<em>极光</em>"
+  ],
+  [
+   "2024年5月12日凌晨，江原道华川拍到了红色极光。",
+   "2024年5月 江原道华川\n<em>红色极光</em>"
+  ],
+  [
+   "二十多年来最强的太阳风暴抵达了地球。",
+   "二十多年来最强的\n<em>太阳风暴</em>"
+  ],
+  [
+   "极光通常像一个环，出现在北极周围。",
+   "平时在北极周围\n形成<em>光环</em>"
+  ],
+  [
+   "那一天，这个环向南扩展了很多。",
+   "那一天，光环\n一直扩展到<em>南方</em>"
+  ],
+  [
+   "可是，为什么不是绿色而是红色呢？极光越高，就越红。",
+   "为什么是<em>红色</em>？\n越高越红"
+  ],
+  [
+   "远处的极光，下半部分被圆圆的地球挡住了。",
+   "远处的极光\n<em>下半部分</em>被地球挡住"
+  ],
+  [
+   "所以只有最高处的红色部分，从地平线上探出头来。",
+   "只有高处的<em>红色部分</em>\n探出地平线"
+  ],
+  [
+   "极光为什么是绿色的？来游戏《Space Oddity》里看看吧。",
+   "极光为什么是<em>绿色</em>的？\n来游戏里看看吧"
+  ]
+ ]
+}

@@ -176,6 +176,16 @@ for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(
   lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`figures-1-${i + 2}`] = show; });
   TOUR[lang]['end-figures'] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
 }
+// The Short of 한국 하늘의 붉은 오로라 (build/promo/redAurora-lines.json), in the same way (the
+// user, 2026-11-29: "그 방향으로 콘티 만들어", "그대로 만들어").
+const RED_AURORA_TITLE = { ko: '한국 하늘에\n<em>오로라</em>?', en: 'An <em>Aurora</em>\nover Korea?', ja: '韓国の空に\n<em>オーロラ</em>？', zh: '韩国上空\n出现<em>极光</em>？' };
+for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, 'redAurora-lines.json'), 'utf8')))) {
+  if (lang === '_') continue;
+  TOUR[lang] ??= {};
+  TOUR[lang]['redAurora-1-1'] = RED_AURORA_TITLE[lang];
+  lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`redAurora-1-${i + 2}`] = show; });
+  TOUR[lang]['end-redAurora'] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
+}
 const LINES = { thatday: THAT_DAY, gaze: GAZE, tour: TOUR }[process.env.FILM] ?? FIRST;
 
 // (Gaegu and Pretendard have no kana or kanji: Japanese in a Japanese face of Windows.)

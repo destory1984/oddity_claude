@@ -95,3 +95,13 @@
 - 녹화 중에는 처음 하는 사람에게 뜨는 안내 창(비행 연습 권유, 쪽지)을 0.15초마다 닫는다.
 - 게임 소리는 모두 코드로 만든 소리라 따로 받은 음원이 없다. 저작권 걱정 없이 쓴다.
 - 소리 크기는 유튜브 기준(-14 LUFS)에 맞춘다.
+
+### 목소리가 있는 쇼츠 (한국 하늘의 붉은 오로라)
+
+코스 "오로라는 왜 초록빛일까"(257초)는 쇼츠로는 어려워, 쉬운 한 가지만 떼어 냈다: 2024년 5월 12일 강원도 화천에서 찍힌 붉은 오로라와, 왜 빨강이었는지. 다섯 토막에서 9줄을 읽고, 첫머리 1.8초에 제목을 띄운다. 한국어는 42.2초다. 자막은 줄마다 두 줄로 짧게 했다(길면 지구를 덮는다).
+
+유튜브는 쇼츠의 아래 30%(채널 이름, 제목)와 오른쪽 15%(좋아요, 댓글 단추)를 덮는다. 장면은 그 밖에 오도록 내리고 줄이고, 옆에서 본 지구는 왼쪽으로 옮겼다(`PARTS` 의 여섯째 값).
+
+1. 대사: `build/promo/redAurora-lines.json`, 제목은 `captions.cjs` 의 `RED_AURORA_TITLE`
+2. 목소리: `assets/promo/<언어>/voice/redAuroraShort2-NN-<언어>.mp3` (TTS 세션)
+3. `python -P build/promo/redAurora-timing.py ko` → `node build/promo/redAurora.cjs ko` → `FILM=tour node build/promo/captions.cjs ko` → `python -P build/promo/tour.py ko redAurora 1`

@@ -23,9 +23,12 @@ export const PARTS = {
 };
 export const END = 162;
 // The course's seconds → the stage's own, fitted to 하린's lines (as the full Moon's). [course, stage]
+// (하린's line 12 runs 9.45 s: the captions after it come 1.15 s later.)
 export const KNOTS = [
   [0, 0],
-  [END, END],
+  [99, 99],
+  [109.15, 108],
+  [163.2, 162],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {

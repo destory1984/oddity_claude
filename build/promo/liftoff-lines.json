@@ -1,0 +1,155 @@
+{
+ "_": "The Short of 지구를 떠날 땐 110m, 달을 떠날 땐 3m: 어떻게?, from the course 달을 떠날 땐 왜 작은 로켓이면 될까 (build/promo/liftoff.cjs, tour.py): each line as 하린 reads it (say) and as the caption shows it (show, \n where it breaks, <em> in gold). The last line is read over the end card. Storyboard agreed with the user 2026-12-01 (\"쇼츠로 만들자, 콘티 만들어\", \"이대로 쇼츠용 영상 만들자\"); the question is the user's own.",
+ "ko": [
+  [
+   "지구를 떠날 때 아폴로 11호는 높이 110m의 새턴 5호를 탔습니다. 그런데 달을 떠날 땐, 높이 3m쯤인 이글 윗부분 하나로 충분했습니다. 왜일까요?",
+   "지구에선 110m\n달에선 <em>3m?</em>"
+  ],
+  [
+   "첫째, 달이 당기는 힘은 지구의 6분의 1입니다.",
+   "달의 중력은\n<em>6분의 1</em>"
+  ],
+  [
+   "궤도에 오르려면 지구에선 초속 8km 가까이, 달에선 초속 1.7km면 됩니다.",
+   "초속 8km 대\n<em>초속 1.7km</em>"
+  ],
+  [
+   "둘째, 로켓은 자기 연료까지 들어 올려야 합니다. 그래서 빠르기가 조금만 늘어도 연료는 몇 곱절로 불어납니다.",
+   "연료를 들 연료\n<em>눈덩이처럼</em>"
+  ],
+  [
+   "새턴 5호는 무게의 대부분이 연료였습니다.",
+   "무게의\n<em>대부분이 연료</em>"
+  ],
+  [
+   "셋째, 달에는 공기가 없습니다. 바람을 뚫을 필요 없이 곧장 옆으로 날아갑니다.",
+   "공기가 없어\n<em>곧장 옆으로</em>"
+  ],
+  [
+   "게다가 이글은 두 사람과 월석만 싣고, 달 궤도의 컬럼비아까지만 가면 됐습니다.",
+   "짐은\n<em>두 사람과 월석</em>"
+  ],
+  [
+   "그래서 지구에선 약 2,900톤, 달에선 약 5톤. 600배 차이입니다.",
+   "2,900톤 대\n<em>5톤</em>"
+  ],
+  [
+   "달을 떠날 땐 왜 작은 로켓이면 될까? 게임 스페이스 오디티에서 만나 보세요.",
+   "달을 떠날 땐\n왜 작은 로켓이면 될까\n게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "Apollo 11 left the Earth on Saturn V, 110 metres tall. But to leave the Moon, the top half of Eagle, about 3 metres tall, was enough. Why?",
+   "Earth: 110 m\nMoon: <em>3 m?</em>"
+  ],
+  [
+   "First, the Moon pulls only a sixth as hard as the Earth.",
+   "The Moon's pull:\n<em>a sixth</em>"
+  ],
+  [
+   "To get into orbit, you need nearly 8 kilometres a second on the Earth, but only 1.7 on the Moon.",
+   "8 km/s against\n<em>1.7 km/s</em>"
+  ],
+  [
+   "Second, a rocket has to lift its own fuel. So a little more speed needs many times more fuel.",
+   "Fuel to lift fuel:\n<em>it snowballs</em>"
+  ],
+  [
+   "Most of Saturn V's weight was fuel.",
+   "Most of its weight:\n<em>fuel</em>"
+  ],
+  [
+   "Third, the Moon has no air. With nothing to push through, Eagle flew off sideways at once.",
+   "No air:\n<em>straight off sideways</em>"
+  ],
+  [
+   "And Eagle carried only two people and some Moon rocks, and only up to Columbia in orbit.",
+   "The load:\n<em>two people and rocks</em>"
+  ],
+  [
+   "So, about 2,900 tonnes from the Earth, about 5 tonnes from the Moon. Six hundred times less.",
+   "2,900 t against\n<em>5 t</em>"
+  ],
+  [
+   "Why Was a Small Rocket Enough to Leave the Moon? Find it in the game Space Oddity.",
+   "Why Was a Small Rocket\nEnough to Leave the Moon?\nFind it in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "アポロ11号は、地球を離れるとき、高さ110メートルのサターンVに乗りました。でも月を離れるときは、高さ3メートルほどのイーグルの上半分だけで足りました。なぜでしょう？",
+   "地球からは110m\n月からは<em>3m？</em>"
+  ],
+  [
+   "ひとつめ、月が引く力は地球の6分の1です。",
+   "月の重力は\n<em>6分の1</em>"
+  ],
+  [
+   "軌道に乗るには、地球では秒速8キロ近く、月では秒速1.7キロで足ります。",
+   "秒速8km対\n<em>秒速1.7km</em>"
+  ],
+  [
+   "ふたつめ、ロケットは自分の燃料まで持ち上げなければなりません。だから速さが少し増えるだけで、燃料は何倍にもふくらみます。",
+   "燃料を運ぶ燃料\n<em>雪だるま式</em>"
+  ],
+  [
+   "サターンVは、重さのほとんどが燃料でした。",
+   "重さの\n<em>ほとんどが燃料</em>"
+  ],
+  [
+   "みっつめ、月には空気がありません。風を突き抜ける必要がなく、すぐに横へ飛んでいけます。",
+   "空気がなく\n<em>すぐ横へ</em>"
+  ],
+  [
+   "しかもイーグルは、二人と月の石だけを乗せて、月の軌道のコロンビアまで行けばよかったのです。",
+   "荷物は\n<em>二人と月の石</em>"
+  ],
+  [
+   "だから地球からは約2900トン、月からは約5トン。600倍の差です。",
+   "2900トン対\n<em>5トン</em>"
+  ],
+  [
+   "月を離れるのはなぜ小さなロケットでいい？ゲーム『Space Oddity』で確かめてみてください。",
+   "月を離れるのは\nなぜ小さなロケット？\nゲームで確かめてみて"
+  ]
+ ],
+ "zh": [
+  [
+   "阿波罗11号离开地球时，坐的是110米高的土星五号。可是离开月球时，只靠鹰号的上半部分，大约3米高，就够了。这是为什么？",
+   "离开地球：110米\n离开月球：<em>3米？</em>"
+  ],
+  [
+   "第一，月球的引力只有地球的六分之一。",
+   "月球引力\n<em>六分之一</em>"
+  ],
+  [
+   "要进入轨道，在地球上要接近每秒8公里，在月球上每秒1.7公里就够了。",
+   "每秒8公里对\n<em>每秒1.7公里</em>"
+  ],
+  [
+   "第二，火箭要把自己的燃料也一起举起来。所以速度只要多一点，燃料就会多出好几倍。",
+   "运燃料的燃料\n<em>像滚雪球</em>"
+  ],
+  [
+   "土星五号的重量，大部分都是燃料。",
+   "重量的\n<em>大部分是燃料</em>"
+  ],
+  [
+   "第三，月球上没有空气。不用冲破大气，起飞后马上就能横着飞走。",
+   "没有空气\n<em>马上横着飞</em>"
+  ],
+  [
+   "而且鹰号只载着两个人和一些月岩，只要飞到月球轨道上的哥伦比亚号就行了。",
+   "载的只有\n<em>两个人和月岩</em>"
+  ],
+  [
+   "所以离开地球要约2900吨，离开月球只要约5吨。相差600倍。",
+   "2900吨对\n<em>5吨</em>"
+  ],
+  [
+   "离开月球为什么用小火箭就够？来游戏《Space Oddity》里看看吧。",
+   "离开月球\n为什么用小火箭就够？\n来游戏里看看吧"
+  ]
+ ]
+}

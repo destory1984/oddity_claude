@@ -124,7 +124,7 @@ export function createParallaxStage(canvas, { maxDpr = 2 } = {}) {
   }
   const WORDS = {
     far: '얼마나 멀까?', leftEye: '왼눈으로', rightEye: '오른눈으로', closer: '가까이 댈수록 크게 뜀', gap: '두 눈의 간격', jumpBy: '옮겨 보이는 정도',
-    sun: '해', earth: '지구', now: '지금', half: '반년 뒤', across: '약 3억 km', sky: '지구에서 본 하늘', near: '가까운 별', farStars: '먼 별들',
+    sun: '태양', earth: '지구', now: '지금', half: '반년 뒤', across: '약 3억 km', sky: '지구에서 본 하늘', near: '가까운 별', farStars: '먼 별들',
     coin: '200m 밖 동전의 두께', coinNote: '알파 센타우리가 옮겨 보이는 정도',
     bessel: ['1838년 · 베셀', '백조자리 61번 별'], henderson: ['1839년 · 헨더슨', '알파 센타우리'],
     alpha: '알파 센타우리', dist: '빛으로 4.37년 · 41조 km', proxima: '프록시마 · 4.24광년', voyager: '보이저 1호의 빠르기로', years: (n) => `${n.toLocaleString('ko-KR')}년`,

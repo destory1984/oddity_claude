@@ -318,6 +318,8 @@ export function createLiftoffStage(canvas, { maxDpr = 2 } = {}) {
     let fade = smooth(-2, -1.2, T) * (1 - smooth(END - 1.5, END, T));
     for (const d of [LOAD.home + 6, INTRO.eagle, INTRO.side, PARTS.gravity[0], GRAV.speed, PARTS.fuel[0], FUEL.saturn, PARTS.air[0], AIR.tilt, PARTS.load[0], LOAD.home, PARTS.end[0]]) fade *= 1 - smooth(d - 0.8, d, T) * (1 - smooth(d, d + 1, T));
     ctx.globalAlpha = fade;
+    // (The names fade with the picture: between scenes they stood alone on black.)
+    names.style.opacity = String(fade);
 
     if (inside(PARTS.intro, T)) {
       if (T < INTRO.eagle) {

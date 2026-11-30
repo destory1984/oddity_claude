@@ -522,7 +522,7 @@ STORIES.push(
     id: 'stonehenge', name: t('스톤헨지'), nameEn: 'Stonehenge', type: 'surface', body: 'earth',
     latDeg: 51.1789, lonDeg: -1.8262, withinKm: 40, landmark: false,
     hint: t('지구 영국의 스톤헨지(북위 51.2도, 서경 1.8도) 40km 안에 내려앉기'),
-    text: t('영국 솔즈베리 평원에 큰 돌을 둥글게 세운 유적입니다. 하짓날 해가 돌 사이로 떠오르도록 놓였습니다.'),
+    text: t('영국 솔즈베리 평원에 큰 돌을 둥글게 세운 유적입니다. 하짓날 태양이 돌 사이로 떠오르도록 놓였습니다.'),
   },
   {
     id: 'arecibo', name: t('아레시보 전파망원경'), nameEn: 'Arecibo Telescope', year: 1974, type: 'surface', body: 'earth',

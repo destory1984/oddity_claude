@@ -217,6 +217,16 @@ for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(
   lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`parallax-1-${i + 2}`] = show; });
   TOUR[lang]['end-parallax'] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
 }
+// The Short of 지구를 떠날 땐 110m, 달을 떠날 땐 3m (build/promo/liftoff-lines.json), in the same way
+// (the user, 2026-12-01: "이대로 쇼츠용 영상 만들자").
+const LIFTOFF_TITLE = { ko: '지구 떠날 땐 <em>110m</em>\n달 떠날 땐 <em>3m</em>?', en: 'Earth <em>110 m</em>\nMoon <em>3 m</em>?', ja: '地球からは<em>110m</em>\n月からは<em>3m</em>？', zh: '离开地球<em>110米</em>\n离开月球<em>3米</em>？' };
+for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, 'liftoff-lines.json'), 'utf8')))) {
+  if (lang === '_') continue;
+  TOUR[lang] ??= {};
+  TOUR[lang]['liftoff-1-1'] = LIFTOFF_TITLE[lang];
+  lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`liftoff-1-${i + 2}`] = show; });
+  TOUR[lang]['end-liftoff'] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
+}
 const LINES = { thatday: THAT_DAY, gaze: GAZE, tour: TOUR }[process.env.FILM] ?? FIRST;
 
 // (Gaegu and Pretendard have no kana or kanji: Japanese in a Japanese face of Windows.)

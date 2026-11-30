@@ -207,6 +207,16 @@ for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(
   lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`milkyBand-1-${i + 2}`] = show; });
   TOUR[lang]['end-milkyBand'] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
 }
+// The Short of 줄자도 없는데, 4광년은 어떻게 쟀을까 (build/promo/parallax-lines.json), in the same
+// way (the user, 2026-12-01: "그대로 만들어").
+const PARALLAX_TITLE = { ko: '줄자도 없는데\n<em>4광년</em>은 어떻게?', en: 'How Do We Know\n<em>4 Light-Years</em>?', ja: 'ものさしもないのに\n<em>4光年</em>をどう測った？', zh: '没有尺子\n<em>4光年</em>是怎么量的？' };
+for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, 'parallax-lines.json'), 'utf8')))) {
+  if (lang === '_') continue;
+  TOUR[lang] ??= {};
+  TOUR[lang]['parallax-1-1'] = PARALLAX_TITLE[lang];
+  lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`parallax-1-${i + 2}`] = show; });
+  TOUR[lang]['end-parallax'] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
+}
 const LINES = { thatday: THAT_DAY, gaze: GAZE, tour: TOUR }[process.env.FILM] ?? FIRST;
 
 // (Gaegu and Pretendard have no kana or kanji: Japanese in a Japanese face of Windows.)

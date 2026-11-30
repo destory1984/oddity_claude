@@ -1,0 +1,155 @@
+{
+ "_": "The Short of 줄자도 없는데, 4광년은 어떻게 쟀을까?, from the course 별까지의 거리는 어떻게 쟀을까 (build/promo/parallax.cjs, tour.py): each line as 하린 reads it (say) and as the caption shows it (show, \n where it breaks, <em> in gold). The last line is read over the end card. Storyboard agreed with the user 2026-12-01 (\"그대로 만들어\"); the question is the user's own (\"센타우리가 4광년 거리에 있다는건 어떻게 알았어?\").",
+ "ko": [
+  [
+   "가장 가까운 별 알파 센타우리는 4광년 넘게 떨어져 있습니다. 줄자도 없는데, 이건 어떻게 알았을까요?",
+   "줄자도 없는데\n<em>어떻게 쟀을까?</em>"
+  ],
+  [
+   "팔을 뻗어 손가락을 세우고, 한쪽 눈씩 감아 보세요.",
+   "한쪽 눈씩\n<em>감아 보세요</em>"
+  ],
+  [
+   "손가락이 옆으로 폴짝 뜁니다. 가까울수록 더 많이 뜁니다.",
+   "가까울수록\n<em>더 많이 뛴다</em>"
+  ],
+  [
+   "별에도 같은 방법을 씁니다. 두 눈 대신, 반년 간격을 두고 지구에서 봅니다.",
+   "두 눈 대신\n<em>반년 간격</em>"
+  ],
+  [
+   "그러면 가까운 별이 먼 별들 사이에서 아주 조금 자리를 옮깁니다.",
+   "가까운 별이\n<em>살짝 옮겨 간다</em>"
+  ],
+  [
+   "얼마나 조금이냐면, 200m 밖에 놓인 동전 두께만큼입니다.",
+   "200m 밖\n<em>동전 두께</em>"
+  ],
+  [
+   "그래서 1838년에야 처음으로 그 작은 차이를 잴 수 있었습니다.",
+   "<em>1838년</em>\n처음 잰 거리"
+  ],
+  [
+   "그렇게 잰 알파 센타우리까지는 빛으로 4.37년, 41조 km입니다.",
+   "빛으로 <em>4.37년</em>\n41조 km"
+  ],
+  [
+   "별까지의 거리는 어떻게 쟀을까? 게임 스페이스 오디티에서 만나 보세요.",
+   "별까지의 거리는\n어떻게 쟀을까\n게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "The nearest star, Alpha Centauri, is more than four light-years away. With no tape measure, how did we ever know?",
+   "No tape measure:\n<em>how was it done?</em>"
+  ],
+  [
+   "Hold out your arm, raise a finger, and close one eye, then the other.",
+   "Close one eye,\n<em>then the other</em>"
+  ],
+  [
+   "Your finger jumps to the side. The closer it is, the more it jumps.",
+   "The closer it is,\n<em>the more it jumps</em>"
+  ],
+  [
+   "We do the same with stars. Instead of two eyes, we look from Earth half a year apart.",
+   "Instead of two eyes:\n<em>half a year apart</em>"
+  ],
+  [
+   "Then a near star moves very slightly against the far ones.",
+   "A near star\n<em>shifts a little</em>"
+  ],
+  [
+   "How slightly? About the thickness of a coin 200 metres away.",
+   "A coin 200 m away:\n<em>its thickness</em>"
+  ],
+  [
+   "So it was only in 1838 that anyone first measured that tiny shift.",
+   "<em>1838</em>\nfirst measured"
+  ],
+  [
+   "Measured this way, Alpha Centauri is 4.37 light-years, or 41 trillion kilometres, away.",
+   "<em>4.37 light-years</em>\n41 trillion km"
+  ],
+  [
+   "How Was the Distance to a Star Measured? Find it in the game Space Oddity.",
+   "How Was the Distance\nto a Star Measured?\nFind it in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "いちばん近い星、アルファ・ケンタウリまでは4光年以上あります。ものさしもないのに、どうやって分かったのでしょう？",
+   "ものさしもないのに\n<em>どう測った？</em>"
+  ],
+  [
+   "うでをのばして指を立て、片目ずつ閉じてみてください。",
+   "片目ずつ\n<em>閉じてみて</em>"
+  ],
+  [
+   "指が横にぴょんと跳びます。近いほど、大きく跳びます。",
+   "近いほど\n<em>大きく跳ぶ</em>"
+  ],
+  [
+   "星にも同じ方法を使います。両目のかわりに、半年あけて地球から見ます。",
+   "両目のかわりに\n<em>半年あけて</em>"
+  ],
+  [
+   "すると近い星が、遠い星たちのあいだで、ほんの少し位置を変えます。",
+   "近い星が\n<em>少しずれる</em>"
+  ],
+  [
+   "どれくらい少しかというと、200メートル先のコインの厚みほどです。",
+   "200m先の\n<em>コインの厚み</em>"
+  ],
+  [
+   "だから、その小さなずれを初めて測れたのは、1838年のことでした。",
+   "<em>1838年</em>\n初めて測れた"
+  ],
+  [
+   "そうして測ったアルファ・ケンタウリまでは、光で4.37年、41兆キロメートルです。",
+   "光で<em>4.37年</em>\n41兆km"
+  ],
+  [
+   "星までの距離はどう測った？ゲーム『Space Oddity』で確かめてみてください。",
+   "星までの距離は\nどう測った？\nゲームで確かめてみて"
+  ]
+ ],
+ "zh": [
+  [
+   "离我们最近的恒星半人马座α，在四光年多以外。没有尺子，这是怎么知道的？",
+   "没有尺子\n<em>怎么量出来的？</em>"
+  ],
+  [
+   "伸直手臂竖起手指，轮流闭上一只眼睛试试。",
+   "轮流\n<em>闭上一只眼</em>"
+  ],
+  [
+   "手指会往旁边一跳。离得越近，跳得越多。",
+   "离得越近\n<em>跳得越多</em>"
+  ],
+  [
+   "量星星也用同样的办法。不用两只眼睛，而是隔半年从地球上看。",
+   "不用两只眼\n<em>隔半年看</em>"
+  ],
+  [
+   "这样，近处的星星会在远处的星星之间，稍稍挪动一点位置。",
+   "近处的星星\n<em>稍稍挪动</em>"
+  ],
+  [
+   "有多小呢？就像200米外一枚硬币的厚度。",
+   "200米外\n<em>硬币的厚度</em>"
+  ],
+  [
+   "所以直到1838年，人们才第一次量出这个小小的变化。",
+   "<em>1838年</em>\n第一次量出"
+  ],
+  [
+   "这样量出的半人马座α，光要走4.37年，约41万亿公里。",
+   "光要走<em>4.37年</em>\n41万亿公里"
+  ],
+  [
+   "怎样测量星星的距离？来游戏《Space Oddity》里看看吧。",
+   "怎样测量星星的距离？\n来游戏里看看吧"
+  ]
+ ]
+}

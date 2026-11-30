@@ -9,6 +9,10 @@
 | `public/assets/cupola/frame.webp`, `cat-0.webp` → `cat-5.webp` | 이 게임을 위해 GPT(OpenAI 이미지 생성)로 그렸다. | 이 저장소의 것 |
 | `public/assets/tours/kennedy-pan.webp` | NASA, S69-27741 (1969년 5월, 39A 발사대로 가는 아폴로 11호). https://images.nasa.gov/details/S69-27741 | 미국 정부 저작물, 저작권 없음 |
 | `public/assets/tours/pad.webp` | NASA, 6900846 (39A 발사대의 아폴로 11호 새턴 5호). https://images.nasa.gov/details/6900846 | 미국 정부 저작물, 저작권 없음 |
+| `public/assets/liftoff/eagle-moon.webp` | NASA, AS11-40-5927 (고요의 바다에 내린 아폴로 11호 달 착륙선 이글). https://images.nasa.gov/details/as11-40-5927 | 미국 정부 저작물, 저작권 없음 |
+| `public/assets/liftoff/eagle-orbit.webp` | NASA, AS11-44-6642 (사령선 컬럼비아에서 본 이글의 윗부분). https://images.nasa.gov/details/as11-44-6642 | 미국 정부 저작물, 저작권 없음 |
+| `public/assets/liftoff/launch.webp` | NASA, S69-39959 (아폴로 11호 새턴 5호의 이륙, 세로로 돌림). https://images.nasa.gov/details/S69-39959 | 미국 정부 저작물, 저작권 없음 |
+| `public/assets/liftoff/capsule.webp` | NASA, S69-21783 (태평양에서 건져 올린 아폴로 11호 사령선). https://images.nasa.gov/details/S69-21783 | 미국 정부 저작물, 저작권 없음 |
 | `public/assets/tours/hubble-grapple.webp` | NASA, s31-03-009 (STS-31, 디스커버리의 로봇팔에 붙들린 허블, 1990년). https://images.nasa.gov/details/s31-03-009 | 미국 정부 저작물, 저작권 없음 |
 | `public/assets/tours/hubble-photo.webp` | NASA, s109e5018 (STS-109, 2002년 고친 뒤의 허블). https://images.nasa.gov/details/s109e5018 배경을 걷어 냈다. | 미국 정부 저작물, 저작권 없음 |
 | `public/assets/tours/pillars.webp` | NASA, Jeff Hester, Paul Scowen (Arizona State University), 「창조의 기둥」 (허블, 1995년, STScI-PRC1995-44a). | 미국 정부 저작물, 저작권 없음 |

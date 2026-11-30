@@ -284,7 +284,9 @@ export function createParallaxStage(canvas, { maxDpr = 2 } = {}) {
 
     if (inside(PARTS.intro, T)) {
       paint('hills', T, 0);
-      if (T > 3) label(1, w.far, W / 2, H * 0.3, rgba(GOLD, 1), 22);
+      // (Below the course's title, which stands over the top of the screen for its first 10 s:
+      // at 30% the two met, the user, 2026-11-30: "겹친다".)
+      if (T > 3) label(1, w.far, W / 2, H * 0.47, rgba(GOLD, 1), 22);
     } else if (inside(PARTS.finger, T) || inside(PARTS.end, T)) {
       // A finger before a far valley, one eye and then the other.
       const endPart = inside(PARTS.end, T);

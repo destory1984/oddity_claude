@@ -1,0 +1,155 @@
+{
+ "_": "The Short of 우리 은하는 블랙홀을 돌까, from the course 태양계는 어떻게 도는가 (build/promo/galaxyHold.cjs, tour.py): each line as 하린 reads it (say) and as the caption shows it (show, \n where it breaks, <em> in gold). The last line is read over the end card. Storyboard agreed with the user 2026-11-30 (\"그 주제로 콘티 만들어\", \"그대로 만들어\"), after looking at Shorts that did well (the Sun racing through the galaxy, a common belief turned over). Checked by GPT (assets/codex/galaxyHold/answer1.md): the black hole's 1 in 25,000 is its share of the pull on the Sun toward the middle (GM/R^2 over v^2/R), not of a weight; what holds the Sun is spread through the whole galaxy, not only inside its way; not \"the same way\" but \"on, nearly the same way\"; early dinosaurs, not the first. English, Japanese and Chinese from the Korean once the Korean film was made (the user, 2026-11-30: \"다른 언어도 만들고, 쇼츠 업로드 대기열에 넣어\"), names as the game's own translation has them.",
+ "ko": [
+  [
+   "우리 은하 한가운데에는 태양보다 약 400만 배 무거운 블랙홀이 있습니다.",
+   "한가운데엔 태양\n<em>400만 배</em> 블랙홀"
+  ],
+  [
+   "태양은 은하를 2억 3천만 년쯤에 한 바퀴 돕니다.",
+   "은하 한 바퀴에\n<em>2억 3천만 년</em>"
+  ],
+  [
+   "그럼 태양은 이 블랙홀을 도는 걸까요?",
+   "태양은 이 <em>블랙홀</em>을\n도는 걸까?"
+  ],
+  [
+   "태양을 붙잡는 건 블랙홀 혼자가 아닙니다. 은하에 퍼진 별과 기체, 암흑물질이 모두 당깁니다.",
+   "블랙홀 혼자가 아니라\n<em>은하 전체</em>가 당깁니다"
+  ],
+  [
+   "그 힘에서 블랙홀의 몫은 2만 5천분의 1쯤입니다.",
+   "블랙홀의 몫은\n<em>2만 5천분의 1</em>"
+  ],
+  [
+   "그래서 블랙홀이 없어도, 태양은 거의 같은 길로 계속 돕니다.",
+   "블랙홀이 없어도\n태양은 <em>계속</em> 돕니다"
+  ],
+  [
+   "은하 무게의 대부분은 보이지 않는 암흑물질로 여겨집니다.",
+   "은하 무게의 대부분은\n보이지 않는 <em>암흑물질</em>"
+  ],
+  [
+   "태양이 지난번 이 근처를 지날 때, 지구에는 초기 공룡들이 살았습니다.",
+   "지난번 여기 왔을 땐\n지구에 <em>초기 공룡</em>"
+  ],
+  [
+   "태양계는 어떻게 도는가. 게임 스페이스 오디티에서 만나 보세요.",
+   "태양계는 어떻게 도는가\n게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "At the centre of our galaxy is a black hole about four million times heavier than the Sun.",
+   "A black hole\n<em>4 million</em> Suns heavy"
+  ],
+  [
+   "The Sun goes round the galaxy once in about 230 million years.",
+   "One lap:\n<em>230 million years</em>"
+  ],
+  [
+   "So does the Sun go round this black hole?",
+   "Does the Sun orbit\nthe <em>black hole</em>?"
+  ],
+  [
+   "It isn't the black hole alone. Stars, gas and dark matter spread through the galaxy all pull together.",
+   "The <em>whole galaxy</em>\npulls the Sun"
+  ],
+  [
+   "The black hole's share of that pull is about one in twenty-five thousand.",
+   "The hole's share:\n<em>1 in 25,000</em>"
+  ],
+  [
+   "So even without the black hole, the Sun would keep going round on nearly the same path.",
+   "No black hole?\nThe Sun <em>keeps going</em>"
+  ],
+  [
+   "Most of the galaxy's weight is thought to be unseen dark matter.",
+   "Mostly unseen\n<em>dark matter</em>"
+  ],
+  [
+   "The last time the Sun passed near here, early dinosaurs lived on the Earth.",
+   "Last time here:\n<em>early dinosaurs</em>"
+  ],
+  [
+   "How the Solar System Turns. Find it in the game Space Oddity.",
+   "How the Solar System Turns\nFind it in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "天の川銀河のまんなかには、太陽の約400万倍の重さのブラックホールがあります。",
+   "中心に太陽<em>400万倍</em>の\nブラックホール"
+  ],
+  [
+   "太陽は銀河を、約2億3千万年かけて一周します。",
+   "銀河を一周するのに\n<em>2億3千万年</em>"
+  ],
+  [
+   "では、太陽はこのブラックホールを回っているのでしょうか？",
+   "太陽が回るのは\n<em>ブラックホール</em>？"
+  ],
+  [
+   "太陽を引いているのは、ブラックホールだけではありません。銀河に広がる星やガス、暗黒物質が、みんなで引いています。",
+   "引いているのは\n<em>銀河全体</em>"
+  ],
+  [
+   "その力のうち、ブラックホールの分は、約2万5千分の1です。",
+   "ブラックホールの分は\n<em>2万5千分の1</em>"
+  ],
+  [
+   "だから、ブラックホールがなくても、太陽はほとんど同じ道で回り続けます。",
+   "それがなくても\n太陽は<em>回り続ける</em>"
+  ],
+  [
+   "銀河の重さの大部分は、目に見えない暗黒物質だと考えられています。",
+   "銀河の重さの大部分は\n見えない<em>暗黒物質</em>"
+  ],
+  [
+   "太陽が前にこのあたりを通ったとき、地球には初期の恐竜がいました。",
+   "前にここを通ったとき\n地球には<em>初期の恐竜</em>"
+  ],
+  [
+   "太陽系はどう回っているか。ゲーム『Space Oddity』で確かめてみてください。",
+   "太陽系はどう回っているか\nゲームで確かめてみて"
+  ]
+ ],
+ "zh": [
+  [
+   "银河系的正中央，有一个质量约是太阳400万倍的黑洞。",
+   "银河系正中央\n<em>400万倍</em>太阳的黑洞"
+  ],
+  [
+   "太阳大约要2亿3千万年，才绕银河系一圈。",
+   "绕银河系一圈\n要<em>2亿3千万年</em>"
+  ],
+  [
+   "那么，太阳是绕着这个黑洞转吗？",
+   "太阳是绕着\n这个<em>黑洞</em>转吗？"
+  ],
+  [
+   "拉住太阳的不只是黑洞。散布在银河系里的恒星、气体和暗物质，都在一起拉。",
+   "不只是黑洞\n<em>整个银河系</em>都在拉"
+  ],
+  [
+   "在这股引力中，黑洞只占大约两万五千分之一。",
+   "黑洞只占\n<em>两万五千分之一</em>"
+  ],
+  [
+   "所以即使没有黑洞，太阳也会沿着几乎相同的路线继续转。",
+   "即使没有黑洞\n太阳也<em>继续转</em>"
+  ],
+  [
+   "银河系的质量，大部分被认为是看不见的暗物质。",
+   "银河系的质量大多是\n看不见的<em>暗物质</em>"
+  ],
+  [
+   "上一次太阳经过这附近时，地球上生活着早期的恐龙。",
+   "上次经过这里时\n地球上有<em>早期恐龙</em>"
+  ],
+  [
+   "太阳系是怎样转动的？来游戏《Space Oddity》里看看吧。",
+   "太阳系是怎样转动的\n来游戏里看看吧"
+  ]
+ ]
+}

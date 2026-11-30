@@ -24,8 +24,13 @@ export const ORBITS = {
   helix: [162, 220], // the Sun going on, the planets with it: helices (the last 20 s true to scale)
   hood: [220, 304], // the stars near the Sun going on with it: a look round, then four of them
   core: [304, 340], // the galaxy's middle: the black hole Sagittarius A* and the stars close round it
-  galaxy: [340, 430], // back to the Sun: its lap of the galaxy, ending where it began (and 8 s on it)
-  end: 430,
+  // Does the Sun go round the black hole? (the user, 2026-11-30, of a Short on it: "그 주제로
+  // 콘티 만들어", "그대로 만들어"). Over the whole galaxy: the Sun on its way, all inside its
+  // way lit, the black hole one dot in 25,000 of that weight, the black hole gone and the Sun
+  // going on the same, and the dark matter round it all.
+  hold: [340, 380],
+  galaxy: [380, 470], // back to the Sun: its lap of the galaxy, ending where it began (and 8 s on it)
+  end: 470,
 };
 
 const TILT = (23.4 * Math.PI) / 180;
@@ -153,6 +158,33 @@ void main() {
   float r = length(vUV - 0.5) * 2.0;
   float g = (exp(-r * r * 5.0) + 0.3 * exp(-r * 3.0)) * smoothstep(1.0, 0.7, r);
   gl_FragColor = vec4(tint * g * power, 1.0);
+}`;
+// All that is spread through the galaxy, lit gold to its edge (the plane laid flat).
+Effect.ShadersStore.orbitHeldFragmentShader = `
+precision highp float;
+varying vec2 vP;
+uniform float fade;
+uniform float edgeR;
+void main() {
+  float r = length(vP) / edgeR;
+  float inside = smoothstep(1.02, 0.97, r);
+  float rim = exp(-pow((r - 1.0) / 0.018, 2.0));
+  vec3 col = vec3(1.0, 0.78, 0.4) * (0.07 + 0.3 * exp(-r * 3.0)) * inside + vec3(1.0, 0.85, 0.55) * rim * 0.45;
+  gl_FragColor = vec4(col * fade, 1.0);
+}`;
+// The dark matter: a wide, faint ball of blue round the whole galaxy, a little mottled.
+Effect.ShadersStore.orbitHaloFragmentShader = `
+precision highp float;
+varying vec2 vUV;
+uniform float power;
+float h(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+float n2(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(h(i), h(i + vec2(1, 0)), f.x), mix(h(i + vec2(0, 1)), h(i + vec2(1, 1)), f.x), f.y); }
+void main() {
+  vec2 q = vUV - 0.5;
+  float r = length(q) * 2.0;
+  float g = exp(-r * r * 2.2) * smoothstep(1.0, 0.75, r);
+  float m = 0.75 + 0.5 * n2(q * 9.0) * n2(q * 23.0 + 3.0);
+  gl_FragColor = vec4(vec3(0.32, 0.42, 1.0) * g * m * power, 1.0);
 }`;
 // Stars, fixed to the screen's size.
 Effect.ShadersStore.orbitSkyVertexShader = `
@@ -576,6 +608,51 @@ export function createOrbitStage(canvas) {
     dot.setEnabled(false);
     return { at, ring, dot };
   });
+  // --- Does the Sun go round the black hole? (ORBITS.hold) ---------------------------
+  // The black hole seen from over the whole galaxy: a dot that stays a few pixels across.
+  const holeMark = CreatePlane('orbitHoleMark', { size: 1 }, scene);
+  holeMark.material = glowMat('orbitHoleMarkMat', [0.85, 0.72, 1]);
+  holeMark.billboardMode = Mesh.BILLBOARDMODE_ALL;
+  holeMark.position.copyFrom(GAL_AT.add(new Vector3(0, 4, 0)));
+  holeMark.setEnabled(false);
+  // A dashed line from the Sun to the black hole, while it is asked.
+  const DASHES = 36;
+  const dashesTo = (from) => {
+    const out = [];
+    for (let i = 0; i < DASHES; i++) {
+      const a = i / DASHES, b = (i + 0.55) / DASHES;
+      out.push([Vector3.Lerp(from, GAL_AT, a).add(new Vector3(0, 3, 0)), Vector3.Lerp(from, GAL_AT, b).add(new Vector3(0, 3, 0))]);
+    }
+    return out;
+  };
+  let holdLine = CreateLineSystem('orbitHoldLine', { lines: dashesTo(new Vector3(0, 0, 0)), updatable: true }, scene);
+  holdLine.color = new Color3(0, 0, 0);
+  holdLine.setEnabled(false);
+  // All that pulls the Sun round (stars, gas and dust, dark matter, spread through the whole
+  // galaxy: GPT's check, 2026-11-30, not only what lies inside its way), lit gold.
+  const HELD_HALF = 540;
+  const held = CreatePlane('orbitHeld', { size: HELD_HALF * 2 }, scene);
+  held.rotation.x = Math.PI / 2;
+  held.position.copyFrom(GAL_AT.add(new Vector3(0, 1, 0)));
+  const heldMat = new ShaderMaterial('orbitHeldMat', scene, { vertex: 'orbitDisc', fragment: 'orbitHeld' }, { attributes: ['position'], uniforms: ['worldViewProjection', 'fade', 'edgeR'], needAlphaBlending: true });
+  heldMat.alphaMode = 1;
+  heldMat.disableDepthWrite = true;
+  heldMat.backFaceCulling = false;
+  held.material = heldMat;
+  held.setEnabled(false);
+  // The dark matter round it all, far wider than the disc of stars.
+  const halo = CreatePlane('orbitHalo', { size: 2600 }, scene);
+  const haloMat = new ShaderMaterial('orbitHaloMat', scene, { vertex: 'orbitGlow', fragment: 'orbitHalo' }, { attributes: ['position', 'uv'], uniforms: ['worldViewProjection', 'power'], needAlphaBlending: true });
+  haloMat.alphaMode = 1;
+  haloMat.disableDepthWrite = true;
+  halo.material = haloMat;
+  halo.billboardMode = Mesh.BILLBOARDMODE_ALL;
+  halo.position.copyFrom(GAL_AT);
+  halo.setEnabled(false);
+  // The Sun's place on its way over the part: the last stretch of a lap, ending on today,
+  // where the lap after it begins.
+  const holdU = (T) => -0.16 * (1 - smooth(ORBITS.hold[0] + 2, ORBITS.hold[1] - 2, T));
+
   // Where the Sun is in it: a marker that stays a few pixels across.
   const sunMark = CreatePlane('orbitSunMark', { size: 1 }, scene);
   sunMark.material = glowMat('orbitSunMarkMat', [1, 0.9, 0.5]);
@@ -761,12 +838,50 @@ export function createOrbitStage(canvas) {
   names.append(card);
   let cardShown = -1;
   let hoodT = 0;
+  // The pull on the Sun toward the middle as 25,000 dots (200 by 125), the black hole's
+  // share one of them: its GM/R^2 over the Sun's v^2/R, 4 million over some 100 billion.
+  const DOT_COLS = 200, DOT_ROWS = 125;
+  const dotsBox = document.createElement('div');
+  dotsBox.style.cssText = 'position:absolute;left:50%;top:36%;width:min(80vw,360px);transform:translateX(-50%);text-align:center;opacity:0;transition:opacity 0.8s';
+  dotsBox.innerHTML = '<div style="font:700 clamp(14px,3.9vw,17px) system-ui,sans-serif;color:#ffe2a6;margin-bottom:6px"></div><div style="position:relative"><canvas style="display:block;width:100%;border-radius:6px;background:rgba(6,6,12,0.96)"></canvas><div style="position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px 0 0 -15px;border:2px solid #d8c4ff;border-radius:50%;box-shadow:0 0 10px #b89cff"></div></div><div style="margin-top:8px;font:700 clamp(14px,3.9vw,17px) system-ui,sans-serif;color:#d8c4ff"></div>';
+  names.append(dotsBox);
+  const dotsCanvas = dotsBox.querySelector('canvas');
+  const dotsRing = dotsBox.children[1].children[1];
+  // Drawn each frame from close in (a few dots, the black hole's one in the middle) out to
+  // all 25,000, z the zoom.
+  const drawDots = (z) => {
+    const w = Math.max(200, Math.round(dotsCanvas.clientWidth * Math.min(3, window.devicePixelRatio || 1)));
+    const h = Math.round((w / DOT_COLS) * DOT_ROWS);
+    if (dotsCanvas.width !== w) { dotsCanvas.width = w; dotsCanvas.height = h; }
+    const g = dotsCanvas.getContext('2d');
+    g.clearRect(0, 0, w, h);
+    const cell = (w / DOT_COLS) * z;
+    const mid = [Math.floor(DOT_COLS / 2), Math.floor(DOT_ROWS / 2)];
+    // (The middle dot's centre stays at the canvas's centre.)
+    const ox = w / 2 - (mid[0] + 0.5) * cell, oy = h / 2 - (mid[1] + 0.5) * cell;
+    const r = Math.max(0.5, cell * 0.38);
+    const x0 = Math.max(0, Math.floor(-ox / cell) - 1), x1 = Math.min(DOT_COLS, Math.ceil((w - ox) / cell) + 1);
+    const y0 = Math.max(0, Math.floor(-oy / cell) - 1), y1 = Math.min(DOT_ROWS, Math.ceil((h - oy) / cell) + 1);
+    g.fillStyle = '#ffdc96';
+    for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) {
+      if (x === mid[0] && y === mid[1]) continue;
+      // (Small, as squares on whole pixels: round ones that small shimmer in patches.)
+      if (cell < 6) { g.fillRect(Math.round(ox + (x + 0.5) * cell - r), Math.round(oy + (y + 0.5) * cell - r), Math.max(1, Math.round(r * 2)), Math.max(1, Math.round(r * 2))); continue; }
+      g.beginPath();
+      g.arc(ox + (x + 0.5) * cell, oy + (y + 0.5) * cell, r, 0, Math.PI * 2);
+      g.fill();
+    }
+    g.fillStyle = '#c9a2ff';
+    g.beginPath();
+    g.arc(w / 2, h / 2, Math.max(1.2, r * 1.15), 0, Math.PI * 2);
+    g.fill();
+  };
 
   function update(T, words) {
     if (words && !tags.length) {
       tag(words.sun, () => helio.position, (t) => inPart([ORBITS.year[0], ORBITS.planets[1]], t));
       for (const p of planets) tag(words[p.id], () => p.mesh.getAbsolutePosition(), (t) => inPart([ORBITS.planets[0] + 4, ORBITS.planets[1] + 6], t) || (p.id === 'earth' && inPart(ORBITS.year, t)));
-      tag(words.here, () => helio.position.add(new Vector3(0, 5, 0)), (t) => inPart([ORBITS.galaxy[0] + 10, ORBITS.galaxy[1]], t));
+      tag(words.here, () => helio.position.add(new Vector3(0, 5, 0)), (t) => inPart([ORBITS.galaxy[0] + 10, ORBITS.galaxy[1]], t) && lapU(t) < 0.95);
       {
         const n = tags.length;
         tag(`${words.sgr[0]}\n${words.sgr[1]}`, () => GAL_AT.add(new Vector3(0, 13, 0)), (t) => inPart([ORBITS.core[0] + 9, ORBITS.core[1] - 0.5], t));
@@ -774,7 +889,31 @@ export function createOrbitStage(canvas) {
         tags[n].el.style.textAlign = 'center';
         tags[n].el.style.transform = 'translate(-50%,-135%)';
       }
-      for (const m of marks) tag(words[m.key], () => m.dot.position, (t) => (m.u === 0 ? t >= ORBITS.galaxy[0] + 40 && lapU(t) < 0.95 : lapU(t) >= m.u) && t < ORBITS.galaxy[1] - 8);
+      // (As the Sun comes round to where it was when the first dinosaurs lived, that name stays
+      // and its own goes: it is back there.)
+      for (const m of marks) tag(words[m.key], () => m.dot.position, (t) => (m.u === 0 ? t >= ORBITS.galaxy[0] + 40 : lapU(t) >= m.u) && t < ORBITS.galaxy[1] - (m.u === 0 ? 0.5 : 8));
+      // Does the Sun go round the black hole? (Its words may be missing in an old WORDS.)
+      if (words.heldIn) {
+        const h0 = ORBITS.hold[0];
+        tag(words.sun, () => helio.position.add(new Vector3(0, 6, 0)), (t) => inPart([h0 + 4, ORBITS.hold[1] - 1], t) && !inPart([h0 + 18, h0 + 26], t) && !inPart([h0 + 27, h0 + 33], t));
+        tag(words.same, () => helio.position.add(new Vector3(0, 6, 0)), (t) => inPart([h0 + 27, h0 + 33], t));
+        tag(words.sgr[0], () => GAL_AT.add(new Vector3(0, 6, 0)), (t) => inPart([h0 + 3, h0 + 10.5], t));
+        tag(words.heldIn, () => GAL_AT.add(new Vector3(0, 6, 0)), (t) => inPart([h0 + 11, h0 + 18], t));
+        tag(words.noHole, () => GAL_AT.add(new Vector3(0, 6, 0)), (t) => inPart([h0 + 26.5, h0 + 33], t));
+        tag(words.darkMatter, () => GAL_AT.add(new Vector3(0, 0, -720)), (t) => inPart([h0 + 34, ORBITS.hold[1] - 0.5], t));
+        for (const el of tags.slice(-6).map((x) => x.el)) {
+          el.style.borderRadius = '999px';
+          el.style.padding = '2px 9px';
+          el.style.background = 'rgba(10,10,14,0.6)';
+        }
+        tags[tags.length - 4].el.style.color = '#d8c4ff';
+        tags[tags.length - 3].el.style.color = '#ffe2a6';
+        tags[tags.length - 2].el.style.color = '#d8c4ff';
+        tags[tags.length - 1].el.style.color = '#a9b8ff';
+        tags[tags.length - 1].el.style.font = '700 clamp(15px,4.2vw,18px) system-ui,sans-serif';
+        dotsBox.children[0].textContent = words.dots[0];
+        dotsBox.children[2].textContent = words.dots[1];
+      }
       // (Kept on the Sun over into the stars near it, till their names come.)
       tag(words.sun, () => (hoodT > 0 ? hoodCentre(SYSTEMS[0], hoodT) : helio.position), (t) => inPart([ORBITS.helix[0] + 4, ORBITS.hood[0] + 3], t));
       for (const sys of SYSTEMS) {
@@ -869,7 +1008,7 @@ export function createOrbitStage(canvas) {
       p.mesh.material.setFloat('sunPoint', 1);
       const others = p.id === 'earth' ? 1 : smooth(ORBITS.planets[0], ORBITS.planets[0] + 4, T);
       // (Gone as the Sun's way ends, so the Sun alone goes on among the stars near it.)
-      const away = (1 - smooth(ORBITS.galaxy[0] - 1, ORBITS.galaxy[0] + 3, T)) * (T < ORBITS.hood[0] ? 1 - smooth(ORBITS.helix[1] - 4, ORBITS.helix[1] - 1, T) : 1);
+      const away = (1 - smooth(ORBITS.galaxy[0] - 1, ORBITS.galaxy[0] + 3, T)) * (T < ORBITS.hood[0] ? 1 - smooth(ORBITS.helix[1] - 4, ORBITS.helix[1] - 1, T) : 1) * (inPart(ORBITS.hold, T) ? 0 : 1);
       // (No rings while they go on with the Sun: their trails show the way they go.)
       const ringOff = smooth(ORBITS.helix[0], ORBITS.helix[0] + 4, T);
       p.mesh.material.setFloat('fade', helioIn * others * away);
@@ -902,9 +1041,12 @@ export function createOrbitStage(canvas) {
     // takes 230 million years; drawn as a quarter turn over the last part.
     const gOn = smooth(ORBITS.core[0], ORBITS.core[0] + 3, T);
     const inLap = T >= ORBITS.galaxy[0];
+    const holdOn = inPart(ORBITS.hold, T);
+    // (Over the whole galaxy again after the dive into its middle.)
+    const holdBack = smooth(ORBITS.hold[0], ORBITS.hold[0] + 5, T);
     galaxy.setEnabled(gOn > 0.001);
     disc.setEnabled(gOn > 0.001);
-    discMat.setFloat('fade', gOn * (inLap ? 0.25 + 0.75 * smooth(ORBITS.galaxy[0] + 22, ORBITS.galaxy[0] + 40, T) : 1 - 0.85 * smooth(ORBITS.core[0] + 3, ORBITS.core[0] + 9, T)));
+    discMat.setFloat('fade', gOn * (inLap ? 0.25 + 0.75 * smooth(ORBITS.galaxy[0] + 22, ORBITS.galaxy[0] + 40, T) : holdOn ? 0.15 + 0.85 * holdBack : 1 - 0.85 * smooth(ORBITS.core[0] + 3, ORBITS.core[0] + 9, T)));
     for (const n of nebulae) n.setEnabled(gOn > 0.001);
     nebulae[0].material.setFloat('power', gOn * 0.5);
     const nearOnG = (inLap ? 1 : 0) * (1 - smooth(ORBITS.galaxy[0] + 24, ORBITS.galaxy[0] + 34, T));
@@ -926,7 +1068,7 @@ export function createOrbitStage(canvas) {
     }
     galCore.setEnabled(gOn > 0.001);
     galMat.setFloat('fade', gOn);
-    galCore.material.setFloat('power', gOn * 0.45 * (inLap ? smooth(ORBITS.galaxy[0] + 20, ORBITS.galaxy[0] + 40, T) : 1 - smooth(ORBITS.core[0] + 3, ORBITS.core[0] + 9, T)));
+    galCore.material.setFloat('power', gOn * 0.45 * (inLap ? smooth(ORBITS.galaxy[0] + 20, ORBITS.galaxy[0] + 40, T) : holdOn ? holdBack : 1 - smooth(ORBITS.core[0] + 3, ORBITS.core[0] + 9, T)));
     // The black hole and the stars close round it.
     const coreOn = inPart(ORBITS.core, T);
     hole.setEnabled(coreOn && T >= ORBITS.core[0] + 6);
@@ -954,7 +1096,36 @@ export function createOrbitStage(canvas) {
     }
     galMat.setFloat('pixel', engine.getRenderHeight() / camera.fov);
     galMat.setVector3('eye', camera.position);
-    helio.position.copyFrom(galSunAt(uNow));
+    helio.position.copyFrom(galSunAt(holdOn ? holdU(T) : uNow));
+    // Does the Sun go round the black hole? The question (a dashed line to it), all inside
+    // the Sun's way lit, the black hole one dot in 25,000, gone (a puff), and the dark matter.
+    const holeGone = smooth(ORBITS.hold[0] + 26.5, ORBITS.hold[0] + 28, T);
+    holeMark.setEnabled(holdOn && holeGone < 0.999);
+    if (holdOn) {
+      const far = camera.position.subtract(holeMark.position).length();
+      holeMark.scaling.setAll(Math.max(1, far * 0.03) * (1 + 2.5 * holeGone));
+      holeMark.material.setFloat('power', holdBack * (1 - holeGone) * (1.3 + 0.5 * Math.sin(T * 3)));
+    }
+    const ask = holdOn ? smooth(ORBITS.hold[0] + 5, ORBITS.hold[0] + 7, T) * (1 - smooth(ORBITS.hold[0] + 11, ORBITS.hold[0] + 12.5, T)) : 0;
+    holdLine.setEnabled(ask > 0.001);
+    if (ask > 0.001) {
+      holdLine = CreateLineSystem('orbitHoldLine', { lines: dashesTo(helio.position), instance: holdLine }, scene);
+      holdLine.color = new Color3(0.85 * ask, 0.75 * ask, 1 * ask);
+    }
+    const heldOn = holdOn ? smooth(ORBITS.hold[0] + 10, ORBITS.hold[0] + 12.5, T) * (1 - 0.6 * smooth(ORBITS.hold[0] + 18, ORBITS.hold[0] + 20, T)) * (1 - smooth(ORBITS.hold[0] + 33, ORBITS.hold[0] + 36, T)) : 0;
+    held.setEnabled(heldOn > 0.001);
+    heldMat.setFloat('fade', heldOn);
+    heldMat.setFloat('edgeR', GAL_R * 0.96);
+    const haloOn = holdOn ? smooth(ORBITS.hold[0] + 32, ORBITS.hold[0] + 36, T) : 0;
+    halo.setEnabled(haloOn > 0.001);
+    haloMat.setFloat('power', 0.55 * haloOn);
+    if (words) {
+      const dotsOn = holdOn && inPart([ORBITS.hold[0] + 18, ORBITS.hold[0] + 26], T);
+      // (From 14 times as close to all of them, in 4 s.)
+      if (dotsOn) drawDots(Math.pow(14, 1 - smooth(ORBITS.hold[0] + 19, ORBITS.hold[0] + 23, T)));
+      dotsBox.style.opacity = dotsOn ? '1' : '0';
+      dotsRing.style.transform = `scale(${1 + 0.18 * Math.sin(T * 5)})`;
+    }
     const wayOn = smooth(ORBITS.galaxy[0] + 26, ORBITS.galaxy[0] + 36, T);
     galRing.setEnabled(wayOn > 0.001);
     galRing.alpha = wayOn;
@@ -984,7 +1155,7 @@ export function createOrbitStage(canvas) {
       tr.line = CreateLineSystem(tr.name, { lines: [pts], instance: tr.line }, scene);
       tr.line.color = tr.line.metadata.base.scale(Math.min(1, (T - ORBITS.helix[0] - 1) / 3) * (1 - smooth(ORBITS.helix[1] - 3, ORBITS.helix[1], T)));
     }
-    sunMark.setEnabled(inLap && T < ORBITS.galaxy[1]);
+    sunMark.setEnabled((inLap || holdOn) && T < ORBITS.galaxy[1]);
     sunMark.material.setFloat('power', gOn * 1.4);
     sunMark.scaling.setAll(Math.max(1, camera.position.subtract(helio.position).length() * 0.02));
 
@@ -1091,6 +1262,12 @@ export function createOrbitStage(canvas) {
       { t: ORBITS.core[0] + 3, at: GAL_AT.add(at(-110, 1900, 690)), look: GAL_AT, fov: 0.8 },
       { t: ORBITS.core[0] + 11, at: GAL_AT.add(at(18, 34, 62)), look: GAL_AT, fov: 0.8 },
       { t: ORBITS.core[1], at: GAL_AT.add(at(-6, 30, 58)), look: GAL_AT, fov: 0.8 },
+      // Back up over the whole galaxy, the Sun on its way (the look a little to its side, so
+      // its name stays on a narrow screen); then further out, for the dark matter round it all.
+      { t: ORBITS.hold[0] + 6, at: GAL_AT.add(at(-20, 1950, 700)), look: GAL_AT.add(at(100, 0, 0)), fov: 0.8 },
+      { t: ORBITS.hold[0] + 31, at: GAL_AT.add(at(0, 1880, 680)), look: GAL_AT.add(at(100, 0, 0)), fov: 0.8 },
+      { t: ORBITS.hold[0] + 37, at: GAL_AT.add(at(-150, 2800, 1030)), look: GAL_AT, fov: 0.8 },
+      { t: ORBITS.hold[1], at: GAL_AT.add(at(-155, 2840, 1045)), look: GAL_AT, fov: 0.8 },
       // Close behind the Sun on its way, the stars near it going by; the galaxy a band of light.
       { t: ORBITS.galaxy[0] + 0.1, at: helioAt(14, 10, 78), look: helioAt(-2, 0, -40), fov: 0.85 },
       { t: ORBITS.galaxy[0] + 18, at: helioAt(11, 9, 66), look: helioAt(-2, 0, -40), fov: 0.85 },

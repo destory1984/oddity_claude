@@ -21,6 +21,7 @@ import { createMoonSidesStage } from './render/moonSidesStage.js';
 import { createSunlightStage } from './render/sunlightStage.js';
 import { createAuroraColorsStage } from './render/auroraColorsStage.js';
 import { createLunaticStage } from './render/lunaticStage.js';
+import { createParallaxStage } from './render/parallaxStage.js';
 import { createMoonFiguresStage } from './render/moonFiguresStage.js';
 import { createVanish, cutOut, pictureOf } from './ui/vanish.js';
 import { realCloudMap } from './render/realClouds.js';
@@ -2481,7 +2482,7 @@ ${STORY_MORE[target.id]}` : told) };
   // over the game's (render/orbitStage.js), names over what they name, a film's title.
   let orbitStage = null;
   let orbitKind = '';
-  const ORBIT_WORDS = { sun: t('태양'), earth: t('지구'), moon: t('달'), ghost: t('스스로 돌지 않는다면'), here: t('태양계'), sgr: [t('궁수자리 A*'), t('질량은 태양의 400만 배 · 2만 6천 광년')], mercury: t('수성'), venus: t('금성'), mars: t('화성'), jupiter: t('목성'), saturn: t('토성'), uranus: t('천왕성'), neptune: t('해왕성'), firstDino: t('첫 공룡'), dinoGone: t('공룡이 사라짐'), pluto: t('명왕성'), charon: t('카론'), eris: t('에리스'), dysnomia: t('디스노미아'), patroclus: t('파트로클로스'), menoetius: t('메노이티오스'), ago: yearsAgo, hood: { sun: [t('태양계'), ''], alpha: [t('알파 센타우리'), t('4.4광년 · 해가 셋')], trappist: [t('트라피스트-1'), t('40광년 · 지구만 한 행성 일곱')], kepler16: [t('케플러-16'), t('245광년 · 해가 둘인 행성')], kepler452: [t('케플러-452'), t('1,800광년 · 지구의 사촌')] } };
+  const ORBIT_WORDS = { sun: t('태양'), earth: t('지구'), moon: t('달'), ghost: t('스스로 돌지 않는다면'), here: t('태양계'), sgr: [t('궁수자리 A*'), t('질량은 태양의 400만 배 · 2만 6천 광년')], mercury: t('수성'), venus: t('금성'), mars: t('화성'), jupiter: t('목성'), saturn: t('토성'), uranus: t('천왕성'), neptune: t('해왕성'), firstDino: t('첫 공룡'), dinoGone: t('공룡이 사라짐'), pluto: t('명왕성'), charon: t('카론'), eris: t('에리스'), dysnomia: t('디스노미아'), patroclus: t('파트로클로스'), menoetius: t('메노이티오스'), ago: yearsAgo, heldIn: t('은하의 모든 별 · 기체 · 암흑물질'), dots: [t('태양을 당기는 힘 = 점 25,000개'), t('블랙홀의 몫 = 점 1개')], noHole: t('블랙홀이 없다면'), same: t('그래도 계속 돈다'), darkMatter: t('암흑물질'), hood: { sun: [t('태양계'), ''], alpha: [t('알파 센타우리'), t('4.4광년 · 해가 셋')], trappist: [t('트라피스트-1'), t('40광년 · 지구만 한 행성 일곱')], kepler16: [t('케플러-16'), t('245광년 · 해가 둘인 행성')], kepler452: [t('케플러-452'), t('1,800광년 · 지구의 사촌')] } };
   // How long ago, in millions of years, as the clock over the galaxy writes it.
   function yearsAgo(my) {
     if (my <= 0) return t('오늘');
@@ -2497,8 +2498,15 @@ ${STORY_MORE[target.id]}` : told) };
   const FIGURE_WORDS = { korea: t('한국'), japan: t('일본'), china: t('중국'), vietnam: t('베트남'), india: t('인도'), aztec: t('아즈텍 (멕시코)'), europe: t('유럽'), north: t('북유럽'), maori: t('마오리 (뉴질랜드)'), hawaii: t('하와이'), south: t('남반구에서 본 달'), seas: t('달의 바다') };
   // The names over the full-Moon course's stage (render/lunaticStage.js WORDS), in the language in use.
   const LUNATIC_WORDS = { luna: t('라틴어 루나 = 달'), belief: t('옛 믿음'), really: t('정말일까?'), earth: t('지구'), moon: t('달'), across: t('지름 1만 3천 km'), near: t('가까운 쪽: 세게'), far: t('먼 쪽: 약하게'), body: t('키 2m 남짓'), same: t('머리와 발: 거의 같은 당김'), book: t('책 한 권 (3m 위)'), moonBar: t('달'), bookBar: t('책 한 권'), times: t('달의 30배쯤'), full: t('보름달'), newMoon: t('보이지 않는 달'), samePull: t('당기는 힘은 같음'), er: t('응급실'), crime: t('범죄'), erChart: t('한 응급실 4년 · 약 15만 명'), studies: t('연구 37편'), none: t('뚜렷한 관계 없음'), births: t('출생 약 56만 건 (미국 노스캐롤라이나)'), remembered: t('기억에 남는 날'), forgotten: t('잊히는 날들'), later: t('늦게 잠듦'), earlier: t('일찍 잠듦'), daysBefore: t('보름달 3 → 5일 전'), village: t('전깃불 없는 마을'), city: t('도시'), other: t('같은 결과가 안 나온 연구도 있음'), mad: t('사람을 미치게 함: 근거 없음'), sleep: t('잠을 조금 늦춤: 그럴 수 있음') };
+  // The names over the star-distance course's stage (render/parallaxStage.js WORDS).
+  const PARALLAX_WORDS = { far: t('얼마나 멀까?'), leftEye: t('왼눈으로'), rightEye: t('오른눈으로'), closer: t('가까이 댈수록 크게 뜀'), gap: t('두 눈의 간격'), jumpBy: t('옮겨 보이는 정도'), sun: t('해'), earth: t('지구'), now: t('지금'), half: t('반년 뒤'), across: t('약 3억 km'), sky: t('지구에서 본 하늘'), near: t('가까운 별'), farStars: t('먼 별들'), coin: t('200m 밖 동전의 두께'), coinNote: t('알파 센타우리가 옮겨 보이는 정도'), bessel: [t('1838년 · 베셀'), t('백조자리 61번 별')], henderson: [t('1839년 · 헨더슨'), t('알파 센타우리')], alpha: t('알파 센타우리'), dist: t('빛으로 4.37년 · 41조 km'), proxima: t('프록시마 · 4.24광년'), voyager: t('보이저 1호의 빠르기로'), years: parallaxYears, yearly: t('해마다 같은 길을 되풀이'), gaia: t('가이아 · 별 10억 개 넘게'), same: t('실제 밝기가 같은 촛불'), dim: t('멀수록 어둡게 보임') };
+  function parallaxYears(n) {
+    const lang = language();
+    const s = n.toLocaleString({ ko: 'ko-KR', ja: 'ja-JP', zh: 'zh-CN' }[lang] ?? 'en-US');
+    return lang === 'en' ? `${s} years` : lang === 'ja' || lang === 'zh' ? `${s}年` : `${s}년`;
+  }
   const AURORA_WORDS = { solarWind: t('태양풍'), sun: t('태양'), earth: t('지구'), field: t('자기장'), oval: t('오로라 고리'), km: 'km', oxygen: t('산소'), nitrogen: t('질소'), green: t('초록'), red: t('빨강'), violet: t('보라 · 분홍'), knocked: t('부딪혀 빛을 잃음'), waiting: t('빛을 내기까지 기다리는 중'), korea: t('한국'), north: t('북쪽'), horizon: t('지평선'), seen: t('높은 곳이 먼저 보임'), jupiter: t('목성'), jupiterNote: t('자외선 사진에 색을 입힘'), mars: t('화성'), marsNote: t('하늘 전체가 엷은 초록'), redWait: t('2분 가까이'), greenWait: t('1초 안'), violetWait: t('곧바로'), high: t('높은 곳'), middle: t('가운데'), low: t('낮은 곳'), thin: t('공기가 드묾'), some: t('조금 붐빔'), thick: t('빽빽함') };
-  const orbitKindOf = (course) => (course?.rail?.moonFace ? 'moon' : course?.rail?.moonSides ? 'sides' : course?.rail?.sunlight ? 'sunlight' : course?.rail?.moonFigures ? 'figures' : course?.rail?.auroraColors ? 'auroraColors' : course?.rail?.lunatic ? 'lunatic' : course?.rail?.orbits ? 'orbits' : '');
+  const orbitKindOf = (course) => (course?.rail?.moonFace ? 'moon' : course?.rail?.moonSides ? 'sides' : course?.rail?.sunlight ? 'sunlight' : course?.rail?.moonFigures ? 'figures' : course?.rail?.auroraColors ? 'auroraColors' : course?.rail?.lunatic ? 'lunatic' : course?.rail?.parallax ? 'parallax' : course?.rail?.orbits ? 'orbits' : '');
   function orbitStep(chosen) {
     const now = courseTime;
     const on = chosen.rail.stage.some(([a, b]) => now >= a && now < b);
@@ -2512,18 +2520,18 @@ ${STORY_MORE[target.id]}` : told) };
         // (The Moon's one face is drawn the same way, by a world of its own.)
         // (And the Moon's two sides.)
         orbitKind = orbitKindOf(chosen);
-        orbitStage = chosen.rail.moonFace ? createMoonStage(canvas) : chosen.rail.moonSides ? createMoonSidesStage(canvas) : chosen.rail.sunlight ? createSunlightStage(canvas) : chosen.rail.moonFigures ? createMoonFiguresStage(canvas) : chosen.rail.auroraColors ? createAuroraColorsStage(canvas) : chosen.rail.lunatic ? createLunaticStage(canvas) : createOrbitStage(canvas);
+        orbitStage = chosen.rail.moonFace ? createMoonStage(canvas) : chosen.rail.moonSides ? createMoonSidesStage(canvas) : chosen.rail.sunlight ? createSunlightStage(canvas) : chosen.rail.moonFigures ? createMoonFiguresStage(canvas) : chosen.rail.auroraColors ? createAuroraColorsStage(canvas) : chosen.rail.lunatic ? createLunaticStage(canvas) : chosen.rail.parallax ? createParallaxStage(canvas) : createOrbitStage(canvas);
         addEventListener('resize', orbitResize);
       }
       canvas.hidden = false;
-      orbitStage.update(now, chosen.rail.moonSides ? SIDES_WORDS : chosen.rail.sunlight ? SUN_WORDS : chosen.rail.moonFigures ? FIGURE_WORDS : chosen.rail.auroraColors ? AURORA_WORDS : chosen.rail.lunatic ? LUNATIC_WORDS : ORBIT_WORDS);
+      orbitStage.update(now, chosen.rail.moonSides ? SIDES_WORDS : chosen.rail.sunlight ? SUN_WORDS : chosen.rail.moonFigures ? FIGURE_WORDS : chosen.rail.auroraColors ? AURORA_WORDS : chosen.rail.lunatic ? LUNATIC_WORDS : chosen.rail.parallax ? PARALLAX_WORDS : ORBIT_WORDS);
     } else if (canvas) canvas.hidden = true;
     let title = document.getElementById('orbitTitle');
     if (!title) {
       document.body.insertAdjacentHTML('beforeend', '<div id="orbitTitle" aria-hidden="true" style="position:fixed;left:0;right:0;top:20%;z-index:7;pointer-events:none;text-align:center;color:#f6eee6;text-shadow:0 2px 14px rgba(0,0,0,0.75),0 0 2px rgba(0,0,0,0.6)" hidden><div style="font-size:clamp(28px,8.5vw,48px);font-weight:700;letter-spacing:0.08em"></div><div style="margin-top:8px;font-size:clamp(14px,3.8vw,18px);letter-spacing:0.08em;opacity:0.9"></div></div>');
       title = document.getElementById('orbitTitle');
-      title.children[0].textContent = chosen.rail.moonFace ? t`달은 왜 한쪽 얼굴만 보일까` : chosen.rail.moonSides ? t`달의 뒷면은 왜 곰보일까` : chosen.rail.sunlight ? t`햇빛은 몇 살일까` : chosen.rail.moonFigures ? t`달에는 누가 살까` : chosen.rail.auroraColors ? t`오로라는 왜 초록빛일까` : chosen.rail.lunatic ? t`보름달이 뜨면 사람이 이상해질까` : t`태양계는 어떻게 도는가`;
-      title.children[1].textContent = chosen.rail.moonFace ? t`지구와 달이 서로 붙잡는 힘` : chosen.rail.moonSides ? t`매끈한 바다는 왜 앞면에만 있을까` : chosen.rail.sunlight ? t`태양 속을 헤맨 빛의 긴 여행` : chosen.rail.moonFigures ? t`같은 무늬, 저마다의 이야기` : chosen.rail.auroraColors ? t`하늘 높은 곳 원자들의 빛` : chosen.rail.lunatic ? t`보름달에 얽힌 믿음, 사실일까` : t`작은 것부터 큰 것까지`;
+      title.children[0].textContent = chosen.rail.moonFace ? t`달은 왜 한쪽 얼굴만 보일까` : chosen.rail.moonSides ? t`달의 뒷면은 왜 곰보일까` : chosen.rail.sunlight ? t`햇빛은 몇 살일까` : chosen.rail.moonFigures ? t`달에는 누가 살까` : chosen.rail.auroraColors ? t`오로라는 왜 초록빛일까` : chosen.rail.lunatic ? t`보름달이 뜨면 사람이 이상해질까` : chosen.rail.parallax ? t`별까지의 거리는 어떻게 쟀을까` : t`태양계는 어떻게 도는가`;
+      title.children[1].textContent = chosen.rail.moonFace ? t`지구와 달이 서로 붙잡는 힘` : chosen.rail.moonSides ? t`매끈한 바다는 왜 앞면에만 있을까` : chosen.rail.sunlight ? t`태양 속을 헤맨 빛의 긴 여행` : chosen.rail.moonFigures ? t`같은 무늬, 저마다의 이야기` : chosen.rail.auroraColors ? t`하늘 높은 곳 원자들의 빛` : chosen.rail.lunatic ? t`보름달에 얽힌 믿음, 사실일까` : chosen.rail.parallax ? t`두 눈과 손가락으로 재는 우주` : t`작은 것부터 큰 것까지`;
     }
     const ease = (x) => { const k = Math.min(1, Math.max(0, x)); return k * k * (3 - 2 * k); };
     const shown = on ? ease((now - 0.5) / 2) * (1 - ease((now - 8) / 2)) : 0;
@@ -5146,7 +5154,7 @@ ${STORY_MORE[target.id]}` : told) };
         if (chosen.rail.starship) starshipStep(chosen, state);
         if (chosen.rail.theia) theiaStep(chosen);
         if (chosen.rail.marsWalk) marsStep(chosen);
-        if (chosen.rail.orbits || chosen.rail.moonFace || chosen.rail.moonSides || chosen.rail.sunlight || chosen.rail.moonFigures || chosen.rail.auroraColors || chosen.rail.lunatic) orbitStep(chosen);
+        if (chosen.rail.orbits || chosen.rail.moonFace || chosen.rail.moonSides || chosen.rail.sunlight || chosen.rail.moonFigures || chosen.rail.auroraColors || chosen.rail.lunatic || chosen.rail.parallax) orbitStep(chosen);
         if (chosen.rail.cabin) state = { ...state, orientation: cupolaFloat(state) };
         if (chosen.rail.mmu) mmuFlyStep(chosen, dt, jetKey);
         // Sounds at their moments (rail.sounds: [seconds, cue]).

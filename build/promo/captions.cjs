@@ -186,6 +186,17 @@ for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(
   lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`redAurora-1-${i + 2}`] = show; });
   TOUR[lang]['end-redAurora'] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
 }
+// The Short of 태양이 도는 은하 중심, 거기엔 뭐가 있을까 (build/promo/galaxyHold-lines.json), in
+// the same way (the user, 2026-11-30: "그 주제로 콘티 만들어", "그대로 만들어"; the title after
+// "제목이 .. 끌리지않아", "은하 중심에는 뭐가 있을까? 뭐 그런 뉘앙스면 좋겠는데", "1번으로 바꿔").
+const GALAXY_HOLD_TITLE = { ko: '태양이 도는 <em>은하 중심</em>\n거기엔 뭐가 있을까?', en: 'What Lies at the\n<em>Centre</em> We Circle?', ja: '太陽が回る<em>銀河の中心</em>\nそこには何がある？', zh: '太阳绕着转的<em>银河中心</em>\n那里有什么？' };
+for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, 'galaxyHold-lines.json'), 'utf8')))) {
+  if (lang === '_') continue;
+  TOUR[lang] ??= {};
+  TOUR[lang]['galaxyHold-1-1'] = GALAXY_HOLD_TITLE[lang];
+  lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`galaxyHold-1-${i + 2}`] = show; });
+  TOUR[lang]['end-galaxyHold'] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
+}
 const LINES = { thatday: THAT_DAY, gaze: GAZE, tour: TOUR }[process.env.FILM] ?? FIRST;
 
 // (Gaegu and Pretendard have no kana or kanji: Japanese in a Japanese face of Windows.)

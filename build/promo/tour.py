@@ -43,6 +43,8 @@ MUSIC = {'orbits': 'music60', 'moon': 'music60', 'sides': 'music60', 'sunlight':
 # assets/promo/<lang>/voice/<name>Short2-<nn>-<lang>.mp3 (하린, made by the TTS session),
 # the last over the end card; the film's parts and captions are timed to these lines
 # (build/promo/moon.cjs PARTS). The music is turned down under it.
+# Which take of 하린's lines a Short reads (the Milky Way's script was rewritten simpler: Short3).
+VOICE_TAKE = {'milkyBand': 'Short3'}
 VOICE = {'sides': [], 'sunlight': [], 'figures': [], 'redAurora': [], 'galaxyHold': [], 'milkyBand': [], 'moon': [0.45, 2.82, 5.75, 7.65, 12.35, 17.75, 23.15, 27.54, 30.55, 33.83, 36.79, 39.55, 43.05, 45.04, 48.95, 53.1]}
 MUSIC_UNDER_VOICE = 0.5
 
@@ -98,13 +100,13 @@ def main(lang, name, take):
     music = (f'[{k + 1}:a]atrim={offset:.3f}:{offset + total:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.3,'
              f'afade=t=out:st={(total if name in MUSIC else min(total, rel[-1] - START_S)) - FADE_S:.3f}:d={FADE_S},apad=whole_dur={total:.3f}')
     # (Without the voice files yet, a film with the music alone, to look at.)
-    voiced = name in VOICE and os.path.exists(os.path.join(ROOT, lang, 'voice', f'{name}Short2-01-{lang}.mp3'))
+    voiced = name in VOICE and os.path.exists(os.path.join(ROOT, lang, 'voice', f'{name}{VOICE_TAKE.get(name, "Short2")}-01-{lang}.mp3'))
     if name in VOICE and not voiced:
         print('no voice yet: the music alone')
     if voiced:
         said = []
         for n, at in enumerate(VOICE[name], 1):
-            inputs += ['-i', os.path.join(ROOT, lang, 'voice', f'{name}Short2-{n:02d}-{lang}.mp3')]
+            inputs += ['-i', os.path.join(ROOT, lang, 'voice', f'{name}{VOICE_TAKE.get(name, "Short2")}-{n:02d}-{lang}.mp3')]
             graph.append(f'[{k + 2 + n}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={int(at * 1000)}:all=1[v{n}]')
             said.append(f'[v{n}]')
         graph.append(music + f',aresample=48000,aformat=channel_layouts=stereo,volume={MUSIC_UNDER_VOICE}[m]')

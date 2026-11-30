@@ -21,9 +21,12 @@ export const PARTS = {
 };
 export const END = 144;
 // The course's seconds → the stage's own, fitted to 하린's lines. [course, stage]
+// (Japanese line 5 runs 8.50 s: the captions after it come 0.2 s later.)
 export const KNOTS = [
   [0, 0],
-  [END, END],
+  [36, 36],
+  [45.2, 45],
+  [144.2, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {

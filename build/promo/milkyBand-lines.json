@@ -1,41 +1,155 @@
 {
- "_": "The Short of 은하수는 우리 은하인데, 왜 한쪽에만 보일까?, from the course 은하수는 왜 띠로 보일까 (build/promo/milkyBand.cjs, tour.py): each line as 하린 reads it (say) and as the caption shows it (show, \n where it breaks, <em> in gold). The last line is read over the end card. Storyboard agreed with the user 2026-11-30 (\"쇼츠 초안도 만들어\", \"그대로 만들어\"); the title is the user's own question (\"은하수는 우리 은하잖아. 그런데 왜 한쪽으로만 있어?\").",
+ "_": "The Short of 은하수는 우리 은하인데, 왜 한쪽에만 보일까?, from the course 은하수는 왜 띠로 보일까 (build/promo/milkyBand.cjs, tour.py): each line as 하린 reads it (say) and as the caption shows it (show, \n where it breaks, <em> in gold). The last line is read over the end card. Storyboard agreed with the user 2026-11-30 (\"쇼츠 초안도 만들어\", \"그대로 만들어\"); the title is the user's own question (\"은하수는 우리 은하잖아. 그런데 왜 한쪽으로만 있어?\"). Rewritten simpler the same day (the user: \"설명이 너무 어렵다\", \"2, 3 사이에 태양계는 그 안에 있다는거 넣고\", \"실제로 중심이 더 밝지않니? 외곽보다\", \"그대로 만들어\"): voices milkyBandShort3-NN.",
  "ko": [
   [
-   "은하수는 우리 은하입니다. 그런데 우리가 그 안에 있다면, 왜 한쪽에만 보일까요?",
-   "은하수는 <em>우리 은하</em>\n우리는 그 안에 있는데?"
+   "은하수는 우리 은하입니다. 우리가 그 안에 있는데, 왜 하늘 한쪽에 띠로만 보일까요?",
+   "우리가 그 안에 있는데\n<em>왜 띠일까?</em>"
   ],
   [
-   "우리 은하는 아주 납작한 원반입니다.",
-   "우리 은하는\n<em>납작한 원반</em>"
+   "우리 은하는 부침개처럼 납작합니다.",
+   "우리 은하는\n<em>부침개처럼 납작</em>"
   ],
   [
-   "부침개 속에서 옆으로 보면 끝없이 이어지고, 위로 보면 금방 밖입니다.",
-   "옆으로는 <em>끝없이</em>\n위로는 금방 밖"
+   "우리 태양계도 그 부침개 안, 한가운데에서 조금 떨어진 곳에 있습니다.",
+   "태양계도\n<em>그 안에</em>"
   ],
   [
-   "그래서 은하수는 사실, 하늘을 한 바퀴 두른 띠입니다.",
-   "사실은 하늘을\n<em>한 바퀴</em> 두른 띠"
+   "납작한 쪽으로 보면 별이 겹겹이 쌓여 밝은 띠가 됩니다.",
+   "옆으로 보면\n<em>별이 겹겹이</em>"
   ],
   [
-   "그런데 하늘의 절반은 늘 땅 아래에 있습니다.",
-   "그 절반은 늘\n<em>땅 아래</em>"
+   "위나 아래로 보면 별이 적어서 어둡습니다.",
+   "위아래는\n<em>별이 적다</em>"
   ],
   [
-   "게다가 태양계는 은하 중심에서 2만 6천 광년 떨어져 있어서,",
-   "태양계는 중심에서\n<em>2만 6천 광년</em>"
+   "그 띠의 반은 땅 아래라서, 한 번에 반만 보입니다.",
+   "나머지 반은\n<em>땅 아래</em>"
   ],
   [
-   "여름밤 중심 쪽 은하수는 밝고 넓게,",
-   "여름밤 중심 쪽은\n<em>밝고 넓게</em>"
+   "은하 한가운데는 별이 훨씬 빽빽해서, 그쪽을 보는 여름밤엔 밝고 넓습니다.",
+   "한가운데 쪽 여름엔\n<em>밝고 넓게</em>"
   ],
   [
-   "겨울밤 바깥쪽 은하수는 희미하게 보입니다.",
-   "겨울밤 바깥쪽은\n<em>희미하게</em>"
+   "겨울밤엔 가장자리 쪽을 보니 희미합니다.",
+   "바깥쪽 겨울엔\n<em>희미하게</em>"
   ],
   [
    "은하수는 왜 띠로 보일까? 게임 스페이스 오디티에서 만나 보세요.",
    "은하수는 왜 띠로 보일까\n게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "The Milky Way is our own galaxy. We are inside it, so why do we only see it as a band across the sky?",
+   "We are inside it, so\n<em>why a band?</em>"
+  ],
+  [
+   "Our galaxy is flat, like a pancake.",
+   "Our galaxy is\n<em>flat as a pancake</em>"
+  ],
+  [
+   "Our Solar System is inside that pancake too, a little way out from the middle.",
+   "The Solar System is\n<em>inside it</em>"
+  ],
+  [
+   "Look along the flat side, and the stars pile up into a bright band.",
+   "Look along it:\n<em>stars pile up</em>"
+  ],
+  [
+   "Look up or down, and there are few stars, so it is dark.",
+   "Up or down:\n<em>few stars</em>"
+  ],
+  [
+   "Half of that band is below the ground, so we only see half at a time.",
+   "The other half is\n<em>under the ground</em>"
+  ],
+  [
+   "The middle is packed with far more stars. On summer nights we face it, so the band is bright and wide.",
+   "Summer faces the middle:\n<em>bright and wide</em>"
+  ],
+  [
+   "On winter nights we face the edge, so it is faint.",
+   "Winter faces the edge:\n<em>faint</em>"
+  ],
+  [
+   "Why Does the Milky Way Look Like a Band? Find it in the game Space Oddity.",
+   "Why Does the Milky Way\nLook Like a Band?\nFind it in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "天の川は、わたしたちの銀河です。その中にいるのに、なぜ空に帯のようにしか見えないのでしょう？",
+   "その中にいるのに\n<em>なぜ帯？</em>"
+  ],
+  [
+   "わたしたちの銀河は、パンケーキのように平らです。",
+   "わたしたちの銀河は\n<em>平たいパンケーキ</em>"
+  ],
+  [
+   "太陽系も、そのパンケーキの中、まんなかから少しはなれた所にあります。",
+   "太陽系も\n<em>その中に</em>"
+  ],
+  [
+   "平らな向きに見ると、星がいくえにも重なって、明るい帯になります。",
+   "横に見ると\n<em>星が重なる</em>"
+  ],
+  [
+   "上や下を見ると、星が少ないので暗く見えます。",
+   "上と下は\n<em>星が少ない</em>"
+  ],
+  [
+   "その帯の半分は地面の下なので、一度に半分しか見えません。",
+   "残りの半分は\n<em>地面の下</em>"
+  ],
+  [
+   "銀河のまんなかは星がずっと多いので、そちらを見る夏の夜は、明るく広く見えます。",
+   "まんなか側の夏は\n<em>明るく広く</em>"
+  ],
+  [
+   "冬の夜は外側を見るので、うすく見えます。",
+   "外側の冬は\n<em>うすく</em>"
+  ],
+  [
+   "天の川はなぜ帯に見える？ゲーム『Space Oddity』で確かめてみてください。",
+   "天の川はなぜ帯？\nゲームで確かめてみて"
+  ]
+ ],
+ "zh": [
+  [
+   "银河就是我们的银河系。我们身在其中，为什么它在天上只像一条带子？",
+   "我们身在其中\n<em>为什么是一条带？</em>"
+  ],
+  [
+   "我们的银河系，像一张煎饼一样扁。",
+   "银河系\n<em>像煎饼一样扁</em>"
+  ],
+  [
+   "太阳系也在这张煎饼里，离正中央有一段距离。",
+   "太阳系也\n<em>在里面</em>"
+  ],
+  [
+   "顺着扁平的方向看，星星层层叠叠，连成一条亮带。",
+   "顺着看\n<em>星星层层叠叠</em>"
+  ],
+  [
+   "往上或往下看，星星很少，所以很暗。",
+   "上下方向\n<em>星星很少</em>"
+  ],
+  [
+   "这条带子有一半在地平线下，所以一次只能看到一半。",
+   "另一半\n<em>在地平线下</em>"
+  ],
+  [
+   "银河系中央的星星密得多，夏夜朝着那边看，银河又亮又宽。",
+   "夏天朝向中央\n<em>又亮又宽</em>"
+  ],
+  [
+   "冬夜看向外侧，银河就淡多了。",
+   "冬天朝向外侧\n<em>淡淡的</em>"
+  ],
+  [
+   "银河为什么看起来像一条带子？来游戏《Space Oddity》里看看吧。",
+   "银河为什么像一条带子？\n来游戏里看看吧"
   ]
  ]
 }

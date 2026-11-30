@@ -19,23 +19,32 @@ const FPS = 30;
 // left (the side view's Korea out of the buttons at the right).
 const PARTS = [
   [1.5, 8.5, 6, 100, 1, 0], // the title; the summer Milky Way over a field (moved down: its names clear of the captions)
-  [36.5, 44.5, 5, 60, 0.85, 0], // the galaxy edge on: a flat disc
-  [54.5, 62.5, 5, 60, 0.85, 0], // in the pancake: along it on and on, up soon out
-  [63.5, 71.5, 5, 60, 0.85, 0], // the band round the whole sky
-  [73, 80.5, 5, 60, 0.85, 0], // half the sky under the ground
-  [91.5, 98.5, 5, 60, 0.85, 0], // from above: the Sun 26,000 light-years from the middle
-  [100, 107.5, 5, 100, 1, 0], // summer: wide and bright
-  [109, 116.5, 5, 100, 1, 0], // winter: fainter
+  [36.5, 44.5, 5, 60, 0.85, 0], // the galaxy edge on: flat like a pancake
+  [91.5, 98.5, 5, 60, 0.85, 0], // from above: the Sun inside it, away from the middle
+  [54.5, 58.5, 5, 60, 0.85, 0], // in the pancake: along it, the stars pile up
+  [58.5, 62.5, 5, 60, 0.85, 0], // in the pancake: up and down, few stars
+  [73, 80.5, 5, 60, 0.85, 0], // half the band under the ground
+  [100, 107.5, 5, 100, 1, 0], // summer: towards the denser middle, wide and bright
+  [109, 116.5, 5, 100, 1, 0], // winter: towards the edge, fainter
 ]
 const DIP = 0.25; // seconds of black at each end of a part
 // The names over the stage, as src/main.js MILKY_BAND_WORDS gives them.
 const WORDS = {
-  ko: { ours: '우리 은하', manyStars: '하나하나 보이지 않는 수많은 별의 빛', all: '왜 사방에 고르게 보이지 않을까?', alsoOurs: '띠 바깥의 별들도 대부분 우리 은하', across: '지름 약 10만 광년', flat: '별이 많이 모인 납작한 원반', you: '우리', along: '옆으로: 별이 끝없이', up: '위로: 금방 밖', ring: '하늘을 한 바퀴 두른 띠', seen: '보이는 하늘', ground: '땅 아래: 지구 반대편 하늘', arch: '지평선에서 지평선으로', sun: '태양', centre: '은하 중심', far: '2만 6천 광년', toCentre: '중심 쪽: 별이 빽빽', toEdge: '가장자리 쪽: 별이 드묾', summer: '여름밤 · 궁수자리 쪽', winter: '겨울밤 · 오리온 쪽', thicker: '넓고 밝음', thinner: '더 희미함', dust: '먼지가 별빛을 가림', edgeOn: '원반을 따라 바라본 모습', drawn: '관측으로 짐작해 그린 모습', noPhoto: '밖에서 찍은 사진: 아직 없음' },
+  ko: { ours: '우리 은하', manyStars: '하나하나 보이지 않는 수많은 별의 빛', all: '왜 사방에 고르게 보이지 않을까?', alsoOurs: '띠 바깥의 별들도 대부분 우리 은하', across: '지름 약 10만 광년', flat: '별이 많이 모인 납작한 원반', you: '우리', along: '옆으로: 별이 겹겹이', up: '위아래: 별이 적다', ring: '하늘을 한 바퀴 두른 띠', seen: '보이는 하늘', ground: '땅 아래: 지구 반대편 하늘', arch: '지평선에서 지평선으로', sun: '태양', centre: '은하 중심', far: '2만 6천 광년', toCentre: '중심 쪽: 별이 빽빽', toEdge: '가장자리 쪽: 별이 드묾', summer: '여름밤 · 궁수자리 쪽', winter: '겨울밤 · 오리온 쪽', thicker: '넓고 밝음', thinner: '더 희미함', dust: '먼지가 별빛을 가림', edgeOn: '원반을 따라 바라본 모습', drawn: '관측으로 짐작해 그린 모습', noPhoto: '밖에서 찍은 사진: 아직 없음' },
 };
 
 // In another language, each Korean word as the game's own translation gives it.
+// The two names the Short words its own way (its simpler script, 2026-11-30): not in the game's tables.
+const SHORT_WORDS = {
+  en: { along: 'Along it: stars pile up', up: 'Up and down: few stars' },
+  ja: { along: '横：星が重なる', up: '上下：星が少ない' },
+  zh: { along: '顺着看：星星层层叠叠', up: '上下：星星很少' },
+};
 function wordsIn(lang) {
   if (lang === 'ko') return WORDS.ko;
+  return { ...wordsInGame(lang), ...SHORT_WORDS[lang] };
+}
+function wordsInGame(lang) {
   const table = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'src', 'i18n', `${lang}.json`), 'utf8'));
   const say = (v) => (typeof v === 'string' ? (v ? table[v] ?? v : v) : Array.isArray(v) ? v.map(say) : Object.fromEntries(Object.entries(v).map(([k, w]) => [k, say(w)])));
   return say(WORDS.ko);

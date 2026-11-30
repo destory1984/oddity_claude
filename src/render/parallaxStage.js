@@ -28,12 +28,24 @@ export const PARTS = {
 };
 export const END = 189;
 // The course's seconds → the stage's own, fitted to 하린's lines (as the full Moon's). [course, stage]
-// (하린's line 12 runs 9.45 s: the captions after it come 1.15 s later.)
+// (Each gap at least the longest of the four languages' lines + 0.7 s: lines 9, 10, 12, 17, 18
+// and 20, read longest in Japanese or Chinese, push what follows them later.)
 export const KNOTS = [
   [0, 0],
-  [99, 99],
-  [109.15, 108],
-  [190.2, 189],
+  [72, 72],
+  [82.59, 81],
+  [91.66, 90],
+  [100.66, 99],
+  [111.82, 108],
+  [120.82, 116.99],
+  [129.82, 125.99],
+  [138.82, 134.98],
+  [147.82, 143.98],
+  [157.11, 152.97],
+  [167.25, 161.97],
+  [176.25, 170.96],
+  [185.32, 179.96],
+  [194.37, 189],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {

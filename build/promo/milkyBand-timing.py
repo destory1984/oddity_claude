@@ -1,6 +1,6 @@
 """Times the Short of 은하수는 우리 은하인데, 왜 한쪽에만 보일까 to 하린's lines in one language (as moon-timing.py): how long each part of the course is
 shown (build/promo/milkyBand.cjs PARTS), when each caption stands and each line is read
-(build/promo/tour.py). The lines are assets/promo/<lang>/voice/milkyBandShort2-NN-<lang>.mp3,
+(build/promo/tour.py). The lines are assets/promo/<lang>/voice/milkyBandShort3-NN-<lang>.mp3,
 the last read over the end card.
 Run: python -P build/promo/milkyBand-timing.py <lang>  ->  assets/promo/<lang>/milkyBand-timing.json
 """
@@ -27,7 +27,7 @@ def main(lang):
     if lang == 'ja':
         LEAD, TAIL = 0.33, 0.33
     folder = os.path.join(ROOT, lang, 'voice')
-    lines = [length(os.path.join(folder, f'milkyBandShort2-{n:02d}-{lang}.mp3')) for n in range(1, N + 2)]
+    lines = [length(os.path.join(folder, f'milkyBandShort3-{n:02d}-{lang}.mp3')) for n in range(1, N + 2)]
     starts, spans, films = [0.0] * N, [None] * N, []
     t0 = 0.0
     for k0, part in enumerate(PARTS_LINES):

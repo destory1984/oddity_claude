@@ -11,24 +11,29 @@
 //   history: Königsberg, 1838: Bessel, 61 Cygni; the Cape, Henderson, Alpha Centauri.
 //   far:     the thin triangle to Alpha Centauri, 4.37 light-years; Proxima beside it, 4.24; at
 //            Voyager 1's speed, about 77,000 years; the shift coming back each year (the Earth goes
-//            round); Gaia and more than a billion stars; the far ones by their brightness (candles).
+//            round); Gaia and more than a billion stars.
+//   cepheid: further off, stars whose light rises and falls (the user, 2026-11-30: "더 먼거리는
+//            변광성을 이용하지않나?", "넣어"): Leavitt, 1912, the slower the brighter; their true
+//            brightness against how bright they look (candles), the scale set today by near ones
+//            measured by their shift; Hubble, by those in Andromeda, another galaxy (told 1925).
 // Course seconds (core/courses.js keeps its captions to these).
 export const PARTS = {
   intro: [0, 9],
   finger: [9, 36],
   orbit: [36, 72],
   history: [72, 99],
-  far: [99, 153],
-  end: [153, 162],
+  far: [99, 144],
+  cepheid: [144, 180],
+  end: [180, 189],
 };
-export const END = 162;
+export const END = 189;
 // The course's seconds → the stage's own, fitted to 하린's lines (as the full Moon's). [course, stage]
 // (하린's line 12 runs 9.45 s: the captions after it come 1.15 s later.)
 export const KNOTS = [
   [0, 0],
   [99, 99],
   [109.15, 108],
-  [163.2, 162],
+  [190.2, 189],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {
@@ -43,7 +48,8 @@ function stageTime(t) {
 const FINGER = { jump: 18, eyes: 27 };
 const ORBIT = { across: 45, shift: 54, coin: 63 };
 const HISTORY = { bessel: 81, cape: 90 };
-const FAR = { proxima: 108, voyager: 117, yearly: 126, gaia: 135, candles: 144 };
+const FAR = { proxima: 108, voyager: 117, yearly: 126, gaia: 135 };
+const CEPH = { leavitt: 153, ruler: 162, andromeda: 171 };
 
 const smooth = (a, b, x) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
 const inside = ([a, b], T) => T >= a && T < b;
@@ -111,6 +117,8 @@ export function createParallaxStage(canvas, { maxDpr = 2 } = {}) {
     bessel: ['1838년 · 베셀', '백조자리 61번 별'], henderson: ['1839년 · 헨더슨', '알파 센타우리'],
     alpha: '알파 센타우리', dist: '빛으로 4.37년 · 41조 km', proxima: '프록시마 · 4.24광년', voyager: '보이저 1호의 빠르기로', years: (n) => `${n.toLocaleString('ko-KR')}년`,
     yearly: '해마다 같은 길을 되풀이', gaia: '가이아 · 별 10억 개 넘게', same: '실제 밝기가 같은 촛불', dim: '멀수록 어둡게 보임',
+    cepheid: '세페이드', lightCurve: '밝기가 오르내림', leavitt: '1912년 · 헨리에타 리빗', slow: ['천천히 오르내림', '실제로 더 밝음'], fast: ['빨리 오르내림', '실제로 더 어두움'],
+    ruler: '눈금: 가까운 세페이드의 시차', hubble: '허블 · 1925년', andromeda: '안드로메다 · 약 250만 광년', other: '우리 은하 밖의 다른 은하',
   };
 
   // A painting over the whole screen, cut to fill it, slowly coming closer.
@@ -254,6 +262,11 @@ export function createParallaxStage(canvas, { maxDpr = 2 } = {}) {
     label(15, w_.sky, W / 2, y0 + 14 * dpr, '#dfe6f6', 12);
     return { x0, cw, ch };
   }
+  // A Cepheid's light at T, 0 to 1: a quick rise and a slow fall, once in `period` s.
+  const pulse = (T, period) => {
+    const k = (((T / period) % 1) + 1) % 1;
+    return k < 0.25 ? smooth(0, 0.25, k) : 1 - smooth(0.25, 1, k);
+  };
   // A candle with its flame, this tall, its light this bright.
   function candle(x, y, h, light) {
     const wv = h * 0.2;
@@ -279,7 +292,7 @@ export function createParallaxStage(canvas, { maxDpr = 2 } = {}) {
     ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
     // Dips to black between the scenes; lit 2 s before the course's start (no black start).
     let fade = smooth(-2, -1.2, T) * (1 - smooth(END - 1.5, END, T));
-    for (const d of [PARTS.finger[0], PARTS.orbit[0], PARTS.history[0], HISTORY.cape, PARTS.far[0], FAR.yearly, FAR.gaia, FAR.candles, PARTS.end[0]]) fade *= 1 - smooth(d - 0.8, d, T) * (1 - smooth(d, d + 1, T));
+    for (const d of [PARTS.finger[0], PARTS.orbit[0], PARTS.history[0], HISTORY.cape, PARTS.far[0], FAR.yearly, FAR.gaia, PARTS.cepheid[0], CEPH.ruler, CEPH.andromeda, PARTS.end[0]]) fade *= 1 - smooth(d - 0.8, d, T) * (1 - smooth(d, d + 1, T));
     ctx.globalAlpha = fade;
 
     if (inside(PARTS.intro, T)) {
@@ -324,18 +337,19 @@ export function createParallaxStage(canvas, { maxDpr = 2 } = {}) {
       space(W, H, T);
       const shiftOn = smooth(ORBIT.shift - 1, ORBIT.shift + 1, T);
       const coin = smooth(ORBIT.coin, ORBIT.coin + 1.5, T);
-      const { seen } = orbitView(W, H, T, S, { cy: H * 0.5, starY: H * 0.24, shiftOn, labels: coin > 0 ? 'noStar' : true });
+      // (The window of the sky below the game's clock and date, which stand down to 17% at the left.)
+      const { seen } = orbitView(W, H, T, S, { cy: H * 0.55, starY: H * 0.39, shiftOn, labels: coin > 0 ? 'noStar' : true });
       // Half a year apart: 300 million km across.
       const ac = smooth(ORBIT.across, ORBIT.across + 1.5, T) * (1 - coin);
       if (ac > 0) {
-        const R = S * 0.27, cy = H * 0.5, y = cy + R * 0.42 + 26 * dpr;
+        const R = S * 0.27, cy = H * 0.55, y = cy + R * 0.42 + 26 * dpr;
         line(W / 2 - R, y, W / 2 + R, y, GOLD, ac, 2);
         line(W / 2 - R, y - 6 * dpr, W / 2 - R, y + 6 * dpr, GOLD, ac, 2);
         line(W / 2 + R, y - 6 * dpr, W / 2 + R, y + 6 * dpr, GOLD, ac, 2);
         label(16, w.across, W / 2, y + 16 * dpr, rgba(GOLD, 1), 13);
       }
       // The sky from the Earth, at the top: the near star shifting as the Earth goes round.
-      if (shiftOn > 0 && coin < 1) skyWindow(W, H, S, seen, H * 0.06 + S * 0.02, shiftOn * (1 - coin));
+      if (shiftOn > 0 && coin < 1) skyWindow(W, H, S, seen, H * 0.18, shiftOn * (1 - coin));
       // As small as a coin's thickness 200 m off.
       if (coin > 0) {
         const y0 = H * 0.2, ch = S * 0.36;
@@ -402,17 +416,17 @@ export function createParallaxStage(canvas, { maxDpr = 2 } = {}) {
       } else if (T < FAR.gaia) {
         // The shift comes back each year: the Earth goes round.
         space(W, H, T);
-        const { seen } = orbitView(W, H, T, S, { cy: H * 0.55, starY: H * 0.36, shiftOn: 1 });
-        skyWindow(W, H, S, seen, H * 0.06 + S * 0.02, 1, smooth(FAR.yearly + 1, FAR.yearly + 3, T));
-        label(46, w.yearly, W / 2, H * 0.06 + S * 0.32, rgba(GOLD, 1), 13);
-      } else if (T < FAR.candles) {
+        const { seen } = orbitView(W, H, T, S, { cy: H * 0.55, starY: H * 0.39, shiftOn: 1 });
+        skyWindow(W, H, S, seen, H * 0.18, 1, smooth(FAR.yearly + 1, FAR.yearly + 3, T));
+        label(46, w.yearly, W / 2, H * 0.68, rgba(GOLD, 1), 13);
+      } else {
         // Gaia, then the stars it measured filling a map.
         paint('gaia', T, FAR.gaia, 1, 0.05);
         // (Over the sky round it, no card: the stars it measured coming in, thicker along the
         // Milky Way.)
         const map = smooth(FAR.gaia + 3, FAR.gaia + 4, T);
         if (map > 0) {
-          const n = Math.floor(gaiaStars.length * smooth(FAR.gaia + 3.5, FAR.candles - 1, T));
+          const n = Math.floor(gaiaStars.length * smooth(FAR.gaia + 3.5, PARTS.far[1] - 1, T));
           for (let i = 0; i < n; i++) {
             const [u, v, r, c] = gaiaStars[i];
             const y = H * 0.05 + v * H * 0.6;
@@ -421,10 +435,46 @@ export function createParallaxStage(canvas, { maxDpr = 2 } = {}) {
           }
           label(47, w.gaia, W / 2, H * 0.66, rgba(GOLD, 1), 15);
         }
-      } else {
-        // The far ones by their brightness: candles alike, the far one dimmer.
-        space(W, H, T);
-        const k = smooth(FAR.candles + 0.5, FAR.candles + 2, T);
+      }
+    } else if (inside(PARTS.cepheid, T)) {
+      space(W, H, T);
+      if (T < CEPH.ruler) {
+        // A star whose light rises and falls, and its light over time; then two, the slow one
+        // the brighter (Leavitt).
+        const two = smooth(CEPH.leavitt, CEPH.leavitt + 1.5, T);
+        const one = 1 - two;
+        if (one > 0) {
+          const p = pulse(T, 2.4);
+          glowStar(W / 2, H * 0.36, S * (0.012 + 0.012 * p), [255, 226, 160], one);
+          label(50, w.cepheid, W / 2, H * 0.36 + S * 0.12, rgba(GOLD, one), 15);
+          // Its light curve in a card, the last 7 s of it.
+          const y0 = H * 0.5, ch = S * 0.2, x0 = W * 0.1, cw = W * 0.8;
+          ctx.save(); ctx.globalAlpha *= one; card(x0, y0, cw, ch); ctx.restore();
+          ctx.save();
+          ctx.strokeStyle = rgba(GOLD, 0.9 * one); ctx.lineWidth = 2 * dpr; ctx.shadowColor = rgba(GOLD, 0.6); ctx.shadowBlur = 6 * dpr;
+          ctx.beginPath();
+          for (let k = 0; k <= 120; k++) {
+            const t = T - 7 + (7 * k) / 120;
+            const x = x0 + cw * 0.05 + cw * 0.9 * (k / 120), y = y0 + ch * 0.8 - ch * 0.6 * pulse(t, 2.4);
+            if (k) ctx.lineTo(x, y); else ctx.moveTo(x, y);
+          }
+          ctx.stroke(); ctx.restore();
+          label(51, w.lightCurve, W / 2, y0 + ch + 16 * dpr, '#dfe6f6', 12);
+        }
+        if (two > 0) {
+          const slow = pulse(T, 3.4), fast = pulse(T, 1.1);
+          glowStar(W * 0.3, H * 0.42, S * (0.02 + 0.014 * slow), [255, 226, 160], two);
+          glowStar(W * 0.72, H * 0.42, S * (0.006 + 0.004 * fast), [255, 226, 160], two);
+          label(52, w.leavitt, W / 2, H * 0.24, rgba(GOLD, two), 17);
+          label(53, w.slow[0], W * 0.3, H * 0.42 + S * 0.14, '#fff4dc', 13);
+          label(54, w.slow[1], W * 0.3, H * 0.42 + S * 0.14 + 18 * dpr, rgba(GOLD, two), 12);
+          label(55, w.fast[0], W * 0.72, H * 0.42 + S * 0.14, '#fff4dc', 13);
+          label(56, w.fast[1], W * 0.72, H * 0.42 + S * 0.14 + 18 * dpr, '#aab6cc', 12);
+        }
+      } else if (T < CEPH.andromeda) {
+        // True brightness against how bright it looks: candles alike, the far one dimmer; the
+        // scale set by near ones measured by their shift.
+        const k = smooth(CEPH.ruler + 0.5, CEPH.ruler + 2, T);
         const gy = H * 0.6;
         ctx.strokeStyle = 'rgba(150, 170, 210, 0.25)'; ctx.lineWidth = 1 * dpr;
         ctx.beginPath(); ctx.moveTo(W * 0.08, gy); ctx.lineTo(W * 0.92, gy - H * 0.12); ctx.stroke();
@@ -432,6 +482,26 @@ export function createParallaxStage(canvas, { maxDpr = 2 } = {}) {
         candle(W * 0.72, gy - H * 0.1, S * 0.07, 0.25 + 0.75 * (1 - k));
         label(48, w.same, W / 2, H * 0.24, '#ffffff', 15);
         if (k > 0.5) label(49, w.dim, W * 0.72, gy - H * 0.1 + 18 * dpr, rgba(GOLD, 1), 12);
+        if (T > CEPH.ruler + 4) label(57, w.ruler, W / 2, H * 0.3, rgba(GOLD, 1), 13);
+      } else {
+        // Andromeda, a pulsing star in it: another galaxy.
+        const cx = W / 2, cy = H * 0.42, R = S * 0.42;
+        ctx.save();
+        ctx.translate(cx, cy); ctx.rotate(-0.6); ctx.scale(1, 0.34);
+        const g = ctx.createRadialGradient(0, 0, 0, 0, 0, R);
+        g.addColorStop(0, 'rgba(255, 236, 200, 0.95)'); g.addColorStop(0.12, 'rgba(250, 215, 170, 0.6)'); g.addColorStop(0.5, 'rgba(170, 180, 230, 0.22)'); g.addColorStop(1, 'rgba(120, 140, 210, 0)');
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, R, 0, Math.PI * 2); ctx.fill();
+        ctx.strokeStyle = 'rgba(30, 22, 30, 0.3)'; ctx.lineWidth = R * 0.035;
+        for (const r of [0.3, 0.46]) { ctx.beginPath(); ctx.arc(0, 0, R * r, Math.PI * 1.0, Math.PI * 1.85); ctx.stroke(); }
+        ctx.restore();
+        const sx = cx + R * 0.36, sy = cy - R * 0.08;
+        const p = pulse(T, 2.4);
+        glowStar(sx, sy, S * (0.004 + 0.004 * p), [255, 226, 160], 1);
+        ctx.strokeStyle = rgba(GOLD, 0.7); ctx.lineWidth = 1.5 * dpr;
+        ctx.beginPath(); ctx.arc(sx, sy, S * 0.04, 0, Math.PI * 2); ctx.stroke();
+        label(58, w.hubble, W / 2, H * 0.2, rgba(GOLD, 1), 17);
+        label(59, w.andromeda, W / 2, H * 0.62, '#dfe6f6', 14);
+        if (T > CEPH.andromeda + 4) label(60, w.other, W / 2, H * 0.62 + 22 * dpr, rgba(GOLD, 1), 13);
       }
     }
     for (let i = 0; i < pool.length; i++) if (pool[i] && !used.has(i)) pool[i].style.opacity = '0';

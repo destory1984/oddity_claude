@@ -197,6 +197,16 @@ for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(
   lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`galaxyHold-1-${i + 2}`] = show; });
   TOUR[lang]['end-galaxyHold'] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
 }
+// The Short of 은하수는 우리 은하인데, 왜 한쪽에만 보일까 (build/promo/milkyBand-lines.json), in the
+// same way (the user, 2026-11-30: "쇼츠 초안도 만들어", "그대로 만들어").
+const MILKY_BAND_TITLE = { ko: '은하수는 우리 은하인데\n왜 <em>한쪽</em>에만 보일까?' };
+for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, 'milkyBand-lines.json'), 'utf8')))) {
+  if (lang === '_') continue;
+  TOUR[lang] ??= {};
+  TOUR[lang]['milkyBand-1-1'] = MILKY_BAND_TITLE[lang];
+  lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`milkyBand-1-${i + 2}`] = show; });
+  TOUR[lang]['end-milkyBand'] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
+}
 const LINES = { thatday: THAT_DAY, gaze: GAZE, tour: TOUR }[process.env.FILM] ?? FIRST;
 
 // (Gaegu and Pretendard have no kana or kanji: Japanese in a Japanese face of Windows.)

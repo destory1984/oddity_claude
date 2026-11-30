@@ -14,6 +14,7 @@
 //   key:<Key>     press a key (e.g. key:Escape, key:j)
 //   wait:<ms>     wait
 //   close         shut every open sheet
+//   css:<rules>   add style rules to the page (to try a layout before it is built)
 //   shot:<label>  keep a picture: assets/playtest/<name>-<label>.png
 // A shot is also taken at the end ("end"). The page's address: PLAYTEST_URL (default the
 // dev server, http://localhost:4417/oddity_claude/).
@@ -158,6 +159,7 @@ async function main() {
         if (!found) log.push(`(step ${step}: no such tab in the open sheet)`);
       } else if (kind === 'key') await page.keyboard.press(arg);
       else if (kind === 'wait') await page.waitForTimeout(Math.min(Number(arg) || 0, 60000));
+      else if (kind === 'css') await page.addStyleTag({ content: arg });
       else if (kind === 'close') await page.evaluate(() => document.querySelectorAll('dialog[open]').forEach((d) => d.close()));
       else if (kind === 'shot') await shot(arg.replace(/[^\w-]/g, '') || 'shot');
       else throw new Error(`no step ${step}`);

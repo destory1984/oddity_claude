@@ -6192,6 +6192,7 @@ html.gaze #gazeSound {
    settings or at the end of a practice. */
 #hud nav #practiceButton::before { background-image:url("/assets/ui/icon-practice.svg"); }
 #hud nav #courseButton::before { background-image:url("/assets/ui/icon-course.svg"); }
+#hud nav #factsButton::before { background-image:url("/assets/ui/icon-facts.svg"); }
 
 /* While practising there is only the flight: the stars, the ring, her, the keys that
    fly her, the speed and the line that says what to do. (Hidden, not taken out: the keys that
@@ -7072,7 +7073,7 @@ dialog .journalActions {
    journal had words (its count). Now the camera says "사진", the first row "연습", "공유",
    the count, "설정". No word on the flight screen is under 10px (the labels were 9px, as
    were the speed box's name and unit, the thrust line, "비행 방향" and the errand's keys). */
-#hud nav :is(#courseButton, #practiceButton, #shareButton, #journalButton, #photoButton, #settingsButton),
+#hud nav :is(#courseButton, #practiceButton, #factsButton, #shareButton, #journalButton, #photoButton, #settingsButton),
 #hud #targetRow :is(#faceTarget, #lockTarget, #inspectTarget) {
   flex-direction:column;
   gap:2px;
@@ -7081,13 +7082,13 @@ dialog .journalActions {
   white-space:nowrap;
 }
 
-#hud nav :is(#courseButton, #practiceButton, #shareButton, #journalButton, #photoButton, #settingsButton)::before {
+#hud nav :is(#courseButton, #practiceButton, #factsButton, #shareButton, #journalButton, #photoButton, #settingsButton)::before {
   display:block;
   width:19px;
   height:19px;
 }
 
-#hud nav :is(#courseButton, #practiceButton, #shareButton, #photoButton, #settingsButton)::after,
+#hud nav :is(#courseButton, #practiceButton, #factsButton, #shareButton, #photoButton, #settingsButton)::after,
 #hud #targetRow :is(#faceTarget, #lockTarget, #inspectTarget)::after {
   content:attr(data-label);
   font-size:10px;
@@ -8347,4 +8348,65 @@ dialog > .backBar {
 /* (With no way-back key, no band kept for it over the words.) */
 #noteCard.byItself {
   padding-top:22px;
+}
+
+/* The space facts (우주 상식) key in the top row, between the course key and the journal,
+   and the practice key down in the second row's empty place, left of the camera (the
+   user, 2026-11-30: "우주 상식 버튼을 메인 화면에 띄우고 싶다", "크기는 그대로 하고, 아이콘
+   사이 간격만 줄여", then a picture with an arrow from 연습 to that place). Five keys in
+   each row, the same size, 3px apart on a phone (8px before); the minimap takes what is
+   left, 124px at most. Pinned as the camera is, by left / top (the gaze effect uses
+   translate on these keys). */
+#hud nav #practiceButton {
+  position:absolute;
+  top:52px;
+  right:208px;
+  z-index:6;
+}
+
+@media (max-width: 480px) {
+  body {
+    --key-gap:3px;
+    --minimap:min(124px, calc(100vw - 5 * var(--top-key) - 4 * var(--key-gap) - 3 * var(--gap)));
+  }
+
+  #hud nav {
+    gap:var(--key-gap);
+  }
+
+  #hud nav #photoButton {
+    right:calc(3 * (var(--top-key) + var(--key-gap)));
+  }
+
+  #hud nav #practiceButton {
+    top:calc(var(--top-key) + var(--key-gap) + var(--guide));
+    right:calc(4 * (var(--top-key) + var(--key-gap)));
+  }
+
+  /* Rows as close as the keys in a row (the user, 2026-11-30: "위아래 간격을 좌우 간격만큼
+     줄여"): the second row and the target's plate under it, 3px apart. */
+  body {
+    --row2:calc(var(--edge-top) + var(--top-key) + var(--key-gap) + var(--guide));
+  }
+
+  #hud nav #photoButton {
+    top:calc(var(--top-key) + var(--key-gap) + var(--guide));
+  }
+
+  #hud #targetPanel > #targetName {
+    margin-top:var(--key-gap);
+  }
+
+  #hud #targetPanel #targetRow {
+    gap:var(--key-gap);
+  }
+
+  #minimap {
+    width:var(--minimap);
+    height:var(--minimap);
+  }
+
+  #guide {
+    left:calc(var(--minimap) + 2 * var(--gap));
+  }
 }

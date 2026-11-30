@@ -927,6 +927,11 @@ export function createJournal({ bodies, missions, stories = [], craft = [], onGo
       open();
       showTab('courses');
     },
+    // The space facts key at the top of the screen (the user, 2026-11-30).
+    openLessons() {
+      open();
+      showTab('lessons');
+    },
     isOpen: () => dialog.open,
     setAlbum(photos) {
       album = photos;

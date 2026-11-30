@@ -4813,6 +4813,7 @@ ${STORY_MORE[target.id]}` : told) };
   });
   $('practiceButton').addEventListener('click', () => startPractice());
   $('courseButton').addEventListener('click', () => { if (!practice) journal.openCourses(); });
+  $('factsButton').addEventListener('click', () => { if (!practice) journal.openLessons(); });
   // From the settings: once they have shut (the game is held while they are open).
   $('practiceStart').addEventListener('click', () => {
     $('settings').addEventListener('close', () => startPractice(), { once: true });

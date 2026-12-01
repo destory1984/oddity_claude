@@ -24,9 +24,17 @@ export const END = 130;
 // The course's seconds → the stage's own, fitted to 하린's lines. [course, stage]
 export const KNOTS = [
   [0, 0],
-  [108, 108],
-  [117.13, 117],
-  [130.13, END],
+  [9, 9],
+  [18.13, 18],
+  [45.13, 45],
+  [54.39, 54],
+  [63.49, 63],
+  [73.87, 72],
+  [91.87, 90],
+  [101.86, 99],
+  [110.86, 108],
+  [122.67, 117],
+  [135.67, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {

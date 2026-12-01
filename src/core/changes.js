@@ -16,6 +16,8 @@ import { t } from './i18n.js';
 // carry a `link`, an address written after it that can be pressed (the user, 2026-10-14,
 // of the promo video's line: "쇼츠 주소는? 링크도 올려야지").
 export const CHANGES = [
+  { day: '2026-12-02', text: t('우주 상식에 우주선을 돌리기만 하면 인공중력을 만들 수 있을까가 생겼습니다. 도는 바닥이 몸을 받쳐 주는 원리를 봅니다.'), go: { course: 'spinGravity' } },
+  { day: '2026-12-02', text: t('달을 떠날 때, 우주의 팽창, 지구의 바닷물, 금반지, 보름달, 햇빛 이야기를 하린이 영어, 일본어, 중국어로도 읽어 줍니다.'), go: { course: 'liftoff' } },
   { day: '2026-12-01', text: t('우주 상식에 행성들은 왜 모두 같은 방향으로 돌까가 생겼습니다. 천천히 돌던 구름에서 까닭을 찾습니다.'), go: { course: 'sameWay' } },
   { day: '2026-12-01', text: t('달을 떠날 때, 우주의 팽창, 지구의 바닷물, 금반지, 보름달 이야기의 글을 영어, 일본어, 중국어로도 봅니다.'), go: { course: 'liftoff' } },
   { day: '2026-12-01', text: t('명왕성에서 뉴허라이즌스가 멀리서만 찍은 쪽이 깨진 듯 뭉개져 보이던 것을 부드럽게 고쳤습니다.') },

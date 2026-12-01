@@ -6441,7 +6441,7 @@
  "철": "Iron",
  "철에서 멈춤": "Stops at iron",
  "보통의 별로는 닿지 않음": "Out of reach for ordinary stars",
- "중성자를 아주 빠르게 잔뜩": "Neutrons, very fast, in great numbers",
+ "훨씬 더 엄청난 곳이 필요": "Needs a far more extreme place",
  "원자핵": "Atomic nucleus",
  "중성자별 · 도시만 한 크기, 태양보다 무거움": "Neutron star · city-sized, heavier than the Sun",
  "부딪히며 중성자 많은 물질이 튀어나옴": "Neutron-rich matter flung out in the crash",
@@ -6663,7 +6663,7 @@
  "금은 땅에서 캐지만, 땅에서 만들어진 것은 아닙니다. 금 원자는 우주에서 만들어졌습니다.": "Gold is dug from the ground, but it was not made there. Gold atoms were made in space.",
  "별은 속에서 가벼운 원자를 붙여 무거운 원자를 만듭니다. 수소에서 헬륨, 탄소, 산소가 생깁니다.": "Deep inside, stars join light atoms to make heavier ones. From hydrogen come helium, carbon and oxygen.",
  "그런데 철까지 가면 더는 붙여도 힘이 나오지 않습니다. 보통의 별은 금을 거의 만들지 못합니다.": "But once it reaches iron, joining more no longer gives off energy. Ordinary stars make almost no gold.",
- "우주의 금 대부분은 원자 속에 중성자를 아주 빠르게 잔뜩 쏟아부어 만들어진 것으로 봅니다.": "Most of the universe's gold is thought to be made by pouring a great many neutrons into atoms very fast.",
+ "그럼 금은 어디서 생길까요? 금이 생기려면 훨씬 더 엄청난 곳이 필요합니다.": "So where does gold come from? Gold needs a far more extreme place.",
  "그런 곳이 바로 중성자별입니다. 큰 별이 터지고 남은, 도시만 한 크기에 태양보다 무거운 별입니다.": "Neutron stars are just such a place. They are what is left when a big star explodes: the size of a city, but heavier than the Sun.",
  "중성자별 둘이 서로 돌다가 부딪히면, 중성자가 아주 많은 물질이 밖으로 튀어나와 금 같은 무거운 원자가 만들어질 수 있습니다.": "When two neutron stars circle each other and collide, matter packed with neutrons is flung out, and heavy atoms like gold can form.",
  "2017년, 과학자들은 1억 3천만 광년 떨어진 곳에서 그런 충돌을 처음으로 보았습니다.": "In 2017, scientists saw such a collision for the first time, 130 million light-years away.",
@@ -6680,5 +6680,7 @@
  "우리가 캐는 금: 겉에 남은 금, 운석이 실어 온 금?": "The gold we mine: left near the surface, or brought by meteorites?",
  "우주 상식에 행성들은 왜 모두 같은 방향으로 돌까가 생겼습니다. 천천히 돌던 구름에서 까닭을 찾습니다.": "New in Space Facts: Why Do All the Planets Go Round the Same Way? Find the reason in a slowly turning cloud.",
  "달을 떠날 때, 우주의 팽창, 지구의 바닷물, 금반지, 보름달 이야기의 글을 영어, 일본어, 중국어로도 봅니다.": "The Moon liftoff, expanding universe, sea water, gold ring and full Moon facts now read in English, Japanese and Chinese.",
- "명왕성에서 뉴허라이즌스가 멀리서만 찍은 쪽이 깨진 듯 뭉개져 보이던 것을 부드럽게 고쳤습니다.": "Pluto's side that New Horizons saw only from afar no longer looks broken and smeared."
+ "명왕성에서 뉴허라이즌스가 멀리서만 찍은 쪽이 깨진 듯 뭉개져 보이던 것을 부드럽게 고쳤습니다.": "Pluto's side that New Horizons saw only from afar no longer looks broken and smeared.",
+ "달을 떠날 때, 우주의 팽창, 지구의 바닷물, 금반지, 보름달, 햇빛 이야기를 하린이 영어, 일본어, 중국어로도 읽어 줍니다.": "The Moon liftoff, expanding universe, sea water, gold ring, full moon and sunlight stories are now read aloud in English, Japanese and Chinese too.",
+ "우주 상식에 우주선을 돌리기만 하면 인공중력을 만들 수 있을까가 생겼습니다. 도는 바닥이 몸을 받쳐 주는 원리를 봅니다.": "New under Space facts: Can Spinning a Spaceship Make Gravity? See how a turning floor holds you up."
 }

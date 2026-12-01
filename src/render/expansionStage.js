@@ -27,9 +27,15 @@ export const END = 135;
 // (하린's line 12 runs 8.70 s: the captions after it come 0.4 s later.)
 export const KNOTS = [
   [0, 0],
-  [99, 99],
-  [108.4, 108],
-  [135.4, END],
+  [63, 63],
+  [72.81, 72],
+  [81.81, 81],
+  [92.69, 90],
+  [101.69, 99],
+  [112.54, 108],
+  [121.54, 117],
+  [132.58, 126],
+  [141.58, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {

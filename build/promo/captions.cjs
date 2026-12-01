@@ -207,9 +207,9 @@ for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(
   lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`milkyBand-1-${i + 2}`] = show; });
   TOUR[lang]['end-milkyBand'] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
 }
-// The Short of 줄자도 없는데, 4광년은 어떻게 쟀을까 (build/promo/parallax-lines.json), in the same
-// way (the user, 2026-12-01: "그대로 만들어").
-const PARALLAX_TITLE = { ko: '줄자도 없는데\n<em>4광년</em>은 어떻게?', en: 'How Do We Know\n<em>4 Light-Years</em>?', ja: 'ものさしもないのに\n<em>4光年</em>をどう測った？', zh: '没有尺子\n<em>4光年</em>是怎么量的？' };
+// The Short of 손가락 하나로 별까지 거리를 잰다고? (build/promo/parallax-lines.json), in the same
+// way (the user, 2026-12-01: "그대로 만들어"; retitled 12-02: "제목이 .. 의미가 좀 다가오지않는다", "1번으로 바꿔").
+const PARALLAX_TITLE = { ko: '손가락 하나로\n<em>별까지 거리를?</em>', en: 'Measure a Star\n<em>with One Finger?</em>', ja: '指一本で\n<em>星までの距離を？</em>', zh: '一根手指\n<em>测出星星的距离？</em>' };
 for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, 'parallax-lines.json'), 'utf8')))) {
   if (lang === '_') continue;
   TOUR[lang] ??= {};
@@ -219,7 +219,7 @@ for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(
 }
 // The Short of 지구를 떠날 땐 110m, 달을 떠날 땐 3m (build/promo/liftoff-lines.json), in the same way
 // (the user, 2026-12-01: "이대로 쇼츠용 영상 만들자").
-const LIFTOFF_TITLE = { ko: '지구 떠날 땐 <em>110m</em>\n달 떠날 땐 <em>3.8m</em>?', en: 'Earth <em>110 m</em>\nMoon <em>3.8 m</em>?', ja: '地球からは<em>110m</em>\n月からは<em>3.8m</em>？', zh: '离开地球<em>110米</em>\n离开月球<em>3.8米</em>？' };
+const LIFTOFF_TITLE = { ko: '지구 떠날 땐 <em>2,900톤</em>\n달 떠날 땐 <em>5톤</em>?', en: 'Earth <em>2,900 t</em>\nMoon <em>5 t</em>?', ja: '地球からは<em>2,900トン</em>\n月からは<em>5トン</em>？', zh: '离开地球<em>2900吨</em>\n离开月球<em>5吨</em>？' };
 for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, 'liftoff-lines.json'), 'utf8')))) {
   if (lang === '_') continue;
   TOUR[lang] ??= {};

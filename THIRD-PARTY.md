@@ -17,6 +17,7 @@
 | `public/assets/ocean/earth.webp` | NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring: Blue Marble 2012 (블루 마블). https://images.nasa.gov/details/GSFC_20171208_Archive_e001386 | 미국 정부 저작물, 저작권 없음 |
 | `public/assets/ocean/bennu.webp` | NASA/Erika Blumenfeld & Joseph Aebersold: OSIRIS-REx가 가져온 소행성 베누의 돌. https://images.nasa.gov/details/jsc2024e023025 | 미국 정부 저작물, 저작권 없음 |
 | `public/assets/gold/afterglow.webp` | NASA/JPL-Caltech: PIA21910, Spitzer Observes Neutron Star Collision (은하 NGC 4993의 GW170817, 세 장 가운데 첫 장만 잘라 씀). https://images.nasa.gov/details/PIA21910 | NASA 이미지 사용 지침에 따라 출처를 밝히고 씀 |
+| `public/assets/sameWay/hltau.webp` | ALMA (ESO/NAOJ/NRAO): eso1436a, 어린 별 HL 타우리의 원반 (1800×1800 원본을 1200×1200으로 줄임). https://www.eso.org/public/images/eso1436a/ | CC BY 4.0 (출처 표시) |
 | `public/assets/tours/hubble-grapple.webp` | NASA, s31-03-009 (STS-31, 디스커버리의 로봇팔에 붙들린 허블, 1990년). https://images.nasa.gov/details/s31-03-009 | 미국 정부 저작물, 저작권 없음 |
 | `public/assets/tours/hubble-photo.webp` | NASA, s109e5018 (STS-109, 2002년 고친 뒤의 허블). https://images.nasa.gov/details/s109e5018 배경을 걷어 냈다. | 미국 정부 저작물, 저작권 없음 |
 | `public/assets/tours/pillars.webp` | NASA, Jeff Hester, Paul Scowen (Arizona State University), 「창조의 기둥」 (허블, 1995년, STScI-PRC1995-44a). | 미국 정부 저작물, 저작권 없음 |

@@ -100,7 +100,7 @@ export function createGoldStage(canvas, { maxDpr = 2 } = {}) {
     where: '이 금은 어디에서 왔을까?', ore: '땅에서 캐지만, 우주에서 만들어진 금', inStars: '별 속: 가벼운 원자를 붙여 무겁게', iron: '철', stops: '철에서 멈춤', gold: '금', far: '보통의 별로는 닿지 않음',
     neutrons: '중성자를 아주 빠르게 잔뜩', nucleus: '원자핵', neutronStar: '중성자별 · 도시만 한 크기, 태양보다 무거움', collide: '부딪히며 중성자 많은 물질이 튀어나옴',
     year: '2017년 · 1억 3천만 광년', ngc: '은하 NGC 4993의 빛 (NASA 스피처)', waves: '중력파가 먼저', light: '곧 빛이', matched: '빛의 색과 변화: 무거운 원자가 생겼다는 예상과 맞음', spectrum: '빛의 띠',
-    cloud: '태양계가 태어난 구름 · 46억 년 전', older: '금은 그보다 훨씬 전에', rare: '드문 별의 폭발도 보탰을지 모름', core: '금 대부분은 녹은 철과 함께 한가운데로', surface: '우리가 캐는 금: 겉에 남은 몫 + 운석이 보탠 몫?', olderThanEarth: '지구보다 오래된 금',
+    cloud: '태양계가 태어난 구름 · 46억 년 전', older: '금은 그보다 훨씬 전에', rare: '드문 별의 폭발도 보탰을지 모름', core: '금 대부분은 녹은 철과 함께 한가운데로', surface: '우리가 캐는 금: 겉에 남은 금, 운석이 실어 온 금?', olderThanEarth: '지구보다 오래된 금',
   };
 
   function space(W, H, T) {

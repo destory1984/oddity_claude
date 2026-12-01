@@ -239,13 +239,28 @@ for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(
 }
 // The Short of 바다는 처음부터 지구에 있었을까 (build/promo/ocean-lines.json), in the same way
 // (the user, 2026-12-01: "쇼츠로 만들자", "그대로 만들어").
-const OCEAN_TITLE = { ko: '바다는 처음부터\n<em>지구에 있었을까?</em>' };
+const OCEAN_TITLE = { ko: '바다는 처음부터\n<em>지구에 있었을까?</em>', en: 'Was the Sea\n<em>Always Here?</em>', ja: '海は最初から\n<em>地球にあった？</em>', zh: '海洋一开始\n<em>就在地球上吗？</em>' };
 for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, 'ocean-lines.json'), 'utf8')))) {
   if (lang === '_') continue;
   TOUR[lang] ??= {};
   TOUR[lang]['ocean-1-1'] = OCEAN_TITLE[lang];
   lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`ocean-1-${i + 2}`] = show; });
   TOUR[lang]['end-ocean'] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
+}
+// The Shorts of 내 금반지는 별에서 왔을까? and 달은 어떻게 태어났을까? (build/promo/gold-lines.json,
+// theia-lines.json), in the same way (the user, 2026-12-01: "금반지, 테이아는 쇼츠로 만들어", "다 고쳐").
+const MORE_TITLES = {
+  gold: { ko: '내 금반지는\n<em>별에서 왔을까?</em>' },
+  theia: { ko: '달은 어떻게\n<em>태어났을까?</em>' },
+};
+for (const [name, titles] of Object.entries(MORE_TITLES)) {
+  for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, `${name}-lines.json`), 'utf8')))) {
+    if (lang === '_') continue;
+    TOUR[lang] ??= {};
+    TOUR[lang][`${name}-1-1`] = titles[lang];
+    lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`${name}-1-${i + 2}`] = show; });
+    TOUR[lang][`end-${name}`] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
+  }
 }
 const LINES = { thatday: THAT_DAY, gaze: GAZE, tour: TOUR }[process.env.FILM] ?? FIRST;
 

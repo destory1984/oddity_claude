@@ -237,6 +237,16 @@ for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(
   lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`expansion-1-${i + 2}`] = show; });
   TOUR[lang]['end-expansion'] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
 }
+// The Short of 바다는 처음부터 지구에 있었을까 (build/promo/ocean-lines.json), in the same way
+// (the user, 2026-12-01: "쇼츠로 만들자", "그대로 만들어").
+const OCEAN_TITLE = { ko: '바다는 처음부터\n<em>지구에 있었을까?</em>' };
+for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, 'ocean-lines.json'), 'utf8')))) {
+  if (lang === '_') continue;
+  TOUR[lang] ??= {};
+  TOUR[lang]['ocean-1-1'] = OCEAN_TITLE[lang];
+  lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`ocean-1-${i + 2}`] = show; });
+  TOUR[lang]['end-ocean'] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
+}
 const LINES = { thatday: THAT_DAY, gaze: GAZE, tour: TOUR }[process.env.FILM] ?? FIRST;
 
 // (Gaegu and Pretendard have no kana or kanji: Japanese in a Japanese face of Windows.)

@@ -10,12 +10,8 @@
    "땅에서 캐지만\n<em>우주에서 생긴 금</em>"
   ],
   [
-   "별은 속에서 가벼운 원자를 붙여 무거운 원자를 만듭니다. 큰 별도 철 무렵부터는 더 붙여서 에너지를 얻지 못합니다.",
-   "별의 불은\n<em>철 무렵에서 멈춘다</em>"
-  ],
-  [
-   "그럼 금은 어디서 생길까요? 금 대부분은 원자 속에 중성자를 아주 빠르게 잔뜩 쏟아부어 만든 것으로 봅니다.",
-   "그럼 금은?\n<em>중성자를 잔뜩</em>"
+   "그럼 금은 어디서 생길까요? 금은 지구에서도, 보통의 별 속에서도 만들어지기 어렵습니다. 훨씬 더 엄청난 곳이 필요합니다.",
+   "그럼 금은?\n<em>더 엄청난 곳에서</em>"
   ],
   [
    "그런 곳이 중성자별입니다. 도시만 한 크기에, 태양보다 무겁습니다.",
@@ -30,16 +26,130 @@
    "2017년\n<em>실제로 보았다</em>"
   ],
   [
-   "다만 금이 모두 이렇게 생겼는지는 아직 모릅니다.",
-   "모두 그런지는\n<em>아직 모름</em>"
-  ],
-  [
    "그 금은 태양계가 생기기 전 구름에 섞였고, 대부분은 녹은 철과 함께 지구 한가운데로 가라앉았습니다. 우리가 캐는 금은, 가라앉지 않고 겉에 남은 금이나 나중에 운석이 실어 온 금일 수 있습니다.",
    "대부분은\n<em>지구 한가운데로</em>"
   ],
   [
+   "다만 금이 모두 이렇게 생겼는지는 아직 모릅니다.",
+   "모두 그런지는\n<em>아직 모름</em>"
+  ],
+  [
    "내 금반지는 별들의 충돌에서 태어났을까? 게임 스페이스 오디티에서 만나 보세요.",
    "내 금반지는\n별들의 충돌에서\n태어났을까\n게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "The gold ring on your finger. This gold is older than the Earth, and it probably came from a place where stars collided.",
+   "My gold ring:\n<em>from colliding stars?</em>"
+  ],
+  [
+   "We dig gold out of the ground, but it was not made in the ground.",
+   "Dug from the ground,\n<em>made in space</em>"
+  ],
+  [
+   "So where does gold come from? Gold is hard to make on Earth, and hard to make even inside ordinary stars. It needs a far more extreme place.",
+   "So where?\n<em>Somewhere extreme</em>"
+  ],
+  [
+   "One such place is a neutron star: about the size of a city, yet heavier than the Sun.",
+   "City-sized,\n<em>heavier than the Sun</em>"
+  ],
+  [
+   "When two neutron stars collide, matter rich in neutrons is flung out, and heavy atoms like gold can form.",
+   "When neutron stars\n<em>collide</em>"
+  ],
+  [
+   "In 2017, such a collision was seen for the first time, in a galaxy 130 million light-years away, and its light matched the prediction that heavy atoms were made.",
+   "2017:\n<em>we saw one</em>"
+  ],
+  [
+   "That gold mixed into the cloud before the Solar System formed, and most of it sank with molten iron to the Earth's centre. The gold we mine may be gold that stayed near the surface, or gold brought later by meteorites.",
+   "Most of it:\n<em>to Earth's core</em>"
+  ],
+  [
+   "Still, we don't yet know whether all gold was made this way.",
+   "All of it?\n<em>Not known yet</em>"
+  ],
+  [
+   "Was the gold in my ring born in a collision of stars? Find it in the game Space Oddity.",
+   "Was my ring's gold\nborn in a collision\nof stars?\nFind it in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "指にはめた金の指輪。この金は地球より古く、おそらく星どうしがぶつかった場所から来ました。",
+   "私の金の指輪は\n<em>星の衝突から？</em>"
+  ],
+  [
+   "金は地面から掘り出しますが、地面の中で作られたわけではありません。",
+   "地面から掘るけれど\n<em>宇宙で生まれた金</em>"
+  ],
+  [
+   "では、金はどこで生まれるのでしょう？金は地球でも、ふつうの星の中でも作られにくいのです。もっとずっとすさまじい場所が必要です。",
+   "では金は？\n<em>もっとすごい場所で</em>"
+  ],
+  [
+   "そんな場所が中性子星です。都市ほどの大きさなのに、太陽より重いのです。",
+   "都市ほどの大きさ\n<em>太陽より重い</em>"
+  ],
+  [
+   "二つの中性子星がぶつかると、中性子の多い物質が飛び出し、金のような重い原子ができることがあります。",
+   "中性子星が\n<em>ぶつかると</em>"
+  ],
+  [
+   "2017年、1億3千万光年はなれた銀河でそんな衝突が初めて見つかり、その光は重い原子ができたという予想とよく合っていました。",
+   "2017年\n<em>本当に見えた</em>"
+  ],
+  [
+   "その金は太陽系ができる前の雲にまざり、ほとんどはとけた鉄といっしょに地球の中心へ沈みました。私たちが掘る金は、沈まずに表面に残った金か、のちに隕石が運んできた金かもしれません。",
+   "ほとんどは\n<em>地球の中心へ</em>"
+  ],
+  [
+   "ただ、金がすべてこうしてできたのかは、まだわかっていません。",
+   "すべてそうかは\n<em>まだわからない</em>"
+  ],
+  [
+   "私の金の指輪は星の衝突で生まれたの？ゲーム『Space Oddity』で確かめてみてください。",
+   "私の金の指輪は\n星の衝突で\n生まれたの？\nゲームで確かめてみて"
+  ]
+ ],
+ "zh": [
+  [
+   "手指上的金戒指。这些金子比地球还古老，很可能来自恒星相撞的地方。",
+   "我的金戒指\n<em>来自恒星碰撞？</em>"
+  ],
+  [
+   "金子是从地下挖出来的，但它并不是在地下形成的。",
+   "从地下挖出\n<em>却生于太空</em>"
+  ],
+  [
+   "那么，金子是在哪里形成的呢？金子在地球上很难形成，在普通恒星内部也很难形成。它需要一个极端得多的地方。",
+   "那金子呢？\n<em>在更极端的地方</em>"
+  ],
+  [
+   "这样的地方就是中子星。它只有一座城市那么大，却比太阳还重。",
+   "城市般大小\n<em>比太阳还重</em>"
+  ],
+  [
+   "两颗中子星相撞时，富含中子的物质被抛出，可能形成金这样的重原子。",
+   "中子星\n<em>相撞时</em>"
+  ],
+  [
+   "2017年，人们在1.3亿光年外的星系中第一次看到了这样的碰撞，它的光与形成重原子的预测十分吻合。",
+   "2017年\n<em>真的看到了</em>"
+  ],
+  [
+   "这些金子在太阳系形成之前混进了星云，大部分随熔化的铁沉到了地球中心。我们开采的金子，可能是没有沉下去、留在表层的金子，或是后来陨石带来的金子。",
+   "大部分\n<em>沉到地球中心</em>"
+  ],
+  [
+   "不过，金子是不是全都这样形成的，现在还不知道。",
+   "是否全都如此\n<em>还不知道</em>"
+  ],
+  [
+   "我的金戒指诞生于恒星的碰撞吗？来游戏《Space Oddity》里看看吧。",
+   "我的金戒指\n诞生于\n恒星的碰撞吗？\n来游戏里看看吧"
   ]
  ]
 }

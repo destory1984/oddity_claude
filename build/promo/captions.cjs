@@ -250,8 +250,8 @@ for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(
 // The Shorts of 내 금반지는 별에서 왔을까? and 달은 어떻게 태어났을까? (build/promo/gold-lines.json,
 // theia-lines.json), in the same way (the user, 2026-12-01: "금반지, 테이아는 쇼츠로 만들어", "다 고쳐").
 const MORE_TITLES = {
-  gold: { ko: '내 금반지는\n<em>별에서 왔을까?</em>' },
-  theia: { ko: '달은 어떻게\n<em>태어났을까?</em>' },
+  gold: { ko: '내 금반지는\n<em>별에서 왔을까?</em>', en: 'Did My Ring\'s Gold\n<em>Come from the Stars?</em>', ja: '私の金の指輪は\n<em>星から来たの？</em>', zh: '我的金戒指\n<em>来自星星吗？</em>' },
+  theia: { ko: '달은 어떻게\n<em>태어났을까?</em>', en: 'How Was\n<em>the Moon Born?</em>', ja: '月はどうやって\n<em>生まれたの？</em>', zh: '月球是\n<em>怎么诞生的？</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {
   for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, `${name}-lines.json`), 'utf8')))) {

@@ -7,8 +7,8 @@ Run: python -P build/promo/gold-timing.py <lang>  ->  assets/promo/<lang>/gold-t
 import json, os, subprocess, sys
 
 ROOT = os.path.join(os.path.dirname(__file__), '..', '..', 'assets', 'promo')
-# Which lines (from 0) are read over each part of gold.cjs PARTS (the 10th over the end card).
-PARTS_LINES = [[0], [1], [2], [3], [4], [5], [6], [7], [8]]
+# Which lines (from 0) are read over each part of gold.cjs PARTS (the 9th over the end card).
+PARTS_LINES = [[0], [1], [2], [3], [4], [5], [6], [7]]
 N = sum(len(p) for p in PARTS_LINES)  # lines over the parts; one more over the end card
 LEAD, GAP, TAIL = 0.25, 0.35, 0.25  # seconds before a part's first line, between lines, after its last (tighter than the others: as the Moon liftoff Short)
 CAPTION_EARLY = 0.25  # a caption comes up this much before its line

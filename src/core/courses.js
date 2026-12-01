@@ -449,7 +449,7 @@ export const COURSES = [
   // Was the gold in my ring born in a collision of stars? (the user, 2026-12-01: "내 금반지는 별들의
   // 충돌에서 태어났을까?", "그대로 만들어"; captions checked by GPT, assets/codex/gold/check-answer.md),
   // drawn by render/goldStage.js.
-  { id: 'gold', learn: true, body: 'earth', lapS: 130.5, rail: { voice: ['ko'], gold: true, stage: [[-2, 140.5]], latDeg: 0, atKm: 0, sunwardKm: 0, highKm: 2000, rangeKm: 300, cabin: 'assets/tours/none.webp', cabins: [{ at: -100, cabin: 'assets/tours/none.webp', captionY: 76 }], floaters: [], loops: true, startS: -1, fades: [130.4], still: [[-60, 140.5]], phases: [[-1, t('금반지의 금')], [18, t('철에서 멈추는 별')], [45, t('중성자별의 충돌')], [90, t('지구로 온 금')]], captions: [
+  { id: 'gold', learn: true, body: 'earth', lapS: 132.08, rail: { voice: ['ko'], gold: true, stage: [[-2, 142.08]], latDeg: 0, atKm: 0, sunwardKm: 0, highKm: 2000, rangeKm: 300, cabin: 'assets/tours/none.webp', cabins: [{ at: -100, cabin: 'assets/tours/none.webp', captionY: 76 }], floaters: [], loops: true, startS: -1, fades: [131.98], still: [[-60, 142.08]], phases: [[-1, t('금반지의 금')], [18, t('철에서 멈추는 별')], [45, t('중성자별의 충돌')], [90, t('지구로 온 금')]], captions: [
     { at: 0, text: t('손가락의 금반지. 이 금은 어디에서 왔을까요?') },
     { at: 9, text: t('금은 땅에서 캐지만, 땅에서 만들어진 것은 아닙니다. 금 원자는 우주에서 만들어졌습니다.') },
     { at: 18, text: t('별은 속에서 가벼운 원자를 붙여 무거운 원자를 만듭니다. 수소에서 헬륨, 탄소, 산소가 생깁니다.') },
@@ -463,7 +463,7 @@ export const COURSES = [
     { at: 90, text: t('태양계가 생기기 훨씬 전 우주에서 만들어진 금은 가스와 먼지 구름에 섞였고, 그 구름에서 약 46억 년 전 태양과 지구가 태어났습니다.') },
     { at: 99, text: t('다만 금이 모두 이렇게 생겼는지는 아직 모릅니다. 아주 드문 별의 폭발이 보탰다는 생각도 있습니다.') },
     { at: 108, text: t('어린 지구에서 금 대부분은 녹은 철에 섞여 한가운데로 내려갔습니다. 우리가 캐는 금은, 가라앉지 않고 겉에 남은 금이나 나중에 운석이 실어 온 금일 수 있습니다.') },
-    { at: 117.5, text: t('그러니 금반지 속 금은 지구보다 오래된, 아마도 별들의 충돌에서 온 것입니다.') },
+    { at: 119.08, text: t('그러니 금반지 속 금은 지구보다 오래된, 아마도 별들의 충돌에서 온 것입니다.') },
   ] }, name: t('내 금반지는 별들의 충돌에서 태어났을까'), todo: t('금반지의 금은 어디에서 왔을까? 별이 부딪힌 자리를 찾아갑니다.') },
   // Why do all the planets go round the same way? (the user, 2026-12-01: "왜 태양계의 모든 행성은 같은
   // 방향으로 공전하는가?", "그대로 만들어"; captions checked by GPT, assets/codex/sameWay/check-answer.md),

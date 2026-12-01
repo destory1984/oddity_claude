@@ -16,6 +16,7 @@ import { t } from './i18n.js';
 // carry a `link`, an address written after it that can be pressed (the user, 2026-10-14,
 // of the promo video's line: "쇼츠 주소는? 링크도 올려야지").
 export const CHANGES = [
+  { day: '2026-12-01', text: t('우주 상식에 지구의 바닷물은 처음부터 있었을까가 생겼습니다. 바닷물이 온 두 길을 따라가 봅니다.'), go: { course: 'ocean' } },
   { day: '2026-12-01', text: t('우주 상식에 우주는 무엇 속으로 팽창하는 걸까가 생겼습니다. 풍선과 2차원 세상으로 풀어 봅니다.'), go: { course: 'expansion' } },
   { day: '2026-12-01', text: t('우주 상식에 달을 떠날 땐 왜 작은 로켓이면 될까가 생겼습니다. 새턴 5호와 이글을 견줘 봅니다.'), go: { course: 'liftoff' } },
   { day: '2026-11-30', text: t('우주 상식에 은하수는 왜 띠로 보일까가 생겼습니다. 우리 은하 안에서 본 모습을 풀어 봅니다.'), go: { course: 'milkyBand' } },

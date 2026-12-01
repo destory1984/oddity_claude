@@ -1,0 +1,155 @@
+{
+ "_": "The Short of 우주는 커지는데, 무엇 속으로 커질까?, from the course 우주는 무엇 속으로 팽창하는 걸까 (build/promo/expansion.cjs, tour.py): each line as 하린 reads it (say) and as the caption shows it (show, \\n where it breaks, <em> in gold). The last line is read over the end card. Storyboard agreed with the user 2026-12-01 (\"쇼츠로 만들자, 콘티 만들어\", \"그대로 만들어\").",
+ "ko": [
+  [
+   "우주는 지금도 커지고 있습니다. 그런데 무엇 속으로 커지는 걸까요? 바깥에 빈 곳이라도 있는 걸까요?",
+   "우주가 커진다면\n<em>무엇 속으로?</em>"
+  ],
+  [
+   "풍선에 점을 찍고, 점 하나를 은하 하나라고 해 봅시다.",
+   "점 하나 =\n<em>은하 하나</em>"
+  ],
+  [
+   "풍선을 불면 점들이 모두 멀어집니다. 점이 움직인 게 아니라, 사이의 고무가 늘어난 겁니다.",
+   "점은 제자리\n<em>사이가 늘어난다</em>"
+  ],
+  [
+   "어느 점에서 봐도 다른 점이 멀어집니다. 그래서 우주에는 중심이 없습니다.",
+   "어디서 봐도 같다\n<em>중심이 없다</em>"
+  ],
+  [
+   "이제 풍선 겉면을 2차원 세상이라고 해 봅시다. 그 세상엔 앞뒤와 좌우만 있습니다.",
+   "겉면은\n<em>2차원 세상</em>"
+  ],
+  [
+   "풍선이 부푸는 바깥은, 그 세상에는 없는 방향입니다.",
+   "바깥은\n<em>없는 방향</em>"
+  ],
+  [
+   "우리 우주도 그렇습니다. 바깥의 빈 곳 없이, 안의 거리만 늘어납니다.",
+   "바깥 없이\n<em>거리만 늘어난다</em>"
+  ],
+  [
+   "다만 은하 안의 별들은 중력으로 붙잡혀 있어서, 멀어지지 않습니다.",
+   "은하 안은\n<em>그대로</em>"
+  ],
+  [
+   "우주는 무엇 속으로 팽창하는 걸까? 게임 스페이스 오디티에서 만나 보세요.",
+   "우주는 무엇 속으로\n팽창하는 걸까\n게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "The universe is still growing. But into what? Is there some empty space outside it?",
+   "Growing,\n<em>into what?</em>"
+  ],
+  [
+   "Draw dots on a balloon, and let each dot be a galaxy.",
+   "One dot =\n<em>one galaxy</em>"
+  ],
+  [
+   "Blow it up, and every dot moves away from every other. The dots did not move; the rubber between them stretched.",
+   "The dots stay,\n<em>the gaps grow</em>"
+  ],
+  [
+   "From any dot, the others move away. So the universe has no centre.",
+   "Same everywhere:\n<em>no centre</em>"
+  ],
+  [
+   "Now think of the balloon's skin as a two-dimensional world. It has only forward, back, left and right.",
+   "The skin:\n<em>a 2D world</em>"
+  ],
+  [
+   "The outside the balloon grows into is a direction that world does not have.",
+   "The outside:\n<em>no such direction</em>"
+  ],
+  [
+   "Our universe is the same. With no empty space outside, only the distances inside grow.",
+   "No outside,\n<em>only distances grow</em>"
+  ],
+  [
+   "But the stars inside a galaxy are held by gravity, so they do not move apart.",
+   "Inside a galaxy:\n<em>no change</em>"
+  ],
+  [
+   "Into What Is the Universe Expanding? Find it in the game Space Oddity.",
+   "Into What Is\nthe Universe Expanding?\nFind it in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "宇宙は今も広がっています。でも、何の中へ広がっているのでしょう？外側に何もない空間でもあるのでしょうか？",
+   "宇宙が広がるなら\n<em>何の中へ？</em>"
+  ],
+  [
+   "風船に点を描いて、点ひとつを銀河ひとつとしてみましょう。",
+   "点ひとつ＝\n<em>銀河ひとつ</em>"
+  ],
+  [
+   "風船をふくらませると、点はみんな離れていきます。点が動いたのではなく、あいだのゴムがのびたのです。",
+   "点はそのまま\n<em>あいだがのびる</em>"
+  ],
+  [
+   "どの点から見ても、ほかの点が遠ざかります。だから宇宙には中心がありません。",
+   "どこから見ても同じ\n<em>中心はない</em>"
+  ],
+  [
+   "今度は風船の表面を、2次元の世界としてみましょう。その世界には前後と左右しかありません。",
+   "表面は\n<em>2次元の世界</em>"
+  ],
+  [
+   "風船がふくらむ外側は、その世界にはない方向です。",
+   "外側は\n<em>ない方向</em>"
+  ],
+  [
+   "わたしたちの宇宙も同じです。外の空間なしに、中の距離だけがのびていきます。",
+   "外はなく\n<em>距離だけがのびる</em>"
+  ],
+  [
+   "ただし、銀河の中の星たちは重力でつながっているので、離れていきません。",
+   "銀河の中は\n<em>そのまま</em>"
+  ],
+  [
+   "宇宙は何の中へ膨らんでいる？ゲーム『Space Oddity』で確かめてみてください。",
+   "宇宙は何の中へ\n膨らんでいる？\nゲームで確かめてみて"
+  ]
+ ],
+ "zh": [
+  [
+   "宇宙现在仍在膨胀。可它是往什么里面膨胀呢？外面难道有一片空地吗？",
+   "宇宙在膨胀\n<em>往什么里面？</em>"
+  ],
+  [
+   "在气球上画些点，把一个点当成一个星系。",
+   "一个点＝\n<em>一个星系</em>"
+  ],
+  [
+   "把气球吹大，所有的点都会彼此远离。点并没有动，是点之间的橡皮被拉长了。",
+   "点没有动\n<em>是间隔变大</em>"
+  ],
+  [
+   "从任何一个点看，别的点都在远去。所以宇宙没有中心。",
+   "从哪里看都一样\n<em>没有中心</em>"
+  ],
+  [
+   "现在，把气球表面当成一个二维世界。那个世界只有前后和左右。",
+   "表面是\n<em>二维世界</em>"
+  ],
+  [
+   "气球向外膨胀的方向，是那个世界里没有的方向。",
+   "外面是\n<em>不存在的方向</em>"
+  ],
+  [
+   "我们的宇宙也是这样。外面没有空地，只是里面的距离在变大。",
+   "没有外面\n<em>只是距离变大</em>"
+  ],
+  [
+   "不过，星系里的恒星被引力牵在一起，并不会彼此远离。",
+   "星系里面\n<em>保持不变</em>"
+  ],
+  [
+   "宇宙在往什么里面膨胀？来游戏《Space Oddity》里看看吧。",
+   "宇宙在往\n什么里面膨胀？\n来游戏里看看吧"
+  ]
+ ]
+}

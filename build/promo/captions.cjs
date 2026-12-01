@@ -219,13 +219,23 @@ for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(
 }
 // The Short of 지구를 떠날 땐 110m, 달을 떠날 땐 3m (build/promo/liftoff-lines.json), in the same way
 // (the user, 2026-12-01: "이대로 쇼츠용 영상 만들자").
-const LIFTOFF_TITLE = { ko: '지구 떠날 땐 <em>110m</em>\n달 떠날 땐 <em>3m</em>?', en: 'Earth <em>110 m</em>\nMoon <em>3 m</em>?', ja: '地球からは<em>110m</em>\n月からは<em>3m</em>？', zh: '离开地球<em>110米</em>\n离开月球<em>3米</em>？' };
+const LIFTOFF_TITLE = { ko: '지구 떠날 땐 <em>110m</em>\n달 떠날 땐 <em>3.8m</em>?', en: 'Earth <em>110 m</em>\nMoon <em>3.8 m</em>?', ja: '地球からは<em>110m</em>\n月からは<em>3.8m</em>？', zh: '离开地球<em>110米</em>\n离开月球<em>3.8米</em>？' };
 for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, 'liftoff-lines.json'), 'utf8')))) {
   if (lang === '_') continue;
   TOUR[lang] ??= {};
   TOUR[lang]['liftoff-1-1'] = LIFTOFF_TITLE[lang];
   lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`liftoff-1-${i + 2}`] = show; });
   TOUR[lang]['end-liftoff'] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
+}
+// The Short of 우주는 커지는데, 무엇 속으로 커질까 (build/promo/expansion-lines.json), in the same way
+// (the user, 2026-12-01: "쇼츠로 만들자, 콘티 만들어", "그대로 만들어").
+const EXPANSION_TITLE = { ko: '우주는 커지는데\n<em>무엇 속으로</em> 커질까?', en: 'The Universe Grows:\n<em>Into What?</em>', ja: '宇宙は広がる\n<em>何の中へ？</em>', zh: '宇宙在膨胀\n<em>往哪里胀？</em>' };
+for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, 'expansion-lines.json'), 'utf8')))) {
+  if (lang === '_') continue;
+  TOUR[lang] ??= {};
+  TOUR[lang]['expansion-1-1'] = EXPANSION_TITLE[lang];
+  lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`expansion-1-${i + 2}`] = show; });
+  TOUR[lang]['end-expansion'] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
 }
 const LINES = { thatday: THAT_DAY, gaze: GAZE, tour: TOUR }[process.env.FILM] ?? FIRST;
 

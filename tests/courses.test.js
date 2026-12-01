@@ -13,6 +13,7 @@ import { PARTS as PARALLAX_PARTS, END as PARALLAX_END } from '../src/render/para
 import { PARTS as MILKY_BAND_PARTS, END as MILKY_BAND_END } from '../src/render/milkyBandStage.js';
 import { PARTS as LIFTOFF_PARTS, END as LIFTOFF_END } from '../src/render/liftoffStage.js';
 import { PARTS as EXPANSION_PARTS, END as EXPANSION_END } from '../src/render/expansionStage.js';
+import { PARTS as OCEAN_PARTS, END as OCEAN_END } from '../src/render/oceanStage.js';
 import { PARTS as AURORA_PARTS, END as AURORA_END, KNOTS as AURORA_KNOTS, COURSE_END as AURORA_COURSE_END } from '../src/render/auroraColorsStage.js';
 
 const body = (id) => BODIES.find((b) => b.id === id);
@@ -27,10 +28,10 @@ const velocity = ({ orientation, slide }) => {
 };
 
 test('twenty-eight rounds, the aurora first, then the one the user was flying, each of a known body', () => {
-  assert.equal(COURSES.length, 32);
+  assert.equal(COURSES.length, 33);
   assert.equal(COURSES[0].id, 'auroraDrift');
   assert.equal(COURSES[1].id, 'earthRound');
-  assert.equal(new Set(COURSES.map((c) => c.id)).size, 32);
+  assert.equal(new Set(COURSES.map((c) => c.id)).size, 33);
   for (const c of COURSES) {
     assert.ok(body(c.body), c.id);
     assert.ok(c.name && c.todo, c.id);
@@ -310,6 +311,21 @@ test('the expanding universe course: its parts follow one another inside the lap
   });
   assert.equal(parts.at(-1)[1], EXPANSION_END);
   assert.ok(c.lapS >= EXPANSION_END);
+  const at = c.rail.captions.map((x) => x.at);
+  assert.deepEqual(at, [...at].sort((a, b) => a - b));
+  assert.ok(at.at(-1) < c.lapS - 4);
+});
+
+test('the sea water course: its parts follow one another inside the lap, captions in order', () => {
+  const c = courseById('ocean');
+  assert.ok(c.learn);
+  const parts = Object.values(OCEAN_PARTS);
+  parts.forEach(([a, b], i) => {
+    assert.ok(b > a);
+    if (i) assert.equal(a, parts[i - 1][1]);
+  });
+  assert.equal(parts.at(-1)[1], OCEAN_END);
+  assert.ok(c.lapS >= OCEAN_END);
   const at = c.rail.captions.map((x) => x.at);
   assert.deepEqual(at, [...at].sort((a, b) => a - b));
   assert.ok(at.at(-1) < c.lapS - 4);

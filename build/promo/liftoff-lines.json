@@ -2,8 +2,8 @@
  "_": "The Short of 지구를 떠날 땐 110m, 달을 떠날 땐 3m: 어떻게?, from the course 달을 떠날 땐 왜 작은 로켓이면 될까 (build/promo/liftoff.cjs, tour.py): each line as 하린 reads it (say) and as the caption shows it (show, \n where it breaks, <em> in gold). The last line is read over the end card. Storyboard agreed with the user 2026-12-01 (\"쇼츠로 만들자, 콘티 만들어\", \"이대로 쇼츠용 영상 만들자\"); the question is the user's own.",
  "ko": [
   [
-   "지구를 떠날 때 아폴로 11호는 높이 110m의 새턴 5호를 탔습니다. 그런데 달을 떠날 땐, 높이 3m쯤인 이글 윗부분 하나로 충분했습니다. 왜일까요?",
-   "지구에선 110m\n달에선 <em>3m?</em>"
+   "지구를 떠날 때 아폴로 11호는 높이 110m의 새턴 5호를 탔습니다. 그런데 달을 떠날 땐, 높이 3.8m쯤인 이글 윗부분 하나로 충분했습니다. 왜일까요?",
+   "지구에선 110m\n달에선 <em>3.8m?</em>"
   ],
   [
    "첫째, 달이 당기는 힘은 지구의 6분의 1입니다.",
@@ -14,7 +14,7 @@
    "초속 8km 대\n<em>초속 1.7km</em>"
   ],
   [
-   "둘째, 로켓은 자기 연료까지 들어 올려야 합니다. 그래서 빠르기가 조금만 늘어도 연료는 몇 곱절로 불어납니다.",
+   "둘째, 로켓은 자기 연료까지 들어 올려야 합니다. 그래서 빠르기가 커질수록, 필요한 연료는 더 가파르게 불어납니다.",
    "연료를 들 연료\n<em>눈덩이처럼</em>"
   ],
   [
@@ -22,8 +22,8 @@
    "무게의\n<em>대부분이 연료</em>"
   ],
   [
-   "셋째, 달에는 공기가 없습니다. 바람을 뚫을 필요 없이 곧장 옆으로 날아갑니다.",
-   "공기가 없어\n<em>곧장 옆으로</em>"
+   "셋째, 달에는 공기가 없습니다. 잠깐 위로 오른 뒤, 공기 걱정 없이 몸을 기울여 옆으로 날아갑니다.",
+   "공기가 없어\n<em>곧 옆으로</em>"
   ],
   [
    "게다가 이글은 두 사람과 월석만 싣고, 달 궤도의 컬럼비아까지만 가면 됐습니다.",
@@ -40,8 +40,8 @@
  ],
  "en": [
   [
-   "Apollo 11 left the Earth on Saturn V, 110 metres tall. But to leave the Moon, the top half of Eagle, about 3 metres tall, was enough. Why?",
-   "Earth: 110 m\nMoon: <em>3 m?</em>"
+   "Apollo 11 left the Earth on Saturn V, 110 metres tall. But to leave the Moon, the top half of Eagle, about 3.8 metres tall, was enough. Why?",
+   "Earth: 110 m\nMoon: <em>3.8 m?</em>"
   ],
   [
    "First, the Moon pulls only a sixth as hard as the Earth.",
@@ -52,7 +52,7 @@
    "8 km/s against\n<em>1.7 km/s</em>"
   ],
   [
-   "Second, a rocket has to lift its own fuel. So a little more speed needs many times more fuel.",
+   "Second, a rocket has to lift its own fuel. So the more speed it needs, the faster the fuel it needs piles up.",
    "Fuel to lift fuel:\n<em>it snowballs</em>"
   ],
   [
@@ -60,8 +60,8 @@
    "Most of its weight:\n<em>fuel</em>"
   ],
   [
-   "Third, the Moon has no air. With nothing to push through, Eagle flew off sideways at once.",
-   "No air:\n<em>straight off sideways</em>"
+   "Third, the Moon has no air. After a short climb, Eagle could tip over and pick up speed sideways.",
+   "No air:\n<em>soon sideways</em>"
   ],
   [
    "And Eagle carried only two people and some Moon rocks, and only up to Columbia in orbit.",
@@ -78,8 +78,8 @@
  ],
  "ja": [
   [
-   "アポロ11号は、地球を離れるとき、高さ110メートルのサターンVに乗りました。でも月を離れるときは、高さ3メートルほどのイーグルの上半分だけで足りました。なぜでしょう？",
-   "地球からは110m\n月からは<em>3m？</em>"
+   "アポロ11号は、地球を離れるとき、高さ110メートルのサターンVに乗りました。でも月を離れるときは、高さ3.8メートルほどのイーグルの上半分だけで足りました。なぜでしょう？",
+   "地球からは110m\n月からは<em>3.8m？</em>"
   ],
   [
    "ひとつめ、月が引く力は地球の6分の1です。",
@@ -90,7 +90,7 @@
    "秒速8km対\n<em>秒速1.7km</em>"
   ],
   [
-   "ふたつめ、ロケットは自分の燃料まで持ち上げなければなりません。だから速さが少し増えるだけで、燃料は何倍にもふくらみます。",
+   "ふたつめ、ロケットは自分の燃料まで持ち上げなければなりません。だから速さが増えるほど、燃料はますます急にふくらみます。",
    "燃料を運ぶ燃料\n<em>雪だるま式</em>"
   ],
   [
@@ -98,8 +98,8 @@
    "重さの\n<em>ほとんどが燃料</em>"
   ],
   [
-   "みっつめ、月には空気がありません。風を突き抜ける必要がなく、すぐに横へ飛んでいけます。",
-   "空気がなく\n<em>すぐ横へ</em>"
+   "みっつめ、月には空気がありません。少し上に昇ったら、空気を気にせず体を傾けて横へ速さを上げます。",
+   "少し昇って\n<em>すぐ横へ</em>"
   ],
   [
    "しかもイーグルは、二人と月の石だけを乗せて、月の軌道のコロンビアまで行けばよかったのです。",
@@ -116,8 +116,8 @@
  ],
  "zh": [
   [
-   "阿波罗11号离开地球时，坐的是110米高的土星五号。可是离开月球时，只靠鹰号的上半部分，大约3米高，就够了。这是为什么？",
-   "离开地球：110米\n离开月球：<em>3米？</em>"
+   "阿波罗11号离开地球时，坐的是110米高的土星五号。可是离开月球时，只靠鹰号的上半部分，大约3.8米高，就够了。这是为什么？",
+   "离开地球：110米\n离开月球：<em>3.8米？</em>"
   ],
   [
    "第一，月球的引力只有地球的六分之一。",
@@ -128,7 +128,7 @@
    "每秒8公里对\n<em>每秒1.7公里</em>"
   ],
   [
-   "第二，火箭要把自己的燃料也一起举起来。所以速度只要多一点，燃料就会多出好几倍。",
+   "第二，火箭要把自己的燃料也一起举起来。所以需要的速度越大，燃料就增加得越快。",
    "运燃料的燃料\n<em>像滚雪球</em>"
   ],
   [
@@ -136,8 +136,8 @@
    "重量的\n<em>大部分是燃料</em>"
   ],
   [
-   "第三，月球上没有空气。不用冲破大气，起飞后马上就能横着飞走。",
-   "没有空气\n<em>马上横着飞</em>"
+   "第三，月球上没有空气。先往上升一小段，就能放心地侧过身横着加速。",
+   "没有空气\n<em>很快横着飞</em>"
   ],
   [
    "而且鹰号只载着两个人和一些月岩，只要飞到月球轨道上的哥伦比亚号就行了。",

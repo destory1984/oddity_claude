@@ -104,13 +104,13 @@ export function createLiftoffStage(canvas, { maxDpr = 2 } = {}) {
     used.add(i);
   }
   const WORDS = {
-    saturn: '새턴 5호', saturnSize: '높이 110m · 약 2,900톤', eagle: '이글의 윗부분', eagleSize: '높이 약 3m · 약 5톤', zoom: '크게 본 모습',
+    saturn: '새턴 5호', saturnSize: '높이 110m · 약 2,900톤', eagle: '이글의 윗부분', eagleSize: '높이 약 3.8m · 약 5톤', zoom: '크게 본 모습',
     why: '600배 가벼운데 어떻게?', earth: '지구', moon: '달', pull: '당기는 힘', sixth: '지구의 6분의 1',
     orbitEarth: '지구 궤도: 초속 약 7.8km', orbitMoon: '달 궤도: 초속 약 1.7km', loss: '공기와 중력에 잃는 몫', over9: '초속 9km 넘게',
     payload: '짐', fuel: '연료', fuelForFuel: '연료를 들어 올릴 연료', moonNeeds: '달에서 떠날 때', earthNeeds: '지구에서 떠날 때',
-    share: '무게의 약 85%가 연료', stage1: '1단', stage2: '2단', stage3: '3단', crew: '세 사람이 탄 곳',
-    noAir: '공기가 없음', smooth: '공기를 가르는 매끈한 몸', boxy: '각진 몸 그대로', path: '곧장 옆으로',
-    columbia: '컬럼비아', load: '두 사람 + 월석 약 22kg', meet: '달 궤도에서 만남', brake: '공기가 브레이크', homeEngine: '돌아오는 엔진: 컬럼비아',
+    share: '무게의 약 90%가 연료', stage1: '1단', stage2: '2단', stage3: '3단', crew: '세 사람이 탄 곳',
+    noAir: '공기가 없음', smooth: '공기를 가르는 매끈한 몸', boxy: '각진 몸 그대로', path: '잠깐 오른 뒤 옆으로',
+    columbia: '컬럼비아', load: '두 사람 + 월석 약 22kg', meet: '달 궤도에서 만남', brake: '공기가 브레이크', homeEngine: '돌아오는 엔진: 컬럼비아의 기계선',
     tons: '2,900톤', fiveTons: '5톤',
   };
 
@@ -346,7 +346,7 @@ export function createLiftoffStage(canvas, { maxDpr = 2 } = {}) {
         const gy = H * 0.62, h = H * 0.4;
         line(W * 0.08, gy, W * 0.92, gy, [140, 140, 150], 0.7, 1.5);
         saturnV(W * 0.34, gy, h);
-        const ex = W * 0.62, eh = (h * 2.8) / 110;
+        const ex = W * 0.62, eh = (h * 3.0) / 110; // (Its body drawn 3.0 m: with the dish on top, about 3.8 m.)
         ascent(ex, gy, eh);
         const k = smooth(INTRO.side + 2, INTRO.side + 3.5, T);
         if (k > 0) {

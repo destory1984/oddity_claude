@@ -36,7 +36,7 @@ async function partsFromCourse() {
   const caps = COURSES.find((c) => c.id === 'moonIllusion').rail.captions.map((c) => c.at);
   SHOWS.forEach(([a, b], k) => { PARTS[k][0] = caps[a - 1]; PARTS[k][1] = caps[b] ?? caps[b - 1] + 9; });
 }
-const DIP = 0.25; // seconds of black at each end of a part
+const DIP = 0.25; // half the seconds of a cross-fade between parts (and of black before the end card)
 // The names over the stage, as src/main.js MOON_ILLUSION_WORDS gives them (other languages from
 // src/i18n): read from the stage's own WORDS.
 const WORDS = {
@@ -69,6 +69,13 @@ function wordsIn(lang) {
     await p.goto(`${DEV}fonts/gaegu/400.css`);
     await p.evaluate(async ([dev, words, lang]) => {
       document.documentElement.innerHTML = '<body style="margin:0;width:100vw;height:100vh;background:#000;overflow:hidden"><canvas id="c" style="position:fixed;inset:0;width:100%;height:100%;background:#000"></canvas><div id="dip" style="position:fixed;inset:0;z-index:20;background:#000;opacity:0"></div></body>';
+      // The last frame of the part before, laid over the next part's first moments and faded out
+      // (a cross-fade, not a dip to black: a black screen in the first seconds is where people left
+      // the red-aurora Short, 2026-12-02). Outside the body, which is moved and scaled per part.
+      const prev = document.createElement('img');
+      prev.id = 'prev';
+      prev.style.cssText = 'position:fixed;left:0;top:0;width:100vw;height:100vh;z-index:21;opacity:0;pointer-events:none';
+      document.documentElement.append(prev);
       document.documentElement.style.background = '#000';
       const m = await import(`${dev}src/render/moonIllusionStage.js`);
       window.st = m.createMoonIllusionStage(document.getElementById('c'), { maxDpr: 3 });
@@ -108,15 +115,49 @@ function wordsIn(lang) {
       }, [down, size, left]);
       // (A few steps into the part before the first frame, so that what it keeps is set.)
       await p.evaluate((T) => { for (let i = 3; i > 0; i--) window.st.update(T - i * 0.03, window.W); }, from);
+      // (Read from disk, so a part drawn again alone still fades from the frame before it.)
+      const before = path.join(out, `${String(n - 1).padStart(5, '0')}.jpg`);
+      const prev = k > 0 && fs.existsSync(before) ? `data:image/jpeg;base64,${fs.readFileSync(before).toString('base64')}` : '';
+      await p.evaluate(async (src) => {
+        const im = document.getElementById('prev');
+        im.style.opacity = '0';
+        if (src) { im.src = src; await im.decode(); }
+      }, prev);
+      const last = k === PARTS.length - 1;
+      // The course's moments in this part where the stage is fully lit: its own fade to black at
+      // each caption change is skipped, the part a straight cut there (a dark screen is where
+      // people leave a Short, 2026-12-02). Read from the stage's names layer, which fades with it.
+      const lit = await p.evaluate(([from, to]) => {
+        const names = document.getElementById('c').nextElementSibling;
+        const out = [];
+        for (let T = from; T <= to; T += 0.05) {
+          window.st.update(T, window.W);
+          if (Number(names.style.opacity || 1) > 0.97) out.push(T);
+        }
+        return out;
+      }, [from, to]);
+      const at = (s) => {
+        if (lit.length < 2) return from + ((to - from) * s) / film;
+        const x = Math.min(lit.length - 1, (s / film) * (lit.length - 1));
+        const i = Math.floor(x);
+        const j = Math.min(lit.length - 1, i + 1);
+        // (Between two lit moments either side of a skipped stretch: hold the first, then cut.)
+        return lit[j] - lit[i] > 0.1 ? lit[i] : lit[i] + (lit[j] - lit[i]) * (x - i);
+      };
+      // (The stage set back to where the part starts, as before.)
+      await p.evaluate((T) => { for (let i = 3; i > 0; i--) window.st.update(T - i * 0.03, window.W); }, at(0));
       const peek = Math.floor(frames / 2);
       for (let f = process.env.PEEK ? peek : 0; f < (process.env.PEEK ? peek + 1 : frames); f++) {
         const s = f / FPS;
-        const T = from + ((to - from) * s) / film;
-        const dark = Math.max(0, 1 - Math.min(s, film - s - 1 / FPS) / DIP);
-        await p.evaluate(([T, dark]) => {
+        const T = at(s);
+        // Black only at the very end, into the end card; between parts the frame before fades out.
+        const dark = last ? Math.max(0, 1 - (film - s - 1 / FPS) / DIP) : 0;
+        const fade = prev ? Math.max(0, 1 - s / (2 * DIP)) : 0;
+        await p.evaluate(([T, dark, fade]) => {
           window.st.update(T, window.W);
           document.getElementById('dip').style.opacity = String(dark);
-        }, [T, dark]);
+          document.getElementById('prev').style.opacity = String(fade);
+        }, [T, dark, fade]);
         await p.screenshot({ path: path.join(out, `${String(n).padStart(5, '0')}.jpg`), type: 'jpeg', quality: 92 });
         times.push(n / FPS);
         n++;

@@ -2,8 +2,8 @@
  "_": "The Short of 커 보이는 저 달, 사실은 더 작다?, from the course 지평선의 달은 왜 머리 위의 달보다 커 보일까 (build/promo/moonIllusion.cjs, tour.py): each line as 하린 reads it (say) and as the caption shows it (show, \\n where it breaks, <em> in gold). The last line is read over the end card. Storyboard agreed with the user 2026-12-02 (\"다른 언어도 만들고, 한국어 쇼츠 만들어\", \"1.6%로 고치고 그대로 만들어\") with GPT's fact check (assets/codex/moonIllusionShort/check-answer.md).",
  "ko": [
   [
-   "지평선에 막 떠오른 보름달, 정말 크죠. 그런데 사진으로 크기를 재 보면, 높이 오른 뒤의 같은 달보다 오히려 조금 작습니다.",
-   "사진으로 재면\n<em>오히려 조금 작다</em>"
+   "지평선에 막 떠오른 보름달, 정말 크죠. 그런데 사진을 찍어 보면, 머리 위에 떴을 때보다 오히려 아주 조금 작게 찍힙니다.",
+   "사진을 찍으면\n<em>오히려 아주 조금 작다</em>"
   ],
   [
    "같은 카메라로 줌을 바꾸지 않고 찍어 나란히 보면, 사진 속 달은 거의 같은 크기입니다.",
@@ -40,8 +40,8 @@
  ],
  "en": [
   [
-   "A full moon just risen over the horizon looks huge. But measure it in a photo, and it is actually a little smaller than the same Moon once it is high.",
-   "Measured in a photo:\n<em>a little smaller</em>"
+   "A full moon just risen over the horizon looks huge. But take a photo, and it comes out just a tiny bit smaller than when it is high overhead.",
+   "In a photo:\n<em>a tiny bit smaller</em>"
   ],
   [
    "Take both photos with the same camera without changing the zoom. Side by side, the Moon looks nearly the same size in both.",
@@ -78,8 +78,8 @@
  ],
  "ja": [
   [
-   "地平線から昇ったばかりの満月、本当に大きいですよね。でも写真で大きさを測ると、高く昇ったあとの同じ月より、むしろ少し小さいのです。",
-   "写真で測ると\n<em>むしろ少し小さい</em>"
+   "地平線から昇ったばかりの満月、本当に大きいですよね。でも写真に撮ってみると、頭上にあるときより、むしろほんの少し小さく写るのです。",
+   "写真に撮ると\n<em>ほんの少し小さい</em>"
   ],
   [
    "同じカメラでズームを変えずに撮って並べると、写真の中の月はほとんど同じ大きさです。",
@@ -116,8 +116,8 @@
  ],
  "zh": [
   [
-   "刚从地平线升起的满月，真的好大。可是用照片量一量，它反而比升高后的同一轮月亮还小一点。",
-   "用照片量\n<em>反而小一点</em>"
+   "刚从地平线升起的满月，真的好大。可是拍下来一比，它反而比挂在头顶时小那么一点点。",
+   "拍下来一比\n<em>反而小一点点</em>"
   ],
   [
    "用同一台相机，保持相同的变焦设置拍下两张照片，并排一看，照片里的月亮几乎一样大。",

@@ -16,6 +16,7 @@ import { t } from './i18n.js';
 // carry a `link`, an address written after it that can be pressed (the user, 2026-10-14,
 // of the promo video's line: "쇼츠 주소는? 링크도 올려야지").
 export const CHANGES = [
+  { day: '2026-12-03', text: t('행성들은 왜 모두 같은 방향으로 돌까를 영어, 일본어, 중국어로도 보고 들을 수 있습니다.'), go: { course: 'sameWay' } },
   { day: '2026-12-03', text: t('지평선의 달은 왜 머리 위의 달보다 커 보일까를 영어, 일본어, 중국어로도 보고 들을 수 있습니다.'), go: { course: 'moonIllusion' } },
   { day: '2026-12-02', text: t('우주 상식에 지평선의 달은 왜 머리 위의 달보다 커 보일까가 생겼습니다. 실제 크기와 달 착시를 견줘 봅니다.'), go: { course: 'moonIllusion' } },
   { day: '2026-12-02', text: t('우주 상식 그림에서 이름표가 왼쪽 위 시계에 가리던 것을 고쳤습니다. 그동안 시계에는 시각만 나옵니다.') },

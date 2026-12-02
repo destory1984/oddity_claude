@@ -254,6 +254,8 @@ const MORE_TITLES = {
   theia: { ko: '달은 어떻게\n<em>태어났을까?</em>', en: 'How Was\n<em>the Moon Born?</em>', ja: '月はどうやって\n<em>生まれたの？</em>', zh: '月球是\n<em>怎么诞生的？</em>' },
   // (커 보이는 저 달, 사실은 더 작다?: build/promo/moonIllusion-lines.json; the user, 2026-12-02: "1.6%로 고치고 그대로 만들어".)
   moonIllusion: { ko: '커 보이는 저 달\n<em>사실은 더 작다?</em>', en: 'That Big Moon\n<em>Is Actually Smaller?</em>', ja: '大きく見えるあの月\n<em>実は小さい？</em>', zh: '看起来很大的月亮\n<em>其实更小？</em>' },
+  // (행성 8개가 전부 같은 방향으로 태양을 도는 이유: build/promo/sameWay-lines.json; the user, 2026-12-03: "A로 해", "응 그대로 만들어".)
+  sameWay: { ko: '행성 8개가 전부\n<em>같은 방향으로 도는 이유</em>', en: 'Why All 8 Planets\n<em>Go the Same Way</em>', ja: '8つの惑星が\n<em>同じ向きに回るわけ</em>', zh: '八大行星为什么\n<em>都朝一个方向转</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {
   for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, `${name}-lines.json`), 'utf8')))) {

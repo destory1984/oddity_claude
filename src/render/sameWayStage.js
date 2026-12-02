@@ -27,9 +27,14 @@ export const END = 130;
 // The course's seconds → the stage's own, fitted to 하린's lines. [course, stage]
 export const KNOTS = [
   [0, 0],
-  [81, 81],
-  [90.44, 90],
-  [130.44, END],
+  [9.77, 9],
+  [72.77, 72],
+  [82.56, 81],
+  [93.41, 90],
+  [102.41, 99],
+  [112.12, 108],
+  [121.81, 117],
+  [134.81, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {
@@ -332,8 +337,11 @@ export function createSameWayStage(canvas, { maxDpr = 2 } = {}) {
       ctx.save(); ctx.translate(xs[1], cy); ctx.rotate(-Math.PI / 2 + 0.17);
       turn(0, r * 1.05, r * 0.9, r * 0.22, spin, spin + 1.2, RED, 0.85, 2.5);
       ctx.restore();
-      label(50, w.venus, xs[0], cy - r - 22 * dpr, '#ffffff', 13, 'center', true);
-      label(51, w.uranus, xs[1], cy - r - 22 * dpr, '#ffffff', 13, 'center', true);
+      // (The two names give way to the "why" line at the top, which met them on small phones.)
+      if (T <= ODD.why + 3) {
+        label(50, w.venus, xs[0], cy - r - 22 * dpr, '#ffffff', 13, 'center', true);
+        label(51, w.uranus, xs[1], cy - r - 22 * dpr, '#ffffff', 13, 'center', true);
+      }
       if (T >= ODD.why) {
         const k = smooth(ODD.why + 0.5, ODD.why + 2, T);
         // Both going round the Sun the same way: one long arrow under them.

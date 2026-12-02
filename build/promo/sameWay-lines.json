@@ -1,0 +1,171 @@
+{
+ "_": "The Short of 행성 8개가 전부 같은 방향으로 태양을 도는 이유, from the course 행성들은 왜 모두 같은 방향으로 돌까 (build/promo/sameWay.cjs, tour.py): each line as 하린 reads it (say) and as the caption shows it (show, \n where it breaks, <em> in gold). The last line is read over the end card. Storyboard A agreed with the user 2026-12-03 (\"A로 해\", \"응 그대로 만들어\") with GPT's fact check (assets/codex/sameWayShort/check1-answer.md).",
+ "ko": [
+  [
+   "태양계의 여덟 행성은 모두 같은 방향으로 태양을 돕니다. 게다가 거의 한 평면 위에서요.",
+   "모두 같은 방향으로\n<em>태양을 돈다</em>"
+  ],
+  [
+   "우연이 아닙니다. 모두 46억 년 전 하나의 구름에서 왔기 때문입니다.",
+   "우연이 아니다\n<em>모두 한 구름에서 왔다</em>"
+  ],
+  [
+   "천천히 돌던 가스와 먼지 구름이 제 무게에 오그라들자, 점점 빨리 돌았습니다.",
+   "구름이 오그라들자\n<em>점점 빨리 돌았다</em>"
+  ],
+  [
+   "피겨 선수가 펼친 팔을 몸에 붙이면 더 빨리 도는 것과 같습니다.",
+   "피겨 선수처럼\n<em>팔을 붙이면 더 빨리</em>"
+  ],
+  [
+   "도는 구름은 납작한 원반이 되었고, 가운데에 태양이 생겼습니다.",
+   "납작한 원반\n<em>가운데에 태양</em>"
+  ],
+  [
+   "행성들은 그 원반에서, 원반이 돌던 방향 그대로 태어났습니다.",
+   "원반이 돌던 방향\n<em>그대로 태양을 돈다</em>"
+  ],
+  [
+   "그런데 다른 어린 별에서, 이런 원반이 실제로 찍혔습니다. 약 450광년 떨어진 HL 타우리입니다.",
+   "다른 어린 별의 원반\n<em>실제로 찍혔다</em>"
+  ],
+  [
+   "원반의 어두운 틈들은, 자라는 행성이 길을 쓸어 낸 자리일 수 있습니다.",
+   "어두운 틈\n<em>행성이 쓸어 낸 길?</em>"
+  ],
+  [
+   "행성들은 지금도, 태어나던 원반의 회전 방향을 이어 가고 있습니다.",
+   "지금도 이어지는\n<em>원반의 회전 방향</em>"
+  ],
+  [
+   "행성들은 왜 모두 같은 방향으로 돌까? 게임 스페이스 오디티에서 만나 보세요.",
+   "행성들은 왜 모두\n같은 방향으로 돌까\n게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "All eight planets of the Solar System go round the Sun the same way. And on nearly one flat plane.",
+   "Same way\n<em>round the Sun</em>"
+  ],
+  [
+   "That's no coincidence. They all came from one cloud, 4.6 billion years ago.",
+   "No coincidence\n<em>All from one cloud</em>"
+  ],
+  [
+   "A slowly turning cloud of gas and dust shrank under its own weight, and turned faster and faster.",
+   "As the cloud shrank\n<em>it spun faster</em>"
+  ],
+  [
+   "Just like a figure skater, who spins faster by pulling outstretched arms in.",
+   "Like a figure skater\n<em>arms in, faster</em>"
+  ],
+  [
+   "The spinning cloud became a flat disc, and the Sun formed in the middle.",
+   "A flat disc\n<em>Sun in the middle</em>"
+  ],
+  [
+   "The planets were born from that disc, turning the way it turned.",
+   "The disc's way\n<em>round the Sun</em>"
+  ],
+  [
+   "And around another young star, a disc like this has really been photographed. It's HL Tauri, about 450 light-years away.",
+   "Another star's disc\n<em>really photographed</em>"
+  ],
+  [
+   "The dark gaps in the disc may be paths swept clear by growing planets.",
+   "Dark gaps\n<em>paths of planets?</em>"
+  ],
+  [
+   "The planets still orbit in the same direction as the disc they formed from.",
+   "Still going\n<em>their disc's way</em>"
+  ],
+  [
+   "Why do all the planets go round the same way? Explore this in Space Oddity.",
+   "Why do all the planets\ngo round the same way?\nExplore it in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "太陽系の八つの惑星は、みな同じ向きに太陽のまわりを回っています。しかも、ほぼ同じ平面の上で。",
+   "みんな同じ向きに\n<em>太陽を回る</em>"
+  ],
+  [
+   "偶然ではありません。みな46億年前、一つの雲から生まれたからです。",
+   "偶然じゃない\n<em>みな一つの雲から</em>"
+  ],
+  [
+   "ゆっくり回っていたガスと塵の雲が、自分の重さで縮むと、どんどん速く回りました。",
+   "雲が縮むと\n<em>どんどん速く回った</em>"
+  ],
+  [
+   "フィギュアスケートの選手が、広げた腕を体に引き寄せると速く回るのと同じです。",
+   "スケーターのように\n<em>腕を引き寄せると速く</em>"
+  ],
+  [
+   "回る雲は平らな円盤になり、真ん中に太陽が生まれました。",
+   "平らな円盤\n<em>真ん中に太陽</em>"
+  ],
+  [
+   "惑星はその円盤から、円盤が回る向きのまま生まれました。",
+   "円盤の回る向きのまま\n<em>太陽を回る</em>"
+  ],
+  [
+   "そして別の若い星で、こんな円盤が実際に撮影されています。約450光年先のHLタウです。",
+   "別の若い星の円盤\n<em>実際に撮影された</em>"
+  ],
+  [
+   "円盤の暗いすき間は、成長中の惑星がガスや塵を押しのけてできた跡かもしれません。",
+   "暗いすき間\n<em>惑星が掃いた道？</em>"
+  ],
+  [
+   "惑星は今も、生まれた円盤の回転の向きを受け継いでいます。",
+   "今も受け継ぐ\n<em>生まれた円盤の回転</em>"
+  ],
+  [
+   "惑星はなぜみんな同じ向きに回るの？ゲーム『Space Oddity』で確かめてみてください。",
+   "惑星はなぜみんな\n同じ向きに回るの？\nゲームで確かめてみて"
+  ]
+ ],
+ "zh": [
+  [
+   "太阳系的八颗行星都朝同一个方向绕太阳转，而且几乎在同一个平面上。",
+   "都朝同一个方向\n<em>绕太阳转</em>"
+  ],
+  [
+   "这不是巧合。它们都来自46亿年前的同一片云。",
+   "不是巧合\n<em>都来自同一片云</em>"
+  ],
+  [
+   "一片缓缓旋转的气体和尘埃云，在自身重量下收缩，转得越来越快。",
+   "云一收缩\n<em>就越转越快</em>"
+  ],
+  [
+   "就像花样滑冰选手把张开的手臂收拢，就会转得更快。",
+   "像花样滑冰选手\n<em>收拢手臂转更快</em>"
+  ],
+  [
+   "旋转的云变成了扁平的圆盘，中心诞生了太阳。",
+   "扁平的圆盘\n<em>中心是太阳</em>"
+  ],
+  [
+   "行星就在这个圆盘里诞生，保持着圆盘旋转的方向。",
+   "保持圆盘的方向\n<em>绕太阳转</em>"
+  ],
+  [
+   "而在另一颗年轻恒星周围，这样的圆盘真的被拍到了。它是约450光年外的金牛座HL。",
+   "另一颗年轻恒星的圆盘\n<em>真的拍到了</em>"
+  ],
+  [
+   "圆盘上的暗缝，可能是正在长大的行星扫出的路。",
+   "暗缝\n<em>行星扫出的路？</em>"
+  ],
+  [
+   "行星至今仍延续着诞生时圆盘的旋转方向。",
+   "至今延续着\n<em>圆盘的旋转方向</em>"
+  ],
+  [
+   "行星为什么都朝同一个方向转？来游戏《Space Oddity》里看看吧。",
+   "行星为什么\n都朝同一个方向转？\n来游戏里看看吧"
+  ]
+ ]
+}

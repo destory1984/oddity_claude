@@ -16,6 +16,7 @@
 //            Columbia's engine, and the air the brake.
 //   end:     side by side again, 2,900 t against 5 t.
 // Course seconds (core/courses.js keeps its captions to these).
+import { topLine } from './clockZone.js';
 export const PARTS = {
   intro: [0, 27],
   gravity: [27, 54],
@@ -321,6 +322,8 @@ export function createLiftoffStage(canvas, { maxDpr = 2 } = {}) {
     const w = { ...WORDS, ...(words ?? {}) };
     used.clear();
     const W = canvas.width, H = canvas.height, S = Math.min(W, H * 0.62);
+    // Top names start under the corner clock (render/clockZone.js).
+    const TOP = topLine(W, H, dpr);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.globalAlpha = 1;
     ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
@@ -384,10 +387,12 @@ export function createLiftoffStage(canvas, { maxDpr = 2 } = {}) {
         label(11, w.moon, mx, cy + re + 16 * dpr, '#ffffff', 14);
         const k = smooth(PARTS.gravity[0] + 2, PARTS.gravity[0] + 4, T);
         if (k > 0) {
-          arrow(ex, cy - re - S * 0.2, ex, cy - re - 6 * dpr, SKY, k, 9);
-          arrow(mx, cy - re - S * 0.2, mx, cy - re - 6 * dpr, SKY, k, 1.5);
-          label(12, w.pull, ex, cy - re - S * 0.24, rgba(SKY, 1), 13);
-          label(13, w.sixth, mx, cy - re - S * 0.24, rgba(GOLD, 1), 13);
+          // (The arrows shortened where their names would reach the corner clock.)
+          const aTop = Math.max(cy - re - S * 0.2, TOP + S * 0.04);
+          arrow(ex, aTop, ex, cy - re - 6 * dpr, SKY, k, 9);
+          arrow(mx, aTop, mx, cy - re - 6 * dpr, SKY, k, 1.5);
+          label(12, w.pull, ex, aTop - S * 0.04, rgba(SKY, 1), 13);
+          label(13, w.sixth, mx, aTop - S * 0.04, rgba(GOLD, 1), 13);
         }
       } else {
         // Speed bars: to go round the Earth, round the Moon; then what is lost on the way up.
@@ -435,7 +440,8 @@ export function createLiftoffStage(canvas, { maxDpr = 2 } = {}) {
       } else {
         // Saturn V, its fuel coloured in: most of it.
         space(W, H, T);
-        const gy = H * 0.66, h = H * 0.5;
+        // (No taller than leaves the crew's name under the corner clock.)
+        const gy = H * 0.66, h = Math.min(H * 0.5, (gy - TOP) * 1.02);
         const k = smooth(FUEL.saturn + 1, FUEL.saturn + 3, T);
         saturnV(W * 0.4, gy, h, 1, k);
         const u = h / 110;
@@ -454,7 +460,7 @@ export function createLiftoffStage(canvas, { maxDpr = 2 } = {}) {
       } else {
         // Eagle's top half lifting off and tipping over, as it did.
         photo('ascent', T, AIR.tilt);
-        if (T > AIR.tilt + 2) label(33, w.path, W / 2, H * 0.24, rgba(GOLD, 1), 16);
+        if (T > AIR.tilt + 2) label(33, w.path, W / 2, Math.max(H * 0.24, TOP), rgba(GOLD, 1), 16);
       }
     } else if (inside(PARTS.load, T)) {
       if (T < LOAD.home) {
@@ -466,7 +472,7 @@ export function createLiftoffStage(canvas, { maxDpr = 2 } = {}) {
         // Home: the air slows the capsule; then the capsule out of the sea.
         const out = T > LOAD.home + 6;
         photo(out ? 'capsule' : 'reentry', T, out ? LOAD.home + 6 : LOAD.home, { fx: 0.55, fy: 0.45, len: 6 });
-        if (!out) label(43, w.homeEngine, W / 2, H * 0.22, '#ffffff', 13);
+        if (!out) label(43, w.homeEngine, W / 2, Math.max(H * 0.22, TOP), '#ffffff', 13);
         if (!out && T > LOAD.home + 2) label(44, w.brake, W / 2, H * 0.26 + 6 * dpr, rgba(FIRE, 1), 15);
       }
     } else if (inside(PARTS.end, T)) {

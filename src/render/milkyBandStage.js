@@ -11,6 +11,7 @@
 //   rift:   the dark rift: dust in front of the stars.
 //   end:    the band is the disc seen edge on from inside; no picture of our galaxy from outside.
 // Course seconds (core/courses.js keeps its captions to these).
+import { topLine } from './clockZone.js';
 export const PARTS = {
   intro: [0, 36],
   disc: [36, 72],
@@ -207,6 +208,8 @@ export function createMilkyBandStage(canvas, { maxDpr = 2 } = {}) {
     const w = { ...WORDS, ...(words ?? {}) };
     used.clear();
     const W = canvas.width, H = canvas.height, S = Math.min(W, H * 0.62);
+    // Top names start under the corner clock (render/clockZone.js).
+    const TOP = topLine(W, H, dpr);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.globalAlpha = 1;
     ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
@@ -275,7 +278,8 @@ export function createMilkyBandStage(canvas, { maxDpr = 2 } = {}) {
       if (T < HALF.arch) {
         // Half the sky above the ground, half under it: the ring cut by the horizon.
         space(W, H, T);
-        const cx = W / 2, cy = H * 0.45, sr = S * 0.36;
+        // (No bigger than leaves its name under the corner clock.)
+        const cx = W / 2, cy = H * 0.45, sr = Math.min(S * 0.36, cy - TOP - 16 * dpr);
         ctx.save();
         ctx.fillStyle = 'rgba(30, 40, 70, 0.35)'; ctx.beginPath(); ctx.arc(cx, cy, sr, Math.PI, 0); ctx.fill();
         ctx.fillStyle = 'rgba(40, 30, 20, 0.85)'; ctx.beginPath(); ctx.arc(cx, cy, sr, 0, Math.PI); ctx.fill();

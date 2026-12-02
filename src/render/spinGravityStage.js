@@ -13,6 +13,7 @@
 //           across, 10,000 people; none built: astronauts still float.
 //   end:    yes: a turning floor holding you up; the bigger the wheel, the slower it may turn.
 // Course seconds (core/courses.js keeps its captions to these).
+import { topLine } from './clockZone.js';
 export const PARTS = {
   ask: [0, 18],
   wheel: [18, 63],
@@ -227,6 +228,8 @@ export function createSpinGravityStage(canvas, { maxDpr = 2 } = {}) {
     const w = { ...WORDS, ...(words ?? {}) };
     used.clear();
     const W = canvas.width, H = canvas.height, S = Math.min(W, H * 0.62);
+    // Top names start under the corner clock (render/clockZone.js).
+    const TOP = topLine(W, H, dpr);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.globalAlpha = 1;
     ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
@@ -234,16 +237,17 @@ export function createSpinGravityStage(canvas, { maxDpr = 2 } = {}) {
     for (const d of [ASK.float, PARTS.wheel[0], WHEEL.feel, WHEEL.down, WHEEL.middle, PARTS.speed[0], SPEED.big, PARTS.real[0], REAL.city, REAL.still, PARTS.end[0]]) fade *= 1 - smooth(d - 0.8, d, T) * (1 - smooth(d, d + 1, T));
     ctx.globalAlpha = fade;
     names.style.opacity = String(fade);
-    const cx = W / 2, cy = H * 0.45, R = S * 0.4;
+    // (The wheel and the arrows round it, R * 1.12, kept under the top names: render/clockZone.js.)
+    const cx = W / 2, cy = H * 0.47, R = Math.min(S * 0.4, (cy - TOP - 16 * dpr) / 1.12);
 
     if (inside(PARTS.ask, T)) {
       if (T < ASK.float) {
         photo('wheel', T, 0, { zoom: 0.06 });
-        label(1, w.ask, W / 2, H * 0.2, '#ffffff', 15, 'center', true);
+        label(1, w.ask, W / 2, TOP, '#ffffff', 15, 'center', true);
         turn(W / 2, H * 0.52, S * 0.46, -2.4, -1.2, SKY, 0.7 * smooth(1.5, 3.5, T), 2.5);
       } else {
         photo('float', T, ASK.float, { zoom: 0.06 });
-        label(2, w.float, W / 2, H * 0.2, '#ffffff', 13, 'center', true);
+        label(2, w.float, W / 2, TOP, '#ffffff', 13, 'center', true);
       }
     } else if (inside(PARTS.wheel, T)) {
       space(W, H, T);
@@ -252,7 +256,7 @@ export function createSpinGravityStage(canvas, { maxDpr = 2 } = {}) {
         const spin = SHOW * smooth(PARTS.wheel[0] + 1, PARTS.wheel[0] + 4, T) * (T - PARTS.wheel[0]);
         wheel(cx, cy, R, spin, { floor: smooth(PARTS.wheel[0] + 3, PARTS.wheel[0] + 5, T) });
         turn(cx, cy, R * 1.12, -2.3, -1.3, SKY, 0.8, 2.5);
-        if (T > PARTS.wheel[0] + 3) label(10, w.floor, W / 2, H * 0.17, rgba(GOLD, 1), 14, 'center', true);
+        if (T > PARTS.wheel[0] + 3) label(10, w.floor, W / 2, TOP, rgba(GOLD, 1), 14, 'center', true);
       } else if (T < WHEEL.feel) {
         // One person on the floor: the way they would go straight, and the floor turning them in.
         const spin = SHOW * (T - PARTS.wheel[0]);
@@ -264,8 +268,8 @@ export function createSpinGravityStage(canvas, { maxDpr = 2 } = {}) {
         // (The wheel turns clockwise on the screen: straight ahead is along t + 90°.)
         arrow(x, y, x + R * 0.75 * Math.cos(t + Math.PI / 2), y + R * 0.75 * Math.sin(t + Math.PI / 2), SKY, 0.9 * k, 2.5, true);
         arrow(x, y, x - R * 0.32 * Math.cos(t), y - R * 0.32 * Math.sin(t), GOLD, 0.95 * k2, 4);
-        if (k > 0.3) label(11, w.straight, W / 2, H * 0.15, rgba(SKY, 1), 14, 'center', true);
-        if (k2 > 0.3) label(12, w.push, W / 2, H * 0.15 + 30 * dpr, rgba(GOLD, 1), 14, 'center', true);
+        if (k > 0.3) label(11, w.straight, W / 2, TOP, rgba(SKY, 1), 14, 'center', true);
+        if (k2 > 0.3) label(12, w.push, W / 2, TOP + 30 * dpr, rgba(GOLD, 1), 14, 'center', true);
       } else if (T < WHEEL.down) {
         // A floor on Earth and the wheel's floor: the same push on the soles.
         const xs = [W * 0.27, W * 0.73], fy = H * 0.5, s = S * 0.2;
@@ -280,12 +284,12 @@ export function createSpinGravityStage(canvas, { maxDpr = 2 } = {}) {
         for (const x of xs) arrow(x - s * 0.5, fy + s * 0.55, x - s * 0.5, fy + s * 0.05, GOLD, 0.95 * k, 3.5);
         label(20, w.earth, xs[0], fy + s * 1.0, rgba(GREEN, 1), 14, 'center', true);
         label(21, w.ship, xs[1], fy + s * 1.0, rgba(GOLD, 1), 14, 'center', true);
-        if (k > 0.3) label(22, w.holds, W / 2, H * 0.2, '#ffffff', 14, 'center', true);
-        if (T > WHEEL.feel + 5) label(23, w.same, W / 2, H * 0.2 + 30 * dpr, rgba(GOLD, 1), 14, 'center', true);
+        if (k > 0.3) label(22, w.holds, W / 2, TOP, '#ffffff', 14, 'center', true);
+        if (T > WHEEL.feel + 5) label(23, w.same, W / 2, TOP + 30 * dpr, rgba(GOLD, 1), 14, 'center', true);
       } else if (T < WHEEL.middle) {
         photo('inside', T, WHEEL.down, { zoom: 0.06 });
         label(30, w.down, W / 2, H * 0.68, rgba(GOLD, 1), 14, 'center', true);
-        label(31, w.up, W / 2, H * 0.2, rgba(SKY, 1), 14, 'center', true);
+        label(31, w.up, W / 2, TOP, rgba(SKY, 1), 14, 'center', true);
       } else {
         // The wheel turns; the one in the middle stays where she floats.
         const spin = SHOW * (T - WHEEL.middle);
@@ -293,7 +297,7 @@ export function createSpinGravityStage(canvas, { maxDpr = 2 } = {}) {
         const bob = Math.sin(T * 1.3) * R * 0.03;
         person(cx + R * 0.3, cy + R * 0.12 + bob, -Math.PI / 2 + 0.5 + 0.15 * Math.sin(T * 0.7), R * 0.3, SKY);
         turn(cx, cy, R * 1.12, -2.3, -1.3, SKY, 0.8, 2.5);
-        label(40, w.middle, W / 2, H * 0.15, rgba(SKY, 1), 13, 'center', true);
+        label(40, w.middle, W / 2, TOP, rgba(SKY, 1), 13, 'center', true);
         if (T > WHEEL.middle + 3) label(41, w.together, W / 2, H * 0.72, rgba(GOLD, 1), 14, 'center', true);
       }
     } else if (inside(PARTS.speed, T)) {
@@ -302,7 +306,7 @@ export function createSpinGravityStage(canvas, { maxDpr = 2 } = {}) {
         // A small wheel turning as fast as it must: 4 turns a minute.
         wheel(cx, cy, R * 0.7, FAST * (T - PARTS.speed[0]), { people: [0, Math.PI], floor: 0.5, size: R * 0.13 });
         turn(cx, cy, R * 0.85, -2.3, -1.1, RED, 0.85, 3);
-        label(50, w.small, W / 2, H * 0.17, rgba(RED, 1), 14, 'center', true);
+        label(50, w.small, W / 2, TOP, rgba(RED, 1), 14, 'center', true);
       } else if (T < SPEED.big) {
         // Seen from inside: a ball thrown across the wheel curves aside.
         const spin = FAST * (T - PARTS.speed[0]);
@@ -323,36 +327,36 @@ export function createSpinGravityStage(canvas, { maxDpr = 2 } = {}) {
         ctx.stroke(); ctx.restore();
         const [bx, by] = pt(k);
         ctx.fillStyle = rgba(GOLD, 1); ctx.beginPath(); ctx.arc(bx, by, 6 * dpr, 0, Math.PI * 2); ctx.fill();
-        label(51, w.ball, W / 2, H * 0.15, rgba(GOLD, 1), 14, 'center', true);
+        label(51, w.ball, W / 2, TOP, rgba(GOLD, 1), 14, 'center', true);
         if (T > SPEED.curve + 4) label(52, w.dizzy, W / 2, H * 0.74, '#ffffff', 13, 'center', true);
       } else {
         // The small wheel by the big one, to scale (100 m and 450 m across): fast and slow.
-        const Rb = S * 0.46, Rs = Rb / 4.5;
         const bx = W / 2, by = H * 0.47;
+        const Rb = Math.min(S * 0.46, by - TOP - 18 * dpr), Rs = Rb / 4.5;
         wheel(bx, by, Rb, SLOW * (T - SPEED.big), { floor: 0.5, people: [Math.PI / 2], size: Rb * 0.08 });
         wheel(bx, by, Rs, FAST * (T - SPEED.big), { a: 0.95 });
-        label(53, w.big, W / 2, H * 0.15, rgba(GREEN, 1), 14, 'center', true);
+        label(53, w.big, W / 2, TOP, rgba(GREEN, 1), 14, 'center', true);
         label(54, w.small, W / 2, by + Rs + 22 * dpr, rgba(RED, 1), 12, 'center', true);
       }
     } else if (inside(PARTS.real, T)) {
       if (T < REAL.city) {
         space(W, H, T);
         framed('gemini', W / 2, H * 0.5, S * 0.68);
-        label(60, w.gemini, W / 2, H * 0.12, '#ffffff', 14, 'center', true);
-        if (T > PARTS.real[0] + 2) label(61, w.tether, W / 2, H * 0.12 + 28 * dpr, rgba(GOLD, 1), 13, 'center', true);
-        if (T > PARTS.real[0] + 5) label(62, w.weak, W / 2, H * 0.12 + 54 * dpr, rgba(SKY, 1), 13, 'center', true);
+        label(60, w.gemini, W / 2, TOP, '#ffffff', 14, 'center', true);
+        if (T > PARTS.real[0] + 2) label(61, w.tether, W / 2, TOP + 28 * dpr, rgba(GOLD, 1), 13, 'center', true);
+        if (T > PARTS.real[0] + 5) label(62, w.weak, W / 2, TOP + 54 * dpr, rgba(SKY, 1), 13, 'center', true);
       } else if (T < REAL.still) {
         photo('torus', T, REAL.city, { zoom: 0.08, fx: 0.42, fy: 0.55 });
-        label(63, w.torus, W / 2, H * 0.2, '#ffffff', 13, 'center', true);
-        label(64, w.ames, W / 2, H * 0.2 + 28 * dpr, '#c8d2e6', 11, 'center', true);
+        label(63, w.torus, W / 2, TOP, '#ffffff', 13, 'center', true);
+        label(64, w.ames, W / 2, TOP + 28 * dpr, '#c8d2e6', 11, 'center', true);
       } else {
         photo('float', T, REAL.still, { zoom: 0.05, fx: 0.55 });
-        label(65, w.still, W / 2, H * 0.2, '#ffffff', 14, 'center', true);
+        label(65, w.still, W / 2, TOP, '#ffffff', 14, 'center', true);
       }
     } else if (inside(PARTS.end, T)) {
       photo('city', T, PARTS.end[0], { zoom: 0.08 });
-      label(70, w.yes, W / 2, H * 0.17, rgba(GOLD, 1), 15, 'center', true);
-      if (T > PARTS.end[0] + 3) label(71, w.slower, W / 2, H * 0.17 + 30 * dpr, '#ffffff', 13, 'center', true);
+      label(70, w.yes, W / 2, TOP, rgba(GOLD, 1), 15, 'center', true);
+      if (T > PARTS.end[0] + 3) label(71, w.slower, W / 2, TOP + 30 * dpr, '#ffffff', 13, 'center', true);
     }
     for (let i = 0; i < pool.length; i++) if (pool[i] && !used.has(i)) pool[i].style.opacity = '0';
   }

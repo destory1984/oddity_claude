@@ -803,7 +803,10 @@ export function createJournal({ bodies, missions, stories = [], craft = [], onGo
     $('journalCourses').replaceChildren();
     $('journalLessons').replaceChildren();
     if (!courses) return;
-    for (const course of courses.all()) {
+    // The space facts newest first: core/courses.js keeps them in the order they were made
+    // (the user, 2026-12-02: "우주 상식은 최신 것을 가장 위에 배치해").
+    const all = courses.all();
+    for (const course of [...all.filter((c) => !c.learn), ...all.filter((c) => c.learn).reverse()]) {
       const list = $(course.learn ? 'journalLessons' : 'journalCourses');
       const li = document.createElement('li');
       li.className = course.on ? 'going' : '';

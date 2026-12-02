@@ -541,6 +541,16 @@ kbd {
   font-size:var(--clock-sleep-size);
 }
 
+/* On a course's drawn stage (#orbitStage, main.js) the time alone: no date or weekday, so the
+   stage's top names have room (the user, 2026-12-02: "그림 코스에선 시간만 보여주고, 날짜와
+   요일은 없앰"). build/playtest/stagesweep.cjs and render/clockZone.js count the same lines. */
+body:has(#orbitStage:not([hidden])) #gazeClock .gazeDate { display:none; }
+
+/* While a course's title card is up (#orbitTitle, main.js), the stage's names (the box each
+   render/*Stage.js puts right after its canvas) wait under it (the user, 2026-12-02: "겹친다",
+   of the moon-illusion title over its first question). */
+body:has(#orbitTitle:not([hidden])) #orbitStage + div { opacity:0 !important; }
+
 /* Two columns leave room for the return key even with the replay key present. */
 @media (max-width:480px) {
   #photoTools:not([hidden]) {

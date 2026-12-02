@@ -12,6 +12,7 @@
 //           exploding stars too; most of the Earth's gold sank with the iron to the core.
 //   end:    the ring again: older than the Earth.
 // Course seconds (core/courses.js keeps its captions to these).
+import { topLine } from './clockZone.js';
 export const PARTS = {
   ask: [0, 18],
   star: [18, 45],
@@ -194,6 +195,8 @@ export function createGoldStage(canvas, { maxDpr = 2 } = {}) {
     const w = { ...WORDS, ...(words ?? {}) };
     used.clear();
     const W = canvas.width, H = canvas.height, S = Math.min(W, H * 0.62);
+    // Top names start under the corner clock (render/clockZone.js).
+    const TOP = topLine(W, H, dpr);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.globalAlpha = 1;
     ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
@@ -205,16 +208,16 @@ export function createGoldStage(canvas, { maxDpr = 2 } = {}) {
     if (inside(PARTS.ask, T)) {
       if (T < ASK.ore) {
         photo('ring', T, 0);
-        if (T > 2) label(1, w.where, W / 2, H * 0.24, rgba(GOLD, 1), 16, 'center', true);
+        if (T > 2) label(1, w.where, W / 2, Math.max(H * 0.24, TOP), rgba(GOLD, 1), 16, 'center', true);
       } else {
         photo('ore', T, ASK.ore);
-        label(2, w.ore, W / 2, H * 0.24, '#ffffff', 14, 'center', true);
+        label(2, w.ore, W / 2, Math.max(H * 0.24, TOP), '#ffffff', 14, 'center', true);
       }
     } else if (inside(PARTS.star, T)) {
       space(W, H, T);
       if (T < STAR.neutrons) {
         const [fx, gx, y] = ladder(T, W, H, S, T >= STAR.iron);
-        label(20, w.inStars, W / 2, H * 0.22, rgba(SKY, 1), 14, 'center', true);
+        label(20, w.inStars, W / 2, Math.max(H * 0.22, TOP), rgba(SKY, 1), 14, 'center', true);
         label(21, w.iron, fx, y + S * 0.12, '#e8c8b8', 12);
         if (T >= STAR.iron) {
           label(22, w.stops, fx, y - S * 0.13, rgba(RED, 1), 13);
@@ -232,21 +235,21 @@ export function createGoldStage(canvas, { maxDpr = 2 } = {}) {
           ball(x, y, S * 0.012, NEUT, 0.9);
           arrow(x + Math.cos(a) * S * 0.04, y + Math.sin(a) * S * 0.04, x + Math.cos(a) * S * 0.015, y + Math.sin(a) * S * 0.015, NEUT, 0.5, 1);
         }
-        label(25, w.neutrons, cx, H * 0.22, rgba(NEUT, 1), 14, 'center', true);
+        label(25, w.neutrons, cx, Math.max(H * 0.22, TOP), rgba(NEUT, 1), 14, 'center', true);
         label(26, k > 0.6 ? w.gold : w.nucleus, cx, cy + R * 1.6 + 16 * dpr, k > 0.6 ? rgba(GOLD, 1) : '#ffffff', 13);
       }
     } else if (inside(PARTS.merger, T)) {
       if (T < MERGE.pair) {
         photo('neutron', T, PARTS.merger[0]);
-        label(30, w.neutronStar, W / 2, H * 0.22, '#ffffff', 13, 'center', true);
+        label(30, w.neutronStar, W / 2, Math.max(H * 0.22, TOP), '#ffffff', 13, 'center', true);
       } else if (T < MERGE.photo) {
         photo('merger', T, MERGE.pair, { zoom: 0.1 });
-        if (T > MERGE.pair + 2) label(31, w.collide, W / 2, H * 0.22, rgba(RED, 1), 13, 'center', true);
+        if (T > MERGE.pair + 2) label(31, w.collide, W / 2, Math.max(H * 0.22, TOP), rgba(RED, 1), 13, 'center', true);
       } else if (T < MERGE.waves) {
         // The real light: NGC 4993 seen by Spitzer, the merger's glow marked.
         space(W, H, T);
         framed('afterglow', W / 2, H * 0.44, S * 0.66);
-        label(32, w.year, W / 2, H * 0.17, rgba(GOLD, 1), 15, 'center', true);
+        label(32, w.year, W / 2, TOP, rgba(GOLD, 1), 15, 'center', true);
         label(33, w.ngc, W / 2, H * 0.62, '#dfe6f6', 12, 'center', true);
       } else if (T < MERGE.light) {
         // Ripples spread from the pair; the waves reach us first, the light a little after.
@@ -283,19 +286,19 @@ export function createGoldStage(canvas, { maxDpr = 2 } = {}) {
     } else if (inside(PARTS.home, T)) {
       if (T < HOME.rare) {
         photo('cloud', T, PARTS.home[0]);
-        label(40, w.cloud, W / 2, H * 0.22, '#ffffff', 13, 'center', true);
-        if (T > PARTS.home[0] + 2) label(41, w.older, W / 2, H * 0.22 + 28 * dpr, rgba(GOLD, 1), 13, 'center', true);
+        label(40, w.cloud, W / 2, Math.max(H * 0.22, TOP), '#ffffff', 13, 'center', true);
+        if (T > PARTS.home[0] + 2) label(41, w.older, W / 2, Math.max(H * 0.22, TOP) + 28 * dpr, rgba(GOLD, 1), 13, 'center', true);
       } else if (T < HOME.core) {
         photo('supernova', T, HOME.rare);
-        label(42, w.rare, W / 2, H * 0.22, '#ffffff', 13, 'center', true);
+        label(42, w.rare, W / 2, Math.max(H * 0.22, TOP), '#ffffff', 13, 'center', true);
       } else {
         photo('core', T, HOME.core);
-        label(43, w.core, W / 2, H * 0.2, rgba(GOLD, 1), 13, 'center', true);
-        if (T > HOME.core + 2) label(44, w.surface, W / 2, H * 0.2 + 28 * dpr, '#ffffff', 11, 'center', true);
+        label(43, w.core, W / 2, TOP, rgba(GOLD, 1), 13, 'center', true);
+        if (T > HOME.core + 2) label(44, w.surface, W / 2, TOP + 28 * dpr, '#ffffff', 11, 'center', true);
       }
     } else if (inside(PARTS.end, T)) {
       photo('ring', T, PARTS.end[0], { zoom: 0.08, len: 13 });
-      if (T > PARTS.end[0] + 2) label(50, w.olderThanEarth, W / 2, H * 0.24, rgba(GOLD, 1), 16, 'center', true);
+      if (T > PARTS.end[0] + 2) label(50, w.olderThanEarth, W / 2, Math.max(H * 0.24, TOP), rgba(GOLD, 1), 16, 'center', true);
     }
     for (let i = 0; i < pool.length; i++) if (pool[i] && !used.has(i)) pool[i].style.opacity = '0';
   }

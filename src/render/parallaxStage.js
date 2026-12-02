@@ -17,6 +17,7 @@
 //            brightness against how bright they look (candles), the scale set today by near ones
 //            measured by their shift; Hubble, by those in Andromeda, another galaxy (told 1925).
 // Course seconds (core/courses.js keeps its captions to these).
+import { topLine } from './clockZone.js';
 export const PARTS = {
   intro: [0, 9],
   finger: [9, 36],
@@ -299,6 +300,8 @@ export function createParallaxStage(canvas, { maxDpr = 2 } = {}) {
     w_ = w;
     used.clear();
     const W = canvas.width, H = canvas.height, S = Math.min(W, H * 0.62);
+    // Top names start under the corner clock (render/clockZone.js).
+    const TOP = topLine(W, H, dpr);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.globalAlpha = 1;
     ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
@@ -349,7 +352,7 @@ export function createParallaxStage(canvas, { maxDpr = 2 } = {}) {
       space(W, H, T);
       const shiftOn = smooth(ORBIT.shift - 1, ORBIT.shift + 1, T);
       const coin = smooth(ORBIT.coin, ORBIT.coin + 1.5, T);
-      // (The window of the sky below the game's clock and date, which stand down to 17% at the left.)
+      // (The window of the sky below the game's clock: render/clockZone.js.)
       const { seen } = orbitView(W, H, T, S, { cy: H * 0.55, starY: H * 0.39, shiftOn, labels: coin > 0 ? 'noStar' : true });
       // Half a year apart: 300 million km across.
       const ac = smooth(ORBIT.across, ORBIT.across + 1.5, T) * (1 - coin);
@@ -361,7 +364,7 @@ export function createParallaxStage(canvas, { maxDpr = 2 } = {}) {
         label(16, w.across, W / 2, y + 16 * dpr, rgba(GOLD, 1), 13);
       }
       // The sky from the Earth, at the top: the near star shifting as the Earth goes round.
-      if (shiftOn > 0 && coin < 1) skyWindow(W, H, S, seen, H * 0.18, shiftOn * (1 - coin));
+      if (shiftOn > 0 && coin < 1) skyWindow(W, H, S, seen, Math.max(H * 0.18, TOP - 10 * dpr), shiftOn * (1 - coin));
       // As small as a coin's thickness 200 m off.
       if (coin > 0) {
         const y0 = H * 0.2, ch = S * 0.36;
@@ -385,15 +388,15 @@ export function createParallaxStage(canvas, { maxDpr = 2 } = {}) {
         card(W * 0.14, H * 0.2, W * 0.72, S * 0.2, 1);
         ctx.restore();
         if (k > 0.3) {
-          label(30, who[0], W / 2, H * 0.2 + S * 0.065, rgba(GOLD, 1), 18);
-          label(31, who[1], W / 2, H * 0.2 + S * 0.14, '#dfe6f6', 14);
+          label(30, who[0], W / 2, TOP + S * 0.065, rgba(GOLD, 1), 18);
+          label(31, who[1], W / 2, TOP + S * 0.14, '#dfe6f6', 14);
         }
       }
     } else if (inside(PARTS.far, T)) {
       if (T < FAR.yearly) {
         // The thin triangle to Alpha Centauri; Proxima; Voyager crawling.
         space(W, H, T);
-        const by = H * 0.62, R = S * 0.11, top = H * 0.17, cx = W / 2;
+        const by = H * 0.62, R = S * 0.11, top = Math.max(H * 0.17, TOP + 24 * dpr), cx = W / 2;
         const k = smooth(PARTS.far[0] + 0.5, PARTS.far[0] + 3, T);
         ctx.strokeStyle = 'rgba(150, 190, 255, 0.35)'; ctx.lineWidth = 1.2 * dpr;
         ctx.beginPath(); ctx.ellipse(cx, by, R, R * 0.42, 0, 0, Math.PI * 2); ctx.stroke();
@@ -429,7 +432,7 @@ export function createParallaxStage(canvas, { maxDpr = 2 } = {}) {
         // The shift comes back each year: the Earth goes round.
         space(W, H, T);
         const { seen } = orbitView(W, H, T, S, { cy: H * 0.55, starY: H * 0.39, shiftOn: 1 });
-        skyWindow(W, H, S, seen, H * 0.18, 1, smooth(FAR.yearly + 1, FAR.yearly + 3, T));
+        skyWindow(W, H, S, seen, Math.max(H * 0.18, TOP - 10 * dpr), 1, smooth(FAR.yearly + 1, FAR.yearly + 3, T));
         label(46, w.yearly, W / 2, H * 0.68, rgba(GOLD, 1), 13);
       } else {
         // Gaia, then the stars it measured filling a map.
@@ -511,7 +514,7 @@ export function createParallaxStage(canvas, { maxDpr = 2 } = {}) {
         glowStar(sx, sy, S * (0.004 + 0.004 * p), [255, 226, 160], 1);
         ctx.strokeStyle = rgba(GOLD, 0.7); ctx.lineWidth = 1.5 * dpr;
         ctx.beginPath(); ctx.arc(sx, sy, S * 0.04, 0, Math.PI * 2); ctx.stroke();
-        label(58, w.hubble, W / 2, H * 0.2, rgba(GOLD, 1), 17);
+        label(58, w.hubble, W / 2, TOP, rgba(GOLD, 1), 17);
         label(59, w.andromeda, W / 2, H * 0.62, '#dfe6f6', 14);
         if (T > CEPH.andromeda + 4) label(60, w.other, W / 2, H * 0.62 + 22 * dpr, rgba(GOLD, 1), 13);
       }

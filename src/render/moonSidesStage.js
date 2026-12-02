@@ -15,6 +15,7 @@
 // y up (north); the near side faces -x, where the Earth is.
 import { Engine, Scene, FreeCamera, Vector3, Color3, Color4, CreateSphere, CreatePlane, CreateLineSystem, ShaderMaterial, Effect, Texture, Mesh, Matrix } from './babylon.js';
 import './orbitStage.js'; // its shaders: orbitSky
+import { keepClear } from './clockZone.js';
 
 // The course's seconds (core/courses.js keeps its captions to these).
 export const SIDES = {
@@ -425,7 +426,9 @@ export function createMoonSidesStage(canvas) {
     for (const t of tags) {
       const on = t.shown(T);
       if (on) {
-        const s = toScreen(t.at());
+        // (Kept on the screen and out of the corner clock's way: render/clockZone.js.)
+        const p = toScreen(t.at());
+        const s = keepClear(p.x, p.y, t.el.offsetWidth, t.el.offsetHeight, canvas.clientWidth, canvas.clientHeight);
         t.el.style.left = `${s.x}px`;
         t.el.style.top = `${s.y}px`;
       }

@@ -13,6 +13,7 @@
 //   sleep:  bedtime later a few days before the full Moon (Casiraghi et al., 2021), more so
 //           where there is no electric light; not every study found it.
 // Course seconds (core/courses.js keeps its captions to these).
+import { topLine } from './clockZone.js';
 export const PARTS = {
   intro: [0, 40],
   tide: [40, 82],
@@ -317,6 +318,8 @@ export function createLunaticStage(canvas, { maxDpr = 2 } = {}) {
     const w = { ...WORDS, ...(words ?? {}) };
     used.clear();
     const W = canvas.width, H = canvas.height, S = Math.min(W, H * 0.62);
+    // Top names start under the corner clock (render/clockZone.js).
+    const TOP = topLine(W, H, dpr);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.globalAlpha = 1;
     ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
@@ -374,7 +377,7 @@ export function createLunaticStage(canvas, { maxDpr = 2 } = {}) {
         // The pull on the near side, the middle and the far side.
         const pull = smooth(TIDE.pull, TIDE.pull + 1.5, T);
         if (pull > 0) {
-          const ay = ey - R * 1.55;
+          const ay = Math.max(ey - R * 1.55, TOP + 20 * dpr);
           arrow(ex + R * 0.95, ay, ex + R * 0.95 + R * 0.95 * pull, ay, GOLD, pull, 4);
           arrow(ex - R * 0.15, ay, ex - R * 0.15 + R * 0.65 * pull, ay, GOLD, 0.8 * pull, 3.2);
           arrow(ex - R * 1.25, ay, ex - R * 1.25 + R * 0.4 * pull, ay, GOLD, 0.6 * pull, 2.4);
@@ -404,7 +407,7 @@ export function createLunaticStage(canvas, { maxDpr = 2 } = {}) {
           const [bx0, by] = at(0.383, 0.15);
           ctx.save(); ctx.strokeStyle = rgba(GOLD, 0.9 * book); ctx.lineWidth = 2.5 * dpr; ctx.shadowColor = rgba(GOLD, 0.9); ctx.shadowBlur = 14 * dpr;
           ctx.beginPath(); ctx.ellipse(bx0, by, S * 0.06, S * 0.075, 0, 0, Math.PI * 2); ctx.stroke(); ctx.restore();
-          label(22, w.book, bx0 + S * 0.09, by, '#ffe2b0', 12, 'left');
+          label(22, w.book, bx0 + S * 0.13, by, '#ffe2b0', 12, 'left');
           // How hard each stretches the body: the Moon's bar, the book's thirty times longer.
           const cy0 = H * 0.585, cw = W * 0.88, cx0 = W * 0.06;
           card(cx0, cy0, cw, H * 0.105, book);
@@ -422,7 +425,8 @@ export function createLunaticStage(canvas, { maxDpr = 2 } = {}) {
       } else {
         // The Moon round the Earth, the Sun's light from the left: full and new, the same pull.
         space(W, H, T);
-        const ex = W / 2, ey = H * 0.42, r = S * 0.34, R = S * 0.075;
+        // (No bigger than leaves its name under the corner clock.)
+        const ex = W / 2, ey = H * 0.42, r = Math.min(S * 0.34, ey - TOP - 22 * dpr), R = S * 0.075;
         const sun = ctx.createRadialGradient(-W * 0.2, ey, 0, -W * 0.2, ey, W * 0.6);
         sun.addColorStop(0, 'rgba(255, 220, 150, 0.35)'); sun.addColorStop(1, 'rgba(255, 220, 150, 0)');
         ctx.fillStyle = sun; ctx.fillRect(0, 0, W, H);
@@ -435,14 +439,16 @@ export function createLunaticStage(canvas, { maxDpr = 2 } = {}) {
         const p = (((a / (2 * Math.PI)) % 1) + 1) % 1;
         moonAt(mx, my, S * 0.045, (p + 0.5) % 1, 0.3);
         arrow(ex + (R + 6 * dpr) * Math.cos(a), ey + (R + 6 * dpr) * Math.sin(a), mx - S * 0.06 * Math.cos(a), my - S * 0.06 * Math.sin(a), GOLD, 0.95, 3);
-        label(31, w.full, ex + r + S * 0.02, ey + S * 0.085, rgba(GOLD, 1), 12, 'left');
-        label(32, w.newMoon, ex - r + 8 * dpr, ey + S * 0.085, '#aab6cc', 12, 'left');
+        // (Under the Earth's name where the orbit is drawn small.)
+        const nameY = ey + Math.max(S * 0.085, R + 38 * dpr);
+        label(31, w.full, ex + r + S * 0.02, nameY, rgba(GOLD, 1), 12, 'left');
+        label(32, w.newMoon, ex - r + 8 * dpr, nameY, '#aab6cc', 12, 'left');
         label(33, w.samePull, ex, ey - r - 22 * dpr, rgba(GOLD, 1), 14);
       }
     } else if (inside(PARTS.claims, T)) {
       if (T < CLAIMS.er) {
         paint('hospital', T, PARTS.claims[0]);
-        label(40, `${w.er} · ${w.crime}`, W / 2, H * 0.2, '#ffffff', 16);
+        label(40, `${w.er} · ${w.crime}`, W / 2, TOP, '#ffffff', 16);
       } else if (T < CLAIMS.studies) {
         paint('hospital', T, PARTS.claims[0], 1, 0.35);
         shapes(W, H, er, smooth(CLAIMS.er, CLAIMS.er + 3, T), SKY, w.erChart, H * 0.2, 42, 43, w);

@@ -13,6 +13,7 @@
 //   now:    rocky stuff the Earth gathered as it grew, an important source; how much from what,
 //           still argued; traces of water with rock 4.4 billion years ago; not all answered.
 // Course seconds (core/courses.js keeps its captions to these).
+import { topLine } from './clockZone.js';
 export const PARTS = {
   ask: [0, 36],
   ideas: [36, 63],
@@ -187,6 +188,8 @@ export function createOceanStage(canvas, { maxDpr = 2 } = {}) {
     const w = { ...WORDS, ...(words ?? {}) };
     used.clear();
     const W = canvas.width, H = canvas.height, S = Math.min(W, H * 0.62);
+    // Top names start under the corner clock (render/clockZone.js).
+    const TOP = topLine(W, H, dpr);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.globalAlpha = 1;
     ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
@@ -206,7 +209,7 @@ export function createOceanStage(canvas, { maxDpr = 2 } = {}) {
         if (T > 2) label(1, w.sea70, W / 2, H * 0.66, rgba(SKY, 1), 15, 'center', true);
       } else if (T < ASK.theia) {
         photo('magma', T, ASK.magma);
-        if (T > ASK.magma + 1.5) label(2, w.magma, W / 2, H * 0.22, rgba(LAVA, 1), 15, 'center', true);
+        if (T > ASK.magma + 1.5) label(2, w.magma, W / 2, Math.max(H * 0.22, TOP), rgba(LAVA, 1), 15, 'center', true);
       } else if (T < ASK.where) {
         // Theia comes in from the side and strikes: a flash over the molten Earth.
         const at = photo('magma', T, ASK.theia, { zoom: 0.02 });
@@ -224,10 +227,10 @@ export function createOceanStage(canvas, { maxDpr = 2 } = {}) {
           g.addColorStop(0, `rgba(255, 250, 220, ${f})`); g.addColorStop(0.4, `rgba(255, 170, 80, ${0.7 * f})`); g.addColorStop(1, 'rgba(255, 120, 40, 0)');
           ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
         }
-        label(3, w.theia, W / 2, H * 0.22, rgba(GOLD, 1), 15, 'center', true);
+        label(3, w.theia, W / 2, Math.max(H * 0.22, TOP), rgba(GOLD, 1), 15, 'center', true);
       } else {
         photo('magma', T, ASK.where, { dim: 0.35, zoom: 0.03 });
-        label(4, w.noSea, W / 2, H * 0.22, rgba(LAVA, 1), 14, 'center', true);
+        label(4, w.noSea, W / 2, Math.max(H * 0.22, TOP), rgba(LAVA, 1), 14, 'center', true);
         if (T > ASK.where + 2) label(5, w.where, W / 2, H * 0.62, '#ffffff', 17, 'center', true);
       }
     } else if (inside(PARTS.ideas, T)) {
@@ -248,18 +251,18 @@ export function createOceanStage(canvas, { maxDpr = 2 } = {}) {
         }
         ctx.restore();
         ctx.strokeStyle = 'rgba(200, 190, 175, 0.5)'; ctx.lineWidth = 1.5 * dpr; ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.stroke();
-        label(10, w.inRocks, cx, H * 0.2, rgba(GOLD, 1), 15, 'center', true);
+        label(10, w.inRocks, cx, TOP, rgba(GOLD, 1), 15, 'center', true);
         if (T > PARTS.ideas[0] + 3) {
-          label(11, w.water, cx + R * 0.72, cy - R * 0.86, rgba(WATER, 1), 13, 'center', true);
+          label(11, w.water, cx + R * 0.72, Math.max(cy - R * 0.86, TOP + 30 * dpr), rgba(WATER, 1), 13, 'center', true);
           label(12, w.hydrogen, cx, cy + R + 22 * dpr, '#dfe6f6', 13, 'center', true);
         }
       } else if (T < IDEAS.bombard) {
         photo('rain', T, IDEAS.rain);
-        if (T > IDEAS.rain + 1.5) label(13, w.steam, W / 2, H * 0.22, '#ffffff', 15, 'center', true);
+        if (T > IDEAS.rain + 1.5) label(13, w.steam, W / 2, Math.max(H * 0.22, TOP), '#ffffff', 15, 'center', true);
       } else {
         photo('bombard', T, IDEAS.bombard, { fy: 0.5 });
-        label(14, w.fromSpace, W / 2, H * 0.2, rgba(GOLD, 1), 14, 'center', true);
-        if (T > IDEAS.bombard + 2) label(15, w.whileGrowing, W / 2, H * 0.2 + 28 * dpr, '#dfe6f6', 12, 'center', true);
+        label(14, w.fromSpace, W / 2, TOP, rgba(GOLD, 1), 14, 'center', true);
+        if (T > IDEAS.bombard + 2) label(15, w.whileGrowing, W / 2, TOP + 28 * dpr, '#dfe6f6', 12, 'center', true);
       }
     } else if (inside(PARTS.print, T)) {
       if (T < PRINT.ratio) {
@@ -268,7 +271,7 @@ export function createOceanStage(canvas, { maxDpr = 2 } = {}) {
         const cy = H * 0.42, r = S * 0.12;
         drop(W * 0.32, cy, r, 0);
         drop(W * 0.68, cy, r, 4, smooth(PARTS.print[0] + 1.5, PARTS.print[0] + 3, T));
-        label(20, w.fingerprint, W / 2, H * 0.2, rgba(GOLD, 1), 16, 'center', true);
+        label(20, w.fingerprint, W / 2, TOP, rgba(GOLD, 1), 16, 'center', true);
         label(21, w.light, W * 0.32, cy + r * 1.5, rgba(WATER, 1), 13);
         if (T > PARTS.print[0] + 3) label(22, w.heavy, W * 0.68, cy + r * 1.5, rgba(HEAVY, 1), 13);
       } else {
@@ -281,7 +284,7 @@ export function createOceanStage(canvas, { maxDpr = 2 } = {}) {
         if (!comet && !bennu) {
           drop(W / 2 - S * 0.18, H * 0.28, S * 0.07, 0);
           drop(W / 2 + S * 0.18, H * 0.28, S * 0.07, 3);
-          label(23, w.share, W / 2, H * 0.17, '#ffffff', 14, 'center', true);
+          label(23, w.share, W / 2, TOP, '#ffffff', 14, 'center', true);
         }
         const x0 = W * 0.1, u = W * 0.22, bh = S * 0.05;
         const rows = [[w.sea, 1, WATER, 0.48, true], [w.comet, 3, HEAVY, 0.56, T >= PRINT.comet], [bennu ? w.meteorite : '', 1.05, GOLD, 0.64, bennu]];
@@ -315,13 +318,13 @@ export function createOceanStage(canvas, { maxDpr = 2 } = {}) {
         const k = smooth(PARTS.now[0] + 0.5, PARTS.now[0] + 3, T);
         arrow(W * 0.2, H * 0.24, sx - S * 0.1, sy - S * 0.1, [200, 175, 150], k, 6);
         arrow(W * 0.8, H * 0.24, sx + S * 0.1, sy - S * 0.1, GOLD, k, 3);
-        label(41, w.rocks, W * 0.24, H * 0.2, '#e8d8c8', 12, 'center', true);
+        label(41, w.rocks, W * 0.24, TOP, '#e8d8c8', 12, 'center', true);
         label(42, w.asteroids, W * 0.76, H * 0.2, rgba(GOLD, 1), 12, 'center', true);
         if (T > PARTS.now[0] + 3) label(43, w.howMuch, W / 2, H * 0.66, '#ffffff', 13, 'center', true);
       } else if (T < NOW.sea) {
         photo('zircon', T, NOW.zircon);
-        label(44, w.zircon, W / 2, H * 0.22, rgba(GOLD, 1), 15, 'center', true);
-        if (T > NOW.zircon + 2) label(45, w.zirconNote, W / 2, H * 0.22 + 30 * dpr, '#ffffff', 13, 'center', true);
+        label(44, w.zircon, W / 2, Math.max(H * 0.22, TOP), rgba(GOLD, 1), 15, 'center', true);
+        if (T > NOW.zircon + 2) label(45, w.zirconNote, W / 2, Math.max(H * 0.22, TOP) + 30 * dpr, '#ffffff', 13, 'center', true);
       } else {
         photo('sea', T, NOW.sea, { len: 13 });
         if (T > NOW.sea + 2) label(46, w.open, W / 2, H * 0.3, rgba(GOLD, 1), 15, 'center', true);

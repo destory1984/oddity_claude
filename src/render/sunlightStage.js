@@ -17,6 +17,7 @@
 import { Engine, Scene, FreeCamera, Vector3, Color3, Color4, CreateSphere, CreatePlane, CreateLineSystem, ShaderMaterial, Effect, Texture, Mesh, Matrix, Constants } from './babylon.js';
 import './orbitStage.js'; // its shaders: orbitSky
 import './moonSidesStage.js'; // its shaders: sidesMoon (vertex), sidesEarth
+import { keepClear, clockBottom } from './clockZone.js';
 
 // The course's seconds (core/courses.js keeps its captions to these).
 export const SUNLIGHT = {
@@ -451,7 +452,9 @@ export function createSunlightStage(canvas) {
     for (const t of tags) {
       const on = t.shown(T);
       if (on) {
-        const s = toScreen(t.at());
+        // (Kept on the screen and out of the corner clock's and the caption's way: render/clockZone.js.)
+        const p = toScreen(t.at());
+        const s = keepClear(p.x, p.y, t.el.offsetWidth, t.el.offsetHeight, canvas.clientWidth, canvas.clientHeight);
         t.el.style.left = `${s.x}px`;
         t.el.style.top = `${s.y}px`;
       }
@@ -459,6 +462,8 @@ export function createSunlightStage(canvas) {
     }
     // The bar, while the photon wanders.
     const barOn = inPart([68, 110], T) && fade > 0.5;
+    // (At 20% of the screen, or under the corner clock where that is lower: render/clockZone.js.)
+    bar.style.top = `${Math.max(canvas.clientHeight * 0.2, clockBottom(canvas.clientWidth) + 8)}px`;
     bar.style.opacity = barOn ? '1' : '0';
     const k = barK(T);
     fill.style.width = `${(k * 100).toFixed(2)}%`;

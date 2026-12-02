@@ -14,6 +14,7 @@
 //   end:     the part we can see, 93 billion light-years across, and beyond it nobody knows
 //            yet; into nothing.
 // Course seconds (core/courses.js keeps its captions to these).
+import { topLine } from './clockZone.js';
 export const PARTS = {
   ask: [0, 18],
   boom: [18, 27],
@@ -209,6 +210,8 @@ export function createExpansionStage(canvas, { maxDpr = 2 } = {}) {
     const w = { ...WORDS, ...(words ?? {}) };
     used.clear();
     const W = canvas.width, H = canvas.height, S = Math.min(W, H * 0.62);
+    // Top names start under the corner clock (render/clockZone.js).
+    const TOP = topLine(W, H, dpr);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.globalAlpha = 1;
     ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
@@ -224,8 +227,8 @@ export function createExpansionStage(canvas, { maxDpr = 2 } = {}) {
         label(2, w.deepfield, W / 2, H * 0.68, '#dfe6f6', 12, 'center', true);
       } else {
         photo('telescope', T, ASK.hubble);
-        label(3, w.hubble, W / 2, H * 0.24, rgba(GOLD, 1), 16, 'center', true);
-        if (T > ASK.hubble + 2) label(4, w.farther, W / 2, H * 0.24 + 30 * dpr, '#ffffff', 13, 'center', true);
+        label(3, w.hubble, W / 2, Math.max(H * 0.24, TOP), rgba(GOLD, 1), 16, 'center', true);
+        if (T > ASK.hubble + 2) label(4, w.farther, W / 2, Math.max(H * 0.24, TOP) + 30 * dpr, '#ffffff', 13, 'center', true);
       }
     } else if (inside(PARTS.boom, T)) {
       // The wrong picture: galaxies thrown out of one point into an empty room; then crossed out.
@@ -252,7 +255,7 @@ export function createExpansionStage(canvas, { maxDpr = 2 } = {}) {
       if (T < BAL.stretch) {
         // The painted balloon, blown up: it grows.
         photo('balloon', T, PARTS.balloon[0], { zoom: 0.3, fy: 0.42 });
-        label(20, w.blowUp, W / 2, H * 0.22, rgba(GOLD, 1), 16, 'center', true);
+        label(20, w.blowUp, W / 2, Math.max(H * 0.22, TOP), rgba(GOLD, 1), 16, 'center', true);
       } else {
         // The dots on the rubber, drawn flat: the sheet stretches, the dots ride on it.
         space(W, H, T);
@@ -263,7 +266,7 @@ export function createExpansionStage(canvas, { maxDpr = 2 } = {}) {
         sheet(cx, cy, unit, s);
         const at = ([i, j]) => [cx + i * unit * s, cy + j * unit * s];
         for (const d of dots) { const [x, y] = at(d); dot(x, y, 3.2 * dpr, GOLD, 1); }
-        label(25, w.oneGalaxy, cx, H * 0.2, rgba(GOLD, 1), 13, 'center', true);
+        label(25, w.oneGalaxy, cx, TOP, rgba(GOLD, 1), 13, 'center', true);
         if (T < BAL.far) {
           // (Two dots named: each is a galaxy.)
           for (const [k, n] of [[26, 6], [27, 18]]) { const [x, y] = at(dots[n]); label(k, w.galaxy, x, y - 14 * dpr, rgba(GOLD, 1), 11); }
@@ -293,12 +296,13 @@ export function createExpansionStage(canvas, { maxDpr = 2 } = {}) {
     } else if (inside(PARTS.flat, T)) {
       if (T < FLAT.edge) {
         photo('flatland', T, PARTS.flat[0]);
-        if (T > PARTS.flat[0] + 1.5) label(30, w.flat, W / 2, H * 0.24, rgba(GOLD, 1), 15, 'center', true);
+        if (T > PARTS.flat[0] + 1.5) label(30, w.flat, W / 2, Math.max(H * 0.24, TOP), rgba(GOLD, 1), 15, 'center', true);
       } else {
         // The balloon's skin as a ring: the inside and the outside dimmed, the skin bright.
         space(W, H, T);
-        const cx = W / 2, cy = H * 0.4;
-        const R = S * (0.3 + 0.05 * smooth(FLAT.out, PARTS.flat[1], T));
+        // (A little lower and, on a short screen, smaller: its name stays under the corner clock.)
+        const cx = W / 2, cy = H * 0.44;
+        const R = Math.min(S * (0.3 + 0.05 * smooth(FLAT.out, PARTS.flat[1], T)), cy - TOP - 26 * dpr);
         const out = smooth(FLAT.out + 0.5, FLAT.out + 2.5, T);
         if (out > 0) {
           ctx.save(); ctx.globalAlpha *= out;
@@ -327,8 +331,8 @@ export function createExpansionStage(canvas, { maxDpr = 2 } = {}) {
       if (T < BOUND.held) {
         // The coin on the balloon does not grow.
         photo('coin', T, PARTS.bound[0]);
-        label(45, w.coin, W / 2, H * 0.15, rgba(GOLD, 1), 15, 'center', true);
-        if (T > PARTS.bound[0] + 2) label(46, w.starsStay, W / 2, H * 0.15 + 30 * dpr, '#ffffff', 13, 'center', true);
+        label(45, w.coin, W / 2, TOP, rgba(GOLD, 1), 15, 'center', true);
+        if (T > PARTS.bound[0] + 2) label(46, w.starsStay, W / 2, TOP + 30 * dpr, '#ffffff', 13, 'center', true);
       } else if (T < BOUND.andromeda) {
         // The sheet stretches, the other galaxies ride away; one galaxy's stars keep their
         // places round its middle.
@@ -360,14 +364,15 @@ export function createExpansionStage(canvas, { maxDpr = 2 } = {}) {
         arrow(bx - R * 1.1, cy - S * 0.04, bx - R * 1.8, cy - S * 0.04, GOLD, 0.9, 2.5);
         label(55, w.milkyWay, ax, cy + R + 18 * dpr, '#ffffff', 13);
         label(56, w.andromeda, bx, cy + R * 1.2 + 18 * dpr, '#ffffff', 13);
-        label(57, w.closer, W / 2, H * 0.24, rgba(GOLD, 1), 15, 'center', true);
-        label(58, w.andromedaFar, W / 2, H * 0.24 + 28 * dpr, '#dfe6f6', 12, 'center', true);
+        label(57, w.closer, W / 2, Math.max(H * 0.24, TOP), rgba(GOLD, 1), 15, 'center', true);
+        label(58, w.andromedaFar, W / 2, Math.max(H * 0.24, TOP) + 28 * dpr, '#dfe6f6', 12, 'center', true);
       }
     } else if (inside(PARTS.end, T)) {
       if (T < ENDS.nothing) {
         // The sphere we can see round us; beyond it, nobody knows.
         space(W, H, T);
-        const cx = W / 2, cy = H * 0.4, R = S * 0.32 * (0.6 + 0.4 * smooth(PARTS.end[0], PARTS.end[0] + 3, T));
+        // (Lower, and no bigger than leaves its two names under the corner clock.)
+        const cx = W / 2, cy = H * 0.44, R = Math.min(S * 0.32 * (0.6 + 0.4 * smooth(PARTS.end[0], PARTS.end[0] + 3, T)), cy - TOP - 34 * dpr);
         const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, R);
         g.addColorStop(0, 'rgba(120, 150, 230, 0.35)'); g.addColorStop(0.85, 'rgba(90, 120, 210, 0.25)'); g.addColorStop(1, 'rgba(90, 120, 210, 0)');
         ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.fill();

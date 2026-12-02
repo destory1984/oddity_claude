@@ -13,6 +13,7 @@
 //   odd:    Venus and Uranus spin backwards, Uranus on its side; both still go round the same way.
 //   end:    the Solar System from above again: the mark of one cloud.
 // Course seconds (core/courses.js keeps its captions to these).
+import { topLine } from './clockZone.js';
 export const PARTS = {
   ask: [0, 18],
   cloud: [18, 45],
@@ -217,6 +218,8 @@ export function createSameWayStage(canvas, { maxDpr = 2 } = {}) {
     const w = { ...WORDS, ...(words ?? {}) };
     used.clear();
     const W = canvas.width, H = canvas.height, S = Math.min(W, H * 0.62);
+    // Top names start under the corner clock (render/clockZone.js).
+    const TOP = topLine(W, H, dpr);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.globalAlpha = 1;
     ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
@@ -231,27 +234,27 @@ export function createSameWayStage(canvas, { maxDpr = 2 } = {}) {
       const tilt = smooth(ASK.plane + 0.5, ASK.plane + 4, T);
       system(T, W / 2, H * 0.44, S * 0.46, tilt, 1, 1 - tilt);
       if (T < ASK.plane) {
-        label(1, w.above, W / 2, H * 0.16, '#ffffff', 14, 'center', true);
+        label(1, w.above, W / 2, TOP, '#ffffff', 14, 'center', true);
         if (T > 2.5) label(2, w.anti, W / 2, H * 0.7, rgba(GREEN, 1), 14, 'center', true);
       } else {
-        label(3, w.side, W / 2, H * 0.16, '#ffffff', 14, 'center', true);
+        label(3, w.side, W / 2, TOP, '#ffffff', 14, 'center', true);
         if (tilt > 0.7) label(4, w.plane, W / 2, H * 0.56, rgba(GOLD, 1), 14, 'center', true);
       }
     } else if (inside(PARTS.cloud, T)) {
       if (T < CLOUD.collapse) {
         photo('cloud', T, PARTS.cloud[0], { zoom: 0.06 });
-        label(10, w.cloud, W / 2, H * 0.22, '#ffffff', 14, 'center', true);
+        label(10, w.cloud, W / 2, Math.max(H * 0.22, TOP), '#ffffff', 14, 'center', true);
         turn(W / 2, H * 0.5, S * 0.42, S * 0.12, 0.3, 1.5, SKY, 0.6 * smooth(PARTS.cloud[0] + 2, PARTS.cloud[0] + 4, T), 2);
       } else if (T < CLOUD.skater) {
         photo('collapse', T, CLOUD.collapse, { zoom: 0.12 });
-        label(11, w.collapse, W / 2, H * 0.22, rgba(GOLD, 1), 14, 'center', true);
+        label(11, w.collapse, W / 2, Math.max(H * 0.22, TOP), rgba(GOLD, 1), 14, 'center', true);
         // Arrows drawn in, the turning arrow quickening.
         const k = smooth(CLOUD.collapse + 1, CLOUD.skater - 1, T);
         const spin = (T - CLOUD.collapse) * (0.4 + 2.2 * k);
         turn(W / 2, H * 0.5, S * (0.38 - 0.12 * k), S * (0.11 - 0.03 * k), spin, spin + 1.1, SKY, 0.75, 2.5);
       } else {
         photo('skater', T, CLOUD.skater, { zoom: 0.05 });
-        label(12, w.skater, W / 2, H * 0.22, rgba(SKY, 1), 14, 'center', true);
+        label(12, w.skater, W / 2, Math.max(H * 0.22, TOP), rgba(SKY, 1), 14, 'center', true);
       }
     } else if (inside(PARTS.disc, T)) {
       if (T < DISC.sun) {
@@ -276,18 +279,18 @@ export function createSameWayStage(canvas, { maxDpr = 2 } = {}) {
           arrowHead(cx, cy + sgn * R * 0.16, sgn > 0 ? -Math.PI / 2 : Math.PI / 2, SKY, ak, 13 * dpr);
           ctx.restore();
         }
-        label(20, w.flat, W / 2, H * 0.2, '#ffffff', 13, 'center', true);
+        label(20, w.flat, W / 2, TOP, '#ffffff', 13, 'center', true);
         if (k > 0.8) label(21, w.disc, W / 2, H * 0.62, rgba(GOLD, 1), 14, 'center', true);
       } else {
         photo('disc', T, DISC.sun, { zoom: 0.06 });
-        label(22, w.disc, W / 2, H * 0.2, '#ffffff', 14, 'center', true);
-        label(23, w.sun, W / 2, H * 0.2 + 30 * dpr, rgba(GOLD, 1), 14, 'center', true);
+        label(22, w.disc, W / 2, TOP, '#ffffff', 14, 'center', true);
+        label(23, w.sun, W / 2, TOP + 30 * dpr, rgba(GOLD, 1), 14, 'center', true);
       }
     } else if (inside(PARTS.born, T)) {
       if (T < BORN.together) {
         photo('clump', T, PARTS.born[0], { zoom: 0.08 });
-        label(30, w.clump, W / 2, H * 0.22, '#ffffff', 14, 'center', true);
-        if (T > PARTS.born[0] + 3) label(32, w.gas, W / 2, H * 0.22 + 30 * dpr, rgba(GOLD, 1), 13, 'center', true);
+        label(30, w.clump, W / 2, Math.max(H * 0.22, TOP), '#ffffff', 14, 'center', true);
+        if (T > PARTS.born[0] + 3) label(32, w.gas, W / 2, Math.max(H * 0.22, TOP) + 30 * dpr, rgba(GOLD, 1), 13, 'center', true);
       } else {
         // The disc's way round becomes the planets' way round: the disc fades into the orbits.
         space(W, H, T);
@@ -299,14 +302,14 @@ export function createSameWayStage(canvas, { maxDpr = 2 } = {}) {
         ctx.fillStyle = g; ctx.beginPath(); ctx.ellipse(cx, cy, R, R * 0.35, 0, 0, Math.PI * 2); ctx.fill();
         ctx.restore();
         system(T, cx, cy, R, 0.65 * (1 - k), 1, 1);
-        label(31, w.oneWay, W / 2, H * 0.2, rgba(GREEN, 1), 14, 'center', true);
+        label(31, w.oneWay, W / 2, TOP, rgba(GREEN, 1), 14, 'center', true);
       }
     } else if (inside(PARTS.real, T)) {
       // The real thing: HL Tauri's disc, then closer on its gaps.
       space(W, H, T);
       const zk = smooth(REAL.gaps + 0.5, REAL.gaps + 4, T);
       const at = framed('hltau', W / 2, H * 0.44, S * 0.82, { zoom: 1 + 0.6 * zk });
-      label(40, w.hltau, W / 2, H * 0.15, '#ffffff', 14, 'center', true);
+      label(40, w.hltau, W / 2, TOP, '#ffffff', 14, 'center', true);
       label(41, w.alma, W / 2, H * 0.7, '#c8d2e6', 11, 'center', true);
       if (T >= REAL.gaps && at) {
         const gk = smooth(REAL.gaps + 3, REAL.gaps + 5, T);
@@ -336,12 +339,12 @@ export function createSameWayStage(canvas, { maxDpr = 2 } = {}) {
         // Both going round the Sun the same way: one long arrow under them.
         turn(W / 2, cy + r * 1.9, W * 0.38, S * 0.06, Math.PI + 0.3, 2 * Math.PI - 0.3, GREEN, 0.85 * k, 3);
         label(52, w.orbit, W / 2, cy + r * 2.25, rgba(GREEN, 1), 14, 'center', true);
-        if (T > ODD.why + 3) label(53, w.why, W / 2, H * 0.16, '#ffffff', 12, 'center', true);
+        if (T > ODD.why + 3) label(53, w.why, W / 2, TOP, '#ffffff', 12, 'center', true);
       }
     } else if (inside(PARTS.end, T)) {
       space(W, H, T);
       system(T, W / 2, H * 0.44, S * 0.46, 0.15, 1, 1);
-      if (T > PARTS.end[0] + 1.5) label(60, w.mark, W / 2, H * 0.16, rgba(GOLD, 1), 15, 'center', true);
+      if (T > PARTS.end[0] + 1.5) label(60, w.mark, W / 2, TOP, rgba(GOLD, 1), 15, 'center', true);
     }
     for (let i = 0; i < pool.length; i++) if (pool[i] && !used.has(i)) pool[i].style.opacity = '0';
   }

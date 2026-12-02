@@ -20,6 +20,7 @@
 // Course seconds (core/courses.js keeps its captions to these).
 // (The korea, planets and end parts are drawn in the seconds they had before the race was put
 // in ahead of them: DRAWN; the stage's own seconds, PARTS, have them RACE_S later.)
+import { topLine } from './clockZone.js';
 const DRAWN = {
   sky: [0, 13],
   sun: [13, 39],
@@ -309,18 +310,20 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2, skyMix = { red: 0.
     const rowY = [0.41, 0.53, 0.65].map((k) => H * k), rowH = H * 0.11;
     const x0 = W * 0.34, x1 = W * 0.98;
     const head = smooth(0.5, 2, u);
+    // (The heads pushed under the corner clock where the screen is short: render/clockZone.js.)
+    const hd = Math.max(0, topLine(W, H, dpr) - H * 0.19);
     // The column heads: which atom, which light, how long it waits.
     const elems = [w.oxygen, w.oxygen, w.nitrogen], lights = [w.red, w.green, w.violet], waits = [w.redWait, w.greenWait, w.violetWait];
     if (head > 0.3) {
       for (let c = 0; c < 3; c++) {
-        label(60 + c, elems[c], cx[c], H * 0.19, '#aab4c8', 11);
-        label(63 + c, lights[c], cx[c], H * 0.225, rgba(c === 2 ? COL.pink : cols[c], 1), 13);
+        label(60 + c, elems[c], cx[c], H * 0.19 + hd, '#aab4c8', 11);
+        label(63 + c, lights[c], cx[c], H * 0.225 + hd, rgba(c === 2 ? COL.pink : cols[c], 1), 13);
       }
     }
     // The waits shown in the heads (the second caption): each ring fills at its own speed.
     const demo = u - 9;
     for (let c = 0; c < 3; c++) {
-      const y = H * 0.285, r = 11 * dpr;
+      const y = H * 0.285 + hd, r = 11 * dpr;
       ctx.strokeStyle = `rgba(200, 210, 230, ${0.25 * head})`; ctx.lineWidth = 2 * dpr;
       ctx.beginPath(); ctx.arc(cx[c], y, r, 0, Math.PI * 2); ctx.stroke();
       if (demo > 0) {
@@ -412,6 +415,8 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2, skyMix = { red: 0.
     const w = { ...WORDS, ...(words ?? {}) };
     used.clear();
     const W = canvas.width, H = canvas.height;
+    // Top names start under the corner clock (render/clockZone.js).
+    const TOP = topLine(W, H, dpr);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.fillStyle = '#000';
     ctx.fillRect(0, 0, W, H);
@@ -514,7 +519,7 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2, skyMix = { red: 0.
         ctx.fillStyle = 'rgba(255, 220, 150, 0.9)';
         ctx.fillRect(x, y, 2.4 * dpr, 2.4 * dpr);
       }
-      if (T < 26) label(2, w.solarWind, W * 0.3, cy - S * 0.36, '#ffd98a');
+      if (T < 26) label(2, w.solarWind, W * 0.3, Math.max(cy - S * 0.36, topLine(W, H, dpr)), '#ffd98a');
       // The Earth, bright in the sunlight (the user, 2026-11-28: "지구 아주 밝게.."), its air a blue rim.
       const halo = ctx.createRadialGradient(ex, cy, R * 0.9, ex, cy, R * 1.35);
       halo.addColorStop(0, 'rgba(110, 170, 255, 0.55)'); halo.addColorStop(1, 'rgba(110, 170, 255, 0)');
@@ -554,7 +559,7 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2, skyMix = { red: 0.
     } else if (inside(DRAWN.cut, T)) {
       // The air cut open: 0 km at the foot, 400 km at the top.
       // (The top clear of the game's clock and date at the upper left.)
-      const top = H * 0.17, foot = H * (LOW - 0.02), x0 = W * 0.2, x1 = W * 0.95;
+      const top = Math.max(H * 0.17, topLine(W, H, dpr)), foot = H * (LOW - 0.02), x0 = W * 0.2, x1 = W * 0.95;
       const yOf = (km) => foot - ((foot - top) * km) / 400;
       const g = ctx.createLinearGradient(0, top, 0, foot);
       g.addColorStop(0, '#03050c'); g.addColorStop(1, '#0d1a33');
@@ -624,7 +629,8 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2, skyMix = { red: 0.
         const hx = x0 + (x1 - x0) * 0.72, hy = yOf(330);
         ctx.strokeStyle = rgba(COL.red, 0.9); ctx.lineWidth = 2.5 * dpr;
         ctx.beginPath(); ctx.arc(hx, hy, 12 * dpr, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * k); ctx.stroke();
-        label(20, w.waiting, hx, hy - 24 * dpr, '#ff9a9a', 11);
+        // (Under its ring: above it, on a short screen, it met the red line's name.)
+        label(20, w.waiting, hx, hy + 26 * dpr, '#ff9a9a', 11);
         if (T > KNOCK) {
           const lx = x0 + (x1 - x0) * 0.35, ly = yOf(190);
           const b = smooth(KNOCK, KNOCK + 1, T);
@@ -641,7 +647,7 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2, skyMix = { red: 0.
       sky(W, H, T, fade, false);
       const foot = H * (LOW - 0.06), tall = H * 0.5;
       curtain(W * 0.08, W * 0.92, foot, tall, T, { red: 1, green: 1, violet: 1 }, fade, 70);
-      label(30, w.red, W * 0.5, foot - tall * 0.85, rgba(COL.red, 1), 15);
+      label(30, w.red, W * 0.5, Math.max(foot - tall * 0.85, topLine(W, H, dpr)), rgba(COL.red, 1), 15);
       label(31, w.green, W * 0.5, foot - tall * 0.45, '#eaffef', 15);
       label(32, w.violet, W * 0.5, foot + 14 * dpr, rgba(COL.pink, 1), 15);
     } else if (inside(DRAWN.korea, T)) {
@@ -693,7 +699,8 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2, skyMix = { red: 0.
         ctx.fillStyle = '#ffd98a'; ctx.beginPath(); ctx.arc(kx, ky, 4 * dpr, 0, Math.PI * 2); ctx.fill();
         if (side < 0.5) {
           label(44, w.korea, kx, ky + 16 * dpr, '#ffd98a');
-          if (show > 0.5) label(45, w.oval, gx, gy - R * 1.08 - 12 * dpr, rgba(COL.green, 1));
+          // (Up and to the right of the ring, clear of the corner clock.)
+          if (show > 0.5) label(45, w.oval, gx + R * 0.62, gy - R * 1.02 - 8 * dpr, rgba(COL.green, 1));
         }
         ctx.globalAlpha = fade * side;
       }
@@ -766,7 +773,7 @@ export function createAuroraColorsStage(canvas, { maxDpr = 2, skyMix = { red: 0.
         ctx.beginPath(); ctx.moveTo(0, H);
         for (let i = 0; i <= 30; i++) ctx.lineTo((i / 30) * W, H * (LOW - 0.02) - (Math.sin(i * 0.5) * 0.015 + Math.sin(i * 0.17 + 2) * 0.025) * H);
         ctx.lineTo(W, H); ctx.fill();
-        label(52, w.mars, W / 2, H * 0.2, '#ffb08a', 15);
+        label(52, w.mars, W / 2, TOP, '#ffb08a', 15);
         if (k > 0.5) label(53, w.marsNote, W / 2, H * 0.26, rgba(COL.green, 1), 12);
       }
     }

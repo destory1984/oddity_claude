@@ -4,7 +4,7 @@
 // scroll, tube) and the game's own Moon photo, under drawn diagrams.
 //   ask:    a huge moon rising over a town; measured in photos, the two are the same size, the
 //           horizon one even a little smaller.
-//   why:    overhead, the Moon is about 6,300 km nearer (about 1.7% bigger); a fingertip at arm's
+//   why:    overhead, the Moon is about 6,300 km nearer (about 1.6% smaller at the horizon); a fingertip at arm's
 //           length covers either; so the size is in our heads: the moon illusion.
 //   old:    known for over 2,300 years (Aristotle, then Ptolemy).
 //   sky:    the sky felt as a flattened bowl, the horizon farther; the same size seen farther
@@ -28,11 +28,15 @@ export const END = 130;
 // The course's seconds → the stage's own, fitted to 하린's lines. [course, stage]
 export const KNOTS = [
   [0, 0],
-  [18, 18],
-  [29.54, 27],
-  [47.54, 45],
-  [57.14, 54],
-  [133.14, END],
+  [9.61, 9],
+  [19.29, 18],
+  [32.69, 27],
+  [50.69, 45],
+  [60.98, 54],
+  [71.71, 63],
+  [80.71, 72],
+  [90.34, 81],
+  [139.34, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {
@@ -108,8 +112,8 @@ export function createMoonIllusionStage(canvas, { maxDpr = 2, labelScale = 1 } =
     used.add(i);
   }
   const WORDS = {
-    ask: '달이 정말 커진 걸까?', same: '사진으로 재면 거의 같은 크기', smaller: '지평선의 달이 오히려 약 1.7% 작음', low: '지평선의 달', high: '머리 위의 달',
-    nearer: '머리 위의 달이 약 6,300km 가까움', under2: '약 1.7%, 눈으로는 알기 어려움', earth: '지구', you: '나', finger: '새끼손가락 끝 하나로 가려짐',
+    ask: '달이 정말 커진 걸까?', same: '사진으로 재면 거의 같은 크기', smaller: '지평선의 달, 겉보기 지름은 오히려 약 1.6% 작음', low: '지평선의 달', high: '머리 위의 달',
+    nearer: '머리 위의 달이 약 6,300km 가까움', under2: '약 1.6% 차이, 눈으로는 알기 어려움', earth: '지구', you: '나', finger: '새끼손가락 끝 하나로 가려짐',
     illusion: '달 착시', looks: '보이는 크기', real: '실제 크기', old: '2,300년도 더 된 수수께끼', people: '아리스토텔레스 · 프톨레마이오스',
     dome: '둥근 지붕?', bowl: '우리가 느끼는 하늘: 납작한 그릇', farther: '지평선 쪽이 더 멀게 느껴짐', sameAngle: '눈에 같은 크기로 비침', feltFar: '더 멀다고 느끼면 더 크게',
     things: '견줄 것: 건물, 나무', empty: '둘레는 텅 빈 하늘', rings: '가운데 원은 둘 다 같은 크기', tube: '대롱으로 달만 보면', less: '착시가 줄어들기도',

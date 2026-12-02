@@ -18,7 +18,7 @@ const FPS = 30;
 // (CSS pixels) the stage is moved down, how much smaller it is drawn, and how far it is moved
 // left (the side view's Korea out of the buttons at the right).
 const PARTS = [
-  [1, 8, 6, 60, 0.85, 0], // the title: how far is a star?
+  [1, 8, 6, 60, 0.85, 0, 'assets/codex/parallaxHand/gpt-hand.png'], // the title: how far is a star? Over it a painting of an arm held out, the thumb beside a bright star (GPT, 2026-12-03: the Short's promise on screen from the first frame; the course's own opening was a child seen from behind)
   [10, 17, 5, 60, 0.85, 0], // a finger held up, one eye and then the other
   [19, 26, 5, 60, 0.85, 0], // the finger jumps, more when nearer
   [46, 53, 5, 60, 0.85, 0], // the Earth half a year apart round the Sun
@@ -27,7 +27,7 @@ const PARTS = [
   [83.5, 90.5, 5, 60, 0.85, 0], // 1838, Bessel
   [101.5, 110.5, 5, 150, 0.85, 0], // Alpha Centauri: 4.37 light-years (moved down: its name clear of the captions)
 ]
-const DIP = 0.25; // seconds of black at each end of a part
+const DIP = 0.25; // half the seconds of a cross-fade between parts (and of black before the end card)
 // The names over the stage, as src/main.js MILKY_BAND_WORDS gives them.
 // The names over the stage, as src/main.js PARALLAX_WORDS gives them (years: a function, set in the page).
 const WORDS = {
@@ -57,6 +57,17 @@ function wordsIn(lang) {
     await p.goto(`${DEV}fonts/gaegu/400.css`);
     await p.evaluate(async ([dev, words, lang]) => {
       document.documentElement.innerHTML = '<body style="margin:0;width:100vw;height:100vh;background:#000;overflow:hidden"><canvas id="c" style="position:fixed;inset:0;width:100%;height:100%;background:#000"></canvas><div id="dip" style="position:fixed;inset:0;z-index:20;background:#000;opacity:0"></div></body>';
+      // The last frame of the part before, laid over the next part's first moments and faded out
+      // (a cross-fade, not a dip to black: a black screen in the first seconds is where people left
+      // the red-aurora Short, 2026-12-02). Outside the body, which is moved and scaled per part.
+      const prev = document.createElement('img');
+      prev.id = 'prev';
+      prev.style.cssText = 'position:fixed;left:0;top:0;width:100vw;height:100vh;z-index:21;opacity:0;pointer-events:none';
+      document.documentElement.append(prev);
+      const still = document.createElement('img');
+      still.id = 'still';
+      still.style.cssText = 'position:fixed;left:0;top:0;width:100vw;height:100vh;z-index:19;opacity:0;pointer-events:none;object-fit:cover';
+      document.documentElement.append(still);
       document.documentElement.style.background = '#000';
       const m = await import(`${dev}src/render/parallaxStage.js`);
       window.st = m.createParallaxStage(document.getElementById('c'), { maxDpr: 3 });
@@ -75,7 +86,7 @@ function wordsIn(lang) {
     }
     const times = [];
     let n = 0;
-    for (const [k, [from, to, film, down = 0, size = 1, left = 0]] of PARTS.entries()) {
+    for (const [k, [from, to, film, down = 0, size = 1, left = 0, picture]] of PARTS.entries()) {
       const frames = Math.round(film * FPS);
       if (only.length && !only.includes(k + 1)) {
         for (let f = 0; f < frames; f++) times.push(n++ / FPS);
@@ -96,15 +107,35 @@ function wordsIn(lang) {
       }, [down, size, left]);
       // (A few steps into the part before the first frame, so that what it keeps is set.)
       await p.evaluate((T) => { for (let i = 3; i > 0; i--) window.st.update(T - i * 0.03, window.W); }, from);
+      // (Read from disk, so a part drawn again alone still fades from the frame before it.)
+      const before = path.join(out, `${String(n - 1).padStart(5, '0')}.jpg`);
+      const prev = k > 0 && fs.existsSync(before) ? `data:image/jpeg;base64,${fs.readFileSync(before).toString('base64')}` : '';
+      await p.evaluate(async (src) => {
+        const im = document.getElementById('prev');
+        im.style.opacity = '0';
+        if (src) { im.src = src; await im.decode(); }
+      }, prev);
+      const last = k === PARTS.length - 1;
+      // A painting laid over the whole frame for this part, drawn slowly nearer.
+      const still = picture ? `data:image/png;base64,${fs.readFileSync(path.join(__dirname, '..', '..', picture)).toString('base64')}` : '';
+      await p.evaluate(async (src) => {
+        const im = document.getElementById('still');
+        im.style.opacity = src ? '1' : '0';
+        if (src) { im.src = src; await im.decode(); }
+      }, still);
       const peek = Math.floor(frames / 2);
       for (let f = process.env.PEEK ? peek : 0; f < (process.env.PEEK ? peek + 1 : frames); f++) {
         const s = f / FPS;
         const T = from + ((to - from) * s) / film;
-        const dark = Math.max(0, 1 - Math.min(s, film - s - 1 / FPS) / DIP);
-        await p.evaluate(([T, dark]) => {
+        // Black only at the very end, into the end card; between parts the frame before fades out.
+        const dark = last ? Math.max(0, 1 - (film - s - 1 / FPS) / DIP) : 0;
+        const fade = prev ? Math.max(0, 1 - s / (2 * DIP)) : 0;
+        await p.evaluate(([T, dark, fade, T_s, T_film]) => {
           window.st.update(T, window.W);
           document.getElementById('dip').style.opacity = String(dark);
-        }, [T, dark]);
+          document.getElementById('prev').style.opacity = String(fade);
+          document.getElementById('still').style.transform = `scale(${1 + (0.06 * T_s) / T_film})`;
+        }, [T, dark, fade, s, film]);
         await p.screenshot({ path: path.join(out, `${String(n).padStart(5, '0')}.jpg`), type: 'jpeg', quality: 92 });
         times.push(n / FPS);
         n++;

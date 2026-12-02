@@ -20,7 +20,7 @@ const FPS = 30;
 // (All moved down and drawn smaller: the bodies clear of the captions at the top.)
 const PARTS = [
   [150, 164, 6, 260, 0.82, 0], // the title: the newborn Moon, close and large
-  [16, 46, 5, 260, 0.82, 0], // Theia drawing near
+  [38, 46, 5, 260, 0.82, 0, 1.7], // Theia drawing near (its last 8 s before the blow only, where it is already large, and lit brighter: farther off it was a small dim ball on black, where people leave a Short, 2026-12-02)
   [44, 52, 5, 260, 0.82, 0], // the glancing blow
   [52, 64, 5, 260, 0.82, 0], // rock flung out
   [64, 90, 5, 260, 0.82, 0], // the long arm; the light outer rock went out
@@ -29,7 +29,7 @@ const PARTS = [
   [164, 200, 5, 260, 0.82, 0], // the Moon drawing off, the day lengthening
   [206, 236, 5, 260, 0.82, 0], // today's Earth and Moon
 ]
-const DIP = 0.25; // seconds of black at each end of a part
+const DIP = 0.25; // half the seconds of a cross-fade between parts (and of black before the end card)
 (async () => {
   const lang = process.argv[2] || 'ko';
   // (The stage has no words: the same frames in every language.)
@@ -46,6 +46,13 @@ const DIP = 0.25; // seconds of black at each end of a part
     await p.goto(`${DEV}fonts/gaegu/400.css`);
     await p.evaluate(async ([dev, words, lang]) => {
       document.documentElement.innerHTML = '<body style="margin:0;width:100vw;height:100vh;background:#000;overflow:hidden"><canvas id="c" style="position:fixed;inset:0;width:100%;height:100%;background:#000"></canvas><div id="dip" style="position:fixed;inset:0;z-index:20;background:#000;opacity:0"></div></body>';
+      // The last frame of the part before, laid over the next part's first moments and faded out
+      // (a cross-fade, not a dip to black: a black screen in the first seconds is where people left
+      // the red-aurora Short, 2026-12-02). Outside the body, which is moved and scaled per part.
+      const prev = document.createElement('img');
+      prev.id = 'prev';
+      prev.style.cssText = 'position:fixed;left:0;top:0;width:100vw;height:100vh;z-index:21;opacity:0;pointer-events:none';
+      document.documentElement.append(prev);
       document.documentElement.style.background = '#000';
       const m = await import(`${dev}src/render/theiaStage.js`);
       // (The stage draws at the page's own pixels, so the page is the film's full 1080 × 1920.)
@@ -65,7 +72,7 @@ const DIP = 0.25; // seconds of black at each end of a part
     }
     const times = [];
     let n = 0;
-    for (const [k, [from, to, film, down = 0, size = 1, left = 0]] of PARTS.entries()) {
+    for (const [k, [from, to, film, down = 0, size = 1, left = 0, bright = 1]] of PARTS.entries()) {
       const frames = Math.round(film * FPS);
       if (only.length && !only.includes(k + 1)) {
         for (let f = 0; f < frames; f++) times.push(n++ / FPS);
@@ -84,17 +91,31 @@ const DIP = 0.25; // seconds of black at each end of a part
         b.transform = `translate(${-left}px, ${down + ((1 - size) * innerHeight) / 2}px) scale(${size})`;
         window.st.resize();
       }, [down, size, left]);
+      // (Lit brighter where the stage is dim: the whole picture, a part at a time.)
+      await p.evaluate((bright) => { document.getElementById('c').style.filter = bright === 1 ? '' : `brightness(${bright})`; }, bright);
       // (A few steps into the part before the first frame, so that what it keeps is set.)
       await p.evaluate((T) => { for (let i = 3; i > 0; i--) window.st.update(T - i * 0.03, window.W); }, from);
+      // (Read from disk, so a part drawn again alone still fades from the frame before it.)
+      const before = path.join(out, `${String(n - 1).padStart(5, '0')}.jpg`);
+      const prev = k > 0 && fs.existsSync(before) ? `data:image/jpeg;base64,${fs.readFileSync(before).toString('base64')}` : '';
+      await p.evaluate(async (src) => {
+        const im = document.getElementById('prev');
+        im.style.opacity = '0';
+        if (src) { im.src = src; await im.decode(); }
+      }, prev);
+      const last = k === PARTS.length - 1;
       const peek = Math.floor(frames / 2);
       for (let f = process.env.PEEK ? peek : 0; f < (process.env.PEEK ? peek + 1 : frames); f++) {
         const s = f / FPS;
         const T = from + ((to - from) * s) / film;
-        const dark = Math.max(0, 1 - Math.min(s, film - s - 1 / FPS) / DIP);
-        await p.evaluate(([T, dark]) => {
+        // Black only at the very end, into the end card; between parts the frame before fades out.
+        const dark = last ? Math.max(0, 1 - (film - s - 1 / FPS) / DIP) : 0;
+        const fade = prev ? Math.max(0, 1 - s / (2 * DIP)) : 0;
+        await p.evaluate(([T, dark, fade]) => {
           window.st.update(T, window.W);
           document.getElementById('dip').style.opacity = String(dark);
-        }, [T, dark]);
+          document.getElementById('prev').style.opacity = String(fade);
+        }, [T, dark, fade]);
         await p.screenshot({ path: path.join(out, `${String(n).padStart(5, '0')}.jpg`), type: 'jpeg', quality: 92 });
         times.push(n / FPS);
         n++;

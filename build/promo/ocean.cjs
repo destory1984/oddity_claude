@@ -18,7 +18,7 @@ const FPS = 30;
 // (CSS pixels) the stage is moved down, how much smaller it is drawn, and how far it is moved
 // left (the side view's Korea out of the buttons at the right).
 const PARTS = [
-  [1, 17, 6, 60, 0.85, 0], // the title: the Earth today, then molten
+  [1, 17, 6, 60, 0.85, 0, [8.1, 10.1]], // the title: the Earth today, then molten (cut straight from one to the other: the stage's own dip to black between them skipped, 2026-12-02)
   [28, 35, 5, 60, 0.85, 0], // no sea could be there
   [37, 44, 5, 60, 0.85, 0], // water in the rocks
   [46, 53, 5, 100, 1, 0], // volcanic steam turned to rain
@@ -27,7 +27,7 @@ const PARTS = [
   [91, 98, 5, 105, 0.72, 0], // the comet unlike the sea, some meteorites like it (moved down: the photo clear of the captions)
   [100, 107, 5, 60, 0.85, 0], // two roads into the sea, still argued
 ]
-const DIP = 0.25; // seconds of black at each end of a part
+const DIP = 0.25; // half the seconds of a cross-fade between parts (and of black before the end card)
 // The names over the stage, as src/main.js OCEAN_WORDS gives them.
 const WORDS = {
   ko: { sea70: '지구 겉면의 70%가 바다', earthPhoto: '지구 · NASA 블루 마블', magma: '46억 년 전 · 녹은 바위의 지구', theia: '테이아와의 충돌', noSea: '바다가 있을 수 없음', where: '물은 어디에서 왔을까?', inRocks: '첫째 생각: 바위 속의 물', water: '물', hydrogen: '물을 만드는 재료', steam: '화산의 김이 비가 되어', fromSpace: '둘째 생각: 소행성과 혜성이 날라 옴', whileGrowing: '지구가 자라는 동안이나 그 뒤에', fingerprint: '물의 "지문"', light: '보통 물', heavy: '조금 무거운 물', share: '무거운 물의 비율', sea: '지구 바다', comet: '혜성 67P', cometNote: '2014년 로제타 · 그 뒤 다시 잰 값은 엇갈림', bennu: '소행성 베누의 돌 · 2023년 지구로', meteorite: '탄소 품은 소행성의 운석', close: '바다와 비슷함', times3: '약 3배', rocks: '지구가 모은 바위 덩어리', asteroids: '소행성 · 혜성', howMuch: '얼마씩 보탰는지는 아직 논쟁 중', zircon: '44억 년 전의 돌 알갱이', zirconNote: '물과 바위가 만난 흔적', open: '아직 다 풀리지 않은 물음' },
@@ -153,6 +153,13 @@ function wordsIn(lang) {
     await p.goto(`${DEV}fonts/gaegu/400.css`);
     await p.evaluate(async ([dev, words, lang]) => {
       document.documentElement.innerHTML = '<body style="margin:0;width:100vw;height:100vh;background:#000;overflow:hidden"><canvas id="c" style="position:fixed;inset:0;width:100%;height:100%;background:#000"></canvas><div id="dip" style="position:fixed;inset:0;z-index:20;background:#000;opacity:0"></div></body>';
+      // The last frame of the part before, laid over the next part's first moments and faded out
+      // (a cross-fade, not a dip to black: a black screen in the first seconds is where people left
+      // the red-aurora Short, 2026-12-02). Outside the body, which is moved and scaled per part.
+      const prev = document.createElement('img');
+      prev.id = 'prev';
+      prev.style.cssText = 'position:fixed;left:0;top:0;width:100vw;height:100vh;z-index:21;opacity:0;pointer-events:none';
+      document.documentElement.append(prev);
       document.documentElement.style.background = '#000';
       const m = await import(`${dev}src/render/oceanStage.js`);
       window.st = m.createOceanStage(document.getElementById('c'), { maxDpr: 3 });
@@ -171,7 +178,7 @@ function wordsIn(lang) {
     }
     const times = [];
     let n = 0;
-    for (const [k, [from, to, film, down = 0, size = 1, left = 0]] of PARTS.entries()) {
+    for (const [k, [from, to, film, down = 0, size = 1, left = 0, skip]] of PARTS.entries()) {
       const frames = Math.round(film * FPS);
       if (only.length && !only.includes(k + 1)) {
         for (let f = 0; f < frames; f++) times.push(n++ / FPS);
@@ -192,15 +199,30 @@ function wordsIn(lang) {
       }, [down, size, left]);
       // (A few steps into the part before the first frame, so that what it keeps is set.)
       await p.evaluate((T) => { for (let i = 3; i > 0; i--) window.st.update(T - i * 0.03, window.W); }, from);
+      // (Read from disk, so a part drawn again alone still fades from the frame before it.)
+      const before = path.join(out, `${String(n - 1).padStart(5, '0')}.jpg`);
+      const prev = k > 0 && fs.existsSync(before) ? `data:image/jpeg;base64,${fs.readFileSync(before).toString('base64')}` : '';
+      await p.evaluate(async (src) => {
+        const im = document.getElementById('prev');
+        im.style.opacity = '0';
+        if (src) { im.src = src; await im.decode(); }
+      }, prev);
+      const last = k === PARTS.length - 1;
       const peek = Math.floor(frames / 2);
       for (let f = process.env.PEEK ? peek : 0; f < (process.env.PEEK ? peek + 1 : frames); f++) {
         const s = f / FPS;
-        const T = from + ((to - from) * s) / film;
-        const dark = Math.max(0, 1 - Math.min(s, film - s - 1 / FPS) / DIP);
-        await p.evaluate(([T, dark]) => {
+        // (A skipped stretch of the course is jumped over: the part a straight cut there.)
+        const gap = skip ? skip[1] - skip[0] : 0;
+        let T = from + ((to - from - gap) * s) / film;
+        if (skip && T >= skip[0]) T += gap;
+        // Black only at the very end, into the end card; between parts the frame before fades out.
+        const dark = last ? Math.max(0, 1 - (film - s - 1 / FPS) / DIP) : 0;
+        const fade = prev ? Math.max(0, 1 - s / (2 * DIP)) : 0;
+        await p.evaluate(([T, dark, fade]) => {
           window.st.update(T, window.W);
           document.getElementById('dip').style.opacity = String(dark);
-        }, [T, dark]);
+          document.getElementById('prev').style.opacity = String(fade);
+        }, [T, dark, fade]);
         await p.screenshot({ path: path.join(out, `${String(n).padStart(5, '0')}.jpg`), type: 'jpeg', quality: 92 });
         times.push(n / FPS);
         n++;

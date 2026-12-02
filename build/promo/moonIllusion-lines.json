@@ -1,0 +1,155 @@
+{
+ "_": "The Short of 커 보이는 저 달, 사실은 더 작다?, from the course 지평선의 달은 왜 머리 위의 달보다 커 보일까 (build/promo/moonIllusion.cjs, tour.py): each line as 하린 reads it (say) and as the caption shows it (show, \\n where it breaks, <em> in gold). The last line is read over the end card. Storyboard agreed with the user 2026-12-02 (\"다른 언어도 만들고, 한국어 쇼츠 만들어\", \"1.6%로 고치고 그대로 만들어\") with GPT's fact check (assets/codex/moonIllusionShort/check-answer.md).",
+ "ko": [
+  [
+   "지평선에 막 떠오른 보름달, 정말 크죠. 그런데 사진으로 크기를 재 보면, 높이 오른 뒤의 같은 달보다 오히려 조금 작습니다.",
+   "사진으로 재면\n<em>오히려 조금 작다</em>"
+  ],
+  [
+   "같은 카메라로 줌을 바꾸지 않고 찍어 나란히 보면, 사진 속 달은 거의 같은 크기입니다.",
+   "같은 카메라, 같은 줌\n<em>거의 같은 크기</em>"
+  ],
+  [
+   "머리 바로 위까지 오른 달과 견주면, 지평선의 달은 겉보기 지름이 약 1.6% 작습니다. 머리 위의 달이 약 6,300km 더 가깝기 때문이죠.",
+   "머리 위의 달이\n<em>6,300km 더 가깝다</em>"
+  ],
+  [
+   "한쪽 눈을 감고 팔을 쭉 뻗어 보세요. 새끼손가락 끝 하나로 어느 쪽 달이든 가려집니다.",
+   "새끼손가락 하나로\n<em>가려진다</em>"
+  ],
+  [
+   "그럼 왜 크게 보일까요? 달이 아니라 우리 뇌가 만든 착시, 달 착시입니다.",
+   "범인은\n<em>우리 뇌</em>"
+  ],
+  [
+   "한 가지 설명은, 우리가 하늘을 납작한 그릇처럼 느껴 지평선 쪽을 더 멀다고 여긴다는 것입니다. 눈에 들어오는 크기가 같아도, 더 멀다고 느끼면 더 크다고 본다는 거죠.",
+   "하늘은\n<em>납작한 그릇?</em>"
+  ],
+  [
+   "또 지평선의 달 옆에는 건물과 나무가 있지만, 머리 위의 달 둘레에는 텅 빈 하늘뿐입니다.",
+   "옆에 견줄 것이\n<em>있느냐 없느냐</em>"
+  ],
+  [
+   "2,300년도 더 전에 아리스토텔레스도 적어 둔 이 수수께끼를, 과학자들은 아직도 다 풀지 못했습니다.",
+   "2,300년 된\n<em>수수께끼</em>"
+  ],
+  [
+   "지평선의 달은 왜 머리 위의 달보다 커 보일까? 게임 스페이스 오디티에서 만나 보세요.",
+   "지평선의 달은\n왜 머리 위의 달보다\n커 보일까\n게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "A full moon just risen over the horizon looks huge. But measure it in a photo, and it is actually a little smaller than the same Moon once it is high.",
+   "Measured in a photo:\n<em>a little smaller</em>"
+  ],
+  [
+   "Take both photos with the same camera without changing the zoom. Side by side, the Moon looks nearly the same size in both.",
+   "Same camera, same zoom:\n<em>nearly the same size</em>"
+  ],
+  [
+   "Compared with the Moon straight overhead, the Moon on the horizon has an apparent diameter about 1.6% smaller. That's because the Moon overhead is about 6,300 kilometres closer.",
+   "The Moon overhead is\n<em>6,300 km nearer</em>"
+  ],
+  [
+   "Close one eye and stretch out your arm. The tip of your little finger covers either moon.",
+   "One little finger\n<em>covers it</em>"
+  ],
+  [
+   "So why does it look big? Not because of the Moon, but an illusion made by our brain: the moon illusion.",
+   "The culprit:\n<em>our brain</em>"
+  ],
+  [
+   "One explanation is that we perceive the sky as a flattened bowl, making the horizon seem farther away. Even when something looks the same size to the eye, we perceive it as bigger if it seems farther away.",
+   "The sky:\n<em>a flattened bowl?</em>"
+  ],
+  [
+   "And beside the Moon on the horizon stand buildings and trees, while around the Moon overhead there is only empty sky.",
+   "Something to compare\n<em>or nothing at all</em>"
+  ],
+  [
+   "Aristotle wrote about this puzzle more than 2,300 years ago, and scientists still haven't fully solved it.",
+   "A puzzle\n<em>2,300 years old</em>"
+  ],
+  [
+   "Why does the Moon look bigger at the horizon than overhead? Explore this in Space Oddity.",
+   "Why does the Moon\nlook bigger at the horizon\nthan overhead?\nExplore it in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "地平線から昇ったばかりの満月、本当に大きいですよね。でも写真で大きさを測ると、高く昇ったあとの同じ月より、むしろ少し小さいのです。",
+   "写真で測ると\n<em>むしろ少し小さい</em>"
+  ],
+  [
+   "同じカメラでズームを変えずに撮って並べると、写真の中の月はほとんど同じ大きさです。",
+   "同じカメラ、同じズーム\n<em>ほぼ同じ大きさ</em>"
+  ],
+  [
+   "真上まで昇った月とくらべると、地平線の月は見かけの直径が約1.6%小さいのです。頭上の月が約6,300km近いからです。",
+   "頭上の月は\n<em>6,300km近い</em>"
+  ],
+  [
+   "片目を閉じて腕をまっすぐ伸ばしてみてください。小指の先ひとつで、どちらの月も隠れます。",
+   "小指ひとつで\n<em>隠れる</em>"
+  ],
+  [
+   "では、なぜ大きく見えるのでしょう？月ではなく、私たちの脳がつくる錯覚、月の錯視です。",
+   "犯人は\n<em>私たちの脳</em>"
+  ],
+  [
+   "ひとつの説明は、私たちが空を浅いお椀のように感じ、地平線のほうを遠く感じるというものです。目に入る大きさが同じでも、遠くにあると感じると、より大きく見えるというのです。",
+   "空は\n<em>浅いお椀？</em>"
+  ],
+  [
+   "また、地平線の月のそばには建物や木がありますが、頭上の月のまわりには何もない空だけです。",
+   "くらべるものが\n<em>あるか、ないか</em>"
+  ],
+  [
+   "2,300年以上前にアリストテレスも書き残したこのなぞは、今も科学者たちによって完全には解き明かされていません。",
+   "2,300年前からの\n<em>なぞ</em>"
+  ],
+  [
+   "地平線の月はなぜ頭上の月より大きく見えるの？ゲーム『Space Oddity』で確かめてみてください。",
+   "地平線の月は\nなぜ頭上の月より\n大きく見えるの？\nゲームで確かめてみて"
+  ]
+ ],
+ "zh": [
+  [
+   "刚从地平线升起的满月，真的好大。可是用照片量一量，它反而比升高后的同一轮月亮还小一点。",
+   "用照片量\n<em>反而小一点</em>"
+  ],
+  [
+   "用同一台相机，保持相同的变焦设置拍下两张照片，并排一看，照片里的月亮几乎一样大。",
+   "同一相机，相同变焦\n<em>几乎一样大</em>"
+  ],
+  [
+   "和升到头顶正上方的月亮相比，地平线上的月亮视直径小约1.6%。因为头顶的月亮近了约6,300公里。",
+   "头顶的月亮\n<em>近了6,300公里</em>"
+  ],
+  [
+   "闭上一只眼，把手臂伸直试试。无论是地平线上的月亮，还是头顶的月亮，都能用小指尖挡住。",
+   "一个小指尖\n<em>就能挡住</em>"
+  ],
+  [
+   "那为什么看起来那么大？不是月亮变了，而是我们的大脑造成的错觉——月亮错觉。",
+   "原来是\n<em>我们的大脑</em>"
+  ],
+  [
+   "一种解释是，我们觉得天空像一只扁平的碗，所以觉得地平线那边更远。眼中看到的大小一样，如果觉得更远，就会觉得它更大。",
+   "天空像\n<em>扁平的碗？</em>"
+  ],
+  [
+   "还有，地平线上的月亮旁边有建筑和树，头顶的月亮周围却只有空荡荡的天空。",
+   "旁边有没有\n<em>可以比较的东西</em>"
+  ],
+  [
+   "两千三百多年前亚里士多德就记下了这个谜题，科学家们至今还没有完全解开。",
+   "两千三百年的\n<em>谜题</em>"
+  ],
+  [
+   "地平线上的月亮为什么看起来比头顶的大？来游戏《Space Oddity》里看看吧。",
+   "地平线上的月亮\n为什么看起来\n比头顶的大？\n来游戏里看看吧"
+  ]
+ ]
+}

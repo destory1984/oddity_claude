@@ -252,6 +252,8 @@ for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(
 const MORE_TITLES = {
   gold: { ko: '내 금반지는\n<em>별에서 왔을까?</em>', en: 'Did My Ring\'s Gold\n<em>Come from the Stars?</em>', ja: '私の金の指輪は\n<em>星から来たの？</em>', zh: '我的金戒指\n<em>来自星星吗？</em>' },
   theia: { ko: '달은 어떻게\n<em>태어났을까?</em>', en: 'How Was\n<em>the Moon Born?</em>', ja: '月はどうやって\n<em>生まれたの？</em>', zh: '月球是\n<em>怎么诞生的？</em>' },
+  // (커 보이는 저 달, 사실은 더 작다?: build/promo/moonIllusion-lines.json; the user, 2026-12-02: "1.6%로 고치고 그대로 만들어".)
+  moonIllusion: { ko: '커 보이는 저 달\n<em>사실은 더 작다?</em>', en: 'That Big Moon\n<em>Is Actually Smaller?</em>', ja: '大きく見えるあの月\n<em>実は小さい？</em>', zh: '看起来很大的月亮\n<em>其实更小？</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {
   for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, `${name}-lines.json`), 'utf8')))) {

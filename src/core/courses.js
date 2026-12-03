@@ -39,7 +39,8 @@ export const COURSES = [
   { id: 'auroraDrift', body: 'earth', lapS: 240, rail: { oval: { latDeg: 65.8, ringDeg: 67, highKm: 420, atKm: 200, aheadDeg: 35, fromDeg: -45, toDeg: 45 }, loops: true, startS: 0, fades: [239.2] }, name: t('오로라 유영'), todo: t('북극을 두른 오로라 고리를 따라 밤하늘을 날며, 강물처럼 길게 이어진 빛의 커튼을 봅니다.') },
   // At the height of the round the user flew; its plane leans to the line of day and night,
   // for the Sun in view puts out the rest (the user, 2026-11-02: "태양이 안 보였으면 좋겠어").
-  { id: 'earthRound', body: 'earth', lapS: 120, radii: 4.31, name: t('지구 한 바퀴'), todo: t('두 분 동안 지구를 한 바퀴 비행합니다. 낮과 밤, 오로라가 차례로 지나갑니다.'),
+  // Half the pace it had (the user, 2026-12-04: "지구 한 바퀴... 회전 속도 절반으로"): 240 s a round.
+  { id: 'earthRound', body: 'earth', lapS: 240, radii: 4.31, name: t('지구 한 바퀴'), todo: t('네 분 동안 지구를 한 바퀴 비행합니다. 낮과 밤, 오로라가 차례로 지나갑니다.'),
     sun: { from: [0.5, 0, -0.87], toward: [0, 1, 0] } },
   // 360 s a lap: the layers last about eight seconds, the Sun about half a minute to come up.
   // In the station's cupola, round the Earth over both poles through day, dusk, night and

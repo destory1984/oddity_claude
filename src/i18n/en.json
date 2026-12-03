@@ -5612,7 +5612,7 @@
  "별빛 편지": "Starlight Letter",
  "배경 음악이 쉰 곡 늘어 백 곡이 되었습니다.": "Fifty new tunes: the music now has a hundred.",
  "목성 곁 모노리스 장면에 슈트라우스의 「차라투스트라는 이렇게 말했다」 첫머리가 흐릅니다.": "The Monolith scene by Jupiter now has the opening of Strauss's Also sprach Zarathustra.",
- "두 분 동안 지구를 한 바퀴 비행합니다. 낮과 밤, 오로라가 차례로 지나갑니다.": "Two minutes round Earth: day, night and the aurora pass in turn.",
+ "네 분 동안 지구를 한 바퀴 비행합니다. 낮과 밤, 오로라가 차례로 지나갑니다.": "Four minutes round Earth: day, night and the aurora pass in turn.",
  "은하수 일주": "Along the Milky Way",
  "은하수가 놓인 평면을 따라 지구 둘레를 비행합니다. 은하 중심에서 출발합니다.": "Round Earth in the plane of the Milky Way, starting from the galaxy's centre.",
  "지구를 돌면서 겨울 밤하늘의 붉은 성운을 봅니다.": "Round Earth, with the red nebula of the winter sky above it.",
@@ -6922,5 +6922,6 @@
  "밤하늘 산책": "Night Sky Walk",
  "배경 음악에 피아노 곡 \"밤하늘 산책\"이 생겼습니다. 조금 빠르고 리듬이 있는 곡입니다.": "New background tune: \"Night Sky Walk\", a piano piece a little quicker, with a rhythm to it.",
  "별빛 녹턴": "Starlight Nocturne",
- "배경 음악에 피아노 곡 \"별빛 녹턴\"이 생겼습니다. 드럼 없이 조용한 곡입니다.": "New background tune: \"Starlight Nocturne\", a quiet piano piece with no drums."
+ "배경 음악에 피아노 곡 \"별빛 녹턴\"이 생겼습니다. 드럼 없이 조용한 곡입니다.": "New background tune: \"Starlight Nocturne\", a quiet piano piece with no drums.",
+ "지구 한 바퀴가 절반 빠르기로 느려져 네 분 동안 돕니다.": "Round the Earth now goes at half the pace: one round takes four minutes."
 }

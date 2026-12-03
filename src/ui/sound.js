@@ -257,7 +257,7 @@ export function createSound({ music } = {}) {
 
   // One stroke of the brushed drums ({ kind, at, volume, pan, hz } from core/music.js), made
   // here from sines and the noise buffer as the other cues are.
-  function drum({ kind, at, volume, pan, hz }, start, out) {
+  function jazzDrum({ kind, at, volume, pan, hz }, start, out) {
     const t = ctx.currentTime + start + at;
     const v = volume * DRUM_VOLUME;
     const panner = ctx.createStereoPanner ? ctx.createStereoPanner() : ctx.createGain();
@@ -327,7 +327,7 @@ export function createSound({ music } = {}) {
       barBuses.push({ out, until: ctx.currentTime + start + BAR_S + 10.1 });
       if (pianoHall) out.connect(pianoHall);
       for (const note of plan.piano) pianoNote(note, start, out);
-      for (const beat of plan.drums) drum(beat, start, out);
+      for (const beat of plan.drums) jazzDrum(beat, start, out);
       return;
     }
     barBuses.push({ out, until: ctx.currentTime + start + BAR_S + 3.1 });

@@ -4,7 +4,7 @@
 // plays recorded piano notes (public/assets/music/piano/, 22 notes, 1.2 MB; CC BY).
 
 import { callFor } from '../core/voice.js';
-import { BAR_S, SUNRISE, NEW_TUNE, barPlan, tuneFor, nextTuneBar, tuneOrder, newTuneFirst, barInOrder, keptMusic, pianoSample, PIANO_SAMPLES } from '../core/music.js';
+import { BAR_S, SUNRISE, NEW_TUNES, barPlan, tuneFor, nextTuneBar, tuneOrder, newTuneFirst, barInOrder, keptMusic, pianoSample, PIANO_SAMPLES } from '../core/music.js';
 
 const MUTE_KEY = 'oddity.muted';
 const MUSIC_KEY = 'oddity.music';
@@ -21,18 +21,20 @@ const HEARD_KEY = 'oddity.heardTune';
 // about twice as loud as the game's, and halved there ("드럼 소리 절반으로").
 const DRUM_VOLUME = 0.25;
 
-// Whether the newest tune (core/music.js NEW_TUNE) has been heard once in this browser.
-function heardNewTune() {
+// Which of the newest tunes (core/music.js NEW_TUNES) have been heard once in this browser:
+// their ids, kept as one string with commas.
+function heardNewTunes() {
   try {
-    return localStorage.getItem(HEARD_KEY) === NEW_TUNE;
+    return (localStorage.getItem(HEARD_KEY) ?? '').split(',').filter(Boolean);
   } catch {
-    return true;
+    return [...NEW_TUNES];
   }
 }
 
-function saveHeardNewTune() {
+function saveHeardNewTune(id) {
   try {
-    localStorage.setItem(HEARD_KEY, NEW_TUNE);
+    const heard = heardNewTunes();
+    if (!heard.includes(id)) localStorage.setItem(HEARD_KEY, [...heard, id].join(','));
   } catch {
     // Not remembered: it leads again next time.
   }
@@ -95,7 +97,7 @@ export function createSound({ music } = {}) {
   let nextBarAt = 0;
   // Bars played so far; the tunes go round in an order drawn afresh each sitting.
   let barNumber = kept?.bar ?? 0;
-  const order = kept?.order ?? newTuneFirst(tuneOrder(), heardNewTune());
+  const order = kept?.order ?? newTuneFirst(tuneOrder(), heardNewTunes());
   let playing = null;
   // The bars still sounding, each through its own gain ({ out, until }), so that a jump
   // to the next tune can fade them out at once.
@@ -1131,7 +1133,7 @@ export function createSound({ music } = {}) {
       const bar = barInOrder(barNumber, order);
       playBar(barPlan(bar, mood), nextBarAt - now);
       playing = tuneFor(bar).name;
-      if (tuneFor(bar).id === NEW_TUNE) saveHeardNewTune();
+      if (NEW_TUNES.includes(tuneFor(bar).id)) saveHeardNewTune(tuneFor(bar).id);
       barNumber += 1;
       nextBarAt += BAR_S;
     },

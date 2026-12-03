@@ -1,4 +1,5 @@
 import { t } from './i18n.js';
+import { LATE_BALLAD } from './pianoBallad.js';
 // Background music, decided here and played by ui/sound.js. No sound files: a slow pad
 // of three notes per bar under a few bell notes, different every bar but always the
 // same for a given bar number. A hundred tunes take turns, each with its own four chords,
@@ -910,6 +911,10 @@ export const TUNES = [
   // last part grows louder, as the recording did. Played from recorded notes of the
   // Salamander Grand Piano (ui/sound.js), not by the pad and bells: see PIANO_SCORE below.
   { id: 'starryPiano', name: t('별밤 피아노'), piano: true },
+  // A second piano tune, a jazz ballad in E flat with no drums (the user, 2026-12-04: "피아노로 다른
+  // 곡 하나 더 만들어봐", of a waltz "곡이 너무 단조로워. 초딩 곡도 아니고", then "발라드도 넣어"). Its notes
+  // are written out whole in core/pianoBallad.js (made by build/piano-ballad.py).
+  { id: 'lateBallad', name: t('늦은 밤의 발라드'), piano: true, played: LATE_BALLAD },
 ];
 
 // The piano tune, bar by bar: [bass, chord (rolled from the bottom), melody [[second, note]]].
@@ -1080,13 +1085,22 @@ export function tuneOrder(random = Math.random) {
   return order;
 }
 
-// The newest tune leads the order until it has once been heard (sound.js keeps whether it
-// has), so a player hears it without waiting out a round of a hundred tunes.
-export const NEW_TUNE = 'starryPiano';
+// The newest tunes lead the order until each has once been heard (sound.js keeps which have:
+// `heard`, a list of ids), so a player hears them without waiting out a round of a hundred.
+export const NEW_TUNES = ['lateBallad', 'starryPiano'];
 export function newTuneFirst(order, heard) {
-  const at = TUNES.findIndex((tune) => tune.id === NEW_TUNE);
-  if (heard || at < 0) return order;
-  return [at, ...order.filter((i) => i !== at)];
+  const first = NEW_TUNES.filter((id) => !heard.includes(id)).map((id) => TUNES.findIndex((tune) => tune.id === id)).filter((at) => at >= 0);
+  if (!first.length) return order;
+  return [...first, ...order.filter((i) => !first.includes(i))];
+}
+
+// A bar of a piano tune whose notes are written out whole (core/pianoBallad.js): near a world
+// all of it; in deep space the bass, each measure's first chord and the melody, softer; on the
+// ground the bass and those chords alone.
+function playedBar(played, k, mood) {
+  const roles = mood === 'near' ? 'bhcmu' : mood === 'deep' ? 'bhm' : 'bh';
+  return played[k].filter((note) => roles.includes(note[4]))
+    .map(([at, midi, volume, length, role]) => ({ midi, at, volume: mood === 'deep' && role === 'm' ? volume * 0.8 : volume, length }));
 }
 
 // Where the music stood when the page was loaded anew for another language: { order, bar }
@@ -1114,6 +1128,7 @@ export function barInOrder(position, order) {
 export function barPlan(bar, mood) {
   const tune = tuneFor(bar);
   // The piano tune: { piano: notes, drums } (pianoBar, drumBar), and no pad, bass or bells.
+  if (tune.played) return { piano: playedBar(tune.played, bar % BARS_PER_TUNE, mood), drums: [] };
   if (tune.piano) return { piano: pianoBar(bar % BARS_PER_TUNE, bar, mood), drums: drumBar(bar % BARS_PER_TUNE, bar, mood) };
   const { bass, pad } = tune.chords[bar % tune.chords.length];
   const octave = mood === 'deep' ? 0.5 : 1;

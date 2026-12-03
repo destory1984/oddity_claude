@@ -1,7 +1,7 @@
 import { test } from 'vitest';
 import assert from 'node:assert/strict';
 import {
-  BAR_S, BARS_PER_TUNE, CHORDS, MELODY, SUNRISE, TUNES, NEW_TUNE, PIANO_SAMPLES, barPlan, moodFor, tuneFor, nextTuneBar, tuneOrder, newTuneFirst, barInOrder, keptMusic, midiOf, pianoSample,
+  BAR_S, BARS_PER_TUNE, CHORDS, MELODY, SUNRISE, TUNES, NEW_TUNES, PIANO_SAMPLES, barPlan, moodFor, tuneFor, nextTuneBar, tuneOrder, newTuneFirst, barInOrder, keptMusic, midiOf, pianoSample,
 } from '../src/core/music.js';
 
 const BARS = BARS_PER_TUNE * TUNES.length;
@@ -16,14 +16,14 @@ test('a bar lasts eight seconds and the four chords come round in order', () => 
   assert.deepEqual(MELODY, [440, 523.25, 587.33, 659.26, 783.99, 880, 1046.5, 1174.66]);
 });
 
-test('a hundred and one tunes take turns, sixteen bars each, and come round again', () => {
-  assert.equal(TUNES.length, 101);
+test('a hundred and two tunes take turns, sixteen bars each, and come round again', () => {
+  assert.equal(TUNES.length, 102);
   assert.equal(BARS_PER_TUNE, 16);
   assert.deepEqual(TUNES.map((t) => t.name), ['오르골', '새벽', '먼 바다', '자장가', '별무리', '깊은 밤', '유영', '빗방울', '가야금', '오로라', '회전목마',
     '눈송이', '등불', '달빛 왈츠', '풀밭', '시계탑', '모닥불', '은하수', '반딧불',
     '샛별', '꼬리별', '고래자리', '은빛 비', '목성의 띠', '토성 고리', '얼음 달', '모래바람', '등대', '종이학', '바람개비', '별똥비', '오솔길', '물수제비', '할머니 마루', '수첩 한 장', '해바라기', '첫눈', '봄비', '저녁놀', '연못', '나비', '고요의 바다', '붉은 행성', '우주정거장', '별자리', '은하 건너', '꿈길', '소라 껍데기', '귀갓길', '창백한 푸른 점',
-    '달무리', '초승달', '그믐달', '보름달', '일식의 그늘', '태양풍 너머', '오르트 구름', '명왕성의 하트', '타이탄의 호수', '유로파의 바다', '보이저', '먼 신호', '다락방 무전기', '다락방', '밤바다', '파도 소리', '바닷가 마을', '갈매기', '빛의 커튼', '은행잎', '낙엽', '고드름', '매화', '민들레 홀씨', '솔바람', '대나무 숲', '풍경 소리', '고갯마루', '징검다리', '실타래', '뜨개질', '찻잔', '옛날 사진', '편지', '우체통', '기차역', '막차', '골목길', '가로등', '열기구', '종이비행기', '연날리기', '낡은 망원경', '천문대', '궤도', '무중력', '소행성대', '안드로메다', '북극성', '별빛 편지', '별밤 피아노']);
-  assert.equal(new Set(TUNES.map((t) => t.id)).size, 101);
+    '달무리', '초승달', '그믐달', '보름달', '일식의 그늘', '태양풍 너머', '오르트 구름', '명왕성의 하트', '타이탄의 호수', '유로파의 바다', '보이저', '먼 신호', '다락방 무전기', '다락방', '밤바다', '파도 소리', '바닷가 마을', '갈매기', '빛의 커튼', '은행잎', '낙엽', '고드름', '매화', '민들레 홀씨', '솔바람', '대나무 숲', '풍경 소리', '고갯마루', '징검다리', '실타래', '뜨개질', '찻잔', '옛날 사진', '편지', '우체통', '기차역', '막차', '골목길', '가로등', '열기구', '종이비행기', '연날리기', '낡은 망원경', '천문대', '궤도', '무중력', '소행성대', '안드로메다', '북극성', '별빛 편지', '별밤 피아노', '늦은 밤의 발라드']);
+  assert.equal(new Set(TUNES.map((t) => t.id)).size, 102);
   assert.equal(tuneFor(0).id, 'box');
   assert.equal(tuneFor(15).id, 'box');
   assert.equal(tuneFor(16).id, 'dawn');
@@ -32,7 +32,7 @@ test('a hundred and one tunes take turns, sixteen bars each, and come round agai
   assert.equal(tuneFor(10 * 16).id, 'carousel');
   assert.equal(tuneFor(11 * 16).id, 'snow');
   assert.equal(tuneFor(19 * 16 - 1).id, 'firefly');
-  assert.equal(tuneFor(BARS - 1).id, 'starryPiano');
+  assert.equal(tuneFor(BARS - 1).id, 'lateBallad');
   assert.equal(tuneFor(BARS).id, 'box');
   // Skipping ahead lands on the first bar of the following tune.
   assert.equal(nextTuneBar(0), 16);
@@ -224,11 +224,33 @@ test('the piano tune plays its sixteen bars from recorded notes, softer away fro
   assert.deepEqual(pianoSample(midiOf('D#4')), { name: 'Ds4', rate: 1 });
 });
 
-test('the newest tune leads the order until it has been heard once', () => {
+test('the newest tunes lead the order until each has been heard once', () => {
   const order = tuneOrder(() => 0.3);
-  const at = TUNES.findIndex((t) => t.id === NEW_TUNE);
-  const led = newTuneFirst(order, false);
-  assert.equal(led[0], at);
+  const at = (id) => TUNES.findIndex((t) => t.id === id);
+  assert.deepEqual(NEW_TUNES, ['lateBallad', 'starryPiano']);
+  const led = newTuneFirst(order, []);
+  assert.deepEqual(led.slice(0, 2), [at('lateBallad'), at('starryPiano')]);
   assert.deepEqual([...led].sort((a, b) => a - b), TUNES.map((_, i) => i));
-  assert.equal(newTuneFirst(order, true), order);
+  assert.equal(newTuneFirst(order, ['starryPiano'])[0], at('lateBallad'));
+  assert.equal(newTuneFirst(order, ['starryPiano', 'lateBallad']), order);
+});
+
+test('the ballad plays its written notes, fewer away from worlds, and has no drums', () => {
+  const first = TUNES.findIndex((t) => t.id === 'lateBallad') * BARS_PER_TUNE;
+  const count = { near: 0, deep: 0, surface: 0 };
+  for (const mood of ['near', 'deep', 'surface']) {
+    for (let k = 0; k < BARS_PER_TUNE; k++) {
+      const plan = barPlan(first + k, mood);
+      assert.equal(plan.drums.length, 0);
+      const times = plan.piano.map((n) => n.at);
+      assert.deepEqual(times, [...times].sort((a, b) => a - b));
+      for (const n of plan.piano) {
+        assert.ok(n.midi >= midiOf('A1') && n.midi <= midiOf('C7') && n.at >= 0 && n.at < BAR_S && n.volume > 0 && n.volume <= 0.8 && n.length >= 0.5 && n.length <= 7, JSON.stringify(n));
+      }
+      assert.ok(plan.piano.length >= 2, `${mood} ${k}`);
+      count[mood] += plan.piano.length;
+    }
+  }
+  assert.equal(count.near, 378);
+  assert.ok(count.deep < count.near && count.surface < count.deep);
 });

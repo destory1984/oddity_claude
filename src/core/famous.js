@@ -49,7 +49,7 @@ export const FAMOUS = {
   plutoCharon: {
     file: 'famous/plutoCharon.webp',
     name: t('명왕성과 카론'),
-    by: t('뉴허라이즌스, 2015년 7월 14일'),
+    by: t('뉴호라이즌스, 2015년 7월 14일'),
     credit: 'NASA/JHUAPL/SwRI',
     note: t('색을 강조한 사진 둘을 붙인 것이다. 크기의 비는 맞고, 둘 사이는 실제보다 가깝게 놓았다.'),
   },

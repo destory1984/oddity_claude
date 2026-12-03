@@ -35,10 +35,10 @@ export const STORIES = [
     text: t('13년 동안 토성을 돈 카시니는 2017년 9월 15일 토성 대기로 뛰어들어 타 버렸습니다.'),
   },
   {
-    id: 'newHorizons', name: t('뉴허라이즌스의 최근접'), nameEn: 'New Horizons', year: 2015,
+    id: 'newHorizons', name: t('뉴호라이즌스의 최근접'), nameEn: 'New Horizons', year: 2015,
     type: 'near', target: 'pluto', withinKm: 12500,
     hint: t('명왕성 표면 12,500km 안을 지나기'),
-    text: t('2015년 7월 14일, 9년 반을 날아온 뉴허라이즌스가 명왕성을 12,500km 거리로 스쳐 갔습니다.'),
+    text: t('2015년 7월 14일, 9년 반을 날아온 뉴호라이즌스가 명왕성을 12,500km 거리로 스쳐 갔습니다.'),
   },
   {
     id: 'giotto', name: t('지오토의 혜성 통과'), nameEn: 'Giotto', year: 1986,
@@ -203,7 +203,7 @@ const FAR_PLACES = [
   ['venera13', t('베네라 13호 착륙지'), 'Venera 13', 1982, 'venus', t('금성'), -7.5, -57, -57, 150, false,
     t('1982년 3월 1일 금성에 내려 127분을 버텼습니다. 금성 표면의 첫 컬러 사진을 찍었습니다.')],
   ['tombaughRegio', t('명왕성의 하트, 톰보 지역'), 'Tombaugh Regio', 2015, 'pluto', t('명왕성'), 18, 178, -2, 500, true,
-    t('2015년 뉴허라이즌스가 찍은 하트 모양의 밝은 땅입니다. 명왕성을 찾은 톰보의 이름을 붙였습니다.')],
+    t('2015년 뉴호라이즌스가 찍은 하트 모양의 밝은 땅입니다. 명왕성을 찾은 톰보의 이름을 붙였습니다.')],
   ['hexagon', t('토성 북극의 육각형'), "Saturn's Hexagon", 1981, 'saturn', t('토성'), 78, 0, 0, 15000, true,
     t('1981년 보이저 2호의 사진에 토성 북극의 여섯 변짜리 구름 띠가 찍혔습니다. 한 변이 지구 지름보다 깁니다.')],
   ['naro', t('나로우주센터'), 'Naro Space Center', 2022, 'earth', t('지구'), 34.43, 127.53, 127.53, 40, false,

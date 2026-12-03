@@ -130,7 +130,7 @@ export const CRAFT = [
     intro: t('팰컨 헤비의 첫 발사에 실려 올라간 빨간 전기차입니다. 운전석에 우주복 마네킹 스타맨이 앉아, 557일에 한 바퀴씩 태양을 돕니다.'),
   },
   {
-    id: 'newHorizons', name: t('뉴허라이즌스'), nameEn: 'New Horizons', kind: 'craft', parent: null, au: 63, kmPerS: 13.7, lonDeg: 293, latDeg: 2,
+    id: 'newHorizons', name: t('뉴호라이즌스'), nameEn: 'New Horizons', kind: 'craft', parent: null, au: 63, kmPerS: 13.7, lonDeg: 293, latDeg: 2,
     launched: 2006,
     intro: t('2015년 명왕성을 처음으로 가까이에서 찍었습니다. 그 뒤 카이퍼대의 아로코스를 지나, 지금도 초속 14km로 태양계를 떠나고 있습니다.'),
   },

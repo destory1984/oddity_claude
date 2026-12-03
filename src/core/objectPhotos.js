@@ -37,8 +37,8 @@ export const OBJECT_PHOTOS = {
   neptune: { file: 'neptune.webp', caption: t('1989년 8월, 보이저 2호가 지나가며 찍은 해왕성. 가운데 왼쪽의 검은 얼룩이 대흑점입니다.'), credit: 'NASA/JPL' },
   triton: { file: 'triton.webp', caption: t('1989년, 보이저 2호가 찍은 사진을 이어 붙인 트리톤. 아래쪽 분홍빛 땅은 남극의 얼음입니다.'), credit: 'NASA/JPL/USGS' },
   ceres: { file: 'ceres.webp', caption: t('돈 탐사선이 찍은 세레스. 밝은 점들은 오카토르 충돌구에 남은 소금입니다.'), credit: 'NASA/JPL-Caltech/UCLA/MPS/DLR/IDA' },
-  pluto: { file: 'pluto.webp', caption: t('2015년 7월, 뉴허라이즌스가 지나가며 찍은 명왕성. 하트 모양의 밝은 평원이 보입니다.'), credit: 'NASA/JHUAPL/SwRI' },
-  charon: { file: 'charon.webp', caption: t('2015년 7월, 뉴허라이즌스가 찍은 카론. 북극 둘레의 붉은 땅은 "모르도르"라 불립니다.'), credit: 'NASA/JHUAPL/SwRI' },
+  pluto: { file: 'pluto.webp', caption: t('2015년 7월, 뉴호라이즌스가 지나가며 찍은 명왕성. 하트 모양의 밝은 평원이 보입니다.'), credit: 'NASA/JHUAPL/SwRI' },
+  charon: { file: 'charon.webp', caption: t('2015년 7월, 뉴호라이즌스가 찍은 카론. 북극 둘레의 붉은 땅은 "모르도르"라 불립니다.'), credit: 'NASA/JHUAPL/SwRI' },
   halley: { file: 'halley.webp', caption: t('1986년 3월, 유럽의 조토 탐사선이 찍은 핼리 혜성의 핵. 혜성의 핵을 처음으로 가까이서 찍은 사진입니다.'), credit: 'ESA/MPS (CC BY-SA 3.0 IGO)' },
   haleBopp: { file: 'haleBopp.webp', caption: t('1997년 3월 29일, 땅에서 찍은 헤일-밥 혜성. 푸른 이온 꼬리와 흰 먼지 꼬리가 갈라져 보입니다.'), credit: 'Philipp Salzgeber (CC BY-SA 2.0 AT)' },
   churyumov: { file: 'churyumov.webp', caption: t('2014년 9월, 로제타가 찍은 67P 혜성. 작은 덩이와 큰 덩이가 붙은 오리 모양입니다.'), credit: 'ESA/Rosetta/NAVCAM (CC BY-SA 3.0 IGO)' },
@@ -64,9 +64,9 @@ export const OBJECT_PHOTOS = {
   haumea: { file: 'haumea.webp', caption: t('하우메아를 그린 그림. 2017년에 잰 크기와 고리를 바탕으로 그렸습니다. 가까이서 찍은 사진은 아직 없습니다.'), credit: 'Kevin Gill (CC BY 2.0)' },
   makemake: { file: 'makemake.webp', caption: t('2015년 4월 허블 우주망원경이 찍은 마케마케. 밝은 빛 바로 위에 아주 희미한 위성이 숨어 있습니다.'), credit: 'NASA, ESA, A. Parker and M. Buie (SwRI), W. Grundy, K. Noll (public domain)' },
   sedna: { file: 'sedna.webp', caption: t('세드나의 땅에서 본 한낮의 하늘을 상상해 그린 그림. 태양은 밝은 별 하나만큼 작습니다. 실제 사진에서는 점 하나로만 보입니다.'), credit: 'NASA, ESA and Adolf Schaller (public domain)' },
-  arrokoth: { file: 'arrokoth.webp', caption: t('2019년 1월 1일 뉴허라이즌스가 곁을 지나며 찍은 아로코스. 흑백 사진에 색을 입혔습니다.'), credit: 'NASA/JHUAPL/SwRI, Roman Tkachenko (public domain)',
+  arrokoth: { file: 'arrokoth.webp', caption: t('2019년 1월 1일 뉴호라이즌스가 곁을 지나며 찍은 아로코스. 흑백 사진에 색을 입혔습니다.'), credit: 'NASA/JHUAPL/SwRI, Roman Tkachenko (public domain)',
     shots: [
-      { file: 'arrokoth-shot1.webp', title: t('떠나며 본 아로코스'), caption: t('2019년 1월 1일 곁을 지나 멀어지던 뉴허라이즌스가 찍은 아로코스. 햇빛을 받은 가장자리만 초승달처럼 빛나, 두 덩이가 생각보다 납작하다는 것이 드러났습니다.'), credit: 'NASA/JHUAPL/SwRI/NOAO (public domain)' },
+      { file: 'arrokoth-shot1.webp', title: t('떠나며 본 아로코스'), caption: t('2019년 1월 1일 곁을 지나 멀어지던 뉴호라이즌스가 찍은 아로코스. 햇빛을 받은 가장자리만 초승달처럼 빛나, 두 덩이가 생각보다 납작하다는 것이 드러났습니다.'), credit: 'NASA/JHUAPL/SwRI/NOAO (public domain)' },
     ] },
   hyperion: { file: 'hyperion.webp', caption: t('2005년 9월 카시니가 찍은 히페리온. 실제 색에 가깝게 맞춘 사진입니다.'), credit: 'NASA/JPL/SSI, Gordan Ugarkovic (public domain)',
     shots: [

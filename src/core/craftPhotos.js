@@ -42,7 +42,7 @@ export const CRAFT_PHOTOS = {
     craft: { file: 'cassini-craft.webp', caption: t('1997년 발사 전, 지상에서 시험 중인 카시니.'), credit: 'NASA' },
   },
   newHorizons: {
-    craft: { file: 'newHorizons-craft.webp', caption: t('2006년에 떠나 2015년 명왕성 곁을 지나간 뉴허라이즌스.'), credit: 'NOIRLab/NSF/AURA/NASA (CC BY 4.0)' },
+    craft: { file: 'newHorizons-craft.webp', caption: t('2006년에 떠나 2015년 명왕성 곁을 지나간 뉴호라이즌스.'), credit: 'NOIRLab/NSF/AURA/NASA (CC BY 4.0)' },
   },
   parker: {
     craft: { file: 'parker-craft.webp', caption: t('2018년에 떠나 태양의 대기 속으로 들어가는 파커 태양 탐사선.'), credit: 'NASA/Johns Hopkins APL/Steve Gribben' },

@@ -1,0 +1,139 @@
+{
+ "_": "The Short 잴 때마다 가벼워진 행성, 명왕성 (build/promo/plutoMass.cjs): [what 하린 reads, its caption]; the last over the end card. Storyboard B agreed with the user 2026-12-03 (\"B로 해\", \"응 그대로 만들어\") after GPT's fact check, assets/codex/plutoShort/check1-answer.md.",
+ "ko": [
+  [
+   "명왕성은 한때, 추정 무게가 점점 작아지던 행성이었습니다.",
+   "점점 작아진\n<em>명왕성의 추정 무게</em>"
+  ],
+  [
+   "발견 이듬해인 1931년엔, 지구만큼 무겁다는 계산도 나왔습니다.",
+   "1931년 계산\n<em>지구만큼 무겁다</em>"
+  ],
+  [
+   "그런데 추정치는 계속 줄었습니다. 1971년엔 지구의 약 10분의 1.",
+   "계속 줄어든 추정치\n<em>지구의 약 10분의 1</em>"
+  ],
+  [
+   "1978년, 위성 카론으로 재 보니 카론까지 합쳐도 지구의 약 600분의 1. 달보다 가벼웠죠.",
+   "카론까지 합쳐도\n<em>지구의 약 600분의 1</em>"
+  ],
+  [
+   "1980년, 두 과학자가 학술지에 농담 글을 냈습니다. \"이 추세면 1984년에 명왕성이 사라진다!\"",
+   "1980년 농담 글\n<em>\"1984년에 사라진다!\"</em>"
+  ],
+  [
+   "2006년, 국제천문연맹이 행성의 기준을 정하면서 명왕성은 왜소행성이 됐습니다.",
+   "2006년 행성의 기준\n<em>명왕성은 왜소행성</em>"
+  ],
+  [
+   "명왕성은 그대로 있었죠. 2015년, 뉴호라이즌스호가 하트 모양 지형을 찍었습니다.",
+   "사라지지 않았다\n<em>2015년, 하트 지형</em>"
+  ],
+  [
+   "명왕성은 왜 행성 자리에서 내려왔을까? 게임 스페이스 오디티에서 만나 보세요.",
+   "명왕성은 왜\n행성 자리에서 내려왔을까\n게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "Pluto was once a planet whose estimated mass kept getting smaller.",
+   "Its mass guess\n<em>kept shrinking</em>"
+  ],
+  [
+   "In 1931, the year after it was found, one calculation even made it as heavy as Earth.",
+   "1931 calculation:\n<em>as heavy as Earth</em>"
+  ],
+  [
+   "But the estimates kept falling. By 1971, about a tenth of Earth's mass.",
+   "Estimates fell\n<em>to about 1/10</em>"
+  ],
+  [
+   "In 1978, its moon Charon gave a new answer: even with Charon included, about one six-hundredth of Earth. Lighter than our Moon.",
+   "Even with Charon\n<em>about 1/600</em>"
+  ],
+  [
+   "In 1980, two scientists published a joke in a journal: 'At this rate, Pluto will vanish in 1984!'",
+   "A 1980 joke:\n<em>\"Gone by 1984!\"</em>"
+  ],
+  [
+   "In 2006, the International Astronomical Union defined what a planet is, and Pluto became a dwarf planet.",
+   "2006: a new rule\n<em>a dwarf planet</em>"
+  ],
+  [
+   "But Pluto was still there. In 2015, New Horizons photographed its heart-shaped region.",
+   "Still there\n<em>heart-shaped land</em>"
+  ],
+  [
+   "Why is Pluto no longer a planet? Explore this in Space Oddity.",
+   "Why is Pluto\nno longer a planet?\nExplore it in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "冥王星は、かつて質量の推定値がどんどん小さくなっていった惑星です。",
+   "どんどん小さくなった\n<em>冥王星の推定質量</em>"
+  ],
+  [
+   "発見の翌年、1931年には、地球ほど重いという計算も出ました。",
+   "1931年の計算\n<em>地球ほど重い</em>"
+  ],
+  [
+   "ところが推定値は下がり続けました。1971年には地球の約10分の1。",
+   "下がり続けた推定値\n<em>地球の約10分の1</em>"
+  ],
+  [
+   "1978年、衛星カロンを使って測ると、カロンを合わせても地球の約600分の1。月より軽かったのです。",
+   "カロンを合わせても\n<em>地球の約600分の1</em>"
+  ],
+  [
+   "1980年、二人の科学者が学術誌にジョークを載せました。「この調子なら、1984年に冥王星は消える！」",
+   "1980年のジョーク\n<em>「1984年に消滅！」</em>"
+  ],
+  [
+   "2006年、国際天文学連合が惑星の基準を決め、冥王星は準惑星になりました。",
+   "2006年 惑星の基準\n<em>冥王星は準惑星に</em>"
+  ],
+  [
+   "でも冥王星は消えませんでした。2015年、ニュー・ホライズンズがハート形の地形を撮影しました。",
+   "消えなかった\n<em>2015年、ハート形</em>"
+  ],
+  [
+   "冥王星はなぜ惑星から外れたの？ゲーム『Space Oddity』で確かめてみてください。",
+   "冥王星はなぜ\n惑星から外れたの？\nゲームで確かめてみて"
+  ]
+ ],
+ "zh": [
+  [
+   "冥王星曾是一颗行星，但它的质量估计值却越来越小。",
+   "越来越小的\n<em>冥王星估算质量</em>"
+  ],
+  [
+   "发现后的第二年，也就是1931年，甚至有计算认为它和地球一样重。",
+   "1931年的计算\n<em>和地球一样重</em>"
+  ],
+  [
+   "可是估算值不断下降。到1971年，只有地球的十分之一左右。",
+   "估算值不断下降\n<em>约为地球的1/10</em>"
+  ],
+  [
+   "1978年，人们借助卫星卡戎测量，连卡戎算在内，也只有地球的约六百分之一，比月球还轻。",
+   "连卡戎算在内\n<em>约为地球的1/600</em>"
+  ],
+  [
+   "1980年，两位科学家在学术期刊上发表了一篇玩笑文章：“照这个趋势，冥王星1984年就会消失！”",
+   "1980年的玩笑\n<em>“1984年消失！”</em>"
+  ],
+  [
+   "2006年，国际天文学联合会制定了行星的标准，冥王星成了矮行星。",
+   "2006年 行星的标准\n<em>冥王星成了矮行星</em>"
+  ],
+  [
+   "但冥王星依然在那里。2015年，新视野号拍下了它心形的地貌。",
+   "并没有消失\n<em>2015年，心形地貌</em>"
+  ],
+  [
+   "冥王星为什么不再是行星？来游戏《Space Oddity》里看看吧。",
+   "冥王星为什么\n不再是行星？\n来游戏里看看吧"
+  ]
+ ]
+}

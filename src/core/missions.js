@@ -131,7 +131,7 @@ export const MISSIONS = [
   {
     id: 'plutoCharon',
     name: t('명왕성과 카론'),
-    hint: t('명왕성 표면 50,000km 안에서 명왕성과 카론을 한 화면에 (뉴허라이즌스, 2015년)'),
+    hint: t('명왕성 표면 50,000km 안에서 명왕성과 카론을 한 화면에 (뉴호라이즌스, 2015년)'),
     check: (s) => s.distanceToSurface('pluto') <= 50000 && s.seen('pluto') && s.seen('charon'),
   },
   {

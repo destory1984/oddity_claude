@@ -1,9 +1,10 @@
 // Synthesized game sounds (Web Audio): every cue is built from oscillators and a noise
 // buffer, but one: star dust's sprinkle is a wave breaking on a shore, a recording
-// (public/assets/sounds/stardust.mp3, 1.9 s, 24 KB; CC BY, THIRD-PARTY.md).
+// (public/assets/sounds/stardust.mp3, 1.9 s, 24 KB; CC BY, THIRD-PARTY.md). The piano tune
+// plays recorded piano notes (public/assets/music/piano/, 22 notes, 1.2 MB; CC BY).
 
 import { callFor } from '../core/voice.js';
-import { BAR_S, SUNRISE, barPlan, tuneFor, nextTuneBar, tuneOrder, barInOrder, keptMusic } from '../core/music.js';
+import { BAR_S, SUNRISE, NEW_TUNE, barPlan, tuneFor, nextTuneBar, tuneOrder, newTuneFirst, barInOrder, keptMusic, pianoSample, PIANO_SAMPLES } from '../core/music.js';
 
 const MUTE_KEY = 'oddity.muted';
 const MUSIC_KEY = 'oddity.music';
@@ -11,6 +12,31 @@ const MUSIC_KEY = 'oddity.music';
 const PAD_VOLUME = 0.02;
 const BASS_VOLUME = 0.03;
 const MASTER_VOLUME = 0.8;
+// The piano tune about as loud as the others, a little under (2 dB, measured on a turn of
+// each against the music box).
+const PIANO_VOLUME = 0.65;
+const HEARD_KEY = 'oddity.heardTune';
+// The drums of the piano tune, against the piano: from the trial mix the user heard
+// (assets/codex/bgm/jazzy-piano-drums7.mp3), whose drum levels were written for a piano
+// about twice as loud as the game's, and halved there ("드럼 소리 절반으로").
+const DRUM_VOLUME = 0.25;
+
+// Whether the newest tune (core/music.js NEW_TUNE) has been heard once in this browser.
+function heardNewTune() {
+  try {
+    return localStorage.getItem(HEARD_KEY) === NEW_TUNE;
+  } catch {
+    return true;
+  }
+}
+
+function saveHeardNewTune() {
+  try {
+    localStorage.setItem(HEARD_KEY, NEW_TUNE);
+  } catch {
+    // Not remembered: it leads again next time.
+  }
+}
 
 function loadMuted() {
   try {
@@ -69,7 +95,7 @@ export function createSound({ music } = {}) {
   let nextBarAt = 0;
   // Bars played so far; the tunes go round in an order drawn afresh each sitting.
   let barNumber = kept?.bar ?? 0;
-  const order = kept?.order ?? tuneOrder();
+  const order = kept?.order ?? newTuneFirst(tuneOrder(), heardNewTune());
   let playing = null;
   // The bars still sounding, each through its own gain ({ out, until }), so that a jump
   // to the next tune can fade them out at once.
@@ -102,6 +128,7 @@ export function createSound({ music } = {}) {
     for (let i = 0; i < data.length; i++) data[i] = Math.random() * 2 - 1;
     loadDust();
     loadPage();
+    loadPiano();
 
     // Flight: a quiet wind and nothing else (there is no air out here; it is a game).
     // A soft band of noise with a lower one under it, swelling slowly like gusts.
@@ -181,11 +208,128 @@ export function createSound({ music } = {}) {
     }
   }
 
+  // The recorded piano notes by name ('Ds4'), filled in as they arrive, and a small hall for
+  // them: a convolver whose echo is noise dying away over 1.8 s, made here.
+  const pianoBuffers = new Map();
+  let pianoHall = null;
+  function loadPiano() {
+    if (typeof fetch !== 'function') return;
+    for (const { name } of PIANO_SAMPLES) {
+      fetch(`${import.meta.env.BASE_URL}assets/music/piano/${name}.mp3`)
+        .then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(new Error(String(r.status)))))
+        .then((bytes) => new Promise((done, fail) => ctx.decodeAudioData(bytes, done, fail)))
+        .then((buffer) => { pianoBuffers.set(name, buffer); })
+        .catch(() => {});
+    }
+    const length = Math.floor(ctx.sampleRate * 1.8);
+    const echo = ctx.createBuffer(2, length, ctx.sampleRate);
+    for (let c = 0; c < 2; c++) {
+      const data = echo.getChannelData(c);
+      // Silent for the first 20 ms, then noise falling 60 dB over the 1.8 s.
+      for (let i = Math.floor(ctx.sampleRate * 0.02); i < length; i++) data[i] = (Math.random() * 2 - 1) * Math.exp((-6.9 * i) / length) * 0.08;
+    }
+    pianoHall = ctx.createConvolver();
+    pianoHall.buffer = echo;
+    const wet = ctx.createGain();
+    wet.gain.value = 0.25;
+    pianoHall.connect(wet).connect(musicBus);
+  }
+
+  // One piano note: its recording played at the speed that makes `midi`, let go after
+  // `length` seconds (a 0.4 s release, as a damper falls).
+  function pianoNote({ midi, at, volume, length }, start, out) {
+    const { name, rate } = pianoSample(midi);
+    const buffer = pianoBuffers.get(name);
+    if (!buffer) return;
+    const t = ctx.currentTime + start + at;
+    const src = ctx.createBufferSource();
+    src.buffer = buffer;
+    src.playbackRate.value = rate;
+    const env = ctx.createGain();
+    const end = t + Math.min(length, buffer.duration / rate);
+    env.gain.setValueAtTime(volume * PIANO_VOLUME, t);
+    env.gain.setValueAtTime(volume * PIANO_VOLUME, Math.max(t, end - 0.4));
+    env.gain.linearRampToValueAtTime(0.0001, end);
+    src.connect(env).connect(out);
+    src.start(t);
+    src.stop(end + 0.05);
+  }
+
+  // One stroke of the brushed drums ({ kind, at, volume, pan, hz } from core/music.js), made
+  // here from sines and the noise buffer as the other cues are.
+  function drum({ kind, at, volume, pan, hz }, start, out) {
+    const t = ctx.currentTime + start + at;
+    const v = volume * DRUM_VOLUME;
+    const panner = ctx.createStereoPanner ? ctx.createStereoPanner() : ctx.createGain();
+    if (panner.pan) panner.pan.value = pan;
+    panner.connect(out);
+    const noise = (type, freq, q, attack, length, level) => {
+      const src = ctx.createBufferSource();
+      src.buffer = noiseBuffer;
+      const filter = ctx.createBiquadFilter();
+      filter.type = type;
+      filter.frequency.value = freq;
+      filter.Q.value = q;
+      const env = ctx.createGain();
+      env.gain.setValueAtTime(0.0001, t);
+      env.gain.linearRampToValueAtTime(level, t + attack);
+      env.gain.exponentialRampToValueAtTime(0.0001, t + attack + length);
+      src.connect(filter).connect(env).connect(panner);
+      src.start(t, Math.random());
+      src.stop(t + attack + length + 0.05);
+    };
+    const ring = (freqs, attack, length, level) => {
+      const env = ctx.createGain();
+      env.gain.setValueAtTime(0.0001, t);
+      env.gain.linearRampToValueAtTime(level, t + attack);
+      env.gain.exponentialRampToValueAtTime(0.0001, t + attack + length);
+      env.connect(panner);
+      for (const f of freqs) {
+        const osc = ctx.createOscillator();
+        osc.frequency.value = f;
+        osc.connect(env);
+        osc.start(t);
+        osc.stop(t + attack + length + 0.05);
+      }
+    };
+    const thump = (from, to, length, level) => {
+      const osc = ctx.createOscillator();
+      osc.frequency.setValueAtTime(from, t);
+      osc.frequency.exponentialRampToValueAtTime(to, t + 0.12);
+      const env = ctx.createGain();
+      env.gain.setValueAtTime(level, t);
+      env.gain.exponentialRampToValueAtTime(0.0001, t + length);
+      osc.connect(env).connect(panner);
+      osc.start(t);
+      osc.stop(t + length + 0.05);
+    };
+    if (kind === 'ride') {
+      ring([3150, 4280, 5620, 6940, 8230, 9710], 0.003, 1.4, v * 0.1);
+      noise('highpass', 5000, 0.7, 0.003, 1.2, v * 0.5);
+    } else if (kind === 'brush') noise('bandpass', 3500, 0.6, 0.12, 0.35, v);
+    else if (kind === 'hat') noise('highpass', 7000, 0.7, 0.002, 0.08, v);
+    else if (kind === 'kick') thump(88, 48, 0.5, v);
+    else if (kind === 'stick') noise('bandpass', 2600, 1.5, 0.001, 0.05, v);
+    else if (kind === 'tom') thump(hz * 1.25, hz, 0.5, v);
+    else if (kind === 'crash' || kind === 'swell') {
+      const attack = kind === 'swell' ? 1.2 : 0.004;
+      ring([2730, 3910, 5170, 6420, 7980], attack, 2.6, v * 0.06);
+      noise('highpass', 3000, 0.7, attack, 2.6, v * 0.8);
+    }
+  }
+
   // plan from core/music.js barPlan(); start is seconds from now.
   function playBar(plan, start) {
     const out = ctx.createGain();
     out.connect(musicBus);
     barBuses = barBuses.filter((bar) => bar.until > ctx.currentTime);
+    if (plan.piano) {
+      barBuses.push({ out, until: ctx.currentTime + start + BAR_S + 10.1 });
+      if (pianoHall) out.connect(pianoHall);
+      for (const note of plan.piano) pianoNote(note, start, out);
+      for (const beat of plan.drums) drum(beat, start, out);
+      return;
+    }
     barBuses.push({ out, until: ctx.currentTime + start + BAR_S + 3.1 });
     for (const freq of plan.pad) padNote(freq, start, PAD_VOLUME, out);
     tone({ freq: plan.bass, start, length: BAR_S, volume: BASS_VOLUME, out });
@@ -987,6 +1131,7 @@ export function createSound({ music } = {}) {
       const bar = barInOrder(barNumber, order);
       playBar(barPlan(bar, mood), nextBarAt - now);
       playing = tuneFor(bar).name;
+      if (tuneFor(bar).id === NEW_TUNE) saveHeardNewTune();
       barNumber += 1;
       nextBarAt += BAR_S;
     },

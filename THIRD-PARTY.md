@@ -67,6 +67,7 @@
 | `public/assets/spacesuit/raft.webp` | NASA, 1994년 비상 탈출 훈련에서 1인용 구명보트에 탄 엘런 오초아(S94-37520). https://images.nasa.gov/details/S94-37520 | 미국 정부 저작물, 저작권 없음(Public domain). NASA의 사용 지침에 따라 NASA가 이 게임을 보증하는 것처럼 쓰지 않는다. |
 | `public/assets/spacesuit/shuttle.webp` | NASA / Kim Shiflett, 2009년 STS-127 승무원이 발사대로 나서는 사진. https://commons.wikimedia.org/wiki/File:368551main_walkout_full.jpg | 미국 정부 저작물, 저작권 없음(Public domain). NASA의 사용 지침에 따라 NASA가 이 게임을 보증하는 것처럼 쓰지 않는다. |
 | `public/assets/spacesuit/artemis.webp` | NASA / Kim Shiflett, 2026년 4월 1일 아르테미스 2호 발사 날 우주복을 입는 승무원(KSC-20260401-PH-KLS01_0005)을 잘라 줄임. https://commons.wikimedia.org/wiki/File:Artemis_II_Launch_Day,_Crew_Suit-Up_and_Walkout_(KSC-20260401-PH-KLS01_0005).jpg | 미국 정부 저작물, 저작권 없음(Public domain). NASA의 사용 지침에 따라 NASA가 이 게임을 보증하는 것처럼 쓰지 않는다. |
+| `public/assets/music/piano/*.mp3` | Salamander Grand Piano V2(야마하 C5, Alexander Holm 녹음)의 음 22개(A1 → C7, 세 반음마다). Tone.js가 올려 둔 https://github.com/Tonejs/audio/tree/master/salamander 의 mp3를 7초로 자르고 한 줄 소리(64kbps)로 줄였다. | CC BY 3.0 (http://creativecommons.org/licenses/by/3.0/), 지은이 Alexander Holm |
 | `src/core/constellations.js` | d3-celestial의 별자리 선과 이름 자료(constellations.lines.json, constellations.json)를 게임용으로 줄인 것. https://github.com/ofrohn/d3-celestial | BSD 3-Clause, Copyright (c) 2015 Olaf Frohn |
 | `@babylonjs/core` (npm) | https://github.com/BabylonJS/Babylon.js | Apache-2.0 |
 

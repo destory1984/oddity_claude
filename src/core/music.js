@@ -9,11 +9,14 @@ export const BAR_S = 8;
 export const BARS_PER_TUNE = 16;
 
 const STEPS = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
+// 'A4' → 69, 'C4' → 60, 'Bb2' → 46.
+export function midiOf(name) {
+  const [, letter, mark, octave] = name.match(/^([A-G])([#b]?)(\d)$/);
+  return 12 * (Number(octave) + 1) + STEPS[letter] + { '#': 1, b: -1, '': 0 }[mark];
+}
 // 'A4' → 440, 'Bb2' → 116.54, 'F#4' → 369.99.
 function hz(name) {
-  const [, letter, mark, octave] = name.match(/^([A-G])([#b]?)(\d)$/);
-  const midi = 12 * (Number(octave) + 1) + STEPS[letter] + { '#': 1, b: -1, '': 0 }[mark];
-  return Math.round(440 * 2 ** ((midi - 69) / 12) * 100) / 100;
+  return Math.round(440 * 2 ** ((midiOf(name) - 69) / 12) * 100) / 100;
 }
 const chord = (bass, ...pad) => ({ bass: hz(bass), pad: pad.map(hz) });
 const scale = (names) => names.split(' ').map(hz);
@@ -901,7 +904,143 @@ export const TUNES = [
     bell: { length: 2.2, overtone: 3, overtoneVolume: 0.12 },
     motif: [3, 5, 7, 6, 4, 2, 0, 2],
   },
+  // A tune on a real piano, after a recording the user liked (2026-12-04: "음악 좋은데.. 이런
+  // 풍으로 BGM 만들어보자", "피아노 소리로", "진짜 피아노 소리처럼", "3번으로 좀 더 길게 만들어.
+  // 2분 가량", "만들어"). F major with jazz chords (major ninths, elevenths), slow, no drums; its
+  // last part grows louder, as the recording did. Played from recorded notes of the
+  // Salamander Grand Piano (ui/sound.js), not by the pad and bells: see PIANO_SCORE below.
+  { id: 'starryPiano', name: t('별밤 피아노'), piano: true },
 ];
+
+// The piano tune, bar by bar: [bass, chord (rolled from the bottom), melody [[second, note]]].
+// The beat is a second; a note between beats falls two thirds of the way, swung, with the drums
+// (the user, 2026-12-04: "드럼이랑 피아노랑 따로 놀아").
+// Four parts of four bars: the chords, again darker (A minor 7, D minor 9), a turn through
+// B flat major 9, A7 and D minor 9, and the first chords coming home to F major 9.
+const PIANO_SCORE = [
+  ['Bb2', 'A3 D4 E4 A4', [[1, 'A5'], [2.66, 'G5'], [3.66, 'E5'], [5, 'F5']]],
+  ['C3', 'Bb3 D4 G4 A4', [[1, 'G5'], [2.66, 'C6'], [3.66, 'A5'], [5, 'G5']]],
+  ['F2', 'A3 E4 G4 C5', [[1, 'E5'], [2.66, 'G5'], [3.66, 'F5'], [5, 'D5']]],
+  ['G2', 'Bb3 F4 A4 D5', [[1, 'F5'], [2.66, 'A5'], [3.66, 'G5'], [6, 'E5']]],
+  ['Bb2', 'A3 D4 E4 A4', [[1, 'A5'], [2.66, 'G5'], [3.66, 'E5'], [5, 'F5']]],
+  ['C3', 'Bb3 E4 G4 D5', [[1, 'G5'], [2, 'A5'], [3, 'C6'], [5, 'D6']]],
+  ['A2', 'G3 C4 E4 A4', [[1, 'E5'], [2.66, 'C5'], [3.66, 'D5'], [5, 'E5']]],
+  ['D3', 'C4 F4 A4 E5', [[1, 'F5'], [2.66, 'E5'], [3.66, 'D5'], [6, 'A4']]],
+  ['Bb2', 'A3 D4 F4 C5', [[1, 'D5'], [2, 'F5'], [3, 'A5'], [4.66, 'C6']]],
+  ['A2', 'G3 C#4 E4 Bb4', [[1, 'A5'], [2.66, 'G5'], [4, 'E5'], [6, 'C#5']]],
+  ['D3', 'C4 F4 A4 E5', [[1, 'D5'], [2, 'E5'], [3, 'F5'], [4.66, 'A5']]],
+  ['C3', 'Bb3 D4 G4 A4', [[1, 'G5'], [2.66, 'F5'], [4, 'D5'], [6, 'E5']]],
+  ['Bb2', 'A3 D4 E4 A4', [[1, 'A5'], [2.66, 'G5'], [3.66, 'E5'], [5, 'F5']]],
+  ['C3', 'Bb3 D4 G4 A4', [[1, 'G5'], [2.66, 'C6'], [3.66, 'D6'], [5, 'E6']]],
+  ['A2', 'G3 C4 E4 A4', [[1, 'C6'], [2.66, 'A5'], [3.66, 'G5'], [5, 'E5']]],
+  ['F2', 'C3 A3 E4 G4 C5', [[1, 'F5'], [2, 'A5'], [3, 'C6']]],
+];
+// Where an off-beat note falls inside a one-second beat.
+const SWING = 0.66;
+// Brushed jazz drums in the second half of the piano tune only (the user, 2026-12-04: "재즈스러운
+// 드럼을 살짝 넣어보자", "드럼 소리 절반으로", "드럼은 지금의 절반만 들어오게", meaning half the
+// tune, "드럼은 변주가 전혀 없네"): a groove of its own in each bar, brushes before the last
+// part, toms rolling down before the end. Bar (0..15) → its groove.
+const DRUM_PLAN = { 8: 'plain', 9: 'skip', 10: 'stick', 11: 'brushes', 12: 'plain', 13: 'skip', 14: 'toms' };
+
+// The drums in bar `k` of the piano tune: [{ kind, at, volume, pan, hz? }], kind one of ride,
+// brush, hat, kick, stick (the rim), tom, crash, swell (a cymbal rising into the next bar).
+// None on the ground or in deep space.
+function drumBar(k, bar, mood) {
+  if (mood !== 'near') return [];
+  const hits = [];
+  // A hand is never the same twice: a little off in time and in strength.
+  const hit = (kind, at, volume, pan = 0, hz) => {
+    const n = hits.length;
+    hits.push({ kind, at: Math.max(0, at + (chance(bar, n + 700) - 0.5) * 0.012), volume: volume * (0.85 + 0.25 * chance(bar, n + 800)), pan, ...(hz ? { hz } : {}) });
+  };
+  if (k === 7) hit('swell', 6.7, 0.05, 0.4);
+  if (k === 15) {
+    hit('crash', 0, 0.06, 0.4);
+    hit('kick', 0, 0.2);
+  }
+  const groove = DRUM_PLAN[k];
+  if (!groove) return hits.sort((a, b) => a.at - b.at);
+  const lift = k >= 12 ? 1 : 0.85;
+  if (k === 12) hit('crash', 0, 0.07, 0.4);
+  let rides = [0, 2, 4, 6];
+  let pickups = [1, 5];
+  let brushes = [1, 3, 5, 7];
+  let kicks = [0, 4];
+  let sticks = [];
+  let ghosts = [];
+  if (groove === 'skip') {
+    rides = [0, 2, 3 + SWING, 4, 6];
+    pickups = [5];
+    kicks = [0, 2 + SWING];
+    ghosts = [6 + SWING];
+  }
+  if (groove === 'stick') {
+    pickups = [1, 3, 5];
+    brushes = [1, 5];
+    sticks = [3, 7];
+  }
+  if (groove === 'brushes' || groove === 'toms') {
+    rides = [0, 2, 4];
+    pickups = [1];
+    brushes = [1, 3, 5];
+  }
+  for (const at of rides) hit('ride', at, 0.1 * lift * (at === 0 ? 1.25 : 1), 0.35);
+  for (const at of pickups) hit('ride', at + SWING, 0.06 * lift, 0.35);
+  for (const at of brushes) {
+    hit('brush', at, 0.05 * lift, -0.25);
+    hit('hat', at, 0.1 * lift, 0.1);
+  }
+  for (const at of ghosts) hit('brush', at, 0.025 * lift, -0.25);
+  for (const at of kicks) hit('kick', at, (at === 0 ? 0.22 : 0.13) * lift);
+  for (const at of sticks) hit('stick', at, 0.12 * lift, -0.1);
+  if (groove === 'brushes') [6, 6 + SWING, 7, 7 + SWING].forEach((at, j) => hit('brush', at, (0.035 + 0.01 * j) * lift, -0.25));
+  if (groove === 'toms') [[6, 170], [6 + SWING, 150], [7, 125], [7 + SWING, 100]].forEach(([at, hz], j) => hit('tom', at, (0.07 + 0.015 * j) * lift, 0.3 - 0.2 * j, hz));
+  return hits.sort((a, b) => a.at - b.at);
+}
+
+// The notes of F major the melody keeps to; in the last part a note a third below joins some.
+const PIANO_SCALE = 'F4 G4 A4 C5 D5 E5 F5 G5 A5 C6 D6 E6'.split(' ').map(midiOf);
+
+// The recorded piano notes (public/assets/music/piano/<name>.mp3), every third semitone; any
+// other note is the nearest one played a little faster or slower.
+export const PIANO_SAMPLES = ['A1', 'C2', 'D#2', 'F#2', 'A2', 'C3', 'D#3', 'F#3', 'A3', 'C4', 'D#4', 'F#4', 'A4', 'C5', 'D#5', 'F#5', 'A5', 'C6', 'D#6', 'F#6', 'A6', 'C7']
+  .map((name) => ({ name: name.replace('#', 's'), midi: midiOf(name) }));
+// The recorded note to play for MIDI note `midi`, and the speed that turns it into that note.
+export function pianoSample(midi) {
+  let best = PIANO_SAMPLES[0];
+  for (const s of PIANO_SAMPLES) if (Math.abs(s.midi - midi) < Math.abs(best.midi - midi)) best = s;
+  return { name: best.name, rate: 2 ** ((midi - best.midi) / 12) };
+}
+
+// The piano's notes in bar `k` (0..15) of its tune, for `bar` (only for the small, steady
+// unevenness of a hand): [{ midi, at, volume, length }] in time order. Near a world all of it;
+// in deep space the chords and the melody alone, softer; on the ground the chords alone.
+function pianoBar(k, bar, mood) {
+  const [bass, chordNames, melody] = PIANO_SCORE[k];
+  const part = Math.floor(k / 4);
+  const last = k === PIANO_SCORE.length - 1;
+  const lift = 1 + (part === 2 ? 0.1 : 0) + (part === 3 ? 0.25 : 0);
+  const chordNotes = chordNames.split(' ').map(midiOf);
+  const notes = [];
+  const add = (midi, at, volume, length) => notes.push({ midi, at, volume: volume * lift, length });
+  add(midiOf(bass), 0, 0.6, last ? 10 : 9);
+  chordNotes.forEach((m, j) => add(m, 0.02 + 0.045 * j, 0.3, last ? 10 : 8.5));
+  if (mood !== 'surface') {
+    const full = mood === 'near';
+    if (full && !last && (part === 0 || part === 3 || k % 2 === 0)) add(midiOf(bass) + 12, 4, 0.25, 5);
+    if (full && !last && part === 2) [...chordNotes, ...chordNotes].slice(0, 6).forEach((m, j) => add(m, 4 + Math.floor(j / 2) + (j % 2 ? SWING : 0), 0.17, 3));
+    else if (full && !last) chordNotes.slice(2).forEach((m, j) => add(m, 4 + 0.05 * j, 0.17, 5));
+    melody.forEach(([at, name], i) => {
+      const m = midiOf(name);
+      const when = at + (chance(bar, i + 400) - 0.5) * 0.03;
+      add(m, when, (0.42 + 0.1 * chance(bar, i + 500)) * (full ? 1 : 0.8), last ? 8 : 4.5);
+      const below = PIANO_SCALE[PIANO_SCALE.indexOf(m) - 2];
+      if (full && part === 3 && below && chance(bar, i + 600) < 0.5) add(below, when + 0.02, 0.22, 4);
+    });
+  }
+  return notes.sort((a, b) => a.at - b.at);
+}
 
 // How much of a tune's busyness is left in each mood.
 const BUSY = { near: 1, deep: 0.36, surface: 0 };
@@ -941,6 +1080,15 @@ export function tuneOrder(random = Math.random) {
   return order;
 }
 
+// The newest tune leads the order until it has once been heard (sound.js keeps whether it
+// has), so a player hears it without waiting out a round of a hundred tunes.
+export const NEW_TUNE = 'starryPiano';
+export function newTuneFirst(order, heard) {
+  const at = TUNES.findIndex((tune) => tune.id === NEW_TUNE);
+  if (heard || at < 0) return order;
+  return [at, ...order.filter((i) => i !== at)];
+}
+
 // Where the music stood when the page was loaded anew for another language: { order, bar }
 // as sound's musicPlace() gave it (`bar`: bars played so far). Null when it does not fit
 // these tunes, and the music then starts afresh.
@@ -961,9 +1109,12 @@ export function barInOrder(position, order) {
 }
 
 // What to play in bar number `bar`:
-// { bass, pad: [3 Hz], notes: [{ freq, at, volume }], bell: { length, overtone, overtoneVolume } }.
+// { bass, pad: [3 Hz], notes: [{ freq, at, volume }], bell: { length, overtone, overtoneVolume } },
+// or for the piano tune { piano: [{ midi, at, volume, length }], drums: [{ kind, at, volume, pan }] }.
 export function barPlan(bar, mood) {
   const tune = tuneFor(bar);
+  // The piano tune: { piano: notes, drums } (pianoBar, drumBar), and no pad, bass or bells.
+  if (tune.piano) return { piano: pianoBar(bar % BARS_PER_TUNE, bar, mood), drums: drumBar(bar % BARS_PER_TUNE, bar, mood) };
   const { bass, pad } = tune.chords[bar % tune.chords.length];
   const octave = mood === 'deep' ? 0.5 : 1;
   const notes = [];

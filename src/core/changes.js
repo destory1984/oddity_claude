@@ -16,6 +16,8 @@ import { t } from './i18n.js';
 // carry a `link`, an address written after it that can be pressed (the user, 2026-10-14,
 // of the promo video's line: "쇼츠 주소는? 링크도 올려야지").
 export const CHANGES = [
+  { day: '2026-12-04', text: t('우주복은 왜 어떤 것은 하얗고 어떤 것은 주황색일까를 영어, 일본어, 중국어로도 보고 들을 수 있습니다.'), go: { course: 'spacesuit' } },
+  { day: '2026-12-04', text: t('우주 상식에 우주복은 왜 어떤 것은 하얗고 어떤 것은 주황색일까가 생겼습니다. 햇빛과 바다를 봅니다.'), go: { course: 'spacesuit' } },
   { day: '2026-12-03', text: t('명왕성은 왜 행성 자리에서 내려왔을까를 영어, 일본어, 중국어로도 보고 들을 수 있습니다.'), go: { course: 'pluto' } },
   { day: '2026-12-03', text: t('우주 상식에 명왕성은 왜 행성 자리에서 내려왔을까가 생겼습니다. 잴 때마다 가벼워진 명왕성을 봅니다.'), go: { course: 'pluto' } },
   { day: '2026-12-03', text: t('행성들은 왜 모두 같은 방향으로 돌까를 영어, 일본어, 중국어로도 보고 들을 수 있습니다.'), go: { course: 'sameWay' } },

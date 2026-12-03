@@ -46,6 +46,8 @@ if (id === 'moonFigures') { words.north = tr('북유럽'); }
       s.textContent = '* { transition: none !important; }';
       document.head.append(s);
     }, [DEV, mod, fn, id]);
+    // Japanese and Chinese break between any two characters in the game (style.css, html[lang="ja"] *).
+    if (lang === 'ja' || lang === 'zh') await p.evaluate(() => Object.assign(document.getElementById('cap').style, { wordBreak: 'normal', lineBreak: 'strict', overflowWrap: 'anywhere' }));
     const caps = (await p.evaluate(() => window.course.rail.captions.map((x) => [x.at, x.text]))).map(([a, t]) => [a, tr(t)]);
     const lap = await p.evaluate(() => window.course.lapS);
     for (let i = 0; i < 30; i++) { await p.evaluate(([T, w]) => window.st.update(T, w), [20, words]); await p.waitForTimeout(80); }

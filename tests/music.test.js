@@ -89,7 +89,7 @@ test('the same bar always sounds the same', () => {
 test("melody notes come from the tune's five-note scale, inside the bar, and stay quiet", () => {
   for (let bar = 0; bar < BARS; bar++) {
     const tune = tuneFor(bar);
-    if (tune.piano) continue;
+    if (tune.piano || tune.pianoOf) continue;
     for (const mood of ['near', 'deep', 'surface']) {
       const { notes, pad, bass, bell } = barPlan(bar, mood);
       assert.ok(pad.length === 3 && bass > 35 && bass < 140);
@@ -233,6 +233,24 @@ test('the newest tunes lead the order until each has been heard once', () => {
   assert.deepEqual([...led].sort((a, b) => a - b), TUNES.map((_, i) => i));
   assert.equal(newTuneFirst(order, ['starryPiano', 'nightWalk', 'nocturne'])[0], at('lateBallad'));
   assert.equal(newTuneFirst(order, ['starryPiano', 'lateBallad', 'nightWalk', 'nocturne']), order);
+});
+
+test('ten of the tunes are played on the piano: the chord at the head of each bar and the notes the bells would have', () => {
+  assert.deepEqual(TUNES.filter((t) => t.pianoOf).map((t) => t.id),
+    ['lullaby', 'drift', 'carousel', 'waltz', 'campfire', 'paleBlueDot', 'voyager', 'letter', 'andromeda', 'starlightLetter']);
+  for (const tune of TUNES.filter((t) => t.pianoOf)) {
+    const first = TUNES.indexOf(tune) * BARS_PER_TUNE;
+    for (let k = 0; k < BARS_PER_TUNE; k++) {
+      const near = barPlan(first + k, 'near');
+      assert.equal(near.drums.length, 0);
+      assert.equal(near.piano.length, 4 + 3 + near.notes.length, tune.id);
+      for (const n of near.piano) assert.ok(n.midi >= midiOf('A1') && n.midi <= midiOf('C7') && n.at >= 0 && n.at < BAR_S && n.volume > 0 && n.volume <= 0.6, `${tune.id} ${JSON.stringify(n)}`);
+      const times = near.piano.map((n) => n.at);
+      assert.deepEqual(times, [...times].sort((a, b) => a - b));
+      // On the ground the chord alone.
+      assert.equal(barPlan(first + k, 'surface').piano.length, 4);
+    }
+  }
 });
 
 test('the written-out piano tunes play their notes, fewer away from worlds, and have no drums', () => {

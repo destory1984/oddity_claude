@@ -65,7 +65,7 @@ export const TUNES = [
   },
   {
     // F major in threes: a cradle song.
-    id: 'lullaby', name: t('자장가'),
+    id: 'lullaby', name: t('자장가'), pianoOf: true,
     chords: [chord('F2', 'A3', 'C4', 'F4'), chord('D2', 'A3', 'D4', 'F4'), chord('Bb2', 'Bb3', 'D4', 'F4'), chord('C3', 'G3', 'C4', 'E4')],
     melody: scale('C5 D5 F5 G5 A5 C6 D6 F6'),
     slots: [0, 1.33, 2.67, 4, 5.33, 6.67], busy: 0.6,
@@ -91,7 +91,7 @@ export const TUNES = [
   // figure of its own, so they do not sound like the first six with other notes.
   {
     // G major in fives: a slow climb and back down.
-    id: 'drift', name: t('유영'),
+    id: 'drift', name: t('유영'), pianoOf: true,
     chords: [chord('G2', 'G3', 'B3', 'D4'), chord('E2', 'G3', 'B3', 'E4'), chord('C3', 'G3', 'C4', 'E4'), chord('D2', 'A3', 'D4', 'F#4')],
     melody: scale('G4 A4 B4 D5 E5 G5 A5 B5'),
     slots: [0, 1.6, 3.2, 4.8, 6.4], busy: 0.62,
@@ -126,7 +126,7 @@ export const TUNES = [
   },
   {
     // B flat major in threes, up and down like a merry-go-round.
-    id: 'carousel', name: t('회전목마'),
+    id: 'carousel', name: t('회전목마'), pianoOf: true,
     chords: [chord('Bb2', 'Bb3', 'D4', 'F4'), chord('G2', 'G3', 'Bb3', 'D4'), chord('Eb2', 'G3', 'Bb3', 'Eb4'), chord('F2', 'A3', 'C4', 'F4')],
     melody: scale('Bb4 C5 D5 F5 G5 Bb5 C6 D6'),
     slots: [0, 1.33, 2.67, 4, 5.33, 6.67], busy: 0.62,
@@ -153,7 +153,7 @@ export const TUNES = [
   },
   {
     // G minor in threes: a slow waltz.
-    id: 'waltz', name: t('달빛 왈츠'),
+    id: 'waltz', name: t('달빛 왈츠'), pianoOf: true,
     chords: [chord('G2', 'G3', 'Bb3', 'D4'), chord('Eb2', 'G3', 'Bb3', 'Eb4'), chord('Bb2', 'Bb3', 'D4', 'F4'), chord('D2', 'A3', 'D4', 'F#4')],
     melody: scale('G4 Bb4 C5 D5 F5 G5 Bb5 C6'),
     slots: [0, 1.33, 2.67, 4, 5.33, 6.67], busy: 0.55,
@@ -180,7 +180,7 @@ export const TUNES = [
   },
   {
     // E minor, plucked, in pairs with a gap: sparks from a fire.
-    id: 'campfire', name: t('모닥불'),
+    id: 'campfire', name: t('모닥불'), pianoOf: true,
     chords: [chord('E2', 'G3', 'B3', 'E4'), chord('D2', 'A3', 'D4', 'F#4'), chord('C3', 'G3', 'C4', 'E4'), chord('B2', 'F#3', 'B3', 'D4')],
     melody: scale('B4 D5 E5 F#5 G5 B5 D6 E6'),
     slots: [0, 1.5, 2, 3.5, 4, 5.5, 6, 7], busy: 0.45,
@@ -466,7 +466,7 @@ export const TUNES = [
   // One more, the fiftieth again (the user, 2026-10-19: "노래 한 곡 더 넣어").
   {
     // A flat lydian, slow and far: Earth seen from six billion km away.
-    id: 'paleBlueDot', name: t('창백한 푸른 점'),
+    id: 'paleBlueDot', name: t('창백한 푸른 점'), pianoOf: true,
     chords: [chord('G#2', 'G#3', 'C4', 'D#4'), chord('A#2', 'F3', 'A#3', 'D4'), chord('G#2', 'G#3', 'C4', 'D#4'), chord('D#2', 'G3', 'A#3', 'D#4')],
     melody: scale('G#4 A#4 C5 D#5 F5 G#5 A#5 C6'),
     slots: [0, 2.5, 4, 6.5], busy: 0.62,
@@ -562,7 +562,7 @@ export const TUNES = [
   },
   {
     // A mixolydian, steady and going away.
-    id: 'voyager', name: t('보이저'),
+    id: 'voyager', name: t('보이저'), pianoOf: true,
     chords: [chord('A2', 'A3', 'C#4', 'E4'), chord('G2', 'G3', 'B3', 'D4'), chord('D2', 'F#3', 'A3', 'D4'), chord('A2', 'A3', 'C#4', 'E4')],
     melody: scale('A4 B4 C#5 E5 F#5 A5 B5 C#6'),
     slots: [0, 1.5, 3, 4, 5.5, 7], busy: 0.5,
@@ -762,7 +762,7 @@ export const TUNES = [
   },
   {
     // F mixolydian, line after line.
-    id: 'letter', name: t('편지'),
+    id: 'letter', name: t('편지'), pianoOf: true,
     chords: [chord('F2', 'F3', 'A3', 'C4'), chord('D#2', 'G3', 'A#3', 'D#4'), chord('D2', 'F3', 'A3', 'D4'), chord('C3', 'G3', 'C4', 'D#4')],
     melody: scale('F4 G4 A4 C5 D5 F5 G5 A5'),
     slots: [0, 1, 2, 4, 5, 6], busy: 0.5,
@@ -883,7 +883,7 @@ export const TUNES = [
   },
   {
     // B lydian, another galaxy, wide and far.
-    id: 'andromeda', name: t('안드로메다'),
+    id: 'andromeda', name: t('안드로메다'), pianoOf: true,
     chords: [chord('B2', 'F#3', 'B3', 'D#4'), chord('F2', 'F3', 'G#3', 'C#4'), chord('F#2', 'F#3', 'A#3', 'C#4'), chord('D#2', 'F#3', 'A#3', 'D#4')],
     melody: scale('B4 C#5 D#5 F5 F#5 G#5 A#5 B5'),
     slots: [0, 2.5, 4, 6.5], busy: 0.64,
@@ -900,7 +900,7 @@ export const TUNES = [
   },
   {
     // C major in threes, a word from long ago.
-    id: 'starlightLetter', name: t('별빛 편지'),
+    id: 'starlightLetter', name: t('별빛 편지'), pianoOf: true,
     chords: [chord('A2', 'A3', 'C4', 'E4'), chord('F2', 'F3', 'A3', 'C4'), chord('C3', 'G3', 'C4', 'E4'), chord('G2', 'G3', 'B3', 'D4')],
     melody: scale('C5 D5 E5 G5 A5 C6 D6 E6'),
     slots: [0, 1.33, 2.67, 4, 5.33, 6.67], busy: 0.52,
@@ -1154,7 +1154,26 @@ export function barPlan(bar, mood) {
       volume: 0.02 + chance(bar, i + 300) * 0.025,
     });
   });
+  // (notes: the melody as the bells would have it, kept for what reads the tune's notes.)
+  if (tune.pianoOf) return { piano: pianoOfBar(tune.chords[bar % tune.chords.length], notes, mood), drums: [], notes };
   return { bass: bass * octave, pad: pad.map((f) => f * octave), notes, bell: tune.bell };
+}
+
+// Ten of the hundred tunes played on the recorded piano in place of the pad, bass and bells
+// (TUNES pianoOf; the user, 2026-12-04, having heard each beside its piano version: "지금
+// 테스트 중인 10곡은 모두 피아노로 바꿔서 넣어"): the same notes, the chord rolled from the
+// bass at the head of the bar and, near a world, touched again halfway through, for a piano's
+// chord dies away where the pad's was held.
+const midiOfHz = (freq) => Math.round(69 + 12 * Math.log2(freq / 440));
+function pianoOfBar({ bass, pad }, notes, mood) {
+  const out = [{ midi: midiOfHz(bass), at: 0, volume: 0.55, length: 9 }];
+  pad.forEach((freq, j) => out.push({ midi: midiOfHz(freq), at: 0.02 + 0.05 * j, volume: 0.3, length: 8.5 }));
+  if (mood === 'near') {
+    out.push({ midi: midiOfHz(bass) + 12, at: 4, volume: 0.2, length: 5 });
+    pad.slice(1).forEach((freq, j) => out.push({ midi: midiOfHz(freq), at: 4 + 0.05 * j, volume: 0.15, length: 5 }));
+  }
+  for (const note of notes) out.push({ midi: midiOfHz(note.freq), at: note.at, volume: Math.min(0.6, note.volume * 13), length: 4.5 });
+  return out.sort((a, b) => a.at - b.at);
 }
 
 // The opening of Richard Strauss's Also sprach Zarathustra (1896) for the ship stopping

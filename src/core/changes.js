@@ -16,6 +16,7 @@ import { t } from './i18n.js';
 // carry a `link`, an address written after it that can be pressed (the user, 2026-10-14,
 // of the promo video's line: "쇼츠 주소는? 링크도 올려야지").
 export const CHANGES = [
+  { day: '2026-12-04', text: t('배경 음악에 피아노 곡 "밤하늘 산책"이 생겼습니다. 조금 빠르고 리듬이 있는 곡입니다.') },
   { day: '2026-12-04', text: t('배경 음악에 피아노 곡 "늦은 밤의 발라드"가 생겼습니다. 느린 재즈 발라드입니다.') },
   { day: '2026-12-04', text: t('배경 음악에 피아노 곡 "별밤 피아노"가 생겼습니다. 곡의 뒤 절반에는 재즈 드럼이 살짝 들어옵니다.') },
   { day: '2026-12-04', text: t('우주복은 왜 어떤 것은 하얗고 어떤 것은 주황색일까를 영어, 일본어, 중국어로도 보고 들을 수 있습니다.'), go: { course: 'spacesuit' } },

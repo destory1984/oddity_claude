@@ -1,5 +1,6 @@
 import { t } from './i18n.js';
 import { LATE_BALLAD } from './pianoBallad.js';
+import { NIGHT_WALK } from './pianoNightWalk.js';
 // Background music, decided here and played by ui/sound.js. No sound files: a slow pad
 // of three notes per bar under a few bell notes, different every bar but always the
 // same for a given bar number. A hundred tunes take turns, each with its own four chords,
@@ -915,6 +916,10 @@ export const TUNES = [
   // 곡 하나 더 만들어봐", of a waltz "곡이 너무 단조로워. 초딩 곡도 아니고", then "발라드도 넣어"). Its notes
   // are written out whole in core/pianoBallad.js (made by build/piano-ballad.py).
   { id: 'lateBallad', name: t('늦은 밤의 발라드'), piano: true, played: LATE_BALLAD },
+  // A third piano tune, quicker: D minor at 120 beats a minute, both hands pushing 3+3+2, after
+  // a second recording (the user, 2026-12-04: "이번에는 이런 풍으로 한 번 만들어보자", "이게 제일
+  // 낫다.. 이걸 게임에 넣자"). core/pianoNightWalk.js, made by build/piano-nightwalk.py.
+  { id: 'nightWalk', name: t('밤하늘 산책'), piano: true, played: NIGHT_WALK },
 ];
 
 // The piano tune, bar by bar: [bass, chord (rolled from the bottom), melody [[second, note]]].
@@ -1087,7 +1092,7 @@ export function tuneOrder(random = Math.random) {
 
 // The newest tunes lead the order until each has once been heard (sound.js keeps which have:
 // `heard`, a list of ids), so a player hears them without waiting out a round of a hundred.
-export const NEW_TUNES = ['lateBallad', 'starryPiano'];
+export const NEW_TUNES = ['nightWalk', 'lateBallad', 'starryPiano'];
 export function newTuneFirst(order, heard) {
   const first = NEW_TUNES.filter((id) => !heard.includes(id)).map((id) => TUNES.findIndex((tune) => tune.id === id)).filter((at) => at >= 0);
   if (!first.length) return order;

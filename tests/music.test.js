@@ -9,7 +9,8 @@ const BARS = BARS_PER_TUNE * TUNES.length;
 test('a bar lasts eight seconds and the four chords come round in order', () => {
   assert.equal(BAR_S, 8);
   assert.equal(CHORDS.length, 4);
-  for (let bar = 0; bar < 8; bar++) assert.deepEqual(barPlan(bar, 'near').pad, CHORDS[bar % 4].pad);
+  // (The music box itself is played on the piano: the next tune, 새벽, shows the pad.)
+  for (let bar = 16; bar < 24; bar++) assert.deepEqual(barPlan(bar, 'near').pad, TUNES[1].chords[bar % 4].pad);
   // The first tune is the old music box: A minor, F, C, G under A minor pentatonic.
   assert.deepEqual(CHORDS.map((c) => c.bass), [110, 87.31, 130.81, 98]);
   assert.deepEqual(CHORDS[0].pad, [220, 261.63, 329.63]);
@@ -124,7 +125,7 @@ test('near a world each tune is busier than in deep space; on the ground it rest
     assert.ok(perBar >= 2 && perBar <= 5, `${tune.id}: ${perBar}`);
   });
   // Deep space drops the pad an octave.
-  assert.deepEqual(barPlan(0, 'deep').pad, CHORDS[0].pad.map((f) => f / 2));
+  assert.deepEqual(barPlan(16, 'deep').pad, TUNES[1].chords[0].pad.map((f) => f / 2));
 });
 
 test('the mood follows where the traveler is', () => {
@@ -235,9 +236,9 @@ test('the newest tunes lead the order until each has been heard once', () => {
   assert.equal(newTuneFirst(order, ['starryPiano', 'lateBallad', 'nightWalk', 'nocturne']), order);
 });
 
-test('ten of the tunes are played on the piano: the chord at the head of each bar and the notes the bells would have', () => {
+test('eleven of the tunes are played on the piano: the chord at the head of each bar and the notes the bells would have', () => {
   assert.deepEqual(TUNES.filter((t) => t.pianoOf).map((t) => t.id),
-    ['lullaby', 'drift', 'carousel', 'waltz', 'campfire', 'paleBlueDot', 'voyager', 'letter', 'andromeda', 'starlightLetter']);
+    ['box', 'lullaby', 'drift', 'carousel', 'waltz', 'campfire', 'paleBlueDot', 'voyager', 'letter', 'andromeda', 'starlightLetter']);
   for (const tune of TUNES.filter((t) => t.pianoOf)) {
     const first = TUNES.indexOf(tune) * BARS_PER_TUNE;
     for (let k = 0; k < BARS_PER_TUNE; k++) {

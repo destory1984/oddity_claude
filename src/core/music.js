@@ -42,7 +42,7 @@ export const MELODY = scale('A4 C5 D5 E5 G5 A5 C6 D6');
 //   order instead of being picked by chance (which notes sound is still by chance).
 export const TUNES = [
   {
-    id: 'box', name: t('오르골'),
+    id: 'box', name: t('오르골'), pianoOf: true,
     chords: CHORDS, melody: MELODY,
     slots: [0, 1, 2, 3, 4, 5, 6, 7], busy: 0.45,
     bell: { length: 1.4, overtone: 3, overtoneVolume: 0.2 },
@@ -1159,9 +1159,9 @@ export function barPlan(bar, mood) {
   return { bass: bass * octave, pad: pad.map((f) => f * octave), notes, bell: tune.bell };
 }
 
-// Ten of the hundred tunes played on the recorded piano in place of the pad, bass and bells
+// Eleven of the hundred tunes played on the recorded piano in place of the pad, bass and bells
 // (TUNES pianoOf; the user, 2026-12-04, having heard each beside its piano version: "지금
-// 테스트 중인 10곡은 모두 피아노로 바꿔서 넣어"): the same notes, the chord rolled from the
+// 테스트 중인 10곡은 모두 피아노로 바꿔서 넣어", then "오르골도 피아노로 바꿔"): the same notes, the chord rolled from the
 // bass at the head of the bar and, near a world, touched again halfway through, for a piano's
 // chord dies away where the pad's was held.
 const midiOfHz = (freq) => Math.round(69 + 12 * Math.log2(freq / 440));

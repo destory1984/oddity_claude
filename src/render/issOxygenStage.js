@@ -58,7 +58,7 @@ export function createIssOxygenStage(canvas, { maxDpr = 2 } = {}) {
   resize();
 
   const art = {};
-  const SRC = { earth: 'assets/objectPhotos/earth.webp', iss: 'assets/issOxygen/iss.webp', ogs: 'assets/issOxygen/ogs.webp', elektron: 'assets/issOxygen/elektron.webp', wrs: 'assets/issOxygen/wrs.webp', drink: 'assets/issOxygen/drink.webp', moon: 'assets/objectPhotos/moon.webp', mars: 'assets/objectPhotos/mars.webp' };
+  const SRC = { made: 'assets/issOxygen/paint-made.webp', split: 'assets/issOxygen/paint-split.webp', cargo: 'assets/issOxygen/paint-cargo.webp', breath: 'assets/issOxygen/paint-breath.webp', loopArt: 'assets/issOxygen/paint-loop.webp', co2: 'assets/issOxygen/paint-co2.webp', candle: 'assets/issOxygen/paint-candle.webp', iss: 'assets/issOxygen/iss.webp', ogs: 'assets/issOxygen/ogs.webp', elektron: 'assets/issOxygen/elektron.webp', wrs: 'assets/issOxygen/wrs.webp', drink: 'assets/issOxygen/drink.webp', moon: 'assets/objectPhotos/moon.webp', mars: 'assets/objectPhotos/mars.webp' };
   for (const [name, src] of Object.entries(SRC)) {
     const img = new Image();
     img.onload = () => { art[name] = img; };
@@ -177,53 +177,6 @@ export function createIssOxygenStage(canvas, { maxDpr = 2 } = {}) {
     ctx.bezierCurveTo(x - r, y + r, x - r * 0.9, y - r * 0.5, x, y - r * 1.6);
     ctx.fill();
   }
-  // A gas tank, upright.
-  function tank(cx, cy, w, h, col) {
-    ctx.save();
-    const g = ctx.createLinearGradient(cx - w / 2, 0, cx + w / 2, 0);
-    g.addColorStop(0, rgba(col.map((c) => c * 0.5), 1)); g.addColorStop(0.4, rgba(col, 1)); g.addColorStop(1, rgba(col.map((c) => c * 0.4), 1));
-    ctx.fillStyle = g;
-    ctx.beginPath(); ctx.roundRect(cx - w / 2, cy - h / 2, w, h, w / 2); ctx.fill();
-    ctx.fillStyle = '#9aa0aa'; ctx.fillRect(cx - w * 0.12, cy - h / 2 - w * 0.25, w * 0.24, w * 0.28);
-    ctx.restore();
-  }
-  // Water split by electricity: a tank of water, two rods, bubbles rising from each: twice as
-  // much hydrogen as oxygen; the wire from a battery above.
-  function electrolysis(W, H, T, from) {
-    space(W, H, T);
-    const bw = Math.min(W * 0.72, H * 0.4), bh = bw * 0.8, cx = W / 2, cy = H * 0.42;
-    const x0 = cx - bw / 2, y0 = cy - bh / 2 + bh * 0.15;
-    // The water.
-    ctx.fillStyle = rgba(WATER, 0.35); ctx.fillRect(x0, y0 + bh * 0.12, bw, bh * 0.88);
-    ctx.strokeStyle = 'rgba(220, 235, 255, 0.8)'; ctx.lineWidth = 2.5 * dpr;
-    ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x0, y0 + bh); ctx.lineTo(x0 + bw, y0 + bh); ctx.lineTo(x0 + bw, y0); ctx.stroke();
-    // The rods and the wire.
-    const rl = cx - bw * 0.25, rr = cx + bw * 0.25, top = y0 - bh * 0.32;
-    ctx.fillStyle = '#c9ccd4';
-    for (const x of [rl, rr]) ctx.fillRect(x - 4 * dpr, y0 - bh * 0.05, 8 * dpr, bh * 0.8);
-    const on = smooth(from + 1.5, from + 2.5, T);
-    ctx.strokeStyle = rgba(GOLD, 0.4 + 0.6 * on); ctx.lineWidth = 2.5 * dpr;
-    ctx.beginPath(); ctx.moveTo(rl, y0 - bh * 0.05); ctx.lineTo(rl, top); ctx.lineTo(cx - bw * 0.08, top); ctx.moveTo(cx + bw * 0.08, top); ctx.lineTo(rr, top); ctx.lineTo(rr, y0 - bh * 0.05); ctx.stroke();
-    // The battery: a long and a short plate.
-    ctx.fillStyle = rgba(GOLD, 1);
-    ctx.fillRect(cx - bw * 0.08 - 2 * dpr, top - 14 * dpr, 4 * dpr, 28 * dpr);
-    ctx.fillRect(cx + bw * 0.08 - 2 * dpr, top - 8 * dpr, 4 * dpr, 16 * dpr);
-    // Bubbles: oxygen on the left rod, hydrogen (twice as many) on the right.
-    if (on > 0) {
-      const run = T - from - 2;
-      for (let i = 0; i < bubbles.length; i++) {
-        const [u, ph, sz] = bubbles[i];
-        const isH = i % 3 !== 0;
-        const x = (isH ? rr : rl) + (u - 0.5) * 14 * dpr;
-        const k = ((run * 0.35 + ph) % 1 + 1) % 1;
-        const y = y0 + bh * 0.72 - k * bh * 0.6;
-        ctx.strokeStyle = rgba(isH ? H2 : O2, 0.9 * on * (1 - smooth(0.8, 1, k)));
-        ctx.lineWidth = 1.5 * dpr;
-        ctx.beginPath(); ctx.arc(x, y, sz * 3.2 * dpr, 0, Math.PI * 2); ctx.stroke();
-      }
-    }
-    return { cx, cy, bw, bh, rl, rr, y0, top, on };
-  }
   // Nodes on a circle, each lit in turn, arrows between them round the loop.
   function loop(cx, cy, r, T, from, n, every = 1.6, start = -Math.PI / 2) {
     const pts = Array.from({ length: n }, (_, i) => {
@@ -278,16 +231,6 @@ export function createIssOxygenStage(canvas, { maxDpr = 2 } = {}) {
       ctx.beginPath(); ctx.arc(mx + (tx - mx) * k, my + (ty - my) * k + Math.sin(k * 6 + i) * r * 0.1, r * (0.12 + k * 0.22), 0, Math.PI * 2); ctx.fill();
     }
   }
-  // A water pouch as the crew's water is shipped and drunk: white bag, blue water, a straw.
-  function pouch(cx, cy, s) {
-    ctx.save();
-    ctx.fillStyle = '#e8edf3';
-    ctx.beginPath(); ctx.roundRect(cx - s * 0.32, cy - s * 0.45, s * 0.64, s * 0.9, s * 0.08); ctx.fill();
-    ctx.fillStyle = rgba(WATER, 0.85);
-    ctx.beginPath(); ctx.roundRect(cx - s * 0.27, cy - s * 0.05, s * 0.54, s * 0.45, s * 0.05); ctx.fill();
-    ctx.fillStyle = '#9aa4b2'; ctx.fillRect(cx - s * 0.05, cy - s * 0.62, s * 0.1, s * 0.18);
-    ctx.restore();
-  }
   // The four signs of the loop: sweat and urine, water, oxygen, breath.
   function sign(kind, x, y, s, T) {
     if (kind === 0) { drop(x - s * 0.28, y + s * 0.05, s * 0.26, SKY, 1); drop(x + s * 0.3, y + s * 0.1, s * 0.22, [240, 215, 110], 1); }
@@ -325,37 +268,31 @@ export function createIssOxygenStage(canvas, { maxDpr = 2 } = {}) {
       if (T > 3) label(1, w.seven, W / 2, low, rgba(GOLD, 1), 16, 'center', true);
       if (T > 5.5) label(2, w.noWindow, W / 2, low + step, '#ffffff', 13, 'center', true);
     } else if (line === 2) {
-      // 2: oxygen brought from Earth is the spare (a small tank); most is made on board (a large
-      // cloud of oxygen beside it, from the start: the sizes say "most").
-      space(W, H, T);
-      const cy = H * 0.4, xl = W * 0.22, xr = W * 0.64;
-      const th = Math.min(H * 0.12, W * 0.24);
-      tank(xl, cy + th * 0.3, th * 0.42, th, [200, 205, 215]);
-      const R = Math.min(W * 0.3, H * 0.19) * (1 + 0.03 * Math.sin(T * 1.5));
-      const g = ctx.createRadialGradient(xr, cy, 0, xr, cy, R);
-      g.addColorStop(0, rgba(O2, 0.5)); g.addColorStop(0.7, rgba(O2, 0.18)); g.addColorStop(1, rgba(O2, 0));
-      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(xr, cy, R, 0, Math.PI * 2); ctx.fill();
-      for (let i = 0; i < 22; i++) {
-        const [u, ph, sz] = bubbles[i];
-        const a = ph * Math.PI * 2 + T * 0.25 * (i % 2 ? 1 : -1), d = R * 0.8 * Math.sqrt(u);
-        ctx.strokeStyle = rgba(O2, 0.85); ctx.lineWidth = 1.6 * dpr;
-        ctx.beginPath(); ctx.arc(xr + Math.cos(a) * d, cy + Math.sin(a) * d, sz * 5 * dpr, 0, Math.PI * 2); ctx.stroke();
+      // 2: the painting: the large oxygen generator on the wall, a small spare tank below it.
+      const at = photo('made', T, from, { fx: 0.5, fy: 0.3, py: 0.3 });
+      if (at) {
+        const [tx, ty] = at(0.065, 0.62), [mx, my] = at(0.42, 0.4);
+        if (T > from + 0.8 && T < from + 4) ring(tx, ty, S * 0.1, SKY, smooth(from + 0.8, from + 1.5, T), [6, 5]);
+        if (T > from + 3.5) ring(mx, my, S * 0.36, O2, smooth(from + 3.5, from + 4.3, T), [6, 5]);
       }
-      const ly = cy + R + 18 * dpr;
-      if (T > from + 0.8) label(3, w.brought, xl, ly, '#ffffff', 13);
-      if (T > from + 1.8) label(4, w.spare, xl, ly + 24 * dpr, rgba(SKY, 1), 13);
-      if (T > from + 3.5) label(5, w.made, xr, ly, rgba(O2, 1), 14);
-      if (T > from + 5) label(6, w.mostly, xr, ly + 24 * dpr, rgba(GOLD, 1), 14);
+      if (T > from + 0.8) label(3, w.brought, W / 2, low - step, '#ffffff', 13, 'center', true);
+      if (T > from + 1.8) label(4, w.spare, W / 2, low, rgba(SKY, 1), 13, 'center', true);
+      if (T > from + 3.5) label(5, w.made, W / 2, low + step, rgba(O2, 1), 14, 'center', true);
+      if (T > from + 5) label(6, w.mostly, W / 2, low + step * 2, rgba(GOLD, 1), 14, 'center', true);
     } else if (line === 3) {
-      // 3: water split by electricity.
-      const e = electrolysis(W, H, T, from);
-      label(7, w.water, e.cx, e.y0 + e.bh * 0.85, rgba(WATER, 1), 14);
-      if (e.on > 0.5) label(8, w.power, e.cx, Math.max(TOP + 12 * dpr, e.top - 26 * dpr), rgba(GOLD, 1), 13);
-      if (T > from + 3) {
-        label(9, w.oxygen, e.rl - e.bw * 0.22, e.y0 + e.bh * 0.12 - 14 * dpr, rgba(O2, 1), 14);
-        label(10, w.hydrogen, e.rr + e.bw * 0.22, e.y0 + e.bh * 0.12 - 14 * dpr, rgba(H2, 1), 14);
+      // 3: the painting: water split by electricity in a classroom tank; oxygen on the left rod,
+      // twice as much hydrogen on the right.
+      const at = photo('split', T, from, { fx: 0.5, fy: 0.3, py: 0.3 });
+      if (at) {
+        const [lx, ly] = at(0.36, 0.47), [rx] = at(0.66, 0.47);
+        if (T > from + 1) label(8, w.power, at(0.52, 0.26)[0], at(0.52, 0.26)[1], rgba(GOLD, 1), 13, 'center', true);
+        if (T > from + 3) {
+          label(9, w.oxygen, lx - S * 0.1, ly, rgba(O2, 1), 15, 'center', true);
+          label(10, w.hydrogen, rx + S * 0.1, ly, rgba(H2, 1), 15, 'center', true);
+        }
       }
-      if (T > from + 5) label(11, w.electrolysis, W / 2, low + step, '#ffffff', 13, 'center', true);
+      if (T > from + 0.5) label(7, w.water, W / 2, low, rgba(WATER, 1), 14, 'center', true);
+      if (T > from + 5) label(11, w.electrolysis, W / 2, low + step, '#ffffff', 14, 'center', true);
     } else if (line === 4) {
       if (T < GEN.us) {
         // The power: the station's solar panels.
@@ -369,56 +306,25 @@ export function createIssOxygenStage(canvas, { maxDpr = 2 } = {}) {
         if (T > GEN.ru + 0.6) label(14, w.ru, W / 2, low, '#ffffff', 14, 'center', true);
       }
     } else if (line === 5) {
-      // 5: water comes from Earth too (the Earth, a dashed way, a pouch), but it is heavy: the
-      // used water made good again (the loop below).
-      space(W, H, T);
-      const ry = H * 0.27, er = Math.min(W * 0.09, H * 0.055);
-      disc('earth', W * 0.24, ry, er, 1.12);
-      const go = smooth(from + 0.3, from + 2, T);
-      ctx.save(); ctx.setLineDash([6 * dpr, 6 * dpr]); ctx.strokeStyle = rgba(SKY, 0.7); ctx.lineWidth = 2 * dpr;
-      ctx.beginPath(); ctx.moveTo(W * 0.24 + er * 1.3, ry); ctx.lineTo(W * 0.24 + er * 1.3 + (W * 0.42 - er * 1.3) * go, ry); ctx.stroke(); ctx.restore();
-      if (go > 0.9) pouch(W * 0.74, ry, er * 1.6);
-      label(15, w.shipped, W / 2, ry + er + 22 * dpr, rgba(SKY, 1), 13);
-      if (T > from + 2) label(16, w.heavy, W / 2, ry + er + 46 * dpr, '#ffffff', 13);
-      const cy = H * 0.56, r = S * 0.2;
-      const pts = loop(W / 2, cy, r, T, from + 3, 2, 1.4, Math.PI);
-      const [[x0, y0, k0], [x1, y1, k1]] = pts;
-      drop(x0, y0, r * 0.18, GREY, k0); drop(x1, y1, r * 0.18, WATER, k1);
-      if (k0 > 0) label(17, w.used, x0, y0 + r * 0.4, '#ffffff', 13);
-      if (k1 > 0) label(18, w.again, x1, y1 + r * 0.4, rgba(WATER, 1), 13);
+      // 5: the painting: a cargo ship nearing the station, water pouches in front; then the
+      // used water made good again.
+      photo('cargo', T, from, { fx: 0.5, fy: 0.3, py: 0.3 });
+      if (T > from + 0.5) label(15, w.shipped, W / 2, low, rgba(SKY, 1), 14, 'center', true);
+      if (T > from + 2) label(16, w.heavy, W / 2, low + step, '#ffffff', 13, 'center', true);
+      if (T > from + 4) {
+        const y = low + step * 2.1, k = smooth(from + 4, from + 5, T);
+        drop(W * 0.3, y, 6 * dpr, GREY, k); drop(W * 0.7, y, 6 * dpr, WATER, k);
+        arrow(W * 0.36, y, W * 0.64, y, GOLD, k);
+        label(17, w.used, W * 0.3 - 14 * dpr, y, '#ffffff', 13, 'right', true);
+        label(18, w.again, W * 0.7 + 14 * dpr, y, rgba(WATER, 1), 13, 'left', true);
+      }
     } else if (line === 6) {
-      // 6: breath and sweat from the air: the puffs and a lifted drop of sweat drift to a cold box
-      // whose fins gather them as water, dripping into a pouch.
-      space(W, H, T);
-      const r = S * 0.13, cx = W * 0.24, cy = H * 0.36;
-      const [mx, my] = person(cx, cy, r);
-      const bx = W * 0.74, by = H * 0.36, bw = S * 0.3, bh = S * 0.24;
-      puffs(mx, my, bx - bw / 2, by, r, T, from, 5);
-      // Sweat: drops leave the brow and drift over to the box.
-      for (let i = 0; i < 2; i++) {
-        const q = (((T - from - 1.5) * 0.22 + i / 2) % 1 + 1) % 1;
-        const a = smooth(from + 1.5, from + 2.5, T);
-        const sx = cx + r * 0.25, sy = cy - r * 0.6;
-        drop(sx + (bx - bw / 2 - sx) * q, sy + (by - sy) * q - Math.sin(q * Math.PI) * r * 0.6, r * 0.09, WATER, a * (1 - q * q));
-      }
-      // The cold box: fins frosted blue, water beading on them.
-      ctx.fillStyle = '#4c5668'; ctx.beginPath(); ctx.roundRect(bx - bw / 2, by - bh / 2, bw, bh, 6 * dpr); ctx.fill();
-      for (let i = 0; i < 5; i++) {
-        const fy = by - bh / 2 + bh * (0.18 + i * 0.16);
-        ctx.fillStyle = 'rgba(170, 210, 255, 0.75)'; ctx.fillRect(bx - bw * 0.4, fy, bw * 0.8, 3 * dpr);
-        const bead = smooth(from + 2 + i * 0.5, from + 3 + i * 0.5, T);
-        drop(bx - bw * 0.25 + (i % 3) * bw * 0.25, fy + 7 * dpr, 3.2 * dpr, WATER, bead);
-      }
-      // Dripping into a pouch below.
-      const py = by + bh / 2 + S * 0.16;
-      pouch(bx, py, S * 0.15);
-      if (T > from + 3) for (let i = 0; i < 2; i++) {
-        const q = (((T - from) * 0.7 + i / 2) % 1 + 1) % 1;
-        drop(bx, by + bh / 2 + 6 * dpr + q * (py - by - bh / 2 - S * 0.09), 3.5 * dpr, WATER, 1 - q * 0.5);
-      }
-      label(19, w.breath, (mx + bx - bw / 2) / 2, cy - r * 0.6, '#ffffff', 13);
-      if (T > from + 2) label(20, w.sweat, cx, cy - r * 1.4, rgba(WATER, 1), 13);
-      if (T > from + 3) label(21, w.damp, W / 2, py + S * 0.13, rgba(GOLD, 1), 13, 'center', true);
+      // 6: the painting: a crew member running, sweat and breath drifting to the cold vent.
+      const at = photo('breath', T, from, { fx: 0.5, fy: 0.3, py: 0.3 });
+      if (at && T > from + 3) { const [vx, vy] = at(0.83, 0.36); ring(vx, vy, S * 0.15, SKY, smooth(from + 3, from + 3.8, T), [6, 5]); }
+      if (T > from + 0.8) label(19, w.breath, W * 0.3, low, '#ffffff', 13, 'center', true);
+      if (T > from + 1.8) label(20, w.sweat, W * 0.7, low, rgba(WATER, 1), 13, 'center', true);
+      if (T > from + 3) label(21, w.damp, W / 2, low + step, rgba(GOLD, 1), 14, 'center', true);
     } else if (line === 7) {
       // 7: water from urine: the water recovery racks.
       photo('wrs', T, from, { fx: 0.38, fy: 0.45 });
@@ -444,8 +350,9 @@ export function createIssOxygenStage(canvas, { maxDpr = 2 } = {}) {
       if (T > from + 5) label(29, w.toO2, W * 0.7, low + step * 0.4, rgba(O2, 1), 14, 'center', true);
     } else if (line === 10) {
       // 10: the loop: sweat and urine → water → oxygen → breath → sweat and urine; each stop with
-      // its sign; once it closes, the oxygen glows and the twist is named in the middle.
-      space(W, H, T);
+      // its sign; once it closes, the oxygen glows and the twist is named in the middle. Over the
+      // painting of a calm module, darkened.
+      photo('loopArt', T, from, { fx: 0.5, fy: 0.3, py: 0.3, dim: 0.55 });
       const r = S * 0.29, cy = H * 0.44, nr = 32 * dpr;
       const pts = loop(W / 2, cy, r, T, from - 0.2, 4, 1.1);
       const cols = [SKY, WATER, O2, [235, 240, 255]];
@@ -468,80 +375,19 @@ export function createIssOxygenStage(canvas, { maxDpr = 2 } = {}) {
       });
       if (glow > 0) label(34, w.twist, W / 2, cy, rgba(GOLD, 1), 15);
     } else if (line === 11) {
-      // 11: carbon dioxide breathed out piles up in a closed room; a machine takes it out.
-      space(W, H, T);
-      const bw = Math.min(W * 0.84, H * 0.47), bh = bw * 0.66, cx = W / 2, cy = H * 0.42;
-      ctx.strokeStyle = 'rgba(220, 235, 255, 0.7)'; ctx.lineWidth = 2.5 * dpr;
-      ctx.beginPath(); ctx.roundRect(cx - bw / 2, cy - bh / 2, bw, bh, 14 * dpr); ctx.stroke();
-      const [mx, my] = person(cx - bw * 0.32, cy, bh * 0.15);
-      const pile = smooth(from + 0.3, from + 4.5, T), out = smooth(from + 5, from + 8.5, T);
-      const dx = cx + bw / 2 - bw * 0.12, dy = cy;
-      for (let i = 0; i < 36; i++) {
-        const [u, ph] = bubbles[i];
-        const born = Math.min(1, Math.max(0, pile * 40 - i));
-        if (born <= 0) continue;
-        const sx = cx - bw * 0.15 + u * bw * 0.42, sy = cy - bh / 2 + bh * 0.12 + ph * bh * 0.76;
-        const ax = mx + (sx - mx) * smooth(0, 1, born), ay = my + (sy - my) * smooth(0, 1, born);
-        const q = Math.min(1, Math.max(0, out * 1.4 - (1 - u) * 0.4));
-        const x = ax + (dx - ax) * q + Math.sin(T * 0.8 + ph * 9) * 3 * dpr, y = ay + (dy - ay) * q;
-        ctx.fillStyle = rgba(GREY, 0.9 * (1 - smooth(0.85, 1, q)));
-        ctx.beginPath(); ctx.arc(x, y, 4 * dpr, 0, Math.PI * 2); ctx.fill();
-      }
-      // The machine on the far wall: a box with a fan, turning once it starts.
-      const on = smooth(from + 4.5, from + 5.2, T);
-      ctx.save(); ctx.globalAlpha *= 0.35 + 0.65 * on;
-      ctx.fillStyle = '#4c5668'; ctx.beginPath(); ctx.roundRect(dx - bw * 0.07, dy - bh * 0.24, bw * 0.14, bh * 0.48, 5 * dpr); ctx.fill();
-      const fr = bw * 0.045, spin = (T - from) * 6 * on;
-      ctx.strokeStyle = '#c9d4e4'; ctx.lineWidth = 2 * dpr;
-      ctx.beginPath(); ctx.arc(dx, dy, fr, 0, Math.PI * 2); ctx.stroke();
-      for (let b = 0; b < 3; b++) { const a = spin + (b * 2 * Math.PI) / 3; ctx.beginPath(); ctx.moveTo(dx, dy); ctx.lineTo(dx + Math.cos(a) * fr, dy + Math.sin(a) * fr); ctx.stroke(); }
-      ctx.restore();
-      label(35, w.co2, cx - bw * 0.1, cy - bh / 2 - 18 * dpr, rgba(GREY.map((c) => c + 60), 1), 14);
-      if (pile > 0.6) label(36, w.co2Piles, cx, cy + bh / 2 + 20 * dpr, '#ffffff', 13);
-      if (on > 0) label(37, w.co2Out, dx, cy + bh / 2 + 20 * dpr + step, rgba(GOLD, 1), 13, 'right');
+      // 11: the painting: breath's grey haze drawn into the air machine's fan.
+      const at = photo('co2', T, from, { fx: 0.5, fy: 0.3, py: 0.3 });
+      if (at && T > from + 4.5) { const [fx, fy] = at(0.82, 0.45); ring(fx, fy, S * 0.17, GOLD, smooth(from + 4.5, from + 5.3, T), [6, 5]); }
+      if (T > from + 0.8) label(35, w.co2, W / 2, low, rgba(GREY.map((c) => c + 60), 1), 15, 'center', true);
+      if (T > from + 2.5) label(36, w.co2Piles, W / 2, low + step, '#ffffff', 13, 'center', true);
+      if (T > from + 4.5) label(37, w.co2Out, W / 2, low + step * 2, rgba(GOLD, 1), 14, 'center', true);
     } else if (line === 12) {
-      // 12: the oxygen candle: a canister with a pull ring on its cap; the chemical inside turns
-      // warm from the top down (no flame: it is shut in metal), and oxygen leaves by a pipe.
-      space(W, H, T);
-      const cx = W * 0.42, cy = H * 0.45, cw = S * 0.22, ch = S * 0.46;
-      label(38, w.backup, W / 2, cy + ch / 2 + 22 * dpr + 2 * step, rgba(SKY, 1), 13);
-      const k = smooth(from + 2, from + 3, T);
-      const g = ctx.createLinearGradient(cx - cw / 2, 0, cx + cw / 2, 0);
-      g.addColorStop(0, '#55606e'); g.addColorStop(0.4, '#aab4c2'); g.addColorStop(1, '#4a5260');
-      ctx.fillStyle = g; ctx.beginPath(); ctx.roundRect(cx - cw / 2, cy - ch / 2, cw, ch, 8 * dpr); ctx.fill();
-      // The cap, its pull ring.
-      ctx.fillStyle = '#7d8796'; ctx.fillRect(cx - cw * 0.3, cy - ch / 2 - cw * 0.18, cw * 0.6, cw * 0.2);
-      ctx.strokeStyle = rgba(GOLD, 0.9); ctx.lineWidth = 2.5 * dpr;
-      const pull = smooth(from + 1, from + 2, T);
-      const ringY = cy - ch / 2 - cw * 0.34 - pull * cw * 0.12;
-      ctx.beginPath(); ctx.moveTo(cx - cw * 0.05, cy - ch / 2 - cw * 0.18); ctx.lineTo(cx - cw * 0.05, ringY + cw * 0.1); ctx.stroke();
-      ctx.beginPath(); ctx.arc(cx - cw * 0.05, ringY, cw * 0.1, 0, Math.PI * 2); ctx.stroke();
-      // The warm band inside, moving down; seen through the metal as a dull amber.
-      if (k > 0) {
-        const done = smooth(from + 2, from + 9, T);
-        ctx.save(); ctx.beginPath(); ctx.roundRect(cx - cw / 2, cy - ch / 2, cw, ch, 8 * dpr); ctx.clip();
-        const yb = cy - ch / 2 + ch * (0.05 + 0.55 * done);
-        ctx.fillStyle = `rgba(150, 80, 40, ${0.28 * k})`; ctx.fillRect(cx - cw / 2, cy - ch / 2, cw, yb - (cy - ch / 2));
-        const band = ctx.createLinearGradient(0, yb - ch * 0.06, 0, yb + ch * 0.06);
-        band.addColorStop(0, 'rgba(255, 150, 70, 0)'); band.addColorStop(0.5, `rgba(255, 150, 70, ${0.55 * k})`); band.addColorStop(1, 'rgba(255, 150, 70, 0)');
-        ctx.fillStyle = band; ctx.fillRect(cx - cw / 2, yb - ch * 0.06, cw, ch * 0.12);
-        ctx.restore();
-      }
-      // The pipe from the upper side, oxygen bubbles leaving its end.
-      const px0 = cx + cw / 2, py0 = cy - ch * 0.3, px1 = cx + cw / 2 + S * 0.2;
-      ctx.strokeStyle = '#9aa4b2'; ctx.lineWidth = 5 * dpr; ctx.lineCap = 'round';
-      ctx.beginPath(); ctx.moveTo(px0, py0); ctx.lineTo(px1, py0); ctx.lineTo(px1, py0 - S * 0.05); ctx.stroke();
-      if (k > 0) {
-        for (let i = 0; i < 10; i++) {
-          const [u, ph, sz] = bubbles[i];
-          const q = (((T - from) * 0.35 + ph) % 1 + 1) % 1;
-          ctx.strokeStyle = rgba(O2, k * (1 - q)); ctx.lineWidth = 1.6 * dpr;
-          ctx.beginPath(); ctx.arc(px1 + (u - 0.5) * S * 0.12 + q * S * 0.05, py0 - S * 0.07 - q * S * 0.22, sz * 4.5 * dpr, 0, Math.PI * 2); ctx.stroke();
-        }
-        label(39, w.oxygen, px1 + S * 0.1, py0 - S * 0.16, rgba(O2, 1), 14, 'left');
-      }
-      label(40, w.candle, W / 2, cy + ch / 2 + 22 * dpr, rgba(GOLD, 1), 15);
-      if (T > from + 3.5) label(41, w.candleHow, W / 2, cy + ch / 2 + 22 * dpr + step, '#ffffff', 13);
+      // 12: the painting: emergency light, a crew member holding the oxygen candle, oxygen leaving
+      // its side pipe; no flame.
+      photo('candle', T, from, { fx: 0.5, fy: 0.3, py: 0.3 });
+      if (T > from + 0.8) label(38, w.backup, W / 2, low, '#ffffff', 13, 'center', true);
+      if (T > from + 2) label(40, w.candle, W / 2, low + step, rgba(GOLD, 1), 16, 'center', true);
+      if (T > from + 4) label(41, w.candleHow, W / 2, low + step * 2, rgba(SKY, 1), 13, 'center', true);
     } else if (line === 13) {
       // 13: living long on the Moon or Mars needs it.
       space(W, H, T);

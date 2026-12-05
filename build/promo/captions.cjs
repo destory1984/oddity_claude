@@ -260,6 +260,8 @@ const MORE_TITLES = {
   plutoMass: { ko: '잴 때마다\n<em>가벼워진 행성?</em>', en: 'Lighter Every\n<em>Time We Measured?</em>', ja: '測るたびに\n<em>軽くなった惑星？</em>', zh: '越测\n<em>越轻的行星？</em>' },
   // (NASA가 찍은 화성의 사람 얼굴: build/promo/cydoniaFace-lines.json; the user, 2026-12-05: "만들어".)
   cydoniaFace: { ko: 'NASA가 찍은\n<em>화성의 사람 얼굴</em>', en: 'NASA Photographed\n<em>a Face on Mars</em>', ja: 'NASAが撮った\n<em>火星の人の顔</em>', zh: 'NASA拍到的\n<em>火星人脸</em>' },
+  // (우주인이 숨 쉬는 산소, 일부는 오줌에서 왔다: build/promo/stationAir-lines.json; the user, 2026-12-05: "응 만들어".)
+  stationAir: { ko: '우주인이 숨 쉬는 산소\n<em>일부는 오줌에서?</em>', en: 'Astronauts\' Oxygen\n<em>Partly from Urine?</em>', ja: '宇宙飛行士の酸素\n<em>一部はおしっこ？</em>', zh: '宇航员呼吸的氧气\n<em>部分来自尿液？</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {
   for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, `${name}-lines.json`), 'utf8')))) {

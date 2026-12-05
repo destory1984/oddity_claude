@@ -1,0 +1,155 @@
+{
+ "_": "The Short 우주인이 숨 쉬는 산소, 일부는 오줌에서 왔다 (build/promo/stationAir.cjs): [what 하린 reads, its caption]; the last over the end card. Agreed with the user 2026-12-05 (\"응 만들어\") after GPT's fact check, assets/codex/o2short/check1-answer.md.",
+ "ko": [
+  [
+   "우주인이 숨 쉬는 산소, 그 일부는 땀과 오줌에서 시작됩니다.",
+   "숨 쉬는 <em>산소</em>\n일부는 <em>땀과 오줌</em>에서"
+  ],
+  [
+   "산소는 주로 정거장에서 만들고, 지구에서 실어 오기도 합니다.",
+   "산소는 주로\n<em>정거장에서 만든다</em>"
+  ],
+  [
+   "재료는 물. 물에 전기를 흘리면 산소와 수소로 나뉩니다.",
+   "재료는 물\n<em>전기로 쪼갠다</em>"
+  ],
+  [
+   "그런데 물은 무겁고 귀해서, 쓴 물을 되살려 씁니다.",
+   "무겁고 귀한 물\n<em>되살려 쓴다</em>"
+  ],
+  [
+   "내쉰 숨과 땀에서 나온 물기를 공기에서 모으고,",
+   "숨과 땀의 물기\n<em>공기에서 모은다</em>"
+  ],
+  [
+   "오줌에서도 물을 뽑아 정화해, 다시 마실 물로 만듭니다.",
+   "<em>오줌</em>에서도\n마실 물을"
+  ],
+  [
+   "되찾은 물은 마시는 데도, 전기로 쪼개 산소를 만드는 데도 씁니다.",
+   "되찾은 물로\n<em>다시 산소를</em>"
+  ],
+  [
+   "2023년, NASA는 미국 구역의 물 회수율 98% 달성을 발표했습니다.",
+   "물 회수율\n<em>98%</em>"
+  ],
+  [
+   "우주정거장의 숨이 도는 길, 스페이스 오디티에서 따라가 보세요.",
+   "우주정거장의 숨이 도는 길,\n스페이스 오디티에서 따라가 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "Some of the oxygen astronauts breathe starts out as sweat and urine.",
+   "The <em>oxygen</em> they breathe\npartly from <em>sweat and urine</em>"
+  ],
+  [
+   "Most of the oxygen is made on the station, and some is shipped from Earth.",
+   "Oxygen is mostly\n<em>made on board</em>"
+  ],
+  [
+   "It's made from water. Run electricity through water, and it splits into oxygen and hydrogen.",
+   "Made from water\n<em>split by electricity</em>"
+  ],
+  [
+   "But water is heavy and precious, so used water is made good again.",
+   "Heavy, precious water\n<em>used again</em>"
+  ],
+  [
+   "The damp from breath and sweat is gathered out of the air,",
+   "Breath and sweat\n<em>drawn from the air</em>"
+  ],
+  [
+   "and water is drawn from urine too, cleaned, and made into drinking water.",
+   "Even <em>urine</em>\nbecomes drinking water"
+  ],
+  [
+   "The water won back is used for drinking, and split by electricity to make oxygen.",
+   "Water won back\n<em>makes oxygen again</em>"
+  ],
+  [
+   "In 2023, NASA announced it now recovers 98% of the water on the U.S. side.",
+   "Water recovered\n<em>98%</em>"
+  ],
+  [
+   "Where does the space station's oxygen come from? Explore it in Space Oddity.",
+   "Where does the station's\noxygen come from?\nExplore it in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "宇宙飛行士が吸う酸素。その一部は、汗とおしっこから始まります。",
+   "吸う<em>酸素</em>の一部は\n<em>汗とおしっこ</em>から"
+  ],
+  [
+   "酸素はおもにステーションでつくり、地球から運ぶこともあります。",
+   "酸素はおもに\n<em>ステーションでつくる</em>"
+  ],
+  [
+   "材料は水。水に電気を流すと、酸素と水素に分かれます。",
+   "材料は水\n<em>電気で分ける</em>"
+  ],
+  [
+   "でも水は重くて貴重なので、使った水をよみがえらせて使います。",
+   "重くて貴重な水\n<em>よみがえらせて使う</em>"
+  ],
+  [
+   "はいた息と汗から出た水分を、空気から集め、",
+   "息と汗の水分\n<em>空気から集める</em>"
+  ],
+  [
+   "おしっこからも水を取り出してきれいにし、また飲める水にします。",
+   "<em>おしっこ</em>からも\n飲める水を"
+  ],
+  [
+   "取り戻した水は、飲むのにも、電気で分けて酸素をつくるのにも使います。",
+   "取り戻した水で\n<em>また酸素を</em>"
+  ],
+  [
+   "2023年、NASAはアメリカ側の水の回収率98%の達成を発表しました。",
+   "水の回収率\n<em>98%</em>"
+  ],
+  [
+   "宇宙ステーションの酸素はどこから来るのか？ゲーム『Space Oddity』でたどってみてください。",
+   "宇宙ステーションの\n酸素はどこから？\nゲームでたどってみて"
+  ]
+ ],
+ "zh": [
+  [
+   "宇航员呼吸的氧气，有一部分来自汗水和尿液。",
+   "呼吸的<em>氧气</em>\n部分来自<em>汗水和尿液</em>"
+  ],
+  [
+   "氧气主要在空间站上制造，也有一些从地球运来。",
+   "氧气主要\n<em>在站上制造</em>"
+  ],
+  [
+   "原料是水。给水通电，水就会分解成氧气和氢气。",
+   "原料是水\n<em>通电分解</em>"
+  ],
+  [
+   "可是水又重又珍贵，所以用过的水要再生利用。",
+   "又重又珍贵的水\n<em>再生利用</em>"
+  ],
+  [
+   "呼出的气和汗水里的水分，从空气中收集起来，",
+   "呼气和汗水的水分\n<em>从空气中收集</em>"
+  ],
+  [
+   "尿液里的水也会被提取、净化，变回可以喝的水。",
+   "<em>尿液</em>里的水\n也能变成饮用水"
+  ],
+  [
+   "回收的水既用来喝，也用来通电分解，制造氧气。",
+   "回收的水\n<em>再变成氧气</em>"
+  ],
+  [
+   "2023年，NASA宣布美国舱段的水回收率达到了98%。",
+   "水回收率\n<em>98%</em>"
+  ],
+  [
+   "空间站的氧气从哪里来？来游戏《Space Oddity》里看看吧。",
+   "空间站的氧气\n从哪里来？\n来游戏里看看吧"
+  ]
+ ]
+}

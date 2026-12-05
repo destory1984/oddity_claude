@@ -28,13 +28,19 @@ export const END = 126;
 // (하린's line 9 runs 9.71 s: the captions after it come 2.4 s later.)
 export const KNOTS = [
   [0, 0],
-  [9, 9],
-  [18.12, 18],
-  [54.12, 54],
-  [63.67, 63],
-  [73.11, 72],
-  [83.52, 81],
-  [128.52, END],
+  [9.29, 9],
+  [18.65, 18],
+  [36.66, 36],
+  [47.66, 45],
+  [56.66, 54],
+  [68.59, 63],
+  [78.13, 72],
+  [89.33, 81],
+  [98.33, 90],
+  [109.17, 99],
+  [119.77, 108],
+  [128.77, 117],
+  [138.5, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {
@@ -133,14 +139,17 @@ export function createCydoniaStage(canvas, { maxDpr = 2 } = {}) {
   // height); zoom: how much nearer than "cover" (from z0 to z1 between from and from + len);
   // dim: darkened under diagrams. Black and white photos are tinted a little toward Mars.
   // Returns the map from the picture's shares to the screen, or null while it loads.
-  function photo(name, T, from, { fx = 0.5, fy = 0.5, z0 = 1, z1 = 1.05, len = 9, dim = 0, tint = true, sharp = false } = {}) {
+  function photo(name, T, from, { fx = 0.5, fy = 0.5, py = 0.5, z0 = 1, z1 = 1.05, len = 9, dim = 0, tint = true, sharp = false } = {}) {
     const im = art[name];
     const W = canvas.width, H = canvas.height;
     if (!im) { space(W, H, T); return null; }
     const z = z0 + (z1 - z0) * smooth(from, from + len, T);
-    const s = Math.max(W / im.width, H / im.height) * z;
+    // (py: where on the screen the kept point stands, as a share of its height; the photo is
+    // made large enough that it can stand there without a black edge.)
+    const cover = Math.max(W / im.width, H / im.height);
+    const s = Math.max(cover * z, (py * H) / (fy * im.height), ((1 - py) * H) / ((1 - fy) * im.height));
     const w = im.width * s, h = im.height * s;
-    const x = Math.min(0, Math.max(W - w, W / 2 - fx * w)), y = Math.min(0, Math.max(H - h, H / 2 - fy * h));
+    const x = Math.min(0, Math.max(W - w, W / 2 - fx * w)), y = Math.min(0, Math.max(H - h, py * H - fy * h));
     ctx.save();
     ctx.imageSmoothingEnabled = !sharp;
     ctx.drawImage(im, x, y, w, h);
@@ -260,11 +269,11 @@ export function createCydoniaStage(canvas, { maxDpr = 2 } = {}) {
     if (inside(PARTS.intro, T)) {
       if (T < INTRO.alien) {
         // The photo of 25 July 1976: wide at first, then nearer the face.
+        // (While the course's title stands in the upper middle, the face is kept under it.)
         const near = smooth(INTRO.face, INTRO.face + 4, T);
-        const at = photo('viking', T, 0, { fx: FACE.u, fy: FACE.v, z0: 1 + 1.6 * near, z1: 1.05 + 1.6 * near, len: 9 });
+        const at = photo('viking', T, 0, { fx: FACE.u, fy: FACE.v, py: 0.64 - 0.14 * near, z0: 1 + 1.6 * near, z1: 1.05 + 1.6 * near, len: 9 });
         if (T < INTRO.face) {
-          if (T > 1.5) label(1, w.viking, W / 2, low, rgba(GOLD, 1), 16, 'center', true);
-          if (T > 3) label(2, w.cydonia, W / 2, low + step, '#ffffff', 13, 'center', true);
+          // (No names under the title: the caption says when and where.)
         } else if (at) {
           const [fx, fy] = at(FACE.u, FACE.v);
           const [ex] = at(FACE.u + FACE.size / 2, FACE.v);
@@ -287,7 +296,7 @@ export function createCydoniaStage(canvas, { maxDpr = 2 } = {}) {
         // The low Sun, drawn from the side.
         const g = lowSun(W, H, T, PARTS.shadow[0]);
         label(10, w.sun10, Math.max(g.ax - g.hw * 0.3, 12 * dpr), g.gy - g.hw * 0.25, rgba(GOLD, 1), 13, 'left');
-        if (g.k > 0.6) label(11, w.longShadow, Math.min(W * 0.9, g.cx + g.hw + g.reach * 0.35), g.gy + 22 * dpr, '#ffffff', 13);
+        if (g.k > 0.6) label(11, w.longShadow, Math.min(W - 52 * dpr, g.cx + g.hw + g.reach * 0.35), g.gy + 22 * dpr, '#ffffff', 13);
       } else if (T < SHADOW.blur) {
         // The face close up: the hollows dark; two black dots of lost data circled.
         const at = photo('viking', T, SHADOW.dots, { fx: FACE.u, fy: FACE.v, z0: 3.2, z1: 3.3, len: 9 });

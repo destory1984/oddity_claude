@@ -25,8 +25,16 @@ export const END = 126;
 // The course's seconds → the stage's own, fitted to 하린's lines. [course, stage]
 export const KNOTS = [
   [0, 0],
-  [9.14, 9],
-  [126.14, END],
+  [9.44, 9],
+  [18.44, 18],
+  [27.9, 27],
+  [36.9, 36],
+  [47.01, 45],
+  [65.01, 63],
+  [74.43, 72],
+  [92.43, 90],
+  [102.08, 99],
+  [129.08, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {
@@ -311,13 +319,7 @@ export function createIssOxygenStage(canvas, { maxDpr = 2 } = {}) {
       photo('cargo', T, from, { fx: 0.5, fy: 0.3, py: 0.3 });
       if (T > from + 0.5) label(15, w.shipped, W / 2, low, rgba(SKY, 1), 14, 'center', true);
       if (T > from + 2) label(16, w.heavy, W / 2, low + step, '#ffffff', 13, 'center', true);
-      if (T > from + 4) {
-        const y = low + step * 2.1, k = smooth(from + 4, from + 5, T);
-        drop(W * 0.3, y, 6 * dpr, GREY, k); drop(W * 0.7, y, 6 * dpr, WATER, k);
-        arrow(W * 0.36, y, W * 0.64, y, GOLD, k);
-        label(17, w.used, W * 0.3 - 14 * dpr, y, '#ffffff', 13, 'right', true);
-        label(18, w.again, W * 0.7 + 14 * dpr, y, rgba(WATER, 1), 13, 'left', true);
-      }
+      if (T > from + 4) label(17, `${w.used} → ${w.again}`, W / 2, low + step * 2, rgba(WATER, 1), 14, 'center', true);
     } else if (line === 6) {
       // 6: the painting: a crew member running, sweat and breath drifting to the cold vent.
       const at = photo('breath', T, from, { fx: 0.5, fy: 0.3, py: 0.3 });
@@ -353,7 +355,7 @@ export function createIssOxygenStage(canvas, { maxDpr = 2 } = {}) {
       // its sign; once it closes, the oxygen glows and the twist is named in the middle. Over the
       // painting of a calm module, darkened.
       photo('loopArt', T, from, { fx: 0.5, fy: 0.3, py: 0.3, dim: 0.55 });
-      const r = S * 0.29, cy = H * 0.44, nr = 32 * dpr;
+      const r = S * 0.26, cy = H * 0.44, nr = 30 * dpr;
       const pts = loop(W / 2, cy, r, T, from - 0.2, 4, 1.1);
       const cols = [SKY, WATER, O2, [235, 240, 255]];
       const names4 = [w.loopSweat, w.loopWater, w.loopO2, w.loopBreath];
@@ -373,7 +375,7 @@ export function createIssOxygenStage(canvas, { maxDpr = 2 } = {}) {
         ctx.restore();
         label(30 + i, names4[i], x, y + nr * big + 14 * dpr, rgba(cols[i], 1), 14);
       });
-      if (glow > 0) label(34, w.twist, W / 2, cy, rgba(GOLD, 1), 15);
+      if (glow > 0) label(34, w.twist, W / 2, cy + r + nr * 1.25 + 14 * dpr + step, rgba(GOLD, 1), 15, 'center', true);
     } else if (line === 11) {
       // 11: the painting: breath's grey haze drawn into the air machine's fan.
       const at = photo('co2', T, from, { fx: 0.5, fy: 0.3, py: 0.3 });

@@ -9,6 +9,8 @@ const path = require('path');
 const fs = require('fs');
 const { chromium, executablePath } = require('C:/_c/space-oddity/build/promo/env.cjs');
 const [id, mod, fn, lang, size] = process.argv.slice(2);
+// SHOTS="16,52": photograph at these seconds in place of every 6 s.
+const SHOTS = process.env.SHOTS ? process.env.SHOTS.split(",").map(Number) : null;
 const [VW, VH] = size.split('x').map(Number);
 const DEV = 'http://localhost:4417/oddity_claude/';
 const OUT = `C:/_c/space-oddity/assets/playtest/sweep/${id}-${lang}-${size}`;
@@ -75,7 +77,7 @@ if (id === 'moonFigures') { words.north = tr('북유럽'); }
         return out;
       }, [T, words, cap, CLOCK]);
       for (const f of found) report.push(`${T.toFixed(1)}s ${f}`);
-      if (Math.round(T - 0.5) % 6 === 0) await p.screenshot({ path: `${OUT}/t${String(Math.round(T)).padStart(3, '0')}.png` });
+      if (SHOTS ? SHOTS.includes(Math.round(T - 0.5)) : Math.round(T - 0.5) % 6 === 0) await p.screenshot({ path: `${OUT}/t${String(Math.round(T)).padStart(3, '0')}.png` });
     }
   } finally { await browser.close(); }
   // Same problem in a row of seconds → one line with its span.

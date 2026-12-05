@@ -16,6 +16,7 @@ import { t } from './i18n.js';
 // carry a `link`, an address written after it that can be pressed (the user, 2026-10-14,
 // of the promo video's line: "쇼츠 주소는? 링크도 올려야지").
 export const CHANGES = [
+  { day: '2026-12-05', text: t('우주 상식에 화성의 얼굴은 왜 사라졌을까가 생겼습니다. 1976년의 얼굴 사진과 더 선명해진 사진들을 봅니다.'), go: { course: 'cydonia' } },
   { day: '2026-12-04', text: t('배경 음악 "오르골"도 피아노로 연주합니다.') },
   { day: '2026-12-04', text: t('배경 음악 열 곡을 피아노로 연주합니다. 자장가, 회전목마, 보이저 들입니다.') },
   { day: '2026-12-04', text: t('지구 한 바퀴가 절반 빠르기로 느려져 네 분 동안 돕니다.') },

@@ -28,7 +28,8 @@ const PARTS = [
   { kind: 'stage', a: 5, b: 5 }, // the Sun 10 degrees up, long shadows
   { kind: 'stage', a: 6, b: 6, down: 30 }, // the dots of lost data ringed
   { kind: 'stage', a: 7, b: 7, a2: 9, b2: 9, cut: 0.45 }, // 50 m dots, then 2001's rough slopes
-  { kind: 'stage', a: 12, b: 13 }, // two dots and a line; the socket, the Moon
+  { kind: 'stage', a: 12, b: 12 }, // two dots and a line: a face
+  { kind: 'stage', a: 13, b: 13 }, // the socket, the Moon: pareidolia
 ].map((p) => ({ film: 6, ...p }));
 async function partsFromCourse() {
   const { COURSES } = await import(pathToFileURL(path.join(__dirname, '..', '..', 'src', 'core', 'courses.js')).href);
@@ -101,7 +102,7 @@ function inPage() {
       if (shown[i] <= 0) return;
       ctx.globalAlpha = shown[i]; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       ctx.font = `800 20px ${font}`; ctx.fillStyle = '#ffd27a'; ctx.fillText(year, X[i] + W / 2, Y + W + 22);
-      ctx.font = `600 12px ${font}`; ctx.fillStyle = 'rgba(235,225,210,0.85)'; ctx.fillText(who, X[i] + W / 2, Y + W + 44);
+      ctx.font = `600 12px ${font}`; ctx.fillStyle = 'rgba(235,225,210,0.85)'; ctx.fillText(who, X[i] + W / 2, Y + W + 44, W - 4); // (squeezed to the photo's width: the Japanese names are long)
       ctx.globalAlpha = 1;
     });
   };

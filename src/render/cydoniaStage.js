@@ -63,7 +63,7 @@ const rgba = ([r, g, b], a) => `rgba(${r}, ${g}, ${b}, ${a})`;
 const GOLD = [255, 210, 120], RUST = [235, 130, 80], SKY = [150, 190, 255], SUN = [255, 215, 120];
 // The face in the Viking frame (shares of its width and height): its middle, the dark blob of
 // the eye and the dot in the nostril (both partly lost data), its size about 2 km.
-const FACE = { u: 0.531, v: 0.297, eye: [0.527, 0.256], nose: [0.53, 0.313], size: 0.075 };
+const FACE = { u: 0.531, v: 0.297, eye: [0.527, 0.256], nose: [0.541, 0.285], size: 0.075 };
 const MGS_FACE = { u: 0.48, v: 0.42 };
 const HI_FACE = { u: 0.55, v: 0.5 };
 

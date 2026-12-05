@@ -22,6 +22,7 @@ import { PARTS as PLUTO_PARTS, END as PLUTO_END } from '../src/render/plutoStage
 import { PARTS as SUIT_PARTS, END as SUIT_END } from '../src/render/spacesuitStage.js';
 import { PARTS as CYD_PARTS, END as CYD_END } from '../src/render/cydoniaStage.js';
 import { PARTS as O2_PARTS, END as O2_END } from '../src/render/issOxygenStage.js';
+import { PARTS as MS_PARTS, END as MS_END } from '../src/render/marsSunsetStage.js';
 import { PARTS as AURORA_PARTS, END as AURORA_END, KNOTS as AURORA_KNOTS, COURSE_END as AURORA_COURSE_END } from '../src/render/auroraColorsStage.js';
 
 const body = (id) => BODIES.find((b) => b.id === id);
@@ -36,10 +37,10 @@ const velocity = ({ orientation, slide }) => {
 };
 
 test('twenty-eight rounds, the aurora first, then the one the user was flying, each of a known body', () => {
-  assert.equal(COURSES.length, 41);
+  assert.equal(COURSES.length, 42);
   assert.equal(COURSES[0].id, 'auroraDrift');
   assert.equal(COURSES[1].id, 'earthRound');
-  assert.equal(new Set(COURSES.map((c) => c.id)).size, 41);
+  assert.equal(new Set(COURSES.map((c) => c.id)).size, 42);
   for (const c of COURSES) {
     assert.ok(body(c.body), c.id);
     assert.ok(c.name && c.todo, c.id);
@@ -454,6 +455,21 @@ test('the space station oxygen course: its parts follow one another inside the l
   });
   assert.equal(parts.at(-1)[1], O2_END);
   assert.ok(c.lapS >= O2_END);
+  const at = c.rail.captions.map((x) => x.at);
+  assert.deepEqual(at, [...at].sort((a, b) => a - b));
+  assert.ok(at.at(-1) < c.lapS - 4);
+});
+
+test('the Mars sunset course: its parts follow one another inside the lap, captions in order', () => {
+  const c = courseById('marsSunset');
+  assert.ok(c.learn);
+  const parts = Object.values(MS_PARTS);
+  parts.forEach(([a, b], i) => {
+    assert.ok(b > a);
+    if (i) assert.equal(a, parts[i - 1][1]);
+  });
+  assert.equal(parts.at(-1)[1], MS_END);
+  assert.ok(c.lapS >= MS_END);
   const at = c.rail.captions.map((x) => x.at);
   assert.deepEqual(at, [...at].sort((a, b) => a - b));
   assert.ok(at.at(-1) < c.lapS - 4);

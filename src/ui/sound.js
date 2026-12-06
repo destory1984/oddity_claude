@@ -310,6 +310,12 @@ export function createSound({ music } = {}) {
       noise('highpass', 5000, 0.7, 0.003, 1.2, v * 0.5);
     } else if (kind === 'brush') noise('bandpass', 3500, 0.6, 0.12, 0.35, v);
     else if (kind === 'hat') noise('highpass', 7000, 0.7, 0.002, 0.08, v);
+    // The city-pop tune's kit: an open hi-hat and a snare (its rattle and its skin).
+    else if (kind === 'openHat') noise('highpass', 7000, 0.7, 0.002, 0.3, v);
+    else if (kind === 'snare') {
+      noise('bandpass', 1800, 0.8, 0.001, 0.16, v);
+      thump(220, 180, 0.1, v * 0.4);
+    }
     else if (kind === 'kick') thump(88, 48, 0.5, v);
     else if (kind === 'stick') noise('bandpass', 2600, 1.5, 0.001, 0.05, v);
     else if (kind === 'tom') thump(hz * 1.25, hz, 0.5, v);

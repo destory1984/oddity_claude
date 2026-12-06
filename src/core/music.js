@@ -7,6 +7,7 @@ import { GENTLE } from './pianoGentle.js';
 import { HAZY } from './pianoHazy.js';
 import { DREAM } from './pianoDream.js';
 import { VOYAGE } from './pianoVoyage.js';
+import { CITY, CITY_DRUMS } from './pianoCity.js';
 // Background music, decided here and played by ui/sound.js. No sound files: a slow pad
 // of three notes per bar under a few bell notes, different every bar but always the
 // same for a given bar number. A hundred tunes take turns, each with its own four chords,
@@ -955,6 +956,12 @@ export const TUNES = [
   // piano alone): minor ninth chords, tune and chords together, the last part in octaves. No drums.
   // core/pianoVoyage.js, made by build/piano-voyage.py.
   { id: 'voyage', name: t('고요한 항해'), piano: true, played: VOYAGE },
+  // The tenth, bright city pop in F major, written new in the manner of a 1982 Japanese song (its
+  // melody and chords not used; the user, 2026-12-06: "이걸로 한 번 만들어봐", "나에 드럼 필인도
+  // 가끔 넣어봐", of three trial takes "다로 게임에 넣어"): short off-beat chords as a guitar's
+  // cutting, a bouncing octave bass, a sunny syncopated tune; a light kit with fills before each
+  // part, near a world only. core/pianoCity.js, made by build/piano-city.py.
+  { id: 'city', name: t('반짝이는 거리'), piano: true, played: CITY, drums: CITY_DRUMS },
 ];
 
 // The piano tune, bar by bar: [bass, chord (rolled from the bottom), melody [[second, note]]].
@@ -1127,7 +1134,7 @@ export function tuneOrder(random = Math.random) {
 
 // The newest tunes lead the order until each has once been heard (sound.js keeps which have:
 // `heard`, a list of ids), so a player hears them without waiting out a round of a hundred.
-export const NEW_TUNES = ['voyage', 'dream', 'hazy', 'gentle', 'blues', 'nocturne', 'nightWalk', 'lateBallad', 'starryPiano'];
+export const NEW_TUNES = ['city', 'voyage', 'dream', 'hazy', 'gentle', 'blues', 'nocturne', 'nightWalk', 'lateBallad', 'starryPiano'];
 export function newTuneFirst(order, heard) {
   const first = NEW_TUNES.filter((id) => !heard.includes(id)).map((id) => TUNES.findIndex((tune) => tune.id === id)).filter((at) => at >= 0);
   if (!first.length) return order;

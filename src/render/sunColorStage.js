@@ -27,8 +27,9 @@ export const END = 126;
 export const KNOTS = [
   [0, 0],
   [36, 36],
-  [45.56, 45],
-  [126.56, END],
+  [46.19, 45],
+  [118.19, 117],
+  [127.36, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {

@@ -61,6 +61,11 @@ MUSIC = {'orbits': 'music60', 'moon': 'music60', 'sides': 'music60', 'sunlight':
 VOICE_TAKE = {'milkyBand': 'Short3', 'plutoMass': '', 'cydoniaFace': '', 'stationAir': '', 'marsBlue': '', 'sunWhite': '', 'meteorSand': ''}
 VOICE = {'sides': [], 'sunlight': [], 'figures': [], 'redAurora': [], 'galaxyHold': [], 'milkyBand': [], 'parallax': [], 'liftoff': [], 'expansion': [], 'ocean': [], 'gold': [], 'theia': [], 'moon': [0.45, 2.82, 5.75, 7.65, 12.35, 17.75, 23.15, 27.54, 30.55, 33.83, 36.79, 39.55, 43.05, 45.04, 48.95, 53.1], 'moonIllusion': [], 'sameWay': [], 'plutoMass': [], 'cydoniaFace': [], 'stationAir': [], 'marsBlue': [], 'sunWhite': [], 'meteorSand': []}
 MUSIC_UNDER_VOICE = 0.5
+# Shorts with no end card: the film stops on its last line and loops straight back to the title;
+# the line read over the end card is not said (the user, 2026-12-07: "게임 소개는 아예 뺄까", "그래 빼").
+# The game's name stays at the top of every frame and in the description.
+# Since "지금 만들어져 있는 것도 모두 빼" (same night) no Short has one; END_CARD = True brings it back.
+END_CARD = False
 
 
 def main(lang, name, take):
@@ -91,6 +96,9 @@ def main(lang, name, take):
     lines += [f"file '{os.path.join(folder, f'{picked[-1]:05d}.jpg')}'".replace('\\', '/')]
     frames = os.path.join(folder, 'frames.txt')
     open(frames, 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
+    if not END_CARD:
+        END_S[name] = 0.0
+        VOICE[name] = VOICE[name][:-1]
     total = rel[picked[-1]] - rel[picked[0]] + END_S.get(name, 5.0)
     if total > 180:  # (Shorts run up to 3 minutes since 2024-10; most here aim at 60 s)
         raise SystemExit(f'{total:.1f} s is longer than a Short')
@@ -114,10 +122,13 @@ def main(lang, name, take):
         graph.append(f'[f{n - 1}][w{n}]overlay=eof_action=pass[f{n}]')
     k = len(spans)
     # (The music looped when a film runs longer than its recording.)
-    inputs += ['-stream_loop', '-1', '-i', os.path.join(sound, 'audio.webm'), '-loop', '1', '-t', str(END_S.get(name, 5.0)), '-framerate', '30', '-i', end]
-    graph.append(f'[f{k}]scale=in_range=pc:out_range=tv,format=yuv420p,setsar=1[main]')
-    graph.append(f'[{k + 2}:v]fps=30,scale={SIZE[0]}:{SIZE[1]}:in_range=pc:out_range=tv,format=yuv420p,setsar=1[end]')
-    graph.append('[main][end]concat=n=2:v=1:a=0[v]')
+    inputs += ['-stream_loop', '-1', '-i', os.path.join(sound, 'audio.webm'), '-loop', '1', '-t', str(END_S.get(name, 5.0) or 0.1), '-framerate', '30', '-i', end]
+    if not END_CARD:
+        graph.append(f'[f{k}]scale=in_range=pc:out_range=tv,format=yuv420p,setsar=1[v]')
+    else:
+        graph.append(f'[f{k}]scale=in_range=pc:out_range=tv,format=yuv420p,setsar=1[main]')
+        graph.append(f'[{k + 2}:v]fps=30,scale={SIZE[0]}:{SIZE[1]}:in_range=pc:out_range=tv,format=yuv420p,setsar=1[end]')
+        graph.append('[main][end]concat=n=2:v=1:a=0[v]')
     music = (f'[{k + 1}:a]atrim={offset:.3f}:{offset + total:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.3,'
              f'afade=t=out:st={(total if name in MUSIC else min(total, rel[-1] - START_S)) - FADE_S:.3f}:d={FADE_S},apad=whole_dur={total:.3f}')
     # (Without the voice files yet, a film with the music alone, to look at.)

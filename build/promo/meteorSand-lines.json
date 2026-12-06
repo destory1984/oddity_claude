@@ -33,5 +33,107 @@
       "별똥별의 정체, 스페이스 오디티에서 따라가 보세요.",
       "별똥별의 정체,\n스페이스 오디티에서 따라가 보세요"
     ]
+  ],
+  "en": [
+    [
+      "Ever made a wish on a shooting star? The speck that made that light may have been no bigger than a grain of sand.",
+      "Your shooting star:\n<em>a speck of sand?</em>"
+    ],
+    [
+      "It isn't a star. It's a tiny crumb left by a comet or an asteroid.",
+      "Not a star:\n<em>a crumb from space</em>"
+    ],
+    [
+      "When the Earth passes through a comet's dust trail, we get a meteor shower.",
+      "A comet's <em>dust trail</em>"
+    ],
+    [
+      "The grain plunges into the atmosphere at roughly ten to seventy times the speed of a bullet.",
+      "Faster than a bullet\n<em>10 to 70 times</em>"
+    ],
+    [
+      "Then, about a hundred kilometres up, most of it burns away.",
+      "About 100 km up,\n<em>it burns away</em>"
+    ],
+    [
+      "Tens of tonnes of space dust like this are thought to enter Earth's atmosphere every day.",
+      "An estimated\n<em>tens of tonnes a day</em>"
+    ],
+    [
+      "Tiny grains that did not burn up all the way have even been found in city roof gutters.",
+      "Space dust\n<em>in roof gutters</em>"
+    ],
+    [
+      "What a shooting star really is: follow it in Space Oddity.",
+      "What a shooting star really is:\nfollow it in Space Oddity"
+    ]
+  ],
+  "ja": [
+    [
+      "流れ星に願いごとをしたことはありますか？あの光のもとになったのは、砂粒ほどの小さなかけらかもしれません。",
+      "願いをかけた流れ星\n<em>砂粒ほどだったかも</em>"
+    ],
+    [
+      "星ではなく、彗星や小惑星が残した小さなかけらです。",
+      "星ではなく\n<em>宇宙のかけら</em>"
+    ],
+    [
+      "彗星が残したちりの道を地球が通ると、流星群になります。",
+      "彗星が残した<em>ちりの道</em>"
+    ],
+    [
+      "粒は弾丸のおよそ10倍から70倍の速さで、大気圏に飛び込みます。",
+      "弾丸より速い\n<em>およそ10倍から70倍</em>"
+    ],
+    [
+      "そして地上100キロほどの高さで、ほとんどが燃え尽きます。",
+      "地上100kmほどで\n<em>燃え尽きる</em>"
+    ],
+    [
+      "こうした宇宙のちりは、1日に数十トンが地球の大気圏に入ってくると考えられています。",
+      "1日に<em>数十トン</em>と推定"
+    ],
+    [
+      "燃え尽きなかったごく小さな粒は、都会の屋根の雨どいからも見つかっています。",
+      "屋根の雨どいに\n<em>宇宙のちり</em>"
+    ],
+    [
+      "流れ星の正体、ゲーム『Space Oddity』でたどってみてください。",
+      "流れ星の正体\nゲームでたどってみて"
+    ]
+  ],
+  "zh": [
+    [
+      "你对流星许过愿吗？发出那道光的，可能只是一粒沙子大小的颗粒。",
+      "你许愿的流星\n<em>也许只有沙粒大</em>"
+    ],
+    [
+      "它不是星星，而是彗星或小行星留下的小碎屑。",
+      "不是星星\n<em>是宇宙碎屑</em>"
+    ],
+    [
+      "地球穿过彗星留下的尘埃带时，就会下起流星雨。",
+      "彗星留下的<em>尘埃带</em>"
+    ],
+    [
+      "颗粒以子弹速度的大约十到七十倍冲进大气层。",
+      "比子弹还快\n<em>大约10到70倍</em>"
+    ],
+    [
+      "然后在离地面约一百公里的高空，大多燃烧殆尽。",
+      "约100公里高空\n<em>燃烧殆尽</em>"
+    ],
+    [
+      "据估计，这样的宇宙尘埃每天有几十吨进入地球大气层。",
+      "估计每天<em>几十吨</em>"
+    ],
+    [
+      "没有完全烧掉的微小颗粒，甚至在城市屋顶的雨水槽里也被发现过。",
+      "屋顶排水槽里的\n<em>宇宙尘埃</em>"
+    ],
+    [
+      "流星的真面目，到游戏《Space Oddity》里去探索吧。",
+      "流星的真面目\n到游戏里去探索吧"
+    ]
   ]
 }

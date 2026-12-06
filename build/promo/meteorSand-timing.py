@@ -27,7 +27,9 @@ def main(lang):
     if lang == 'ja':
         LEAD, TAIL = 0.33, 0.33
     folder = os.path.join(ROOT, lang, 'voice')
-    lines = [length(os.path.join(folder, f'meteorSand-{n:02d}-{lang}.mp3')) for n in range(1, N + 2)]
+    # (No end card since 2026-12-07: the end line is not read; a missing one counts 0 s.)
+    paths = [os.path.join(folder, f'meteorSand-{n:02d}-{lang}.mp3') for n in range(1, N + 2)]
+    lines = [length(p) if os.path.exists(p) else 0.0 for p in paths]
     starts, spans, films = [0.0] * N, [None] * N, []
     t0 = 0.0
     for k0, part in enumerate(PARTS_LINES):

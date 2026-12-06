@@ -267,7 +267,7 @@ const MORE_TITLES = {
   // (태양은 노랗지 않다. 흰색이다: build/promo/sunWhite-lines.json; the user, 2026-12-06: "응 만들어".)
   sunWhite: { ko: '태양은 노랗지 않다\n<em>흰색이다</em>', en: 'The Sun Isn\'t Yellow\n<em>It\'s White</em>', ja: '太陽は黄色じゃない\n<em>白い</em>', zh: '太阳不是黄色的\n<em>是白色</em>' },
   // (소원 빈 별똥별, 모래알만 했을 수도: build/promo/meteorSand-lines.json; the user, 2026-12-07: "한국어 쇼츠도 개발해").
-  meteorSand: { ko: '소원 빈 별똥별\n<em>모래알만 했을 수도</em>' },
+  meteorSand: { ko: '소원 빈 별똥별\n<em>모래알만 했을 수도</em>', en: 'The Shooting Star You Wished On\n<em>a Grain of Sand?</em>', ja: '願いをかけた流れ星\n<em>砂粒ほどだったかも</em>', zh: '你许愿的流星\n<em>也许只有沙粒大</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {
   for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, `${name}-lines.json`), 'utf8')))) {

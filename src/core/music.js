@@ -6,6 +6,7 @@ import { BLUES, BLUES_DRUMS } from './pianoBlues.js';
 import { GENTLE } from './pianoGentle.js';
 import { HAZY } from './pianoHazy.js';
 import { DREAM } from './pianoDream.js';
+import { VOYAGE } from './pianoVoyage.js';
 // Background music, decided here and played by ui/sound.js. No sound files: a slow pad
 // of three notes per bar under a few bell notes, different every bar but always the
 // same for a given bar number. A hundred tunes take turns, each with its own four chords,
@@ -949,6 +950,11 @@ export const TUNES = [
   // figure of eighths that never stops over a four-chord loop, a hushed tune in a narrow range, no
   // drums. core/pianoDream.js, made by build/piano-dream.py.
   { id: 'dream', name: t('꿈결'), piano: true, played: DREAM },
+  // The ninth, a slow jazz ballad in B minor, written new in the manner of a 1989 guitar instrumental
+  // (its melody not used; the user, 2026-12-06: "이 곡도 만들자", of two trial takes "가로 넣어", the
+  // piano alone): minor ninth chords, tune and chords together, the last part in octaves. No drums.
+  // core/pianoVoyage.js, made by build/piano-voyage.py.
+  { id: 'voyage', name: t('고요한 항해'), piano: true, played: VOYAGE },
 ];
 
 // The piano tune, bar by bar: [bass, chord (rolled from the bottom), melody [[second, note]]].
@@ -1121,7 +1127,7 @@ export function tuneOrder(random = Math.random) {
 
 // The newest tunes lead the order until each has once been heard (sound.js keeps which have:
 // `heard`, a list of ids), so a player hears them without waiting out a round of a hundred.
-export const NEW_TUNES = ['dream', 'hazy', 'gentle', 'blues', 'nocturne', 'nightWalk', 'lateBallad', 'starryPiano'];
+export const NEW_TUNES = ['voyage', 'dream', 'hazy', 'gentle', 'blues', 'nocturne', 'nightWalk', 'lateBallad', 'starryPiano'];
 export function newTuneFirst(order, heard) {
   const first = NEW_TUNES.filter((id) => !heard.includes(id)).map((id) => TUNES.findIndex((tune) => tune.id === id)).filter((at) => at >= 0);
   if (!first.length) return order;

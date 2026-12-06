@@ -2,6 +2,7 @@ import { t } from './i18n.js';
 import { LATE_BALLAD } from './pianoBallad.js';
 import { NIGHT_WALK } from './pianoNightWalk.js';
 import { NOCTURNE } from './pianoNocturne.js';
+import { BLUES, BLUES_DRUMS } from './pianoBlues.js';
 // Background music, decided here and played by ui/sound.js. No sound files: a slow pad
 // of three notes per bar under a few bell notes, different every bar but always the
 // same for a given bar number. A hundred tunes take turns, each with its own four chords,
@@ -925,6 +926,11 @@ export const TUNES = [
   // and each melody note echoed an octave up (the user, 2026-12-04: "변주로 5곡 더", "4 녹턴은
   // 게임에 넣어"). core/pianoNocturne.js, made by build/piano-nocturne.py.
   { id: 'nocturne', name: t('별빛 녹턴'), piano: true, played: NOCTURNE },
+  // The fifth, a slow blues ballad in D minor, written new in the manner of a 1975 guitar ballad
+  // (its melody not used; the user, 2026-12-06: "만들어", "드럼은 아주 가끔만 넣어", "가 + 가끔 드럼으로
+  // 넣어"): held jazz chords, notes slid into from a half step below, a kick and a brush only at
+  // the turns. core/pianoBlues.js, made by build/piano-blues.py.
+  { id: 'blues', name: t('푸른 밤 블루스'), piano: true, played: BLUES, drums: BLUES_DRUMS },
 ];
 
 // The piano tune, bar by bar: [bass, chord (rolled from the bottom), melody [[second, note]]].
@@ -1097,7 +1103,7 @@ export function tuneOrder(random = Math.random) {
 
 // The newest tunes lead the order until each has once been heard (sound.js keeps which have:
 // `heard`, a list of ids), so a player hears them without waiting out a round of a hundred.
-export const NEW_TUNES = ['nocturne', 'nightWalk', 'lateBallad', 'starryPiano'];
+export const NEW_TUNES = ['blues', 'nocturne', 'nightWalk', 'lateBallad', 'starryPiano'];
 export function newTuneFirst(order, heard) {
   const first = NEW_TUNES.filter((id) => !heard.includes(id)).map((id) => TUNES.findIndex((tune) => tune.id === id)).filter((at) => at >= 0);
   if (!first.length) return order;
@@ -1138,7 +1144,8 @@ export function barInOrder(position, order) {
 export function barPlan(bar, mood) {
   const tune = tuneFor(bar);
   // The piano tune: { piano: notes, drums } (pianoBar, drumBar), and no pad, bass or bells.
-  if (tune.played) return { piano: playedBar(tune.played, bar % BARS_PER_TUNE, mood), drums: [] };
+  // (A written-out tune's drums, if it has any, only near a world, as drumBar's.)
+  if (tune.played) return { piano: playedBar(tune.played, bar % BARS_PER_TUNE, mood), drums: tune.drums && mood === 'near' ? tune.drums[bar % BARS_PER_TUNE].map((d) => ({ ...d })) : [] };
   if (tune.piano) return { piano: pianoBar(bar % BARS_PER_TUNE, bar, mood), drums: drumBar(bar % BARS_PER_TUNE, bar, mood) };
   const { bass, pad } = tune.chords[bar % tune.chords.length];
   const octave = mood === 'deep' ? 0.5 : 1;

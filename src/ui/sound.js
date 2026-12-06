@@ -313,6 +313,8 @@ export function createSound({ music } = {}) {
     else if (kind === 'kick') thump(88, 48, 0.5, v);
     else if (kind === 'stick') noise('bandpass', 2600, 1.5, 0.001, 0.05, v);
     else if (kind === 'tom') thump(hz * 1.25, hz, 0.5, v);
+    // A brush swept slowly round the snare: a soft swell of a beat and a half (the blues tune).
+    else if (kind === 'sweep') noise('bandpass', 2500, 0.5, 1.4, 1.5, v);
     else if (kind === 'crash' || kind === 'swell') {
       const attack = kind === 'swell' ? 1.2 : 0.004;
       ring([2730, 3910, 5170, 6420, 7980], attack, 2.6, v * 0.06);

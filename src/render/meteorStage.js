@@ -26,19 +26,19 @@ export const KNOTS = [
   [6.5, 9],
   [13, 18],
   [19.8, 27],
-  [28, 36],
-  [35.02, 45],
-  [42.65, 54],
-  [49.15, 63],
-  [55.7, 72],
-  [63.62, 81],
-  [71.12, 90],
-  [78.83, 99],
-  [88.81, 108],
-  [96.25, 117],
-  [104.08, 126],
-  [111.83, 135],
-  [120.75, END],
+  [28.21, 36],
+  [38.83, 45],
+  [46.46, 54],
+  [52.96, 63],
+  [59.51, 72],
+  [67.27, 81],
+  [74.03, 90],
+  [81.74, 99],
+  [91.72, 108],
+  [99.16, 117],
+  [107.71, 126],
+  [115.69, 135],
+  [124.76, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {
@@ -71,7 +71,7 @@ export function createMeteorStage(canvas, { maxDpr = 2 } = {}) {
   const SRC = {
     p2015: 'assets/meteor/perseid2015.webp', p2021: 'assets/meteor/perseid2021.webp', garan: 'assets/meteor/issGaran.webp',
     kelly: 'assets/meteor/issKelly.webp', neowise: 'assets/meteor/neowise.webp', limb: 'assets/meteor/issLimb.webp',
-    fireball: 'assets/meteor/fireball.webp', spherules: 'assets/meteor/spherules.webp',
+    fireball: 'assets/meteor/fireball.webp', spherules: 'assets/meteor/spherules.webp', composite: 'assets/meteor/perseidsComposite.webp',
   };
   for (const [name, src] of Object.entries(SRC)) {
     const img = new Image();
@@ -118,13 +118,13 @@ export function createMeteorStage(canvas, { maxDpr = 2 } = {}) {
     garan: '우주정거장에서 내려다본 별똥별 · 2011년 8월', notStar: '별이 아니라 우주의 부스러기',
     neowise: '네오와이즈 혜성 · 2020년 7월', dustTail: '먼지 꼬리', sun: '태양', comet: '혜성',
     dustTrail: '혜성이 남긴 먼지 길', earthOrbit: '지구가 도는 길', shower: '여기를 지날 때 유성우',
-    perseids21: '페르세우스 유성우 · 2021년 8월', swiftTuttle: '스위프트-터틀 혜성이 남긴 먼지',
-    fast: '아주 빠르다', bullet: '빠른 총알 · 초속 약 1km', meteorSlow: '별똥별 · 초속 11km', meteorFast: '별똥별 · 초속 72km',
+    composite: '페르세우스 유성우 · 여러 장을 겹친 사진', perseids21: '페르세우스 유성우 · 2021년 8월', swiftTuttle: '스위프트-터틀 혜성이 남긴 먼지',
+    fast: '아주 빠르다', bullet: '총알 · 초속 약 1km', meteorSlow: '별똥별 · 초속 11km', meteorFast: '별똥별 · 초속 72km',
     times: '10배 → 70배',
     everest: '에베레스트 · 9km', plane: '여객기 · 10km', glowBand: '별똥별이 빛나는 곳 · 100km쯤', iss: '우주정거장 · 약 400km', ground: '땅',
     grain: '알갱이', hotGas: '알갱이에서 나온 뜨거운 기체', air: '둘레의 공기도 함께 빛난다',
     far: '수백 km 떨어진 곳에서도 보인다',
-    fireball: '화구 · 미국 애리조나 키트피크 천문대', brighter: '드물게는 보름달보다 밝다',
+    fireball: '화구(fireball) · 미국 애리조나 키트피크 천문대', brighter: '드물게는 보름달보다 밝다',
     kelly: '우주정거장에서 본 별똥별 · 2015년 8월', tons: '날마다 수십 톤',
     spherules: '녹았다 굳은 미세 운석 · 현미경 사진', tiny: '0.3mm', gutter: '도시 지붕의 빗물받이에서도',
     maybe: '어쩌면 모래알 하나',
@@ -269,14 +269,18 @@ export function createMeteorStage(canvas, { maxDpr = 2 } = {}) {
       if (T > from + 3) label(11, w.dustTail, W / 2, low + step, rgba(GOLD, 1), 15, 'center', true);
     } else if (line === 6) {
       // 6: from above: the Sun, a comet's long orbit with its dust strung along it, and the
-      // Earth's round path crossing it; the Earth comes round to the crossing and sparks fly.
+      // Earth's round path crossing it; the Earth comes round to the crossing and sparks fly;
+      // then a photo of a shower (many frames laid together) takes over.
+      const kp = smooth(from + 5.2, from + 6, T), base = ctx.globalAlpha;
+      ctx.globalAlpha = base * (1 - kp);
+      if (kp < 1) {
       space(W, H, T);
       const cx = W * 0.5, cy = Math.max(TOP + S * 0.4, H * 0.4), R = S * 0.3;
       ctx.save();
       ctx.fillStyle = '#fff3c8'; ctx.shadowColor = 'rgba(255, 220, 120, 0.9)'; ctx.shadowBlur = 24 * dpr;
       ctx.beginPath(); ctx.arc(cx, cy, S * 0.035, 0, Math.PI * 2); ctx.fill();
       ctx.restore();
-      label(12, w.sun, cx, cy + S * 0.035 + 14 * dpr, rgba(GOLD, 1), 12);
+      if (kp < 0.5) label(12, w.sun, cx, cy + S * 0.035 + 14 * dpr, rgba(GOLD, 1), 12);
       ctx.strokeStyle = 'rgba(140, 200, 255, 0.55)'; ctx.lineWidth = 1.6 * dpr; ctx.setLineDash([5 * dpr, 6 * dpr]);
       ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]);
       // The dust left along the comet's path: a long curved band from the upper right, across
@@ -289,9 +293,9 @@ export function createMeteorStage(canvas, { maxDpr = 2 } = {}) {
         const [x, y] = along(u);
         ctx.fillStyle = rgba(SAND, 0.75 * kd); ctx.beginPath(); ctx.arc(x + v * S * 0.012, y - v * S * 0.012, r * dpr, 0, Math.PI * 2); ctx.fill();
       }
-      if (kd > 0.4) { const [lx, ly] = along(0.18); label(13, w.dustTrail, Math.min(lx, W * 0.7), ly - 22 * dpr, rgba(SAND, 1), 13, 'center', true); }
-      label(14, w.earthOrbit, cx - R * 0.72, cy - R * 0.72 - 14 * dpr, rgba(BLUE, 1), 12, 'center', true);
-      const ka = smooth(from + 1, from + 6, T), ang = hit - 1.6 + 1.6 * ka;
+      if (kd > 0.4 && kp < 0.5) { const [lx, ly] = along(0.18); label(13, w.dustTrail, Math.min(lx, W * 0.7), ly - 22 * dpr, rgba(SAND, 1), 13, 'center', true); }
+      if (kp < 0.5) label(14, w.earthOrbit, cx - R * 0.72, cy - R * 0.72 - 14 * dpr, rgba(BLUE, 1), 12, 'center', true);
+      const ka = smooth(from + 0.8, from + 3.8, T), ang = hit - 1.6 + 1.6 * ka;
       const ox = cx + R * Math.cos(ang), oy = cy + R * Math.sin(ang);
       ctx.fillStyle = '#5aa0ff'; ctx.beginPath(); ctx.arc(ox, oy, S * 0.025, 0, Math.PI * 2); ctx.fill();
       if (ka > 0.95) {
@@ -299,8 +303,15 @@ export function createMeteorStage(canvas, { maxDpr = 2 } = {}) {
           const a = (i / 8) * Math.PI * 2 + T * 2, d = S * (0.04 + ((T * 0.8 + i * 0.13) % 1) * 0.05);
           streak(ox + Math.cos(a) * d * 1.8, oy + Math.sin(a) * d * 1.8, ox + Math.cos(a) * d, oy + Math.sin(a) * d, 1, 0.8, 0.5);
         }
-        label(15, w.shower, W / 2, low + step * 0.6, rgba(GOLD, 1), 15, 'center', true);
+        if (kp < 0.5) label(15, w.shower, W / 2, low + step * 0.6, rgba(GOLD, 1), 15, 'center', true);
       }
+      }
+      if (kp > 0) {
+        ctx.globalAlpha = base * kp;
+        photo('composite', T, from + 5.2, { fx: 0.5, fy: 0.5, py: 0.5, z0: 1, z1: 1.04, len: 4 });
+        if (kp > 0.5) label(39, w.composite, W / 2, low, '#ffffff', 13, 'center', true);
+      }
+      ctx.globalAlpha = base;
     } else if (line === 7) {
       // 7: the Perseids of 2021 over the trees.
       const at = photo('p2021', T, from, { fx: 0.62, fy: 0.27, py: 0.34, z0: 1, z1: 1.2 });

@@ -1,0 +1,171 @@
+{
+ "_": "The Short 태양은 노랗지 않다. 흰색이다 (build/promo/sunWhite.cjs): [what 하린 reads, its caption]; the last over the end card. Agreed with the user 2026-12-06 (\"응 만들어\"); GPT's fact check assets/codex/sunColorShort/check1-answer.md (line 8 reworded as it asked).",
+ "ko": [
+  [
+   "태양을 노랗게 그리지만, 우주에서 본 태양은 흰색에 가깝습니다.",
+   "태양은 <em>노랗지 않다</em>\n<em>흰색</em>이다"
+  ],
+  [
+   "국제우주정거장에서 찍은 실제 사진입니다. 태양이 하얗게 빛납니다.",
+   "우주정거장에서 찍은\n<em>진짜 태양</em>"
+  ],
+  [
+   "햇빛에는 여러 색의 빛이 섞여 있고, 함께 눈에 들어오면 하얗게 보입니다.",
+   "여러 색이 섞이면\n<em>흰빛</em>"
+  ],
+  [
+   "무지개는 물방울이 그 색을 나누어 보여 준 것입니다.",
+   "무지개는 햇빛을\n<em>나눈 색</em>"
+  ],
+  [
+   "햇빛이 공기 분자에 부딪히면, 파란빛이 붉은빛보다 몇 배나 더 사방으로 흩어집니다. 그래서 하늘이 파랗습니다.",
+   "파란빛은 <em>사방으로</em>\n그래서 하늘이 파랗다"
+  ],
+  [
+   "태양이 낮게 뜨면 햇빛이 공기를 길게 지나, 노랗거나 붉게 보입니다.",
+   "낮은 태양은\n<em>노랗고 붉게</em>"
+  ],
+  [
+   "공기가 거의 없는 달에서는 하늘이 까맣고, 태양은 하얗게 빛납니다.",
+   "달에서 본 태양\n<em>검은 하늘의 흰 태양</em>"
+  ],
+  [
+   "태양을 \"황색 왜성\"이라고도 부르지만, 이름과 달리 우주에서는 흰색에 가깝습니다.",
+   "\"황색 왜성\"은\n<em>이름일 뿐</em>"
+  ],
+  [
+   "초록이나 보랏빛 태양 사진은, 눈에 안 보이는 빛에 색을 입힌 것입니다.",
+   "초록·보라 태양은\n<em>색을 입힌 것</em>"
+  ],
+  [
+   "태양의 진짜 색, 스페이스 오디티에서 따라가 보세요.",
+   "태양의 진짜 색,\n스페이스 오디티에서 따라가 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "We draw the Sun yellow, but seen from space, the Sun is close to white.",
+   "The Sun <em>isn't yellow</em>\nIt's <em>white</em>"
+  ],
+  [
+   "This is a real photo taken from the International Space Station. The Sun shines white.",
+   "Taken from the Space Station:\nthe <em>real Sun</em>"
+  ],
+  [
+   "Sunlight is a mix of many colours, and when they reach our eyes together, they look white.",
+   "Many colours together:\n<em>white light</em>"
+  ],
+  [
+   "A rainbow is raindrops showing us those colours, split apart.",
+   "A rainbow is sunlight\n<em>split into colours</em>"
+  ],
+  [
+   "When sunlight hits the molecules of the air, blue is scattered every which way, several times more than red. That's why the sky is blue.",
+   "Blue goes <em>every way</em>\nso the sky is blue"
+  ],
+  [
+   "When the Sun is low, its light crosses a long stretch of air, so it looks yellow or red.",
+   "A low Sun looks\n<em>yellow and red</em>"
+  ],
+  [
+   "On the Moon, with almost no air, the sky is black and the Sun shines white.",
+   "The Sun from the Moon:\n<em>white in a black sky</em>"
+  ],
+  [
+   "The Sun is also called a \"yellow dwarf\", but despite the name, from space it is close to white.",
+   "\"Yellow dwarf\"\nis <em>only a name</em>"
+  ],
+  [
+   "Photos of a green or purple Sun show light we cannot see, with colours added.",
+   "Green and purple Suns:\n<em>colours added</em>"
+  ],
+  [
+   "The Sun's true colour: explore it in Space Oddity.",
+   "The Sun's true colour:\nexplore it in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "太陽は黄色く描かれますが、宇宙から見た太陽は白に近い色です。",
+   "太陽は<em>黄色じゃない</em>\n<em>白い</em>"
+  ],
+  [
+   "国際宇宙ステーションで撮った本物の写真です。太陽が白く輝いています。",
+   "宇宙から撮った\n<em>本物の太陽</em>"
+  ],
+  [
+   "太陽の光にはいろいろな色が混ざっていて、まとめて目に届くと白く見えます。",
+   "色が混ざると\n<em>白い光</em>"
+  ],
+  [
+   "虹は、水滴がその色を分けて見せたものです。",
+   "虹は太陽の光を\n<em>分けた色</em>"
+  ],
+  [
+   "太陽の光が空気の分子に当たると、青い光は赤い光の何倍もあちこちに散らばります。だから空は青いのです。",
+   "青い光は<em>あちこちへ</em>\nだから空は青い"
+  ],
+  [
+   "太陽が低いと、光は空気の中を長く通り、黄色や赤に見えます。",
+   "低い太陽は\n<em>黄色や赤に</em>"
+  ],
+  [
+   "空気がほとんどない月では、空は真っ黒で、太陽は白く輝きます。",
+   "月から見た太陽\n<em>黒い空に白い太陽</em>"
+  ],
+  [
+   "太陽は「黄色矮星」とも呼ばれますが、名前とちがって、宇宙からは白に近く見えます。",
+   "「黄色矮星」は\n<em>名前だけ</em>"
+  ],
+  [
+   "緑や紫の太陽の写真は、目に見えない光に色をつけたものです。",
+   "緑や紫の太陽は\n<em>色をつけたもの</em>"
+  ],
+  [
+   "太陽の本当の色、ゲーム『Space Oddity』でたどってみてください。",
+   "太陽の本当の色\nゲームでたどってみて"
+  ]
+ ],
+ "zh": [
+  [
+   "我们把太阳画成黄色，但从太空看，太阳接近白色。",
+   "太阳<em>不是黄色的</em>\n是<em>白色</em>"
+  ],
+  [
+   "这是在国际空间站拍摄的真实照片。太阳发出白光。",
+   "空间站拍下的\n<em>真实太阳</em>"
+  ],
+  [
+   "阳光里混合着多种颜色，一起进入眼睛时，看起来就是白色。",
+   "多种颜色混在一起\n就是<em>白光</em>"
+  ],
+  [
+   "彩虹，是水滴把这些颜色分开给我们看。",
+   "彩虹是阳光\n<em>分开的颜色</em>"
+  ],
+  [
+   "阳光碰到空气分子时，蓝光向四面八方散射的量是红光的好几倍。所以天空是蓝色的。",
+   "蓝光<em>四处散射</em>\n所以天空是蓝的"
+  ],
+  [
+   "太阳低的时候，阳光要穿过很长的大气，所以显得发黄或发红。",
+   "低空的太阳\n<em>发黄发红</em>"
+  ],
+  [
+   "在几乎没有空气的月球上，天空是黑的，太阳发出白光。",
+   "从月球看太阳\n<em>黑色天空中的白太阳</em>"
+  ],
+  [
+   "太阳也被称为“黄矮星”，但和名字不同，从太空看它接近白色。",
+   "“黄矮星”\n<em>只是名字</em>"
+  ],
+  [
+   "绿色或紫色的太阳照片，是给看不见的光加上了颜色。",
+   "绿色、紫色的太阳\n<em>是上了色的</em>"
+  ],
+  [
+   "太阳真正的颜色，来游戏《Space Oddity》里看看吧。",
+   "太阳真正的颜色\n来游戏里看看吧"
+  ]
+ ]
+}

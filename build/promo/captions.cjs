@@ -264,6 +264,8 @@ const MORE_TITLES = {
   stationAir: { ko: '우주인이 숨 쉬는 산소\n<em>일부는 오줌에서?</em>', en: 'Astronauts\' Oxygen\n<em>Partly from Urine?</em>', ja: '宇宙飛行士の酸素\n<em>一部はおしっこ？</em>', zh: '宇航员呼吸的氧气\n<em>部分来自尿液？</em>' },
   // (화성의 노을은 해 둘레가 파랗다: build/promo/marsBlue-lines.json; the user, 2026-12-06: "응 만들어".)
   marsBlue: { ko: '화성의 노을은\n<em>해 둘레가 파랗다</em>', en: 'Sunsets on Mars\n<em>Blue Round the Sun</em>', ja: '火星の夕焼けは\n<em>太陽のまわりが青い</em>', zh: '火星的日落\n<em>太阳周围是蓝色</em>' },
+  // (태양은 노랗지 않다. 흰색이다: build/promo/sunWhite-lines.json; the user, 2026-12-06: "응 만들어".)
+  sunWhite: { ko: '태양은 노랗지 않다\n<em>흰색이다</em>', en: 'The Sun Isn\'t Yellow\n<em>It\'s White</em>', ja: '太陽は黄色じゃない\n<em>白い</em>', zh: '太阳不是黄色的\n<em>是白色</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {
   for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, `${name}-lines.json`), 'utf8')))) {

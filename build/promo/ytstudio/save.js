@@ -1,0 +1,1 @@
+const S=(ms)=>new Promise(r=>setTimeout(r,ms)); await S(1500); document.querySelector('ytcp-button#save').click(); let t=''; for(let i=0;i<20;i++){ await S(500); t=[...document.querySelectorAll('tp-yt-paper-toast, ytcp-toast, #toast')].map(e=>e.innerText).join(' '); if(/저장됨|saved/i.test(t)) break; } 'toast: '+t

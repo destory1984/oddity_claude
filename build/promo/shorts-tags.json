@@ -1,0 +1,31 @@
+{
+ "_": "YouTube tags for the Shorts, by set and language (the user, 2026-12-06: \"쇼츠올릴 때에 아래처럼 세팅해 ... 태그 추가\"). Every Short takes common[lang] and then its set's own.",
+ "common": {
+  "ko": ["우주", "천문학", "과학", "우주 상식", "스페이스 오디티", "Space Oddity"],
+  "en": ["space", "astronomy", "science", "space facts", "Space Oddity"],
+  "ja": ["宇宙", "天文学", "科学", "宇宙の豆知識", "Space Oddity"],
+  "zh": ["太空", "天文", "科学", "太空常识", "Space Oddity"]
+ },
+ "sets": {
+  "orbits": {"ko": ["태양계", "지구 자전", "공전", "블랙홀"], "en": ["solar system", "Earth's rotation", "orbit", "black hole"], "ja": ["太陽系", "地球の自転", "公転", "ブラックホール"], "zh": ["太阳系", "地球自转", "公转", "黑洞"]},
+  "moon": {"ko": ["달", "조석 고정", "달의 앞면", "달토끼"], "en": ["Moon", "tidal locking", "near side of the Moon"], "ja": ["月", "潮汐固定", "月の表側"], "zh": ["月球", "潮汐锁定", "月球正面"]},
+  "sides": {"ko": ["달", "달의 뒷면", "달의 바다", "크레이터"], "en": ["Moon", "far side of the Moon", "lunar maria", "craters"], "ja": ["月", "月の裏側", "月の海", "クレーター"], "zh": ["月球", "月球背面", "月海", "陨石坑"]},
+  "sunlight": {"ko": ["햇빛", "태양", "빛의 속도", "광자"], "en": ["sunlight", "Sun", "speed of light", "photon"], "ja": ["太陽の光", "太陽", "光の速さ", "光子"], "zh": ["阳光", "太阳", "光速", "光子"]},
+  "figures": {"ko": ["달", "달 무늬", "달토끼", "전설"], "en": ["Moon", "man in the Moon", "Moon rabbit", "folklore"], "ja": ["月", "月の模様", "月のうさぎ", "伝説"], "zh": ["月球", "月亮的图案", "玉兔", "传说"]},
+  "redAurora": {"ko": ["오로라", "붉은 오로라", "태양 폭풍", "화천"], "en": ["aurora", "red aurora", "solar storm", "Korea"], "ja": ["オーロラ", "赤いオーロラ", "太陽嵐", "韓国"], "zh": ["极光", "红色极光", "太阳风暴", "韩国"]},
+  "galaxyHold": {"ko": ["은하 중심", "블랙홀", "우리 은하", "궁수자리 A*"], "en": ["galactic centre", "black hole", "Milky Way", "Sagittarius A*"], "ja": ["銀河中心", "ブラックホール", "天の川銀河", "いて座A*"], "zh": ["银河系中心", "黑洞", "银河系", "人马座A*"]},
+  "milkyBand": {"ko": ["은하수", "우리 은하", "밤하늘"], "en": ["Milky Way", "our galaxy", "night sky"], "ja": ["天の川", "天の川銀河", "夜空"], "zh": ["银河", "银河系", "夜空"]},
+  "parallax": {"ko": ["연주 시차", "별까지의 거리", "시차"], "en": ["parallax", "distance to the stars", "stellar parallax"], "ja": ["年周視差", "星までの距離", "視差"], "zh": ["视差", "恒星距离", "周年视差"]},
+  "liftoff": {"ko": ["로켓", "아폴로", "새턴 5호", "달 착륙"], "en": ["rocket", "Apollo", "Saturn V", "Moon landing"], "ja": ["ロケット", "アポロ", "サターンV", "月面着陸"], "zh": ["火箭", "阿波罗", "土星五号", "登月"]},
+  "expansion": {"ko": ["우주 팽창", "빅뱅", "허블"], "en": ["expanding universe", "Big Bang", "Hubble"], "ja": ["宇宙膨張", "ビッグバン", "ハッブル"], "zh": ["宇宙膨胀", "大爆炸", "哈勃"]},
+  "ocean": {"ko": ["바다", "물의 기원", "혜성", "소행성"], "en": ["ocean", "origin of water", "comet", "asteroid"], "ja": ["海", "水の起源", "彗星", "小惑星"], "zh": ["海洋", "水的起源", "彗星", "小行星"]},
+  "gold": {"ko": ["금", "중성자별 충돌", "킬로노바", "원소의 기원"], "en": ["gold", "neutron star merger", "kilonova", "origin of elements"], "ja": ["金", "中性子星の合体", "キロノヴァ", "元素の起源"], "zh": ["黄金", "中子星合并", "千新星", "元素起源"]},
+  "theia": {"ko": ["달의 탄생", "테이아", "거대 충돌"], "en": ["Moon's origin", "Theia", "giant impact"], "ja": ["月の誕生", "テイア", "ジャイアント・インパクト"], "zh": ["月球起源", "忒伊亚", "大碰撞"]},
+  "moonIllusion": {"ko": ["달 착시", "보름달", "지평선의 달"], "en": ["Moon illusion", "full Moon", "Moon on the horizon"], "ja": ["月の錯視", "満月", "地平線の月"], "zh": ["月亮错觉", "满月", "地平线上的月亮"]},
+  "sameWay": {"ko": ["태양계", "행성", "공전", "원시 행성계 원반"], "en": ["solar system", "planets", "orbit", "protoplanetary disk"], "ja": ["太陽系", "惑星", "公転", "原始惑星系円盤"], "zh": ["太阳系", "行星", "公转", "原行星盘"]},
+  "plutoMass": {"ko": ["명왕성", "왜행성", "카론"], "en": ["Pluto", "dwarf planet", "Charon"], "ja": ["冥王星", "準惑星", "カロン"], "zh": ["冥王星", "矮行星", "卡戎"]},
+  "cydoniaFace": {"ko": ["화성", "화성의 얼굴", "바이킹", "파레이돌리아"], "en": ["Mars", "Face on Mars", "Viking", "pareidolia"], "ja": ["火星", "火星の人面岩", "バイキング", "パレイドリア"], "zh": ["火星", "火星人脸", "海盗号", "空想性错视"]},
+  "stationAir": {"ko": ["국제우주정거장", "산소", "물 재활용", "NASA"], "en": ["International Space Station", "oxygen", "water recycling", "NASA"], "ja": ["国際宇宙ステーション", "酸素", "水の再生", "NASA"], "zh": ["国际空间站", "氧气", "水回收", "NASA"]},
+  "marsBlue": {"ko": ["화성", "화성의 노을", "큐리오시티", "NASA"], "en": ["Mars", "Mars sunset", "Curiosity rover", "NASA"], "ja": ["火星", "火星の夕焼け", "キュリオシティ", "NASA"], "zh": ["火星", "火星日落", "好奇号", "NASA"]}
+ }
+}

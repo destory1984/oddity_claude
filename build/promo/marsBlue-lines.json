@@ -1,0 +1,155 @@
+{
+ "_": "The Short 화성의 노을은 해 둘레가 파랗다 (build/promo/marsBlue.cjs): [what 하린 reads, its caption]; the last over the end card. Agreed with the user 2026-12-06 (\"응 만들어\") after GPT's fact check, assets/codex/marsSunsetShort/check1-answer.md.",
+ "ko": [
+  [
+   "지구와 달리, 화성은 낮 하늘이 주황빛이고 노을은 해 둘레가 파랗습니다.",
+   "낮은 <em>주황</em>\n노을은 해 둘레가 <em>파랑</em>"
+  ],
+  [
+   "2015년, 큐리오시티가 찍은 화성의 해 질 녘입니다.",
+   "큐리오시티가 찍은\n<em>화성의 노을</em>"
+  ],
+  [
+   "지구의 공기는 파란빛을 더 잘 흩뿌려, 낮 하늘이 파랗습니다.",
+   "지구 공기는 파란빛을\n<em>더 잘 흩뿌린다</em>"
+  ],
+  [
+   "노을 때는 햇빛이 공기를 길게 지나, 파란빛은 흩어지고 붉은빛이 남습니다.",
+   "긴 길을 지나면\n<em>붉은빛</em>이 남는다"
+  ],
+  [
+   "화성의 땅에서 잰 기압은 지구의 100분의 1도 안 됩니다.",
+   "화성의 기압\n지구의 <em>1%</em>도 안 된다"
+  ],
+  [
+   "대신 고운 먼지가 노란빛과 붉은빛을 널리 퍼뜨려, 낮 하늘이 주황빛입니다.",
+   "고운 먼지가\n낮 하늘을 <em>주황</em>으로"
+  ],
+  [
+   "먼지에 흩어진 파란빛은 붉은빛보다 원래 가던 방향에서 덜 벗어납니다.",
+   "흩어진 파란빛\n붉은빛보다 <em>덜 꺾인다</em>"
+  ],
+  [
+   "그래서 해 질 녘에는 해 둘레의 파란빛이 더 뚜렷해집니다.",
+   "해 질 녘엔\n해 둘레가 <em>더 파랗다</em>"
+  ],
+  [
+   "화성의 파란 노을, 스페이스 오디티에서 따라가 보세요.",
+   "화성의 파란 노을,\n스페이스 오디티에서 따라가 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "Unlike Earth, Mars has an orange daytime sky, and at sunset the sky around the Sun turns blue.",
+   "<em>Orange</em> days\n<em>Blue</em> round the Sun"
+  ],
+  [
+   "This is a Martian sunset, photographed by Curiosity in 2015.",
+   "Curiosity's photo\n<em>a Martian sunset</em>"
+  ],
+  [
+   "Earth's air scatters blue light more strongly, so the daytime sky is blue.",
+   "Earth's air scatters\n<em>blue light more</em>"
+  ],
+  [
+   "At sunset, sunlight crosses a long path of air. The blue scatters away, and the red is left.",
+   "After a long path\n<em>the red is left</em>"
+  ],
+  [
+   "The air pressure at the ground on Mars is less than one hundredth of Earth's.",
+   "Mars's air pressure\n<em>under 1%</em> of Earth's"
+  ],
+  [
+   "Instead, fine dust spreads yellow and red light widely, so the daytime sky is orange.",
+   "Fine dust turns\nthe day sky <em>orange</em>"
+  ],
+  [
+   "Blue light scattered by the dust strays less from its path than red light does.",
+   "Scattered blue light\n<em>bends less</em> than red"
+  ],
+  [
+   "So at sunset, the blue around the Sun becomes clearer.",
+   "At sunset\n<em>bluer</em> round the Sun"
+  ],
+  [
+   "Mars's blue sunsets: explore them in Space Oddity.",
+   "Mars's blue sunsets:\nexplore them in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "地球とちがって、火星は昼の空がオレンジ色で、夕焼けは太陽のまわりが青くなります。",
+   "昼は<em>オレンジ</em>\n夕日のまわりは<em>青</em>"
+  ],
+  [
+   "2015年、キュリオシティが撮った火星の日の入りです。",
+   "キュリオシティの写真\n<em>火星の夕焼け</em>"
+  ],
+  [
+   "地球の空気は青い光をよく散らすので、昼の空は青く見えます。",
+   "地球の空気は\n<em>青い光をよく散らす</em>"
+  ],
+  [
+   "夕方は太陽の光が空気の中を長く通り、青い光は散らばって、赤い光が残ります。",
+   "長い道のりで\n<em>赤い光</em>が残る"
+  ],
+  [
+   "火星の地表の気圧は、地球の100分の1もありません。",
+   "火星の気圧\n地球の<em>1%</em>もない"
+  ],
+  [
+   "そのかわり細かいちりが黄色と赤の光を広く散らし、昼の空はオレンジ色になります。",
+   "細かいちりが\n昼の空を<em>オレンジ</em>に"
+  ],
+  [
+   "ちりに散らされた青い光は、赤い光ほど、もとの向きからそれません。",
+   "散らされた青い光\n赤より<em>それにくい</em>"
+  ],
+  [
+   "だから日の入りのころ、太陽のまわりの青い光がはっきりします。",
+   "日の入りには太陽の\nまわりが<em>より青く</em>"
+  ],
+  [
+   "火星の青い夕焼け、ゲーム『Space Oddity』でたどってみてください。",
+   "火星の青い夕焼け\nゲームでたどってみて"
+  ]
+ ],
+ "zh": [
+  [
+   "和地球不同，火星白天的天空是橙色的，日落时太阳周围却是蓝色的。",
+   "白天是<em>橙色</em>\n落日周围<em>发蓝</em>"
+  ],
+  [
+   "这是好奇号在2015年拍下的火星日落。",
+   "好奇号拍下的\n<em>火星日落</em>"
+  ],
+  [
+   "地球的空气更容易散射蓝光，所以白天的天空是蓝色的。",
+   "地球的空气\n<em>更容易散射蓝光</em>"
+  ],
+  [
+   "日落时，阳光要穿过很长的空气，蓝光散开了，留下了红光。",
+   "穿过长长的路\n<em>留下红光</em>"
+  ],
+  [
+   "火星地面的气压，还不到地球的百分之一。",
+   "火星的气压\n不到地球的<em>1%</em>"
+  ],
+  [
+   "不过，细细的尘埃把黄光和红光散得到处都是，白天的天空就成了橙色。",
+   "细细的尘埃\n把白天染成<em>橙色</em>"
+  ],
+  [
+   "被尘埃散射的蓝光，比红光更不容易偏离原来的方向。",
+   "散射的蓝光\n比红光<em>偏得少</em>"
+  ],
+  [
+   "所以日落时，太阳周围的蓝光就更明显了。",
+   "日落时\n太阳周围<em>更蓝</em>"
+  ],
+  [
+   "火星的蓝色日落，来游戏《Space Oddity》里看看吧。",
+   "火星的蓝色日落\n来游戏里看看吧"
+  ]
+ ]
+}

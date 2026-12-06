@@ -4,6 +4,7 @@ import { NIGHT_WALK } from './pianoNightWalk.js';
 import { NOCTURNE } from './pianoNocturne.js';
 import { BLUES, BLUES_DRUMS } from './pianoBlues.js';
 import { GENTLE } from './pianoGentle.js';
+import { HAZY } from './pianoHazy.js';
 // Background music, decided here and played by ui/sound.js. No sound files: a slow pad
 // of three notes per bar under a few bell notes, different every bar but always the
 // same for a given bar number. A hundred tunes take turns, each with its own four chords,
@@ -937,6 +938,11 @@ export const TUNES = [
   // "가로 게임에 넣어"): the chord picked in triplets like a guitar, the tune doubled a sixth below,
   // hammer-ons from a whole step below, no drums. core/pianoGentle.js, made by build/piano-gentle.py.
   { id: 'gentle', name: t('다정한 밤'), piano: true, played: GENTLE },
+  // The seventh, slow and smoky in G minor, written new in the manner of a 1994 trip-hop song (its
+  // melody and the loop it sampled not used; the user, 2026-12-06: "이것도 음악으로 만들어보자", of two
+  // trial takes "가로 게임에 넣어", the piano alone): a four-bar minor loop coming round, chords held
+  // like strings, a sung-sounding tune. No drums. core/pianoHazy.js, made by build/piano-trip.py.
+  { id: 'hazy', name: t('흐린 달밤'), piano: true, played: HAZY },
 ];
 
 // The piano tune, bar by bar: [bass, chord (rolled from the bottom), melody [[second, note]]].
@@ -1109,7 +1115,7 @@ export function tuneOrder(random = Math.random) {
 
 // The newest tunes lead the order until each has once been heard (sound.js keeps which have:
 // `heard`, a list of ids), so a player hears them without waiting out a round of a hundred.
-export const NEW_TUNES = ['gentle', 'blues', 'nocturne', 'nightWalk', 'lateBallad', 'starryPiano'];
+export const NEW_TUNES = ['hazy', 'gentle', 'blues', 'nocturne', 'nightWalk', 'lateBallad', 'starryPiano'];
 export function newTuneFirst(order, heard) {
   const first = NEW_TUNES.filter((id) => !heard.includes(id)).map((id) => TUNES.findIndex((tune) => tune.id === id)).filter((at) => at >= 0);
   if (!first.length) return order;

@@ -16,6 +16,7 @@ import { t } from './i18n.js';
 // carry a `link`, an address written after it that can be pressed (the user, 2026-10-14,
 // of the promo video's line: "쇼츠 주소는? 링크도 올려야지").
 export const CHANGES = [
+  { day: '2026-12-06', text: t('우주 상식을 보다가 달 단추를 한 번 누르면 단추들이 다시 나와, 비행으로 돌아갈 수 있습니다.') },
   { day: '2026-12-06', text: t('내 금반지는 별들의 충돌에서 태어났을까의 첫 그림과 끝 그림이 손 대신 별빛 속에 뜬 금반지로 바뀌었습니다.') },
   { day: '2026-12-06', text: t('우주 상식에 태양은 무슨 색일까가 생겼습니다. 우주에서 보면 흰색에 가까운 까닭을 따라갑니다.'), go: { course: 'sunColor' } },
   { day: '2026-12-06', text: t('화성의 노을은 왜 파랄까를 영어, 일본어, 중국어로도 보고 들을 수 있습니다.'), go: { course: 'marsSunset' } },

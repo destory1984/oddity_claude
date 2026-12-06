@@ -4500,8 +4500,13 @@ ${STORY_MORE[target.id]}` : told) };
     gazeMoves = [];
   };
   // What the next press does, said on the button.
+  // Over a course's own drawn stage (a 우주 상식, the Mars walk, Starship) she is not on
+  // screen, so hiding her too is no step at all: there the moon goes from the bare view
+  // straight back to everything (the user, 2026-12-06: "우주 상식은 소라가 나오지않으니까,
+  // 모드를 1,2로 둘 필요가 없어"; the second press that changed nothing read as no way out).
+  const herHidden = () => Boolean(document.querySelector('#orbitStage:not([hidden]), #marsStage:not([hidden]), #starshipStage:not([hidden]), #theiaStage:not([hidden])'));
   const gazeWords = () => {
-    const words = !gazing ? t('우주멍: 글자와 단추 숨기기') : gazeBare ? t('우주멍 끝내기: 모두 다시 보이기') : t('우주멍: 소라도 숨기기');
+    const words = !gazing ? t('우주멍: 글자와 단추 숨기기') : gazeBare || herHidden() ? t('우주멍 끝내기: 모두 다시 보이기') : t('우주멍: 소라도 숨기기');
     $('gazeButton').setAttribute('aria-label', words);
     $('gazeButton').title = words;
   };
@@ -4534,7 +4539,7 @@ ${STORY_MORE[target.id]}` : told) };
   const stillMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   $('gazeButton').addEventListener('click', () => {
     if (!gazing) return setGaze(true);
-    if (gazeBare) {
+    if (gazeBare || herHidden()) {
       setGaze(false);
       if (herPicture && !stillMotion()) {
         heroHeld = true;

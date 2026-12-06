@@ -111,7 +111,7 @@ export function createSunColorStage(canvas, { maxDpr = 2 } = {}) {
     airTop: '우주에서 본 지구의 공기', blueAll: '파란빛은 사방으로',
     noon: '한낮의 높은 태양: 흰색에 가깝다',
     highPath: '높은 태양: 짧은 길', lowPath: '낮은 태양: 긴 길', yellowRed: '파란빛이 더 흩어져 노랗거나 붉게',
-    sunsetSea: '바다의 해넘이', noLook: '태양을 직접 보지 마세요',
+    sunsetSea: '바다의 해넘이',
     paper: '햇빛 아래 흰 종이', white: '대체로 하얗다',
     apollo: '아폴로 12호 · 1969년 11월', moonSky: '검은 하늘의 흰 태양',
     hubble: '허블이 찍은 오메가 센타우리', hot: '더 뜨거운 별: 푸른빛', cool: '덜 뜨거운 별: 붉은빛',
@@ -332,10 +332,9 @@ export function createSunColorStage(canvas, { maxDpr = 2 } = {}) {
       if (k2 > 0.3) label(12, w.lowPath, W * 0.74, y0 - 34 * dpr, rgba(GOLD, 1), 13, 'center', true);
       if (T > from + 5) label(13, w.yellowRed, W / 2, low + step * 1.2, rgba(ORANGE, 1), 13, 'center', true);
     } else if (line === 8) {
-      // 8: a sunset over the sea; a warning never to look straight at the Sun.
+      // 8: a sunset over the sea.
       photo('sunset', T, from, { fx: 0.3, fy: 0.85, py: 0.5, z0: 1, z1: 1.08 });
       if (T > from + 0.8) label(14, w.sunsetSea, W / 2, low, '#ffffff', 13, 'center', true);
-      if (T > from + 4) label(15, w.noLook, W / 2, low + step, rgba(RED, 1), 15, 'center', true);
     } else if (line === 9) {
       // 9: the painting: white paper in the noon sun.
       photo('paper', T, from, { fx: 0.5, fy: 0.4, py: 0.38, z0: 1, z1: 1.06 });

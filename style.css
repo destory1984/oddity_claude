@@ -5189,6 +5189,17 @@ html:not(.gaze) #cabinCount {
 html.gaze #hud {
   z-index:9;
 }
+/* The same over a course's own drawn stage or photos when the bare view is left by the moon:
+   the stage (main.js orbitStep and the like, z-index 6, solid black) covered the whole HUD,
+   so a 우주 상식 had no way back to the game (the user, 2026-12-06: "우주 상식 -> 메인
+   화면으로 돌아올 수 있는 방법이 없네"). */
+html:has(#orbitStage:not([hidden])) #hud,
+html:has(#marsStage:not([hidden])) #hud,
+html:has(#starshipStage:not([hidden])) #hud,
+html:has(#theiaStage:not([hidden])) #hud,
+html:has(#cabinPhoto:not([hidden])) #hud {
+  z-index:9;
+}
 
 /* The ink's tails and the ripples round the drain, drawn while the pieces move (main.js
    `gazeInk`): under the words and buttons, over the scene, taking no touch. */

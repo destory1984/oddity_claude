@@ -100,9 +100,16 @@ def main(lang, name, take):
     inputs = ['-f', 'concat', '-safe', '0', '-i', frames]
     graph = [f'[0:v]fps=30,scale={SIZE[0]}:{SIZE[1]}[f0]']
     for n, (a, b) in enumerate(spans, 1):
+        # The first words (the title) are there at full strength from the very first frame: a
+        # viewer swiping the feed decides in the first second, and a title still fading in read
+        # as an empty screen (the user, 2026-12-06: "제목 처음부터 밝게 띄우는 거 넣어").
+        first = n == 1 and a < 0.5
+        if first:
+            a = 0.0
         length = round(b - a, 2)
         inputs += ['-loop', '1', '-t', str(length), '-framerate', '30', '-i', os.path.join(ROOT, lang, 'captions', f'{name}-{take}-{n}.png')]
-        graph.append(f'[{n}:v]format=rgba,fade=t=in:st=0:d=0.4:alpha=1,fade=t=out:st={length - 0.4}:d=0.4:alpha=1,setpts=PTS+{a}/TB[w{n}]')
+        fade_in = '' if first else 'fade=t=in:st=0:d=0.4:alpha=1,'
+        graph.append(f'[{n}:v]format=rgba,{fade_in}fade=t=out:st={length - 0.4}:d=0.4:alpha=1,setpts=PTS+{a}/TB[w{n}]')
         graph.append(f'[f{n - 1}][w{n}]overlay=eof_action=pass[f{n}]')
     k = len(spans)
     # (The music looped when a film runs longer than its recording.)

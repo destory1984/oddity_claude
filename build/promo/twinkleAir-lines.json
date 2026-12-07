@@ -1,5 +1,5 @@
 {
-  "_": "The Short 별은 반짝이지 않는다? (build/promo/twinkleAir.cjs): [what 하린 reads, its caption]; the last only on screen. The user, 2026-12-08: \"쇼츠도 만들어\"; GPT's fact check assets/codex/twinkleShort/check1-answer.md.",
+  "_": "The Short 별은 반짝이지 않는다? (build/promo/twinkleAir.cjs): [what 하린 reads, its caption]; the last only on screen. The user, 2026-12-08: \"쇼츠도 만들어\"; GPT's fact checks assets/codex/twinkleShort/check1-answer.md, check2-answer.md (the heat-haze line, the laser line cut: the user, 2026-12-08: \"아지랑이 얘기 넣고, 큰 망원경 레이저 얘기는 빼\").",
   "ko": [
     [
       "반짝반짝 작은 별. 그런데 우리가 보는 반짝임은, 별이 깜빡이는 것이 아닙니다.",
@@ -14,7 +14,11 @@
       "뒤섞이는 공기가\n<em>별빛을 꺾는다</em>"
     ],
     [
-      "그래서 별빛이 밝아졌다 어두워졌다 하고, 색이 잠깐씩 바뀌어 보이기도 합니다.",
+      "뜨거운 불이나 도로 위로 풍경이 일렁이는 아지랑이도, 온도가 다른 공기가 빛을 꺾는 같은 원리입니다.",
+      "아지랑이도\n<em>같은 원리</em>"
+    ],
+    [
+      "공기가 흔들리면 별빛이 밝아졌다 어두워졌다 하고, 색이 잠깐씩 바뀌어 보이기도 합니다.",
       "밝아졌다 어두워졌다\n<em>색도 바뀐다</em>"
     ],
     [
@@ -26,12 +30,8 @@
       "우주에서는\n<em>반짝이지 않는다</em>"
     ],
     [
-      "그래서 큰 망원경은 레이저로 가짜 별을 만들어 흔들림을 재고, 거울을 바꿔 바로잡습니다.",
-      "레이저로 만든\n<em>가짜 별</em>"
-    ],
-    [
       "별이 반짝이는 까닭, 스페이스 오디티에서 따라가 보세요.",
       "별이 반짝이는 까닭,\n스페이스 오디티에서 따라가 보세요"
     ]
   ]
-}
+}

@@ -20,11 +20,12 @@ const DIP = 0.25; // half the seconds of a cross-fade between parts (and of blac
 const PARTS = [
   { a: 1, b: 1, a2: 2, b2: 2, cut: 0.45, down: 20 }, // stars twinkling over the hills (the title's promise), then a star's steady light
   { a: 3, b: 3, down: 20 }, // from the star to an eye: wandering only in the air
-  { a: 5, b: 5, down: 20 }, // a ray bent at each parcel, then the road mirage
+  { a: 5, b: 5, hi: 0.45, down: 20 }, // a ray bent at each parcel
+  { a: 5, b: 5, lo: 0.5, down: 20 }, // the road mirage: heat haze, the same kind of bending (the user, 2026-12-08: "아지랑이 얘기 넣고")
   { a: 7, b: 7, down: 20 }, // one star flickering, its brightness as a jagged line
   { a: 9, b: 9, down: 20 }, // a star's one point against a planet's disc
-  { a: 12, b: 12, down: 20 }, // stars over the Earth's limb from the space station
-  { a: 14, b: 14, a2: 15, b2: 15, cut: 0.5, down: 20 }, // the VLT's lasers, then Neptune before and after
+  { a: 12, b: 12, down: 20 }, // stars over the Earth's limb from the space station: the last line
+  // (the laser guide stars were cut, the user: "큰 망원경 레이저 얘기는 빼")
 ].map((p) => ({ kind: 'stage', film: 6, ...p }));
 async function partsFromCourse() {
   const { COURSES } = await import(pathToFileURL(path.join(__dirname, '..', '..', 'src', 'core', 'courses.js')).href);
@@ -33,6 +34,11 @@ async function partsFromCourse() {
   for (const p of PARTS) {
     if (p.a) [p.from, p.to] = span(p.a, p.b);
     if (p.a2) [p.from2, p.to2] = span(p.a2, p.b2);
+    // lo / hi: only that share of the span (one line's scene split between two parts).
+    if (p.lo || p.hi) {
+      const [f, t] = [p.from, p.to];
+      [p.from, p.to] = [f + (t - f) * (p.lo ?? 0), f + (t - f) * (p.hi ?? 1)];
+    }
   }
 }
 // The names over the stage, as src/main.js TWINKLE_WORDS gives them (other languages from src/i18n).
@@ -59,7 +65,10 @@ function wordsIn(lang) {
   if (!only.length) fs.rmSync(out, { recursive: true, force: true });
   fs.mkdirSync(out, { recursive: true });
   const font = { ja: "'BIZ UDPGothic', 'Yu Gothic', sans-serif", zh: "'Microsoft YaHei', 'DengXian', sans-serif" }[lang] ?? "'Pretendard Variable', Pretendard, sans-serif";
-  const words = wordsIn(lang);
+  // The heat haze photo's name, and "the same" under it (the Short's own; the course keeps the road mirage).
+  const HAZE = { ko: '불 위로 일렁이는 아지랑이', en: 'Heat haze over a fire', ja: '火の上にゆらめくかげろう', zh: '火堆上方晃动的热气' };
+  const SAME = { ko: '같은 원리', en: 'The same bending', ja: '同じしくみ', zh: '同样的原理' };
+  const words = { ...wordsIn(lang), mirage: HAZE[lang], same: SAME[lang] };
   const browser = await chromium.launch({ headless: true, executablePath, args: ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist'] });
   try {
     const p = await (await browser.newContext({ viewport: { width: 405, height: 720 }, deviceScaleFactor: 8 / 3 })).newPage();
@@ -79,13 +88,13 @@ function wordsIn(lang) {
       document.documentElement.style.background = '#000';
       window.DEV = dev;
       const m = await import(`${dev}src/render/twinkleStage.js`);
-      window.st = m.createTwinkleStage(document.getElementById('c'), { maxDpr: 3 });
+      window.st = m.createTwinkleStage(document.getElementById('c'), { maxDpr: 3, haze: true });
       const s = document.createElement('style');
       s.textContent = '* { transition: none !important; }';
       document.head.append(s);
       window.W = words;
       await document.fonts.load("600 11px 'Pretendard Variable'").catch(() => {});
-    }, [DEV, wordsIn(lang)]);
+    }, [DEV, words]);
     for (let i = 0; i < 40; i++) {
       await p.evaluate((T) => window.st.update(T, window.W), [3, 20, 60, 80, 100][i % 5] + i * 0.03);
       await p.waitForTimeout(100);

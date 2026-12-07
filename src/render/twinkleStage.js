@@ -59,7 +59,8 @@ const flick = (T, ph) => 0.5 + 0.5 * (0.5 * Math.sin(T * 13.1 + ph) + 0.3 * Math
 // The colours a twinkling star flashes for a moment.
 const FLASH = [[255, 120, 120], [140, 190, 255], [170, 255, 190], [255, 255, 255]];
 
-export function createTwinkleStage(canvas, { maxDpr = 2 } = {}) {
+export function createTwinkleStage(canvas, { maxDpr = 2, haze = false } = {}) {
+  // haze: line 5 shows heat haze over embers (the Short twinkleAir) in place of the road mirage.
   const ctx = canvas.getContext('2d');
   const base = import.meta.env?.BASE_URL ?? './';
   let dpr = 1;
@@ -73,7 +74,7 @@ export function createTwinkleStage(canvas, { maxDpr = 2 } = {}) {
   const art = {};
   const SRC = {
     iss: 'assets/twinkle/issStars.webp', hubble: 'assets/twinkle/hubble.webp', laser4: 'assets/twinkle/laser4.webp',
-    laserMilky: 'assets/twinkle/laserMilky.webp', mirage: 'assets/twinkle/mirage.webp',
+    laserMilky: 'assets/twinkle/laserMilky.webp', mirage: 'assets/twinkle/mirage.webp', haze: 'assets/twinkle/haze.webp',
     nepOn: 'assets/twinkle/neptuneOn.webp', nepOff: 'assets/twinkle/neptuneOff.webp',
   };
   for (const [name, src] of Object.entries(SRC)) {
@@ -344,8 +345,10 @@ export function createTwinkleStage(canvas, { maxDpr = 2 } = {}) {
       }
       if (kp > 0) {
         ctx.globalAlpha = base * kp;
-        const at = photo('mirage', T, from + 4.4, { fx: 0.55, fy: 0.45, py: 0.4, z0: 1.15, z1: 1.3, len: 5 });
-        if (at && T > from + 5.6) { const [mx, my] = at(0.57, 0.47); ring(mx, my, S * 0.14, GOLD, smooth(from + 5.6, from + 6.3, T), [6, 5]); }
+        const at = haze
+          ? photo('haze', T, from + 4.4, { fx: 0.45, fy: 0.35, py: 0.4, z0: 1.1, z1: 1.25, len: 5 })
+          : photo('mirage', T, from + 4.4, { fx: 0.55, fy: 0.45, py: 0.4, z0: 1.15, z1: 1.3, len: 5 });
+        if (at && !haze && T > from + 5.6) { const [mx, my] = at(0.57, 0.47); ring(mx, my, S * 0.14, GOLD, smooth(from + 5.6, from + 6.3, T), [6, 5]); }
         if (kp > 0.5) label(15, w.mirage, W / 2, low, '#ffffff', 13, 'center', true);
         if (T > from + 6.5) label(16, w.same, W / 2, low + step, rgba(GOLD, 1), 15, 'center', true);
       }

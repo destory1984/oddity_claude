@@ -16,6 +16,7 @@ import { t } from './i18n.js';
 // carry a `link`, an address written after it that can be pressed (the user, 2026-10-14,
 // of the promo video's line: "쇼츠 주소는? 링크도 올려야지").
 export const CHANGES = [
+  { day: '2026-12-08', text: t('우주 상식에 별은 왜 반짝일까가 생겼습니다. 반짝임을 만드는 것은 별이 아니라 지구의 공기라는 것을 따라갑니다.'), go: { course: 'twinkle' } },
   { day: '2026-12-07', text: t('우주 상식에 별똥별은 얼마나 클까가 생겼습니다. 소원을 빌던 빛을 낸 알갱이의 크기와 정체를 따라갑니다.'), go: { course: 'meteorSize' } },
   { day: '2026-12-06', text: t('우주 상식을 보다가 달 단추를 한 번 누르면 단추들이 다시 나와, 비행으로 돌아갈 수 있습니다.') },
   { day: '2026-12-06', text: t('내 금반지는 별들의 충돌에서 태어났을까의 첫 그림과 끝 그림이 손 대신 별빛 속에 뜬 금반지로 바뀌었습니다.') },

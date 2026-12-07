@@ -28,6 +28,7 @@
   "stationAir": {"ko": ["국제우주정거장", "산소", "물 재활용", "NASA"], "en": ["International Space Station", "oxygen", "water recycling", "NASA"], "ja": ["国際宇宙ステーション", "酸素", "水の再生", "NASA"], "zh": ["国际空间站", "氧气", "水回收", "NASA"]},
   "marsBlue": {"ko": ["화성", "화성의 노을", "큐리오시티", "NASA"], "en": ["Mars", "Mars sunset", "Curiosity rover", "NASA"], "ja": ["火星", "火星の夕焼け", "キュリオシティ", "NASA"], "zh": ["火星", "火星日落", "好奇号", "NASA"]},
   "sunWhite": {"ko": ["태양", "태양의 색", "햇빛", "무지개", "하늘이 파란 이유"], "en": ["Sun", "colour of the Sun", "sunlight", "rainbow", "why the sky is blue"], "ja": ["太陽", "太陽の色", "太陽の光", "虹", "空が青い理由"], "zh": ["太阳", "太阳的颜色", "阳光", "彩虹", "天空为什么是蓝色的"]},
-  "meteorSand": {"ko": ["별똥별", "유성", "유성우", "페르세우스 유성우", "우주 먼지"], "en": ["shooting star", "meteor", "meteor shower", "Perseids", "space dust"], "ja": ["流れ星", "流星", "流星群", "ペルセウス座流星群", "宇宙のちり"], "zh": ["流星", "流星雨", "英仙座流星雨", "宇宙尘埃", "火流星"]}
+  "meteorSand": {"ko": ["별똥별", "유성", "유성우", "페르세우스 유성우", "우주 먼지"], "en": ["shooting star", "meteor", "meteor shower", "Perseids", "space dust"], "ja": ["流れ星", "流星", "流星群", "ペルセウス座流星群", "宇宙のちり"], "zh": ["流星", "流星雨", "英仙座流星雨", "宇宙尘埃", "火流星"]},
+  "twinkleAir": {"ko": ["별", "반짝이는 별", "대기", "적응광학", "레이저 가이드 별"], "en": ["stars", "twinkling stars", "atmosphere", "adaptive optics", "laser guide star"], "ja": ["星", "またたく星", "大気", "補償光学", "レーザーガイド星"], "zh": ["星星", "星星闪烁", "大气", "自适应光学", "激光导星"]}
  }
 }

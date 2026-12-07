@@ -417,8 +417,8 @@ export function createTwinkleStage(canvas, { maxDpr = 2 } = {}) {
       ctx.restore();
       starDot(ox, Math.max(TOP + 16 * dpr, upTop - S * 0.2), 4 * dpr, k1);
       if (k2 > 0.9) twinkler(ox + Math.cos(ang) * len * 1.08, oy + Math.sin(ang) * len * 1.08, 5 * dpr, T, 0.7);
-      if (k1 > 0.4) label(27, w.overhead, ox - 12 * dpr, oy - shell * 0.6, rgba(GOLD, 1), 13, 'right', true);
-      if (k2 > 0.4) label(28, w.horizon, W * 0.64, oy + 24 * dpr, rgba(CYAN, 1), 13, 'center', true);
+      if (k1 > 0.4) label(27, w.overhead, ox + 10 * dpr, oy - shell * 1.25, rgba(GOLD, 1), 13, 'left', true);
+      if (k2 > 0.4) label(28, w.horizon, W / 2, oy + 24 * dpr, rgba(CYAN, 1), 13, 'center', true);
       if (T > from + 5.5) label(29, w.more, ox + Math.cos(ang) * len * 1.08, oy + Math.sin(ang) * len * 1.08 - 30 * dpr, rgba(GOLD, 1), 15, 'right', true);
     } else if (line === 11) {
       // 11: fast wind streaks high up, stars above twinkling under them.

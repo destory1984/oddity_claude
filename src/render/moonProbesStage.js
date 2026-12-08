@@ -25,7 +25,22 @@ export const END = 144;
 // The course's seconds → the stage's own (one line every 9 s until 하린 reads them). [course, stage]
 export const KNOTS = [
   [0, 0],
-  [145.4, END],
+  [9.71, 9],
+  [19.16, 18],
+  [26.38, 27],
+  [35, 36],
+  [43.37, 45],
+  [49.92, 54],
+  [57.83, 63],
+  [64.33, 72],
+  [73.79, 81],
+  [82.62, 90],
+  [91.3, 99],
+  [101.16, 108],
+  [108.91, 117],
+  [117.39, 126],
+  [124.84, 135],
+  [133.01, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {
@@ -86,7 +101,11 @@ export function createMoonProbesStage(canvas, { maxDpr = 2 } = {}) {
   canvas.after(names);
   const pool = [];
   const used = new Set();
+  // The frame's own alpha: a name drawn while its scene is under half of it (a scene fading
+  // out in a swap) is left out, so two scenes' names never sit on one spot.
+  let frameAlpha = 1;
   function label(i, text, x, y, color = '#e8ecf4', size = 13, align = 'center', pill = false) {
+    if (ctx.globalAlpha < frameAlpha * 0.5) return;
     let el = pool[i];
     if (!el) {
       el = document.createElement('div');
@@ -263,6 +282,7 @@ export function createMoonProbesStage(canvas, { maxDpr = 2 } = {}) {
     const midY = by + bh / 2;
     const zoom = 1 + 0.06 * smooth(from, from + 9, T);
     const base = ctx.globalAlpha;
+    frameAlpha = base || 1;
     // Two pictures in one line: the first until `at`, the second after.
     const swap = (at) => smooth(from + at, from + at + 0.8, T);
 

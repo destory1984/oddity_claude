@@ -26,7 +26,22 @@ export const END = 144;
 // The course's seconds → the stage's own (one line every 9 s until 하린 reads them). [course, stage]
 export const KNOTS = [
   [0, 0],
-  [145.4, END],
+  [8.74, 9],
+  [15.24, 18],
+  [23.81, 27],
+  [32.18, 36],
+  [40.55, 45],
+  [48.21, 54],
+  [57.45, 63],
+  [65.65, 72],
+  [73.47, 81],
+  [80.4, 90],
+  [88.34, 99],
+  [95.62, 108],
+  [102.51, 117],
+  [112.05, 126],
+  [119.77, 135],
+  [129.18, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {
@@ -99,7 +114,11 @@ export function createSpaceColorStage(canvas, { maxDpr = 2 } = {}) {
   canvas.after(names);
   const pool = [];
   const used = new Set();
+  // The frame's own alpha: a name drawn while its scene is under half of it (a scene fading
+  // out in a swap) is left out, so two scenes' names never sit on one spot.
+  let frameAlpha = 1;
   function label(i, text, x, y, color = '#e8ecf4', size = 13, align = 'center', pill = false) {
+    if (ctx.globalAlpha < frameAlpha * 0.5) return;
     let el = pool[i];
     if (!el) {
       el = document.createElement('div');
@@ -260,6 +279,7 @@ export function createSpaceColorStage(canvas, { maxDpr = 2 } = {}) {
     const midY = by + bh / 2;
     const zoom = 1 + 0.06 * smooth(from, from + 9, T);
     const base = ctx.globalAlpha;
+    frameAlpha = base || 1;
     const swap = (at) => smooth(from + at, from + at + 0.8, T);
     space(W, H);
 

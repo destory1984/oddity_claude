@@ -26,7 +26,22 @@ export const END = 144;
 // The course's seconds → the stage's own (one line every 9 s until 하린 reads them). [course, stage]
 export const KNOTS = [
   [0, 0],
-  [145.4, END],
+  [8.27, 9],
+  [16.21, 18],
+  [23.52, 27],
+  [30.02, 36],
+  [39.6, 45],
+  [47.47, 54],
+  [54.51, 63],
+  [62.15, 72],
+  [68.83, 81],
+  [76.63, 90],
+  [84.88, 99],
+  [94.57, 108],
+  [102.03, 117],
+  [109.78, 126],
+  [117.81, 135],
+  [127.46, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {
@@ -78,7 +93,11 @@ export function createGalaxyCountStage(canvas, { maxDpr = 2 } = {}) {
   canvas.after(names);
   const pool = [];
   const used = new Set();
+  // The frame's own alpha: a name drawn while its scene is under half of it (a scene fading
+  // out in a swap) is left out, so two scenes' names never sit on one spot.
+  let frameAlpha = 1;
   function label(i, text, x, y, color = '#e8ecf4', size = 13, align = 'center', pill = false) {
+    if (ctx.globalAlpha < frameAlpha * 0.5) return;
     let el = pool[i];
     if (!el) {
       el = document.createElement('div');
@@ -222,6 +241,7 @@ export function createGalaxyCountStage(canvas, { maxDpr = 2 } = {}) {
     const midY = by + bh / 2;
     const zoom = 1 + 0.06 * smooth(from, from + 9, T);
     const base = ctx.globalAlpha;
+    frameAlpha = base || 1;
     const swap = (at) => smooth(from + at, from + at + 0.8, T);
     space(W, H);
 

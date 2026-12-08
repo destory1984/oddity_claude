@@ -25,7 +25,22 @@ export const END = 144;
 // The course's seconds → the stage's own (one line every 9 s until 하린 reads them). [course, stage]
 export const KNOTS = [
   [0, 0],
-  [145.4, END],
+  [9.16, 9],
+  [17.39, 18],
+  [25.06, 27],
+  [33.82, 36],
+  [41.88, 45],
+  [51.13, 54],
+  [59.41, 63],
+  [65.91, 72],
+  [73.54, 81],
+  [81.56, 90],
+  [90.19, 99],
+  [97.43, 108],
+  [106.54, 117],
+  [114.08, 126],
+  [121.36, 135],
+  [131.45, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {
@@ -88,7 +103,11 @@ export function createMarsProbesStage(canvas, { maxDpr = 2 } = {}) {
   canvas.after(names);
   const pool = [];
   const used = new Set();
+  // The frame's own alpha: a name drawn while its scene is under half of it (a scene fading
+  // out in a swap) is left out, so two scenes' names never sit on one spot.
+  let frameAlpha = 1;
   function label(i, text, x, y, color = '#e8ecf4', size = 13, align = 'center', pill = false) {
+    if (ctx.globalAlpha < frameAlpha * 0.5) return;
     let el = pool[i];
     if (!el) {
       el = document.createElement('div');
@@ -236,6 +255,7 @@ export function createMarsProbesStage(canvas, { maxDpr = 2 } = {}) {
     const midY = by + bh / 2;
     const zoom = 1 + 0.06 * smooth(from, from + 9, T);
     const base = ctx.globalAlpha;
+    frameAlpha = base || 1;
     const swap = (at) => smooth(from + at, from + at + 0.8, T);
 
     if (line === 1) {

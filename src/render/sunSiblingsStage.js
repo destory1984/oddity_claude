@@ -26,22 +26,22 @@ export const END = 144;
 // The course's seconds → the stage's own (one line every 9 s until 하린 reads them). [course, stage]
 export const KNOTS = [
   [0, 0],
-  [8.87, 9],
-  [17.1, 18],
-  [24.68, 27],
-  [32, 36],
-  [39.94, 45],
-  [49.75, 54],
-  [57.82, 63],
-  [67.03, 72],
-  [75.46, 81],
-  [83.71, 90],
-  [93.31, 99],
-  [103.69, 108],
-  [111.18, 117],
-  [120.01, 126],
-  [130.1, 135],
-  [140.54, END],
+  [8.27, 9],
+  [16.5, 18],
+  [24.08, 27],
+  [30.58, 36],
+  [38.52, 45],
+  [48.33, 54],
+  [56.4, 63],
+  [65.61, 72],
+  [74.04, 81],
+  [82.29, 90],
+  [91.89, 99],
+  [102.27, 108],
+  [109.76, 117],
+  [118.59, 126],
+  [128.68, 135],
+  [139.12, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {
@@ -127,7 +127,7 @@ export function createSunSiblingsStage(canvas, { maxDpr = 2 } = {}) {
     sun: '태양', alone: '혼자 태어났을까?', together: '46억 년 전, 다른 별들과 함께',
     orion: '오리온 성운 · 지금도 별이 태어나는 곳', groups: '별은 무리 지어 태어난다',
     pleiades: '플레이아데스 별무리', stillTogether: '함께 태어나 아직 모여 있는 별들',
-    siblings: '형제 별들', manySiblings: '많은 형제 별과 함께 태어났다고 본다',
+    siblings: '형제 별들', manySiblings: '많은 형제 별과 함께 태어났을 것',
     allende: '아옌데 운석 · 1969년 멕시코에 떨어짐', traces: '태양계가 갓 태어날 무렵의 흔적',
     heavy: '가까운 무거운 별?', oneView: '그런 해석도 있다', crowded: '태양 둘레는 다른 별들로 붐볐다?',
     centre: '은하 중심', apart: '별무리는 시간이 지나며 풀어진다', laps: '태양은 은하를 약 20바퀴',
@@ -301,7 +301,7 @@ export function createSunSiblingsStage(canvas, { maxDpr = 2 } = {}) {
       if (T > from + 4.5) label(3, w.together, W / 2, low + step, rgba(GOLD, 1), 15, 'center', true);
     } else if (line === 2) {
       // 2: the Orion Nebula, where stars are being born now.
-      card(art.orion, bx, by, bw, bh, 1, 1.25 + 0.08 * smooth(from, from + 9, T), 0.5, 0.42);
+      photo(art.orion, T, from, { fx: 0.5, fy: 0.45, py: 0.4, z0: 1.05, z1: 1.15 });
       label(4, w.orion, W / 2, low, '#ffffff', 13, 'center', true);
       if (T > from + 3.5) label(5, w.groups, W / 2, low + step, rgba(GOLD, 1), 15, 'center', true);
     } else if (line === 3) {

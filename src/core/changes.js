@@ -16,6 +16,7 @@ import { t } from './i18n.js';
 // carry a `link`, an address written after it that can be pressed (the user, 2026-10-14,
 // of the promo video's line: "쇼츠 주소는? 링크도 올려야지").
 export const CHANGES = [
+  { day: '2026-12-08', text: t('우주 상식에 화성 탐사선의 역사가 생겼습니다. 실패가 많던 첫 도전부터 지금 화성에서 일하는 로버들까지를 따라갑니다.'), go: { course: 'marsProbes' } },
   { day: '2026-12-08', text: t('우주 상식에 달 탐사선의 역사가 생겼습니다. 달에 부딪힌 첫 탐사선부터 다시 사람을 보내려는 지금까지를 따라갑니다.'), go: { course: 'moonProbes' } },
   { day: '2026-12-08', text: t('우주 상식에 별은 왜 반짝일까가 생겼습니다. 반짝임을 만드는 것은 별이 아니라 지구의 공기라는 것을 따라갑니다.'), go: { course: 'twinkle' } },
   { day: '2026-12-07', text: t('우주 상식에 별똥별은 얼마나 클까가 생겼습니다. 소원을 빌던 빛을 낸 알갱이의 크기와 정체를 따라갑니다.'), go: { course: 'meteorSize' } },

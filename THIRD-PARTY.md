@@ -142,6 +142,14 @@
 | `public/assets/spaceColor/brewing.webp` | ESA/Webb, NASA & CSA, 웹의 2026년 10월 이달의 사진 "Stars brewing in a nebulous cauldron"(potm2610a, 줄임). https://esawebb.org/images/potm2610a/ | CC BY 4.0 (출처 표시) https://creativecommons.org/licenses/by/4.0/ |
 | `public/assets/spaceColor/carina.webp` | ESO, 눈에 보이는 빛으로 찍은 용골자리 성운 전체(eso0905a, 줄임). https://www.eso.org/public/images/eso0905a/ | CC BY 4.0 (출처 표시) https://creativecommons.org/licenses/by/4.0/ |
 | `public/assets/courses/spaceColor.jpg` | 위 `catThree.webp`의 가운데를 잘라 줄임. | CC BY 4.0 (출처 표시) https://creativecommons.org/licenses/by/4.0/ |
+| `public/assets/galaxyCount/milkyway.webp` | ESO/S. Brunier, 하늘을 가로지르는 은하수 전체 파노라마(eso0932a, 줄임). https://www.eso.org/public/images/eso0932a/ | CC BY 4.0 (출처 표시) https://creativecommons.org/licenses/by/4.0/ |
+| `public/assets/galaxyCount/andromeda.webp` | NASA/JPL-Caltech, 안드로메다 은하(줄임). https://commons.wikimedia.org/wiki/File:Andromeda_galaxy.jpg | 퍼블릭 도메인(Public domain, Wikimedia Commons의 표시대로). |
+| `public/assets/galaxyCount/hubblePortrait.webp` | Johan Hagemeyer, 에드윈 허블의 사진관 초상(줄임). https://commons.wikimedia.org/wiki/File:Studio_portrait_photograph_of_Edwin_Powell_Hubble_(cropped).JPG | 미국 퍼블릭 도메인(Wikimedia Commons의 표시대로). |
+| `public/assets/galaxyCount/varPlate.webp` | NASA, ESA, Z. Levay (STScI); 사진판: Carnegie Observatories, 허블이 1923년 "VAR!"라고 적은 사진판(opo1115d, 사진판 부분만 잘라 냄). https://commons.wikimedia.org/wiki/File:Snapshots_of_the_star_that_changed_the_Universe_(opo1115d).jpg | CC BY 4.0 (출처 표시) https://creativecommons.org/licenses/by/4.0/ |
+| `public/assets/galaxyCount/hdf.webp` | R. Williams (STScI), the Hubble Deep Field Team and NASA, 허블 딥 필드 1995년(줄임). https://commons.wikimedia.org/wiki/File:Hubble_deep_field.jpg | 퍼블릭 도메인(Public domain, Wikimedia Commons의 표시대로). |
+| `public/assets/galaxyCount/webbDeep.webp` | NASA, ESA, CSA, STScI, 제임스 웹의 첫 딥 필드 SMACS 0723, 2022년(줄임). https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg | 퍼블릭 도메인(Public domain, Wikimedia Commons의 표시대로). |
+| `public/assets/galaxyCount/webbLens.webp` | ESA/Webb, NASA & CSA, 웹의 2026년 9월 이달의 사진 "Galaxies in a cosmic house of mirrors"(potm2609a, 줄임). https://esawebb.org/images/potm2609a/ | CC BY 4.0 (출처 표시) https://creativecommons.org/licenses/by/4.0/ |
+| `public/assets/courses/galaxyCount.jpg` | 위 `webbDeep.webp`의 가운데를 잘라 줄임. | 퍼블릭 도메인(Public domain, NASA 공개 사진). |
 | `public/assets/music/piano/*.mp3` | Salamander Grand Piano V2(야마하 C5, Alexander Holm 녹음)의 음 22개(A1 → C7, 세 반음마다). Tone.js가 올려 둔 https://github.com/Tonejs/audio/tree/master/salamander 의 mp3를 7초로 자르고 한 줄 소리(64kbps)로 줄였다. | CC BY 3.0 (http://creativecommons.org/licenses/by/3.0/), 지은이 Alexander Holm |
 | `src/core/constellations.js` | d3-celestial의 별자리 선과 이름 자료(constellations.lines.json, constellations.json)를 게임용으로 줄인 것. https://github.com/ofrohn/d3-celestial | BSD 3-Clause, Copyright (c) 2015 Olaf Frohn |
 | `@babylonjs/core` (npm) | https://github.com/BabylonJS/Babylon.js | Apache-2.0 |

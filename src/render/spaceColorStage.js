@@ -120,6 +120,7 @@ export function createSpaceColorStage(canvas, { maxDpr = 2 } = {}) {
     used.add(i);
   }
   const WORDS = {
+    years: '{}년째',
     webbPhoto: '제임스 웹의 사진 · 2026년 10월', sameColor: '눈으로 보아도 이런 색일까?',
     eye: '사람 눈', webb: '웹', visible: '보이는 빛', infrared: '적외선', unseen: '사람 눈에 안 보이는 빛', webbIr: '웹은 적외선으로 본다',
     beyondRed: '빨강 바깥', rainbowIr: '무지개의 빨강 바깥에 있는 빛', thermometer: '이마 체온계도 적외선으로 잰다',
@@ -374,7 +375,7 @@ export function createSpaceColorStage(canvas, { maxDpr = 2 } = {}) {
           const g = ctx.createRadialGradient(x, ly, 0, x, ly, 10 * dpr);
           g.addColorStop(0, 'rgba(255, 255, 255, 1)'); g.addColorStop(1, 'rgba(255, 255, 255, 0)');
           ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, ly, 10 * dpr, 0, Math.PI * 2); ctx.fill();
-          text(`${Math.min(7, Math.floor(kl * 7 + 0.001))}년`, x + 12 * dpr, ly, 13, '#ffffff', 'left');
+          text(w.years.replace(/{0?}/, Math.min(7, Math.floor(kl * 7 + 0.001))), x + 12 * dpr, ly, 13, '#ffffff', 'left');
         }
         label(29, w.pillarLong, W / 2, low, '#ffffff', 13, 'center', true);
         if (kl >= 1) label(30, w.lightSeven, W / 2, low + step, rgba(GOLD, 1), 15, 'center', true);

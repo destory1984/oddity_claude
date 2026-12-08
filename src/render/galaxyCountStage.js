@@ -44,7 +44,8 @@ const smooth = (a, b, x) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a
 const rgba = ([r, g, b], a) => `rgba(${r}, ${g}, ${b}, ${a})`;
 const GOLD = [255, 210, 120], CYAN = [140, 230, 255];
 // The estimates on the count's line: year, how it is written, in which line it arrives.
-const MARKS = [[1920, '1', 1], [1934, '1억', 10], [1980, '1,000억', 11], [2016, '2조', 13]];
+// [year, WORDS key of the tick (its big count is the key + 'Big'), line it arrives on]
+const MARKS = [[1920, 'n1', 1], [1934, 'n1e8', 10], [1980, 'n1e11', 11], [2016, 'n2e12', 13]];
 
 export function createGalaxyCountStage(canvas, { maxDpr = 2 } = {}) {
   const ctx = canvas.getContext('2d');
@@ -98,6 +99,8 @@ export function createGalaxyCountStage(canvas, { maxDpr = 2 } = {}) {
     used.add(i);
   }
   const WORDS = {
+    n1: '1', n1e8: '1억', n1e11: '1,000억', n2e12: '2조',
+    n1Big: '1개', n1e8Big: '1억 개', n1e11Big: '1,000억 개', n2e12Big: '2조 개',
     milky: '은하수 · 우리 은하를 안에서 본 모습', whole: '100년 전: 이것이 우주의 전부?',
     onlyOne: '우리 은하 하나뿐?', others: '다른 은하도 있을까?', debate: '천문학자들의 다툼',
     andromeda: '안드로메다', clouds: '소용돌이 모양의 흐릿한 구름',
@@ -339,10 +342,9 @@ export function createGalaxyCountStage(canvas, { maxDpr = 2 } = {}) {
         shown = m;
         const k = smooth(arrive, arrive + 0.6, T);
         ctx.fillStyle = rgba(GOLD, k); ctx.beginPath(); ctx.arc(X(yr), y, 4 * dpr, 0, Math.PI * 2); ctx.fill();
-        text(s, X(yr), y - (i % 2 ? 30 : 16) * dpr, 11, rgba(GOLD, k));
+        text(w[s], X(yr), y - (i % 2 ? 30 : 16) * dpr, 11, rgba(GOLD, k));
       });
-      const big = shown[1] === '1' ? '1' : shown[1];
-      text(`${big}개`, W / 2, by + bh * 0.35, 44, rgba(GOLD, 1));
+      text(w[shown[1] + 'Big'], W / 2, by + bh * 0.35, 44, rgba(GOLD, 1));
       if (line === 10) label(29, w.y1934, W / 2, low, '#ffffff', 13, 'center', true);
       else if (line === 11) label(30, w.y1980, W / 2, low, '#ffffff', 13, 'center', true);
       else label(31, w.y2016, W / 2, low, '#ffffff', 13, 'center', true);

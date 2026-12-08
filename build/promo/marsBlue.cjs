@@ -18,8 +18,9 @@ const DIP = 0.25; // half the seconds of a cross-fade between parts (and of blac
 // The parts, one to each line: the course from caption a to caption b (from 1). down: how far
 // (CSS pixels) the stage is moved down, 60 unless given. film: seconds, from marsBlue-timing.json.
 const PARTS = [
-  { a: 1, b: 1, down: 0 }, // Earth's and Mars's day and sunset, four tiles
-  { a: 2, b: 2, down: 20 }, // Curiosity's sunset, the Sun ringed
+  { a: 2, b: 2, down: 20 }, // Curiosity's sunset, the Sun ringed: from the first frame, under the title and lines 1 and 2
+  // (the four tiles of Earth's and Mars's day and sunset opened it until 2026-12-09: the title's
+  // blue sunset only came at 8 s; the user: "쇼츠 14번 16번 고쳐")
   { a: 3, b: 3, down: 20 }, // Earth's air scattering blue every way
   { a: 5, b: 5, down: 20 }, // the sea sunset: the short path and the long one
   { a: 6, b: 6, down: 20 }, // Mars and its ground pressure

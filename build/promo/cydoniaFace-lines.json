@@ -1,12 +1,12 @@
 {
- "_": "The Short NASA가 찍은 화성의 사람 얼굴 (build/promo/cydoniaFace.cjs): [what 하린 reads, its caption]; the last over the end card. Agreed with the user 2026-12-05 (\"만들어\") after GPT's fact check, assets/codex/cydoniaShort/check1-answer.md. Line 8 (pareidolia) added on the user's word 2026-12-05 (\"이걸 ooo라고 합니다라는 컷 하나 추가\"), checked by GPT (check2-answer.md).",
+ "_": "The Short NASA가 찍은 화성의 사람 얼굴 (build/promo/cydoniaFace.cjs): [what 하린 reads, its caption]; the last over the end card. Agreed with the user 2026-12-05 (\"만들어\") after GPT's fact check, assets/codex/cydoniaShort/check1-answer.md. Line 8 (pareidolia) added on the user's word 2026-12-05 (\"이걸 ooo라고 합니다라는 컷 하나 추가\"), checked by GPT (check2-answer.md). Shortened 2026-12-09 on the user's word (\"쇼츠 14번 16번 고쳐\": ko 60.8 s, ja 69.5 s): lines 2, 4, 6, 7, 9 cut down, checked by GPT (check3-answer.md).",
  "ko": [
   [
    "1976년, NASA 탐사선이 찍은 화성의 실제 사진입니다. 언덕이 꼭 사람 얼굴 같습니다.",
    "1976년 화성\n<em>실제 사진</em>"
   ],
   [
-   "크기는 2km쯤. 외계 문명이 만든 조각이라는 소문까지 퍼졌습니다.",
+   "크기는 2km쯤. 외계인의 조각이라는 소문까지 돌았죠.",
    "크기 약 2km\n<em>외계인의 조각?</em>"
   ],
   [
@@ -14,7 +14,7 @@
    "22년 뒤 다시 찍자\n<em>흐릿해진 얼굴</em>"
   ],
   [
-   "비밀은 빛이었습니다. 1976년엔 해가 지평선 위 10도쯤으로 아주 낮았습니다. 언덕의 굴곡과 긴 그림자가 얼굴처럼 보였죠.",
+   "비밀은 빛이었습니다. 해가 지평선 위 10도쯤으로 낮아, 긴 그림자가 눈과 입처럼 보였죠.",
    "해 높이 약 10도\n<em>긴 그림자</em>"
   ],
   [
@@ -22,11 +22,11 @@
    "콧구멍 속 검은 점\n<em>빠진 자료</em>"
   ],
   [
-   "사진도 흐렸습니다. 한 점이 50m쯤이라 자잘한 생김새가 뭉개졌죠. 한 점이 2m쯤인 2001년 사진엔 울퉁불퉁한 언덕뿐이었습니다.",
+   "사진도 흐렸습니다. 한 점이 50m쯤이라 생김새가 뭉개졌죠. 2001년 사진엔 울퉁불퉁한 언덕뿐이었습니다.",
    "한 점 50m → 2m\n<em>울퉁불퉁한 언덕</em>"
   ],
   [
-   "점 두 개와 선 하나도 눈과 입처럼 놓이면, 우리 뇌는 얼굴로 보곤 합니다. 구름이나 콘센트에서처럼요.",
+   "점 두 개와 선 하나도 눈과 입처럼 놓이면, 우리 뇌는 얼굴로 봅니다.",
    "얼굴을 찾는\n<em>우리 뇌</em>"
   ],
   [
@@ -34,7 +34,7 @@
    "이것을 부르는 이름\n<em>파레이돌리아</em>"
   ],
   [
-   "화성의 얼굴은 왜 사라졌을까? 게임 스페이스 오디티에서 만나 보세요.",
+   "화성의 얼굴, 게임 스페이스 오디티에서 만나 보세요.",
    "화성의 얼굴은\n왜 사라졌을까\n게임에서 만나 보세요"
   ]
  ],
@@ -44,7 +44,7 @@
    "Mars, 1976\n<em>A Real Photo</em>"
   ],
   [
-   "It's about 2 km across. Rumors even spread that aliens had carved it.",
+   "It's about 2 km across. Rumors spread that aliens had carved it.",
    "About 2 km across\n<em>An Alien Sculpture?</em>"
   ],
   [
@@ -52,7 +52,7 @@
    "22 years later\n<em>The Face Faded</em>"
   ],
   [
-   "The secret was the light. In 1976, the Sun was very low, about 10 degrees above the horizon. The hill's bumps and long shadows looked like a face.",
+   "The secret was the light. The Sun was low, about 10 degrees up, so long shadows looked like eyes and a mouth.",
    "Sun about 10° up\n<em>Long Shadows</em>"
   ],
   [
@@ -60,11 +60,11 @@
    "The dark dot\n<em>Lost Data</em>"
   ],
   [
-   "The photo was blurry too. Each dot was about 50 m, so the small details were smeared. A 2001 photo, each dot about 2 m, showed only a rough hill.",
+   "The photo was blurry too. Each dot was about 50 m, so details were smeared. A 2001 photo showed only a rough hill.",
    "1 dot: 50 m → 2 m\n<em>Just a Rough Hill</em>"
   ],
   [
-   "When two dots and a line sit like eyes and a mouth, our brains tend to see a face. Like in clouds, or wall sockets.",
+   "When two dots and a line sit like eyes and a mouth, our brains see a face.",
    "Our Brains\n<em>Look for Faces</em>"
   ],
   [
@@ -72,7 +72,7 @@
    "Its Name\n<em>Pareidolia</em>"
   ],
   [
-   "Why did the Face on Mars go away? Explore this in Space Oddity.",
+   "The Face on Mars: explore it in Space Oddity.",
    "Why Did the Face\non Mars Go Away?\nExplore it in the game"
   ]
  ],
@@ -82,7 +82,7 @@
    "1976年の火星\n<em>本物の写真</em>"
   ],
   [
-   "大きさは2kmほど。宇宙人が造った彫刻だといううわさまで広まりました。",
+   "大きさは2kmほど。宇宙人の彫刻だといううわさまで広まりました。",
    "大きさ約2km\n<em>宇宙人の彫刻？</em>"
   ],
   [
@@ -90,7 +90,7 @@
    "22年後に撮り直すと\n<em>ぼやけた顔</em>"
   ],
   [
-   "秘密は光でした。1976年、太陽は地平線から10度ほどと、とても低かったのです。丘の起伏と長い影が顔に見えました。",
+   "秘密は光でした。太陽が地平線から10度ほどと低く、長い影が目と口に見えたのです。",
    "太陽の高さ約10度\n<em>長い影</em>"
   ],
   [
@@ -98,11 +98,11 @@
    "鼻の穴の黒い点\n<em>抜けたデータ</em>"
   ],
   [
-   "写真もぼやけていました。1つの点が50mほどで、細かな形はつぶれていました。1つの点が2mほどの2001年の写真には、でこぼこの丘しかありませんでした。",
+   "写真もぼやけていました。1つの点が50mほどで、形がつぶれていたのです。2001年の写真には、でこぼこの丘しかありませんでした。",
    "1点 50m → 2m\n<em>でこぼこの丘</em>"
   ],
   [
-   "二つの点と一本の線も、目と口のように並ぶと、私たちの脳は顔に見てしまいます。雲やコンセントのように。",
+   "二つの点と一本の線も、目と口のように並ぶと、私たちの脳は顔だと感じてしまいます。",
    "顔を探す\n<em>私たちの脳</em>"
   ],
   [
@@ -110,7 +110,7 @@
    "その名は\n<em>パレイドリア</em>"
   ],
   [
-   "火星の人面岩はなぜ消えたのか？ゲーム『Space Oddity』で確かめてみてください。",
+   "火星の人面岩、ゲーム『Space Oddity』で確かめてみてください。",
    "火星の人面岩は\nなぜ消えたのか\nゲームで確かめてみて"
   ]
  ],
@@ -120,7 +120,7 @@
    "1976年的火星\n<em>真实照片</em>"
   ],
   [
-   "它大约2千米大小。甚至有传言说，这是外星人雕刻的。",
+   "它大约2千米大小，甚至有传言说是外星人雕刻的。",
    "大约2千米\n<em>外星人的雕像？</em>"
   ],
   [
@@ -128,7 +128,7 @@
    "22年后重新拍摄\n<em>变模糊的人脸</em>"
   ],
   [
-   "秘密在于光。1976年，太阳只在地平线上方约10度，非常低。山丘的起伏和长长的影子看起来像一张脸。",
+   "秘密在于光。太阳只在地平线上方约10度，长长的影子看起来像眼睛和嘴。",
    "太阳高度约10度\n<em>长长的影子</em>"
   ],
   [
@@ -136,11 +136,11 @@
    "鼻孔里的黑点\n<em>丢失的数据</em>"
   ],
   [
-   "照片也很模糊。一个点约50米，细小的形状都糊掉了。在一个点约2米的2001年照片里，只有坑坑洼洼的山丘。",
+   "照片也很模糊。一个点约50米，细节都糊掉了。2001年的照片里，只有坑坑洼洼的山丘。",
    "一个点 50米 → 2米\n<em>坑洼的山丘</em>"
   ],
   [
-   "两个点和一条线，只要像眼睛和嘴那样排列，我们的大脑就常会看成一张脸。就像在云朵或插座上一样。",
+   "两个点和一条线，只要像眼睛和嘴那样排列，我们的大脑就会看成一张脸。",
    "寻找人脸的\n<em>我们的大脑</em>"
   ],
   [
@@ -148,7 +148,7 @@
    "它的名字\n<em>空想性错视</em>"
   ],
   [
-   "火星人脸为什么消失了？来游戏《Space Oddity》里看看吧。",
+   "火星人脸，来游戏《Space Oddity》里看看吧。",
    "火星人脸\n为什么消失了？\n来游戏里看看吧"
   ]
  ]

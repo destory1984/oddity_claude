@@ -678,6 +678,27 @@ export const COURSES = [
     { at: 118.06, text: t('그 가짜 별이 흔들리는 모양을 1초에 1,000번쯤 재어, 거울 모양을 바꿔 흔들림을 바로잡습니다.') },
     { at: 126.17, text: t('오늘 밤 별이 반짝인다면, 그 반짝임은 별이 아니라 우리 머리 위의 공기가 만든 것입니다.') },
   ] }, name: t('별은 왜 반짝일까'), todo: t('반짝반짝 작은 별, 그 반짝임은 별이 아니라 우리 머리 위의 공기가 만듭니다. 그 까닭을 따라갑니다.') },
+  // A history of Moon probes (the user, 2026-12-08: "두 개로 나눠서 만들어"; the captions checked
+  // three times by GPT, assets/codex/moonProbes/check1-answer.md → check3-answer.md), drawn by
+  // render/moonProbesStage.js.
+  { id: 'moonProbes', learn: true, body: 'earth', lapS: 145.4, rail: { moonProbes: true, stage: [[-2, 155.4]], latDeg: 0, atKm: 0, sunwardKm: 0, highKm: 2000, rangeKm: 300, cabin: 'assets/tours/none.webp', cabins: [{ at: -100, cabin: 'assets/tours/none.webp', captionY: 76 }], floaters: [], loops: true, startS: -1, fades: [145.3], still: [[-60, 155.4]], phases: [[-1, t('처음 닿은 달')], [27, t('무사히 내리다')], [54, t('사람이 걷다')], [81, t('다시 달로')], [117, t('달의 남극')]], captions: [
+    { at: 0, text: t('1959년 1월, 소련의 루나 1호가 처음으로 달 곁을 지나갔습니다. 달에 부딪히려다 빗나간 것이었습니다.') },
+    { at: 9, text: t('같은 해 9월, 루나 2호가 달에 그대로 부딪혔습니다. 사람이 만든 물건이 다른 천체에 처음 닿은 순간입니다.') },
+    { at: 18, text: t('한 달 뒤 루나 3호는 달 뒤로 돌아가, 지구에서는 볼 수 없는 뒷면을 처음 찍었습니다.') },
+    { at: 27, text: t('1966년 루나 9호가 처음으로 달에 무사히 내려, 달 표면에서 찍은 첫 사진을 보내왔습니다.') },
+    { at: 36, text: t('달 땅이 먼지에 푹 빠질 만큼 무르지 않을까 걱정했지만, 착륙선을 받칠 만큼은 단단했습니다.') },
+    { at: 45, text: t('미국의 서베이어호들도 달에 내려, 아폴로가 내릴 땅을 미리 살폈습니다.') },
+    { at: 54, text: t('1969년, 아폴로 11호의 암스트롱과 올드린이 처음으로 달에 발을 디뎠습니다.') },
+    { at: 63, text: t('1972년 아폴로 17호까지, 열두 명이 달 위를 걸었습니다.') },
+    { at: 72, text: t('1970년 소련의 루노호트 1호는 다른 천체 위를 달린 첫 로버였습니다. 지구에서 사람이 조종했습니다.') },
+    { at: 81, text: t('그 뒤로 달 탐사는 한동안 뜸했습니다. 1990년대부터 일본과 미국의 탐사선이 다시 달로 향했습니다.') },
+    { at: 90, text: t('2009년 미국의 달 정찰 궤도선은, 아폴로 착륙선이 남긴 아랫부분과 우주인의 발자국 길까지 찍었습니다.') },
+    { at: 99, text: t('2019년 중국의 창어 4호가 처음으로 달 뒷면에 내렸습니다. 지구와 바로 통신이 안 돼, 중계 위성을 먼저 띄웠습니다.') },
+    { at: 108, text: t('2022년 한국의 다누리가 달 궤도에 들어갔습니다. 한국의 첫 달 궤도선입니다.') },
+    { at: 117, text: t('2023년 인도의 찬드라얀 3호는, 그때까지 가장 남쪽인 남위 69도쯤의 땅에 내렸습니다.') },
+    { at: 126, text: t('남극 가까이 늘 그늘진 구덩이에는 얼음이 있을 수 있어, 앞으로 기지를 세울 후보로 꼽힙니다.') },
+    { at: 135, text: t('부딪히는 것부터 시작한 달 탐사는, 이제 다시 사람을 달에 내리려 하고 있습니다.') },
+  ] }, name: t('달 탐사선의 역사'), todo: t('달에 처음 닿은 탐사선은 달에 부딪혔습니다. 그 뒤 무사히 내리고, 사람이 걷고, 다시 달로 가기까지를 따라갑니다.') },
   { id: 'starship', body: 'earth', lapS: 440, rail: { starship: true, stage: [[-20, 30], [372, 460]], hotStage: { from: 158, to: 178, nearKm: 11, farKm: 400, sizeKm: 30, sideKm: 6, aimKm: 9 }, cabin: 'assets/tours/none.webp', cabins: [{ at: -100, cabin: 'assets/tours/none.webp', captionY: 76 }, { at: 30, cabin: 'assets/tours/booster-up.webp' }, { at: 184, cabin: 'assets/tours/booster-down.webp' }, { at: 372, cabin: 'assets/tours/none.webp', captionY: 76 }], stageShakes: [{ from: 0.5, peak: 2.5, to: 9, power: 1 }, { from: 407.8, peak: 408.2, to: 410.5, power: 0.6 }], floaters: [], loops: true, fades: [30, 372, 439.2], startS: -44, burns: [{ from: -3, to: 20, power: 0.9, buzz: true }, { from: 20, to: 158, power: 0.55 }, { from: 188, to: 226, power: 0.6, buzz: true }, { from: 381, to: 407, power: 0.75, buzz: true }], shakes: [{ from: -3, peak: 2, to: 30 }, { from: 158, peak: 159, to: 163 }, { from: 406.8, peak: 407, to: 409 }], still: [[-60, 30], [372, 460]], photos: [{ from: -44, to: -32, src: 'assets/tours/starbase-sat.webp', pan: [60, 76], zoom: [1, 2.4], origin: '74% 90%', credit: 'SpaceFrom.Space, CC BY 2.0' }, { from: -32, to: -20, src: 'assets/tours/starship-pad.webp', pan: [57, 57], zoom: [1.1, 1.4], origin: '50% 12%', credit: 'Steve Jurvetson, CC BY 2.0' }], sounds: [[1.3, 'liftoff'], [158, 'staging'], [408.1, 'capture']], countdowns: [{ at: 0, from: 20, beeps: 10, said: t('발사까지'), go: t('이륙!') }], phases: [[-44, t('발사대')], [0, t('발사')], [158, t('단 분리')], [184, t('돌아오는 길')], [381, t('착륙')], [407, t('붙잡음')]], captions: [{ at: -43, text: t('2024년 10월 13일 아침, 미국 텍사스 남쪽 바닷가의 발사장. 높이 121m, 지금까지 만든 가장 큰 로켓입니다.') }, { at: -31, text: t('전날 밤의 발사대. 불 밝힌 탑 옆에서 로켓이 기다립니다.') }, { at: -19, text: t('아래는 1단 슈퍼 헤비, 위는 2단 스타십. 둘 다 다시 쓰려고 만든 로켓입니다.') }, { at: 2, text: t('1단 바닥의 엔진 33개에 불이 붙습니다.') }, { at: 34, text: t('1단 옆에 붙은 카메라로 봅니다. 하늘이 점점 검어집니다.') }, { at: 70, text: t('가장 큰 공기의 힘을 견디고 지나갑니다. 곧 소리보다 몇 배 빨라집니다.') }, { at: 120, text: t('2분 반 동안 연료 3,400톤을 태웠습니다.') }, { at: 158, text: t('2단이 1단에 붙은 채로 엔진을 켜고 떨어져 나갑니다. 핫 스테이징이라고 합니다.') }, { at: 186, text: t('1단은 몸을 돌려 엔진을 다시 켜고, 떠나온 발사장으로 되돌아갑니다.') }, { at: 232, text: t('고도 약 95km. 이제 떨어지며 격자 날개로 방향을 잡습니다.') }, { at: 300, text: t('1단에서 떨어져 나간 2단은 우주로 올라가 지구를 3분의 2 바퀴쯤 돌고, 1시간 남짓 뒤 인도양에 내렸습니다.') }, { at: 374, text: t('다시 발사장. 1단이 하늘에서 내려옵니다.') }, { at: 383, text: t('엔진 13개를 켜고 속도를 줄입니다.') }, { at: 394, text: t('마지막엔 엔진 세 개만 켜고 탑 옆으로 내려옵니다.') }, { at: 407, text: t('탑의 두 팔이 70m 높이의 1단을 공중에서 붙잡았습니다. 처음 해낸 일이었습니다.') }, { at: 420, text: t('발사부터 7분 만의 일이었습니다.') }], track: { alt: [[30, 2.5], [60, 12], [100, 35], [158, 65], [200, 92], [215, 95], [260, 82], [320, 40], [372, 3]], down: [[30, 0.3], [60, 3], [100, 20], [158, 62], [200, 86], [215, 88], [260, 70], [320, 26], [372, 1]], tilt: [[30, 0], [60, 14], [100, 34], [158, 52], [176, 60], [190, -60], [226, -55], [300, -15], [372, 0]] } }, name: t('스타십, 하늘에서 붙잡은 로켓'), todo: t('2024년 거대한 로켓이 날아올랐다 돌아와, 발사탑의 두 팔에 붙잡히기까지를 땅과 로켓에서 봅니다.') },
   // A walk on Mars along Perseverance's tracks, landing site to Van Zyl Overlook (the user,
   // 2026-11-23: "화성 산책하는 것 같은 3D 모션", "가+나로 만들어"): drawn on the ground

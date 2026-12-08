@@ -114,7 +114,7 @@ export function createSunSiblingsStage(canvas, { maxDpr = 2 } = {}) {
     pleiades: '플레이아데스 별무리', stillTogether: '함께 태어나 아직 모여 있는 별들',
     siblings: '형제 별들', manySiblings: '많은 형제 별과 함께 태어났다고 본다',
     allende: '아옌데 운석 · 1969년 멕시코에 떨어짐', traces: '태양계가 갓 태어날 무렵의 흔적',
-    heavy: '가까운 무거운 별?', oneView: '그런 해석도 있다', crowded: '그렇다면 태양 둘레는 붐볐다',
+    heavy: '가까운 무거운 별?', oneView: '그런 해석도 있다', crowded: '태양 둘레는 다른 별들로 붐볐다?',
     centre: '은하 중심', apart: '별무리는 시간이 지나며 풀어진다', laps: '태양은 은하를 약 20바퀴',
     gaiaSky: '가이아가 그린 우리 은하의 별들', where: '수천억 개 별 사이에서 어떻게 찾을까?',
     sunLight: '태양의 빛', sibLight: '형제 후보의 빛', makeup: '첫째 단서: 성분', alike: '원소 비율이 비슷할 수 있다',
@@ -333,7 +333,7 @@ export function createSunSiblingsStage(canvas, { maxDpr = 2 } = {}) {
       const sx = cx + Math.cos(sunA) * orb, sy = cy + Math.sin(sunA) * orb * 0.9;
       star(sx, sy, 3 * dpr, GOLD, 1);
       label(17, w.sun, sx, sy + 18 * dpr, rgba(GOLD, 1), 12);
-      label(18, w.centre, cx, cy + 16 * dpr, 'rgba(255, 255, 255, 0.75)', 11);
+      if (Math.abs(sy + 18 * dpr - (cy + 16 * dpr)) > 22 * dpr || Math.abs(sx - cx) > 110 * dpr) label(18, w.centre, cx, cy + 16 * dpr, 'rgba(255, 255, 255, 0.75)', 11);
       label(19, w.apart, W / 2, low, '#ffffff', 13, 'center', true);
       if (T > from + 4) label(20, w.laps, W / 2, low + step, rgba(GOLD, 1), 15, 'center', true);
     } else if (line === 8) {

@@ -136,6 +136,12 @@
 | `public/assets/marsProbes/percyIngenuity.webp` | NASA/JPL-Caltech/MSSS, 2021년 퍼서비어런스와 인저뉴어티의 셀피(줄임). https://commons.wikimedia.org/wiki/File:PIA24542-MarsPerseveranceRover-IngenuityHelicopter-SelfPortrait-20210406.jpg | 미국 정부 저작물, 저작권 없음(Public domain). NASA의 사용 지침에 따라 NASA가 이 게임을 보증하는 것처럼 쓰지 않는다. |
 | `public/assets/marsProbes/zhurong.webp` | 中国新闻网(중국 국가항천국 사진), 2021년 주룽과 착륙선(떨군 카메라로 찍은 사진, 줄임). https://commons.wikimedia.org/wiki/File:Zhurong-with-lander-selfie-flat.jpg | CC BY 4.0 (출처 표시) |
 | `public/assets/courses/marsProbes.jpg` | 위 `curiosityNavarro.webp`를 잘라 줄임. | 위와 같다. |
+| `public/assets/spaceColor/catThree.webp` | NASA, ESA, CSA, STScI (ESA/Webb 공개 weic2622a), 용골자리 성운의 고양이 머리를 허블 WFC3, 웹 NIRCam, 웹 MIRI로 찍어 나란히 놓은 것(줄임). https://esawebb.org/images/weic2622a/ | CC BY 4.0 (출처 표시) https://creativecommons.org/licenses/by/4.0/ |
+| `public/assets/spaceColor/catHubble.webp` | NASA, ESA, CSA, STScI (weic2622b), 허블 WFC3가 눈에 보이는 빛으로 찍은 고양이 머리(줄임). https://esawebb.org/images/weic2622b/ | CC BY 4.0 (출처 표시) https://creativecommons.org/licenses/by/4.0/ |
+| `public/assets/spaceColor/catNircam.webp` | NASA, ESA, CSA, STScI (weic2622e), 웹 NIRCam이 근적외선으로 찍은 고양이 머리(기울어진 가장자리를 잘라 냄). https://esawebb.org/images/weic2622e/ | CC BY 4.0 (출처 표시) https://creativecommons.org/licenses/by/4.0/ |
+| `public/assets/spaceColor/brewing.webp` | ESA/Webb, NASA & CSA, 웹의 2026년 10월 이달의 사진 "Stars brewing in a nebulous cauldron"(potm2610a, 줄임). https://esawebb.org/images/potm2610a/ | CC BY 4.0 (출처 표시) https://creativecommons.org/licenses/by/4.0/ |
+| `public/assets/spaceColor/carina.webp` | ESO, 눈에 보이는 빛으로 찍은 용골자리 성운 전체(eso0905a, 줄임). https://www.eso.org/public/images/eso0905a/ | CC BY 4.0 (출처 표시) https://creativecommons.org/licenses/by/4.0/ |
+| `public/assets/courses/spaceColor.jpg` | 위 `catThree.webp`의 가운데를 잘라 줄임. | CC BY 4.0 (출처 표시) https://creativecommons.org/licenses/by/4.0/ |
 | `public/assets/music/piano/*.mp3` | Salamander Grand Piano V2(야마하 C5, Alexander Holm 녹음)의 음 22개(A1 → C7, 세 반음마다). Tone.js가 올려 둔 https://github.com/Tonejs/audio/tree/master/salamander 의 mp3를 7초로 자르고 한 줄 소리(64kbps)로 줄였다. | CC BY 3.0 (http://creativecommons.org/licenses/by/3.0/), 지은이 Alexander Holm |
 | `src/core/constellations.js` | d3-celestial의 별자리 선과 이름 자료(constellations.lines.json, constellations.json)를 게임용으로 줄인 것. https://github.com/ofrohn/d3-celestial | BSD 3-Clause, Copyright (c) 2015 Olaf Frohn |
 | `@babylonjs/core` (npm) | https://github.com/BabylonJS/Babylon.js | Apache-2.0 |

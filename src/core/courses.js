@@ -720,6 +720,27 @@ export const COURSES = [
     { at: 126, text: t('같은 해 중국의 주룽도 화성에 내려, 화성에서 로버를 굴린 두 번째 나라가 되었습니다.') },
     { at: 135, text: t('지금도 화성에서는 로버와 궤도선들이 일하고 있습니다. 하지만 사람은 아직 아무도 가지 못했습니다.') },
   ] }, name: t('화성 탐사선의 역사'), todo: t('절반 넘게 실패한 험한 길에서, 90일 계획으로 15년 가까이 달린 로버까지. 사람은 아직 가지 못한 화성을 따라갑니다.') },
+  // Are the colours in space photos real? (the user, 2026-12-08: "1번 색은 진짜일까 만들어"; the captions
+  // checked twice by GPT, assets/codex/spaceColor/check1-answer.md → check2-answer.md), drawn by
+  // render/spaceColorStage.js.
+  { id: 'spaceColor', learn: true, body: 'earth', lapS: 145.4, rail: { spaceColor: true, stage: [[-2, 155.4]], latDeg: 0, atKm: 0, sunwardKm: 0, highKm: 2000, rangeKm: 300, cabin: 'assets/tours/none.webp', cabins: [{ at: -100, cabin: 'assets/tours/none.webp', captionY: 76 }], floaters: [], loops: true, startS: -1, fades: [145.3], still: [[-60, 155.4]], phases: [[-1, t('화려한 사진')], [18, t('보이지 않는 빛')], [54, t('고양이 머리 성운')], [99, t('허블과 웹')], [126, t('맨눈으로 보면')]], captions: [
+    { at: 0, text: t('제임스 웹 우주망원경이 찍은 우주 사진은 눈부시게 화려합니다. 그런데 우리 눈으로 보아도 저런 색일까요?') },
+    { at: 9, text: t('웹은 사람 눈에 보이지 않는 적외선으로 우주를 봅니다.') },
+    { at: 18, text: t('적외선은 무지개의 빨강 바깥에 있는 빛입니다. 이마에 대는 체온계도 적외선으로 열을 잽니다.') },
+    { at: 27, text: t('눈에 보이지 않는 빛을 찍었으니, 원래는 눈에 보이는 색이 없습니다. 그래서 과학자들이 색을 입힙니다.') },
+    { at: 36, text: t('대개 빨강에서 더 먼 적외선은 빨갛게, 덜 먼 적외선은 파랗게 칠합니다. 무지개의 순서를 따른 것입니다.') },
+    { at: 45, text: t('그러니 웹 사진의 색은 꾸며 낸 장식이 아니라, 눈에 안 보이는 빛을 읽기 쉽게 옮긴 것입니다.') },
+    { at: 54, text: t('2026년 10월, 허블과 웹이 용골자리 성운의 같은 곳을 찍었습니다. 고양이 머리라고 불리는 먼지 기둥입니다.') },
+    { at: 63, text: t('지구에서 약 7,500광년, 등을 돌리고 앉아 고개를 옆으로 돌린 고양이처럼 보이는 기둥입니다.') },
+    { at: 72, text: t('이 기둥의 길이는 대략 7광년입니다. 빛도 한쪽 끝에서 다른 끝까지 가는 데 약 7년 걸립니다.') },
+    { at: 81, text: t('기둥을 품은 용골자리 성운은 약 300광년, 우리 은하는 약 10만 광년에 이릅니다.') },
+    { at: 90, text: t('우리 은하를 지구만큼 줄이면, 이 기둥은 약 900m, 축구장 아홉 개쯤 되는 길이입니다.') },
+    { at: 99, text: t('사람 눈에 가까운 빛을 보는 허블 사진에서, 이 기둥은 짙은 갈색 먼지 덩어리로 보입니다.') },
+    { at: 108, text: t('허블 사진의 색도, 산소와 수소와 황이 내는 빛을 골라 색으로 나타낸 것입니다.') },
+    { at: 117, text: t('적외선은 먼지를 더 잘 지나옵니다. 그래서 웹 사진에서는 기둥 속 모양과, 가려졌던 별들이 더 많이 보입니다.') },
+    { at: 126, text: t('같은 곳을 맨눈으로 보면, 성운은 희미한 얼룩일 뿐 사진 같은 색과 무늬는 보이지 않습니다.') },
+    { at: 135, text: t('웹 사진의 색은 눈에 안 보이는 빛을 옮긴 것입니다. 그 덕에 우리는 눈으로 못 보는 우주를 봅니다.') },
+  ] }, name: t('우주 사진의 색은 진짜일까'), todo: t('제임스 웹의 화려한 사진, 눈으로 보아도 저런 색일까요? 고양이 머리 성운을 허블과 웹의 눈으로 견주며 따라갑니다.') },
   { id: 'starship', body: 'earth', lapS: 440, rail: { starship: true, stage: [[-20, 30], [372, 460]], hotStage: { from: 158, to: 178, nearKm: 11, farKm: 400, sizeKm: 30, sideKm: 6, aimKm: 9 }, cabin: 'assets/tours/none.webp', cabins: [{ at: -100, cabin: 'assets/tours/none.webp', captionY: 76 }, { at: 30, cabin: 'assets/tours/booster-up.webp' }, { at: 184, cabin: 'assets/tours/booster-down.webp' }, { at: 372, cabin: 'assets/tours/none.webp', captionY: 76 }], stageShakes: [{ from: 0.5, peak: 2.5, to: 9, power: 1 }, { from: 407.8, peak: 408.2, to: 410.5, power: 0.6 }], floaters: [], loops: true, fades: [30, 372, 439.2], startS: -44, burns: [{ from: -3, to: 20, power: 0.9, buzz: true }, { from: 20, to: 158, power: 0.55 }, { from: 188, to: 226, power: 0.6, buzz: true }, { from: 381, to: 407, power: 0.75, buzz: true }], shakes: [{ from: -3, peak: 2, to: 30 }, { from: 158, peak: 159, to: 163 }, { from: 406.8, peak: 407, to: 409 }], still: [[-60, 30], [372, 460]], photos: [{ from: -44, to: -32, src: 'assets/tours/starbase-sat.webp', pan: [60, 76], zoom: [1, 2.4], origin: '74% 90%', credit: 'SpaceFrom.Space, CC BY 2.0' }, { from: -32, to: -20, src: 'assets/tours/starship-pad.webp', pan: [57, 57], zoom: [1.1, 1.4], origin: '50% 12%', credit: 'Steve Jurvetson, CC BY 2.0' }], sounds: [[1.3, 'liftoff'], [158, 'staging'], [408.1, 'capture']], countdowns: [{ at: 0, from: 20, beeps: 10, said: t('발사까지'), go: t('이륙!') }], phases: [[-44, t('발사대')], [0, t('발사')], [158, t('단 분리')], [184, t('돌아오는 길')], [381, t('착륙')], [407, t('붙잡음')]], captions: [{ at: -43, text: t('2024년 10월 13일 아침, 미국 텍사스 남쪽 바닷가의 발사장. 높이 121m, 지금까지 만든 가장 큰 로켓입니다.') }, { at: -31, text: t('전날 밤의 발사대. 불 밝힌 탑 옆에서 로켓이 기다립니다.') }, { at: -19, text: t('아래는 1단 슈퍼 헤비, 위는 2단 스타십. 둘 다 다시 쓰려고 만든 로켓입니다.') }, { at: 2, text: t('1단 바닥의 엔진 33개에 불이 붙습니다.') }, { at: 34, text: t('1단 옆에 붙은 카메라로 봅니다. 하늘이 점점 검어집니다.') }, { at: 70, text: t('가장 큰 공기의 힘을 견디고 지나갑니다. 곧 소리보다 몇 배 빨라집니다.') }, { at: 120, text: t('2분 반 동안 연료 3,400톤을 태웠습니다.') }, { at: 158, text: t('2단이 1단에 붙은 채로 엔진을 켜고 떨어져 나갑니다. 핫 스테이징이라고 합니다.') }, { at: 186, text: t('1단은 몸을 돌려 엔진을 다시 켜고, 떠나온 발사장으로 되돌아갑니다.') }, { at: 232, text: t('고도 약 95km. 이제 떨어지며 격자 날개로 방향을 잡습니다.') }, { at: 300, text: t('1단에서 떨어져 나간 2단은 우주로 올라가 지구를 3분의 2 바퀴쯤 돌고, 1시간 남짓 뒤 인도양에 내렸습니다.') }, { at: 374, text: t('다시 발사장. 1단이 하늘에서 내려옵니다.') }, { at: 383, text: t('엔진 13개를 켜고 속도를 줄입니다.') }, { at: 394, text: t('마지막엔 엔진 세 개만 켜고 탑 옆으로 내려옵니다.') }, { at: 407, text: t('탑의 두 팔이 70m 높이의 1단을 공중에서 붙잡았습니다. 처음 해낸 일이었습니다.') }, { at: 420, text: t('발사부터 7분 만의 일이었습니다.') }], track: { alt: [[30, 2.5], [60, 12], [100, 35], [158, 65], [200, 92], [215, 95], [260, 82], [320, 40], [372, 3]], down: [[30, 0.3], [60, 3], [100, 20], [158, 62], [200, 86], [215, 88], [260, 70], [320, 26], [372, 1]], tilt: [[30, 0], [60, 14], [100, 34], [158, 52], [176, 60], [190, -60], [226, -55], [300, -15], [372, 0]] } }, name: t('스타십, 하늘에서 붙잡은 로켓'), todo: t('2024년 거대한 로켓이 날아올랐다 돌아와, 발사탑의 두 팔에 붙잡히기까지를 땅과 로켓에서 봅니다.') },
   // A walk on Mars along Perseverance's tracks, landing site to Van Zyl Overlook (the user,
   // 2026-11-23: "화성 산책하는 것 같은 3D 모션", "가+나로 만들어"): drawn on the ground

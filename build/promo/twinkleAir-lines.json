@@ -33,5 +33,107 @@
       "별이 반짝이는 까닭, 스페이스 오디티에서 따라가 보세요.",
       "별이 반짝이는 까닭,\n스페이스 오디티에서 따라가 보세요"
     ]
+  ],
+  "en": [
+    [
+      "Twinkle, twinkle, little star. But the twinkling we see isn't the star blinking.",
+      "Stars Don't Twinkle?\n<em>The Air Does</em>"
+    ],
+    [
+      "Starlight mostly crosses space steadily. The twinkling is made by the Earth's air.",
+      "It's made by\n<em>the Earth's air</em>"
+    ],
+    [
+      "Air of different temperatures keeps mixing and moving, and it bends the starlight a little.",
+      "Mixing air\n<em>bends starlight</em>"
+    ],
+    [
+      "Heat haze over a fire or a hot road is the same thing: air of different temperatures bending light.",
+      "Heat haze:\n<em>the same thing</em>"
+    ],
+    [
+      "When the air wobbles, a star gets brighter and dimmer, and its color can flicker for a moment.",
+      "Brighter, dimmer,\n<em>even its color shifts</em>"
+    ],
+    [
+      "Planets usually twinkle less. They look like tiny discs, not single points.",
+      "Planets\n<em>twinkle less</em>"
+    ],
+    [
+      "Outside the Earth's air, out in space, the twinkling made by the air is gone.",
+      "In space,\n<em>no twinkling</em>"
+    ],
+    [
+      "Why stars twinkle: follow it in Space Oddity.",
+      "Why stars twinkle:\nfollow it in Space Oddity"
+    ]
+  ],
+  "ja": [
+    [
+      "きらきら光る小さな星。でも、わたしたちが見るまたたきは、星が点滅しているのではありません。",
+      "星はまたたかない？\n<em>またたくのは空気</em>"
+    ],
+    [
+      "星の光はたいてい、むらなく宇宙を渡ってきます。またたきを生むのは地球の空気です。",
+      "またたきを生むのは\n<em>地球の空気</em>"
+    ],
+    [
+      "温度のちがう空気が混ざり合って動き、星の光を少しずつ曲げるからです。",
+      "混ざり合う空気が\n<em>星の光を曲げる</em>"
+    ],
+    [
+      "火や熱い道路の上で景色がゆらめくかげろうも、温度のちがう空気が光を曲げる、同じしくみです。",
+      "かげろうも\n<em>同じしくみ</em>"
+    ],
+    [
+      "空気がゆれると、星の光は明るくなったり暗くなったりし、色が一瞬変わって見えることもあります。",
+      "明るく、暗く\n<em>色も変わる</em>"
+    ],
+    [
+      "惑星はたいてい、星ほどまたたきません。一つの点ではなく、とても小さな円盤に見えるからです。",
+      "惑星は\n<em>あまりまたたかない</em>"
+    ],
+    [
+      "地球の空気の外、宇宙では、空気が生むまたたきは消えます。",
+      "宇宙では\n<em>またたかない</em>"
+    ],
+    [
+      "星がまたたくわけ、スペース・オディティでたどってみてください。",
+      "星がまたたくわけ、\nスペース・オディティでたどってみて"
+    ]
+  ],
+  "zh": [
+    [
+      "一闪一闪小星星。可是我们看到的闪烁，并不是星星自己在一明一暗。",
+      "星星不会闪烁？\n<em>闪烁的是空气</em>"
+    ],
+    [
+      "星光大多是稳定地穿过太空而来。闪烁是地球的空气造成的。",
+      "造成闪烁的是\n<em>地球的空气</em>"
+    ],
+    [
+      "温度不同的空气不停混合流动，把星光一点点弄弯。",
+      "混合的空气\n<em>弄弯了星光</em>"
+    ],
+    [
+      "火堆或滚烫路面上方，景物晃动的热气，也是温度不同的空气弄弯了光，原理相同。",
+      "热气晃动\n<em>原理相同</em>"
+    ],
+    [
+      "空气一晃动，星光就忽明忽暗，颜色也会一下子变来变去。",
+      "忽明忽暗\n<em>颜色也会变</em>"
+    ],
+    [
+      "行星通常不像星星那样闪烁。因为它们看起来不是一个点，而是一个很小的圆盘。",
+      "行星\n<em>闪得少</em>"
+    ],
+    [
+      "到了地球的空气之外，在太空中，空气造成的闪烁就消失了。",
+      "在太空中\n<em>星星不闪烁</em>"
+    ],
+    [
+      "星星为什么会闪烁，到 Space Oddity 里去看看吧。",
+      "星星为什么会闪烁，\n到 Space Oddity 里去看看吧"
+    ]
   ]
-}
+}

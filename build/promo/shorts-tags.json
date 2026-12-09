@@ -33,6 +33,7 @@
   "photoColor": {"ko": ["우주 사진", "제임스 웹", "허블", "적외선", "NASA"], "en": ["space photos", "James Webb", "Hubble", "infrared", "NASA"], "ja": ["宇宙の写真", "ジェームズ・ウェッブ", "ハッブル", "赤外線", "NASA"], "zh": ["太空照片", "韦布望远镜", "哈勃", "红外线", "NASA"]},
   "spacesuitOut": {"ko": ["우주복", "진공", "우주 비행사", "NASA"], "en": ["spacesuit", "vacuum", "astronaut", "NASA"], "ja": ["宇宙服", "真空", "宇宙飛行士", "NASA"], "zh": ["宇航服", "真空", "宇航员", "NASA"]},
   "eclipseLuck": {"ko": ["개기일식", "일식", "달", "태양", "금환일식"], "en": ["total solar eclipse", "eclipse", "Moon", "Sun", "annular eclipse"], "ja": ["皆既日食", "日食", "月", "太陽", "金環日食"], "zh": ["日全食", "日食", "月亮", "太阳", "日环食"]},
-  "ringsYoung": {"ko": ["토성", "토성 고리", "카시니", "상어"], "en": ["Saturn", "Saturn's rings", "Cassini", "sharks"], "ja": ["土星", "土星の輪", "カッシーニ", "サメ"], "zh": ["土星", "土星环", "卡西尼", "鲨鱼"]}
+  "ringsYoung": {"ko": ["토성", "토성 고리", "카시니", "상어"], "en": ["Saturn", "Saturn's rings", "Cassini", "sharks"], "ja": ["土星", "土星の輪", "カッシーニ", "サメ"], "zh": ["土星", "土星环", "卡西尼", "鲨鱼"]},
+  "romanFirst": {"ko": ["로먼 우주망원경", "제임스 웹", "우주 절벽", "용골자리 성운", "NASA"], "en": ["Roman Space Telescope", "James Webb", "Cosmic Cliffs", "Carina Nebula", "NASA"], "ja": ["ローマン宇宙望遠鏡", "ジェームズ・ウェッブ", "宇宙の断崖", "りゅうこつ座星雲", "NASA"], "zh": ["罗曼太空望远镜", "詹姆斯·韦布", "宇宙峭壁", "船底座星云", "NASA"]}
  }
 }

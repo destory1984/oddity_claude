@@ -1,0 +1,161 @@
+{
+ "_": "Short romanFirst: the Roman Space Telescope's first Carina image, zooming into a speck that turns out to be Webb's Cosmic Cliffs (the user, 2026-12-10: \"그 줄기로 만들어\", \"그대로 만들고 맨 앞으로 당겨\"). Checked by GPT twice (assets/codex/romanShort). The last line is the end card, not read.",
+ "ko": [
+  [
+   "새 우주망원경 로먼이 이번 주 처음 공개한 사진입니다. 약 7,500광년 떨어진 용골자리 성운이죠.",
+   "새 망원경의\n<em>첫 사진</em>"
+  ],
+  [
+   "여기 작은 얼룩 하나를 확대해 보겠습니다.",
+   "이 점 하나를\n<em>확대하면?</em>"
+  ],
+  [
+   "어디서 본 것 같지 않나요?",
+   "어디서\n<em>본 것 같은데?</em>"
+  ],
+  [
+   "2022년 제임스 웹이 처음 공개한 사진 중 하나, '우주 절벽'입니다.",
+   "제임스 웹의\n<em>우주 절벽</em>"
+  ],
+  [
+   "제임스 웹이 담은 그 절벽이, 로먼 사진에서는 이렇게 작은 얼룩입니다.",
+   "제임스 웹의 절벽이\n<em>여기선 얼룩 하나</em>"
+  ],
+  [
+   "이 사진은 10억 픽셀이 넘고, 별이 200만 개 넘게 담겼습니다.",
+   "10억 픽셀\n<em>별 200만 개</em>"
+  ],
+  [
+   "비슷한 해상도로 이 넓이를 담으려면 다른 망원경은 한 달 넘게 걸리지만, 로먼은 9시간 만에 모자이크를 만들었습니다.",
+   "한 달 걸릴 사진을\n<em>9시간 만에</em>"
+  ],
+  [
+   "그리고 이건 일부일 뿐입니다. 로먼은 앞으로 성운 전체와 주변 나선팔까지 관측할 예정입니다.",
+   "이건\n<em>일부일 뿐</em>"
+  ],
+  [
+   "우주 사진 이야기는 게임 스페이스 오디티에서 만나 보세요.",
+   "게임에서 만나 보세요"
+  ]
+ ],
+ "least": {
+  "2": 4.2,
+  "3": 4.0,
+  "5": 5.5,
+  "8": 6.5
+ },
+ "en": [
+  [
+   "This is the first picture released this week by Roman, a new space telescope. It's the Carina Nebula, about 7,500 light-years away.",
+   "A New Telescope's\n<em>First Picture</em>"
+  ],
+  [
+   "Let's zoom in on one small smudge right here.",
+   "Zoom Into\n<em>This One Speck</em>"
+  ],
+  [
+   "Does it look familiar?",
+   "Haven't We\n<em>Seen This?</em>"
+  ],
+  [
+   "It's the Cosmic Cliffs, one of James Webb's first pictures, released in 2022.",
+   "James Webb's\n<em>Cosmic Cliffs</em>"
+  ],
+  [
+   "The cliffs James Webb captured are just this small smudge in Roman's picture.",
+   "Webb's Cliffs\n<em>Just One Smudge</em>"
+  ],
+  [
+   "This picture has over a billion pixels and more than 2 million stars.",
+   "A Billion Pixels\n<em>2 Million Stars</em>"
+  ],
+  [
+   "Other telescopes would need over a month to cover this area in similar detail. Roman built this mosaic in just 9 hours.",
+   "Over a Month\n<em>Done in 9 Hours</em>"
+  ],
+  [
+   "And this is only a part. Roman plans to survey the whole nebula and the spiral arm around it.",
+   "This Is\n<em>Only a Part</em>"
+  ],
+  [
+   "Space photos: find out more in the game Space Oddity.",
+   "Find it in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "新しい宇宙望遠鏡ローマンが今週はじめて公開した写真です。約7500光年離れた、りゅうこつ座星雲です。",
+   "新しい望遠鏡の\n<em>最初の写真</em>"
+  ],
+  [
+   "ここにある小さなしみを、拡大してみましょう。",
+   "この点ひとつを\n<em>拡大すると？</em>"
+  ],
+  [
+   "どこかで見たことがありませんか？",
+   "どこかで\n<em>見たような？</em>"
+  ],
+  [
+   "2022年にジェームズ・ウェッブが最初に公開した写真のひとつ、「宇宙の断崖」です。",
+   "ウェッブの\n<em>宇宙の断崖</em>"
+  ],
+  [
+   "ジェームズ・ウェッブがとらえたあの断崖も、ローマンの写真では、こんなに小さなしみです。",
+   "ウェッブの断崖が\n<em>ここではしみひとつ</em>"
+  ],
+  [
+   "この写真は10億画素を超え、星が200万個以上写っています。",
+   "10億画素\n<em>星200万個</em>"
+  ],
+  [
+   "同じくらいの細かさでこの広さを写すには、ほかの望遠鏡では1か月以上かかりますが、ローマンは9時間でモザイクを作りました。",
+   "1か月かかる写真を\n<em>9時間で</em>"
+  ],
+  [
+   "しかも、これは一部にすぎません。ローマンはこれから、星雲全体とまわりの渦巻き腕まで観測する予定です。",
+   "これは\n<em>一部にすぎない</em>"
+  ],
+  [
+   "宇宙の写真のお話は、ゲーム『Space Oddity』で見てみてください。",
+   "ゲームで見てみて"
+  ]
+ ],
+ "zh": [
+  [
+   "这是新太空望远镜罗曼本周首次公开的照片，拍的是约7500光年外的船底座星云。",
+   "新望远镜的\n<em>第一张照片</em>"
+  ],
+  [
+   "我们把这里的一个小斑点放大看看。",
+   "把这个点\n<em>放大看看？</em>"
+  ],
+  [
+   "是不是有点眼熟？",
+   "是不是\n<em>有点眼熟？</em>"
+  ],
+  [
+   "这是2022年詹姆斯·韦布最早公开的照片之一，“宇宙峭壁”。",
+   "韦布的\n<em>宇宙峭壁</em>"
+  ],
+  [
+   "詹姆斯·韦布拍下的那片峭壁，在罗曼的照片里只是这么一个小斑点。",
+   "韦布的峭壁\n<em>这里只是一个斑点</em>"
+  ],
+  [
+   "这张照片超过10亿像素，拍下了200多万颗星星。",
+   "10亿像素\n<em>200万颗星</em>"
+  ],
+  [
+   "要以相近的清晰度拍下这么大的范围，其他望远镜得花一个多月，罗曼只用9小时就拼出了这幅图。",
+   "一个多月的活\n<em>9小时完成</em>"
+  ],
+  [
+   "而这只是一部分。罗曼接下来要观测整个星云和周围的旋臂。",
+   "这只是\n<em>一部分</em>"
+  ],
+  [
+   "太空照片的故事，来游戏《Space Oddity》里看看吧。",
+   "来游戏里看看吧"
+  ]
+ ]
+}

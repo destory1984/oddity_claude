@@ -276,10 +276,11 @@ const MORE_TITLES = {
   spacesuitOut: { ko: '우주복 없이 나가면\n<em>몸이 터질까?</em>', en: 'No Spacesuit\n<em>Would You Burst?</em>', ja: '宇宙服なしで出たら\n<em>体は破裂する？</em>', zh: '不穿宇航服进太空\n<em>身体会爆开吗？</em>' },
   eclipseLuck: { ko: '해와 달이 딱 맞는 건\n<em>우연일까?</em>', en: 'A Perfect Eclipse\n<em>by Chance?</em>', ja: '太陽と月がぴったり\n<em>偶然？</em>', zh: '太阳和月亮刚好吻合\n<em>是巧合吗？</em>' },
   ringsYoung: { ko: '토성 고리는\n<em>상어보다 젊다?</em>', en: 'Rings Younger\n<em>Than Sharks?</em>', ja: '土星の輪は\n<em>サメより若い？</em>', zh: '土星环\n<em>比鲨鱼还年轻？</em>' },
+  romanFirst: { ko: '제임스 웹 사진이\n<em>여기선 점 하나?</em>', en: "Webb's Famous Photo\n<em>Just a Speck Here?</em>", ja: 'ウェッブの名写真が\n<em>ここでは点ひとつ？</em>', zh: '韦布的名照\n<em>在这里只是一个点？</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {
   for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, `${name}-lines.json`), 'utf8')))) {
-    if (lang === '_') continue;
+    if (!Array.isArray(lines)) continue; // ('_' is a note, 'least' the parts' shortest seconds)
     TOUR[lang] ??= {};
     TOUR[lang][`${name}-1-1`] = titles[lang];
     lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`${name}-1-${i + 2}`] = show; });

@@ -23,7 +23,10 @@ def main(name, lang):
     if lang == 'ja':
         # (Japanese reads longest: tighter gaps and a shorter title keep it near 60 s.)
         LEAD, TAIL, TITLE = 0.15, 0.15, 2.5
-    n_lines = len(json.load(open(os.path.join(os.path.dirname(__file__), f'{name}-lines.json'), encoding='utf-8'))['ko'])
+    spec = json.load(open(os.path.join(os.path.dirname(__file__), f'{name}-lines.json'), encoding='utf-8'))
+    n_lines = len(spec['ko'])
+    # (A Short may hold some parts longer than their lines: {"part number": seconds}, e.g. a zoom.)
+    least = {int(k) - 1: v for k, v in spec.get('least', {}).items()}
     N = n_lines - 1  # lines over the parts; the last one is the game's name
     folder = os.path.join(ROOT, lang, 'voice')
     lines = [length(os.path.join(folder, f'{name}-{n:02d}-{lang}.mp3')) for n in range(1, n_lines + 1)]
@@ -32,7 +35,7 @@ def main(name, lang):
     for i in range(N):
         t = t0 + LEAD + (TITLE if i == 0 else 0)
         starts[i] = round(t, 2)
-        film = round(t + lines[i] + TAIL - t0 + 0.05, 1)
+        film = round(max(t + lines[i] + TAIL - t0 + 0.05, least.get(i, 0)), 1)
         films.append(film)
         end = t0 + film
         spans[i] = [round(max(t0 + (TITLE if i == 0 else 0), starts[i] - CAPTION_EARLY), 2), round(end - 0.1, 2)]

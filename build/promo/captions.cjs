@@ -255,28 +255,28 @@ const MORE_TITLES = {
   // (커 보이는 저 달, 사실은 더 작다?: build/promo/moonIllusion-lines.json; the user, 2026-12-02: "1.6%로 고치고 그대로 만들어".)
   moonIllusion: { ko: '커 보이는 저 달\n<em>사실은 더 작다?</em>', en: 'That Big Moon\n<em>Is Actually Smaller?</em>', ja: '大きく見えるあの月\n<em>実は小さい？</em>', zh: '看起来很大的月亮\n<em>其实更小？</em>' },
   // (행성 8개가 전부 같은 방향으로 태양을 도는 이유: build/promo/sameWay-lines.json; the user, 2026-12-03: "A로 해", "응 그대로 만들어".)
-  sameWay: { ko: '행성 8개가 전부\n<em>같은 방향으로 도는 이유</em>', en: 'Why All 8 Planets\n<em>Go the Same Way</em>', ja: '8つの惑星が\n<em>同じ向きに回るわけ</em>', zh: '八大行星为什么\n<em>都朝一个方向转</em>' },
+  sameWay: { ko: '행성들은 왜\n<em>같은 방향으로 돌까?</em>', en: 'Why Do Planets\n<em>Orbit One Way?</em>', ja: '惑星はなぜ\n<em>同じ向きに回る？</em>', zh: '行星为何\n<em>朝同一方向公转？</em>' },
   // (잴 때마다 가벼워진 행성, 명왕성: build/promo/plutoMass-lines.json; the user, 2026-12-03: "B로 해", "응 그대로 만들어".)
-  plutoMass: { ko: '잴 때마다\n<em>가벼워진 행성?</em>', en: 'Lighter Every\n<em>Time We Measured?</em>', ja: '測るたびに\n<em>軽くなった惑星？</em>', zh: '越测\n<em>越轻的行星？</em>' },
+  plutoMass: { ko: '명왕성 1984년 소멸설\n<em>학술지에 실린 농담</em>', en: 'Pluto Gone by 1984?\n<em>A 1980 Journal Joke</em>', ja: '冥王星1984年消滅説\n<em>学術誌に載った冗談</em>', zh: '冥王星1984年消失说\n<em>学术期刊上的玩笑</em>' },
   // (NASA가 찍은 화성의 사람 얼굴: build/promo/cydoniaFace-lines.json; the user, 2026-12-05: "만들어".)
   cydoniaFace: { ko: 'NASA가 찍은\n<em>화성의 사람 얼굴</em>', en: 'NASA Photographed\n<em>a Face on Mars</em>', ja: 'NASAが撮った\n<em>火星の人の顔</em>', zh: 'NASA拍到的\n<em>火星人脸</em>' },
   // (우주인이 숨 쉬는 산소, 일부는 오줌에서 왔다: build/promo/stationAir-lines.json; the user, 2026-12-05: "응 만들어".)
-  stationAir: { ko: '우주인이 숨 쉬는 산소\n<em>일부는 오줌에서?</em>', en: 'Astronauts\' Oxygen\n<em>Partly from Urine?</em>', ja: '宇宙飛行士の酸素\n<em>一部はおしっこ？</em>', zh: '宇航员呼吸的氧气\n<em>部分来自尿液？</em>' },
+  stationAir: { ko: '우주정거장 산소\n<em>오줌에서 되찾은 물로?</em>', en: 'Station Oxygen\n<em>from Urine Water?</em>', ja: 'ISSの酸素\n<em>尿から再生した水で？</em>', zh: '空间站的氧气\n<em>来自尿液回收水？</em>' },
   // (화성의 노을은 해 둘레가 파랗다: build/promo/marsBlue-lines.json; the user, 2026-12-06: "응 만들어".)
-  marsBlue: { ko: '화성의 노을은\n<em>해 둘레가 파랗다</em>', en: 'Sunsets on Mars\n<em>Blue Round the Sun</em>', ja: '火星の夕焼けは\n<em>太陽のまわりが青い</em>', zh: '火星的日落\n<em>太阳周围是蓝色</em>' },
+  marsBlue: { ko: 'NASA 로버가 찍은\n<em>화성 노을, 왜 파랄까?</em>', en: 'Mars Sunset\n<em>Why Is It Blue?</em>', ja: '火星の夕焼け\n<em>なぜ青い？</em>', zh: '火星车拍的日落\n<em>为什么是蓝色？</em>' },
   // (태양은 노랗지 않다. 흰색이다: build/promo/sunWhite-lines.json; the user, 2026-12-06: "응 만들어".)
-  sunWhite: { ko: '태양은 노랗지 않다\n<em>흰색이다</em>', en: 'The Sun Isn\'t Yellow\n<em>It\'s White</em>', ja: '太陽は黄色じゃない\n<em>白い</em>', zh: '太阳不是黄色的\n<em>是白色</em>' },
+  sunWhite: { ko: '우주에서 찍은 태양\n<em>노랗지 않았다</em>', en: 'The Sun from Space\n<em>Isn\'t Yellow</em>', ja: '宇宙で撮った太陽\n<em>黄色くなかった</em>', zh: '从太空拍的太阳\n<em>不是黄色的</em>' },
   // (소원 빈 별똥별, 모래알만 했을 수도: build/promo/meteorSand-lines.json; the user, 2026-12-07: "한국어 쇼츠도 개발해").
-  meteorSand: { ko: '소원 빈 별똥별\n<em>모래알만 했을 수도</em>', en: 'The Shooting Star You Wished On\n<em>a Grain of Sand?</em>', ja: '願いをかけた流れ星\n<em>砂粒ほどだったかも</em>', zh: '你许愿的流星\n<em>也许只有沙粒大</em>' },
+  meteorSand: { ko: '소원 빈 별똥별\n<em>모래알만 한 먼지?</em>', en: 'Your Shooting Star\n<em>Just Space Dust?</em>', ja: '願いをかけた流れ星\n<em>砂粒ほどのちり？</em>', zh: '你许愿的流星\n<em>沙粒大小的尘埃？</em>' },
   // (별은 반짝이지 않는다?: build/promo/twinkleAir-lines.json; the user, 2026-12-08: "쇼츠도 만들어").
-  twinkleAir: { ko: '별은 반짝이지 않는다?\n<em>반짝임은 공기 탓</em>', en: 'Stars Don\'t Twinkle?\n<em>The Air Does</em>', ja: '星はまたたかない？\n<em>またたくのは空気</em>', zh: '星星不会闪烁？\n<em>闪烁的是空气</em>' },
+  twinkleAir: { ko: '별은 반짝이지 않는다?\n<em>범인은 공기</em>', en: 'Stars Don\'t Twinkle?\n<em>Blame the Air</em>', ja: '星はまたたかない？\n<em>犯人は空気</em>', zh: '星星不会闪烁？\n<em>罪魁祸首是空气</em>' },
   // (우주 사진의 색은 진짜일까: build/promo/photoColor-lines.json; the user, 2026-12-09: "우주 사진.. 만들어").
   photoColor: { ko: '우주 사진의 색은\n<em>진짜일까?</em>', en: 'Are Space Photo\nColours <em>Real?</em>', ja: '宇宙写真の色は\n<em>本物？</em>', zh: '太空照片的颜色\n<em>是真的吗？</em>' },
   // (우주복 없이 나가면 터질까, 개기일식의 우연, 토성 고리는 상어보다 젊을까: build/promo/slides.cjs; the user, 2026-12-09: "그대로 만들어").
   spacesuitOut: { ko: '우주복 없이 나가면\n<em>몸이 터질까?</em>', en: 'No Spacesuit\n<em>Would You Burst?</em>', ja: '宇宙服なしで出たら\n<em>体は破裂する？</em>', zh: '不穿宇航服进太空\n<em>身体会爆开吗？</em>' },
   eclipseLuck: { ko: '해와 달이 딱 맞는 건\n<em>우연일까?</em>', en: 'A Perfect Eclipse\n<em>by Chance?</em>', ja: '太陽と月がぴったり\n<em>偶然？</em>', zh: '太阳和月亮刚好吻合\n<em>是巧合吗？</em>' },
   ringsYoung: { ko: '토성 고리는\n<em>상어보다 젊다?</em>', en: 'Rings Younger\n<em>Than Sharks?</em>', ja: '土星の輪は\n<em>サメより若い？</em>', zh: '土星环\n<em>比鲨鱼还年轻？</em>' },
-  romanFirst: { ko: '제임스 웹 사진이\n<em>여기선 점 하나?</em>', en: "Webb's Famous Photo\n<em>Just a Speck Here?</em>", ja: 'ウェッブの名写真が\n<em>ここでは点ひとつ？</em>', zh: '韦布的名照\n<em>在这里只是一个点？</em>' },
+  romanFirst: { ko: '제임스 웹 사진이\n<em>여기선 점 하나?</em>', en: "Webb's Photo\n<em>Just a Speck Here?</em>", ja: 'ウェッブの名写真が\n<em>ここでは点ひとつ？</em>', zh: '韦布的名照\n<em>在这里只是一个点？</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {
   for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, `${name}-lines.json`), 'utf8')))) {

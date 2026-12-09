@@ -9,6 +9,7 @@ import { DREAM } from './pianoDream.js';
 import { VOYAGE } from './pianoVoyage.js';
 import { CITY, CITY_DRUMS } from './pianoCity.js';
 import { WAVES } from './pianoWaves.js';
+import { ISLAND, ISLAND_DRUMS } from './pianoIsland.js';
 // Background music, decided here and played by ui/sound.js. No sound files: a slow pad
 // of three notes per bar under a few bell notes, different every bar but always the
 // same for a given bar number. A hundred tunes take turns, each with its own four chords,
@@ -969,6 +970,13 @@ export const TUNES = [
   // again on beat three, the tune sliding into notes from a half step below like a bent string,
   // its second half again broader. No drums. core/pianoWaves.js, made by build/piano-waves.py.
   { id: 'slowWaves', name: t('느린 파도'), piano: true, played: WAVES },
+  // The twelfth, a slow island tune in E major, written new in the manner of a Korean indie song
+  // named after Okinawa (its recording, melody and chords not used; the user, 2026-12-10: "이걸로
+  // 음악 만들어봐", of two trial takes "나로 해 넣어"): its first half rolls major-ninth chords and
+  // holds them, a few high notes answering each phrase like light on water; its second half rocks
+  // the chord in a slow ukulele-like strum, with a few brushes at the turns, near a world only.
+  // core/pianoIsland.js, made by build/piano-okinawa.py.
+  { id: 'island', name: t('섬의 오후'), piano: true, played: ISLAND, drums: ISLAND_DRUMS },
 ];
 
 // The piano tune, bar by bar: [bass, chord (rolled from the bottom), melody [[second, note]]].
@@ -1141,7 +1149,7 @@ export function tuneOrder(random = Math.random) {
 
 // The newest tunes lead the order until each has once been heard (sound.js keeps which have:
 // `heard`, a list of ids), so a player hears them without waiting out a round of a hundred.
-export const NEW_TUNES = ['slowWaves', 'city', 'voyage', 'dream', 'hazy', 'gentle', 'blues', 'nocturne', 'nightWalk', 'lateBallad', 'starryPiano'];
+export const NEW_TUNES = ['island', 'slowWaves', 'city', 'voyage', 'dream', 'hazy', 'gentle', 'blues', 'nocturne', 'nightWalk', 'lateBallad', 'starryPiano'];
 export function newTuneFirst(order, heard) {
   const first = NEW_TUNES.filter((id) => !heard.includes(id)).map((id) => TUNES.findIndex((tune) => tune.id === id)).filter((at) => at >= 0);
   if (!first.length) return order;

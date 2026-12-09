@@ -1,0 +1,155 @@
+{
+ "_": "The Short 우주 사진의 색은 진짜일까 (build/promo/photoColor.cjs): [what 하린 reads, its caption]; the last over the end card (not used while tour.py END_CARD is off). From the course 우주 사진의 색은 진짜일까 (spaceColor). Agreed with the user 2026-12-09 (\"우주 사진.. 만들어\"); opens on a real photo full screen (the user: \"쇼츠 첫 사진은 가급적 실제 사진으로 만들자\"). Line 6 answers \"isn't Hubble closest?\" (the user, 2026-12-09); en/ja/zh the same day (check3-answer.md).",
+ "ko": [
+  [
+   "같은 우주의 기둥을 카메라 셋이 찍었습니다. 그런데 색이 다 다릅니다. 진짜 색은 어느 것일까요?",
+   "같은 기둥\n<em>색이 셋?</em>"
+  ],
+  [
+   "웹 우주망원경은 사람 눈에 안 보이는 적외선으로 우주를 봅니다.",
+   "웹은\n<em>적외선</em>으로 본다"
+  ],
+  [
+   "적외선은 무지개의 빨강 바깥에 있는 빛입니다. 이마에 대는 체온계도 이 빛을 잽니다.",
+   "빨강 바깥의 빛\n<em>적외선</em>"
+  ],
+  [
+   "눈에 안 보이는 빛이라, 그대로는 눈으로 볼 색이 없습니다. 그래서 과학자들이 색을 입힙니다.",
+   "눈으로 볼 색이\n<em>없다</em>"
+  ],
+  [
+   "대개 더 먼 적외선은 빨갛게, 덜 먼 적외선은 파랗게. 무지개 순서를 따릅니다.",
+   "무지개 순서로\n<em>색을 입힌다</em>"
+  ],
+  [
+   "셋 중 허블이 눈에 가장 가까운 빛을 봤지만, 이 사진도 산소와 수소와 황이 내는 빛을 골라 색으로 나타냈습니다.",
+   "허블도\n<em>골라 입힌 색</em>"
+  ],
+  [
+   "같은 곳을 맨눈으로 보면? 이런 색과 무늬는 볼 수 없습니다.",
+   "맨눈으로는\n<em>볼 수 없는 색</em>"
+  ],
+  [
+   "그래도 가짜는 아닙니다. 적외선은 먼지를 지나와, 가려졌던 별과 기둥 속 모양까지 보여 줍니다.",
+   "가짜가 아니라\n<em>빛을 옮긴 것</em>"
+  ],
+  [
+   "우주 사진의 색, 스페이스 오디티에서 따라가 보세요.",
+   "우주 사진의 색은\n진짜일까\n게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "Three cameras photographed the same pillar in space. But the colours are all different. Which are the real colours?",
+   "Same Pillar\n<em>Three Colours?</em>"
+  ],
+  [
+   "The Webb Space Telescope sees space in infrared, light our eyes can't see.",
+   "Webb Sees\n<em>Infrared</em>"
+  ],
+  [
+   "Infrared is the light beyond the red end of the rainbow. Forehead thermometers measure it too.",
+   "Beyond Red\n<em>Infrared</em>"
+  ],
+  [
+   "Our eyes can't see this light, so it has no colour we can see directly. Scientists add colours to show it.",
+   "No Colour\n<em>for Our Eyes</em>"
+  ],
+  [
+   "Usually the farther infrared is made red, the nearer blue, following the rainbow's order.",
+   "In Rainbow Order\n<em>Colours Added</em>"
+  ],
+  [
+   "Of the three, Hubble saw the light closest to what our eyes see. But this photo too picks the light from oxygen, hydrogen and sulphur, and shows it in colours.",
+   "Hubble Too\n<em>Chosen Colours</em>"
+  ],
+  [
+   "And with the naked eye? You couldn't see these colours and patterns.",
+   "To the Naked Eye\n<em>No Such Colours</em>"
+  ],
+  [
+   "Still, they're not fake. Infrared gets through the dust, showing hidden stars and the shapes inside the pillar.",
+   "Not Fake\n<em>Light Translated</em>"
+  ],
+  [
+   "The colours of space photos: explore them in Space Oddity.",
+   "Are Space Photo\nColours Real?\nExplore it in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "宇宙の同じ柱を、三つのカメラが撮りました。でも、色がまるで違います。本当の色はどれでしょう？",
+   "同じ柱\n<em>色が三つ？</em>"
+  ],
+  [
+   "ウェッブ宇宙望遠鏡は、人の目に見えない赤外線で宇宙を見ます。",
+   "ウェッブは\n<em>赤外線</em>で見る"
+  ],
+  [
+   "赤外線は、虹の赤の外側にある光です。おでこで測る体温計も、この光を測ります。",
+   "赤の外側の光\n<em>赤外線</em>"
+  ],
+  [
+   "目に見えない光なので、そのままでは目で見える色がありません。そこで科学者が色をつけます。",
+   "目で見える色は\n<em>ない</em>"
+  ],
+  [
+   "たいてい、赤から遠い赤外線は赤く、赤に近い赤外線は青く。虹の順番に従います。",
+   "虹の順番で\n<em>色をつける</em>"
+  ],
+  [
+   "三つのうち、ハッブルが人の目に見える光にいちばん近い光を見ましたが、この写真も、酸素と水素と硫黄が出す光を選んで、色で表しています。",
+   "ハッブルも\n<em>選んでつけた色</em>"
+  ],
+  [
+   "同じ場所を肉眼で見ると？こんな色や模様は見えません。",
+   "肉眼では\n<em>見えない色</em>"
+  ],
+  [
+   "それでも、にせものではありません。赤外線はちりを通り抜け、隠れていた星や、柱の中の形まで見せてくれます。",
+   "にせものではなく\n<em>光を移したもの</em>"
+  ],
+  [
+   "宇宙写真の色、ゲーム『Space Oddity』で確かめてみてください。",
+   "宇宙写真の色は\n本物？\nゲームで確かめてみて"
+  ]
+ ],
+ "zh": [
+  [
+   "三台相机拍下了太空中的同一根柱子。可是颜色全都不一样。哪一个才是真正的颜色？",
+   "同一根柱子\n<em>三种颜色？</em>"
+  ],
+  [
+   "韦布太空望远镜用人眼看不见的红外线观察宇宙。",
+   "韦布用\n<em>红外线</em>观察"
+  ],
+  [
+   "红外线是彩虹红色外侧的光。贴在额头上的体温计，测的也是这种光。",
+   "红色外侧的光\n<em>红外线</em>"
+  ],
+  [
+   "因为是看不见的光，原本没有眼睛能看到的颜色。所以科学家给它上色。",
+   "眼睛看不到\n<em>它的颜色</em>"
+  ],
+  [
+   "通常，较远的红外线涂成红色，较近的涂成蓝色，按照彩虹的顺序。",
+   "按彩虹顺序\n<em>上色</em>"
+  ],
+  [
+   "三张里，哈勃看到的光最接近人眼能见的光，但这张照片也是挑出氧、氢、硫发出的光，再用颜色表示出来。",
+   "哈勃也是\n<em>挑选的颜色</em>"
+  ],
+  [
+   "用肉眼看同一个地方呢？看不到这样的颜色和图案。",
+   "肉眼\n<em>看不到这些颜色</em>"
+  ],
+  [
+   "但它们不是假的。红外线能穿过尘埃，让我们看到被遮住的星星和柱子里面的样子。",
+   "不是假的\n<em>是把光转译出来</em>"
+  ],
+  [
+   "太空照片的颜色，来游戏《Space Oddity》里看看吧。",
+   "太空照片的颜色\n是真的吗？\n来游戏里看看吧"
+  ]
+ ]
+}

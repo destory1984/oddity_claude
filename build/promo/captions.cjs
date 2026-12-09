@@ -270,6 +270,8 @@ const MORE_TITLES = {
   meteorSand: { ko: '소원 빈 별똥별\n<em>모래알만 했을 수도</em>', en: 'The Shooting Star You Wished On\n<em>a Grain of Sand?</em>', ja: '願いをかけた流れ星\n<em>砂粒ほどだったかも</em>', zh: '你许愿的流星\n<em>也许只有沙粒大</em>' },
   // (별은 반짝이지 않는다?: build/promo/twinkleAir-lines.json; the user, 2026-12-08: "쇼츠도 만들어").
   twinkleAir: { ko: '별은 반짝이지 않는다?\n<em>반짝임은 공기 탓</em>', en: 'Stars Don\'t Twinkle?\n<em>The Air Does</em>', ja: '星はまたたかない？\n<em>またたくのは空気</em>', zh: '星星不会闪烁？\n<em>闪烁的是空气</em>' },
+  // (우주 사진의 색은 진짜일까: build/promo/photoColor-lines.json; the user, 2026-12-09: "우주 사진.. 만들어").
+  photoColor: { ko: '우주 사진의 색은\n<em>진짜일까?</em>', en: 'Are Space Photo\nColours <em>Real?</em>', ja: '宇宙写真の色は\n<em>本物？</em>', zh: '太空照片的颜色\n<em>是真的吗？</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {
   for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, `${name}-lines.json`), 'utf8')))) {

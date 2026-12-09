@@ -30,6 +30,9 @@
   "sunWhite": {"ko": ["태양", "태양의 색", "햇빛", "무지개", "하늘이 파란 이유"], "en": ["Sun", "colour of the Sun", "sunlight", "rainbow", "why the sky is blue"], "ja": ["太陽", "太陽の色", "太陽の光", "虹", "空が青い理由"], "zh": ["太阳", "太阳的颜色", "阳光", "彩虹", "天空为什么是蓝色的"]},
   "meteorSand": {"ko": ["별똥별", "유성", "유성우", "페르세우스 유성우", "우주 먼지"], "en": ["shooting star", "meteor", "meteor shower", "Perseids", "space dust"], "ja": ["流れ星", "流星", "流星群", "ペルセウス座流星群", "宇宙のちり"], "zh": ["流星", "流星雨", "英仙座流星雨", "宇宙尘埃", "火流星"]},
   "twinkleAir": {"ko": ["별", "반짝이는 별", "대기", "아지랑이", "행성"], "en": ["stars", "twinkling stars", "atmosphere", "heat haze", "planets"], "ja": ["星", "またたく星", "大気", "かげろう", "惑星"], "zh": ["星星", "星星闪烁", "大气", "热气", "行星"]},
-  "photoColor": {"ko": ["우주 사진", "제임스 웹", "허블", "적외선", "NASA"], "en": ["space photos", "James Webb", "Hubble", "infrared", "NASA"], "ja": ["宇宙の写真", "ジェームズ・ウェッブ", "ハッブル", "赤外線", "NASA"], "zh": ["太空照片", "韦布望远镜", "哈勃", "红外线", "NASA"]}
+  "photoColor": {"ko": ["우주 사진", "제임스 웹", "허블", "적외선", "NASA"], "en": ["space photos", "James Webb", "Hubble", "infrared", "NASA"], "ja": ["宇宙の写真", "ジェームズ・ウェッブ", "ハッブル", "赤外線", "NASA"], "zh": ["太空照片", "韦布望远镜", "哈勃", "红外线", "NASA"]},
+  "spacesuitOut": {"ko": ["우주복", "진공", "우주 비행사", "NASA"], "en": ["spacesuit", "vacuum", "astronaut", "NASA"], "ja": ["宇宙服", "真空", "宇宙飛行士", "NASA"], "zh": ["宇航服", "真空", "宇航员", "NASA"]},
+  "eclipseLuck": {"ko": ["개기일식", "일식", "달", "태양", "금환일식"], "en": ["total solar eclipse", "eclipse", "Moon", "Sun", "annular eclipse"], "ja": ["皆既日食", "日食", "月", "太陽", "金環日食"], "zh": ["日全食", "日食", "月亮", "太阳", "日环食"]},
+  "ringsYoung": {"ko": ["토성", "토성 고리", "카시니", "상어"], "en": ["Saturn", "Saturn's rings", "Cassini", "sharks"], "ja": ["土星", "土星の輪", "カッシーニ", "サメ"], "zh": ["土星", "土星环", "卡西尼", "鲨鱼"]}
  }
 }

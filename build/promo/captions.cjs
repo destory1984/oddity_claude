@@ -272,6 +272,10 @@ const MORE_TITLES = {
   twinkleAir: { ko: '별은 반짝이지 않는다?\n<em>반짝임은 공기 탓</em>', en: 'Stars Don\'t Twinkle?\n<em>The Air Does</em>', ja: '星はまたたかない？\n<em>またたくのは空気</em>', zh: '星星不会闪烁？\n<em>闪烁的是空气</em>' },
   // (우주 사진의 색은 진짜일까: build/promo/photoColor-lines.json; the user, 2026-12-09: "우주 사진.. 만들어").
   photoColor: { ko: '우주 사진의 색은\n<em>진짜일까?</em>', en: 'Are Space Photo\nColours <em>Real?</em>', ja: '宇宙写真の色は\n<em>本物？</em>', zh: '太空照片的颜色\n<em>是真的吗？</em>' },
+  // (우주복 없이 나가면 터질까, 개기일식의 우연, 토성 고리는 상어보다 젊을까: build/promo/slides.cjs; the user, 2026-12-09: "그대로 만들어").
+  spacesuitOut: { ko: '우주복 없이 나가면\n<em>몸이 터질까?</em>', en: 'No Spacesuit\n<em>Would You Burst?</em>', ja: '宇宙服なしで出たら\n<em>体は破裂する？</em>', zh: '不穿宇航服进太空\n<em>身体会爆开吗？</em>' },
+  eclipseLuck: { ko: '해와 달이 딱 맞는 건\n<em>우연일까?</em>', en: 'A Perfect Eclipse\n<em>by Chance?</em>', ja: '太陽と月がぴったり\n<em>偶然？</em>', zh: '太阳和月亮刚好吻合\n<em>是巧合吗？</em>' },
+  ringsYoung: { ko: '토성 고리는\n<em>상어보다 젊다?</em>', en: 'Rings Younger\n<em>Than Sharks?</em>', ja: '土星の輪は\n<em>サメより若い？</em>', zh: '土星环\n<em>比鲨鱼还年轻？</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {
   for (const [lang, lines] of Object.entries(JSON.parse(fs.readFileSync(path.join(__dirname, `${name}-lines.json`), 'utf8')))) {

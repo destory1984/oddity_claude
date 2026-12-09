@@ -1,0 +1,171 @@
+{
+ "_": "우주복 없이 나가면 터질까 (assets/codex/spacesuitShort/check1-2; the user, 2026-12-09: \"그대로 만들어\") Lines shortened to fit 60 s in Japanese, checked by GPT (assets/codex/spacesuitShort/check3-answer.md).",
+ "ko": [
+  [
+   "우주복 없이 우주로 나가면, 영화처럼 몸이 터질까요?",
+   "우주복 없이 나가면\n<em>터질까?</em>"
+  ],
+  [
+   "터지지 않습니다. 피부가 몸을 붙잡아 줘서, 붓기는 해도 터지진 않습니다.",
+   "몸은\n<em>터지지 않는다</em>"
+  ],
+  [
+   "대신 침 같은 체액이 체온에서도 끓기 시작합니다.",
+   "체온에서\n<em>침이 끓는다</em>"
+  ],
+  [
+   "바로 얼지도 않습니다. 진공에는 열을 빼앗아 갈 공기가 없어, 몸이 천천히 식습니다.",
+   "바로 얼지도\n<em>않는다</em>"
+  ],
+  [
+   "진짜 적은 산소입니다. 피에 산소가 모자라, 15초 안팎이면 정신을 잃습니다.",
+   "15초 안에\n<em>정신을 잃는다</em>"
+  ],
+  [
+   "이때 숨을 참으면 더 위험합니다. 허파 속 공기가 부풀어 허파가 다칠 수 있습니다.",
+   "숨을 참으면\n<em>허파가 다친다</em>"
+  ],
+  [
+   "1966년 나사의 진공 시험 중, 우주복 압력이 사라지는 사고가 있었습니다.",
+   "1966년\n<em>실제 사고</em>"
+  ],
+  [
+   "르블랑은 혀 위의 침이 끓는 듯한 느낌을 기억합니다. 15초쯤에 쓰러졌고, 27초쯤 의식을 되찾았습니다.",
+   "27초 만에\n<em>의식을 되찾다</em>"
+  ],
+  [
+   "우주에서 무서운 건 폭발이 아니라, 순식간에 닥치는 산소 부족입니다.",
+   "무서운 건\n<em>산소 부족</em>"
+  ],
+  [
+   "우주복 이야기, 게임 스페이스 오디티에서 만나 보세요.",
+   "게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "Step into space without a spacesuit. Would your body burst, like in the movies?",
+   "No Spacesuit\n<em>Would You Burst?</em>"
+  ],
+  [
+   "No, it wouldn't. Your skin holds your body together. You'd swell up, but you wouldn't burst.",
+   "Your Body\n<em>Doesn't Burst</em>"
+  ],
+  [
+   "Instead, body fluids like saliva start to boil, even at body temperature.",
+   "At Body Heat\n<em>Saliva Boils</em>"
+  ],
+  [
+   "You wouldn't freeze at once either. A vacuum has no air to carry heat away, so the body cools slowly.",
+   "No Instant\n<em>Freezing Either</em>"
+  ],
+  [
+   "The real enemy is lack of oxygen. Your blood runs short of it, and in about 15 seconds you pass out.",
+   "Out Cold\n<em>In About 15 Seconds</em>"
+  ],
+  [
+   "Holding your breath makes it worse. The air in your lungs expands and can damage them.",
+   "Holding Breath\n<em>Can Hurt Lungs</em>"
+  ],
+  [
+   "In 1966, during a NASA vacuum test, a spacesuit suddenly lost its pressure.",
+   "1966\n<em>A Real Accident</em>"
+  ],
+  [
+   "LeBlanc remembers his saliva feeling like it was boiling on his tongue. He passed out at about 15 seconds and came to at about 27.",
+   "Awake Again\n<em>After 27 Seconds</em>"
+  ],
+  [
+   "What's scary in space isn't exploding. It's how fast the oxygen runs out.",
+   "The Danger\n<em>Is No Oxygen</em>"
+  ],
+  [
+   "Spacesuits: find out more in the game Space Oddity.",
+   "Find it in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "宇宙服なしで宇宙に出たら、映画のように体は破裂するのでしょうか？",
+   "宇宙服なしで出たら\n<em>破裂する？</em>"
+  ],
+  [
+   "破裂はしません。皮ふが体をつなぎとめるので、むくんでも破裂はしません。",
+   "体は\n<em>破裂しない</em>"
+  ],
+  [
+   "そのかわり、つばのような体液が、体温でも沸き始めます。",
+   "体温で\n<em>つばが沸く</em>"
+  ],
+  [
+   "すぐに凍ることもありません。真空には熱を奪う空気がないので、体はゆっくり冷えます。",
+   "すぐには\n<em>凍らない</em>"
+  ],
+  [
+   "本当の敵は酸素です。血液の酸素が足りなくなり、15秒ほどで意識を失います。",
+   "15秒で\n<em>意識を失う</em>"
+  ],
+  [
+   "このとき息を止めると、もっと危険です。肺の空気がふくらみ、肺を傷つけることがあります。",
+   "息を止めると\n<em>肺を傷つけることも</em>"
+  ],
+  [
+   "1966年、NASAの真空試験中に、宇宙服の圧力が突然失われる事故がありました。",
+   "1966年\n<em>本当の事故</em>"
+  ],
+  [
+   "ルブランは、舌の上のつばが沸くような感覚を覚えています。15秒ほどで倒れ、27秒ほどで意識が戻りました。",
+   "27秒で\n<em>意識が戻る</em>"
+  ],
+  [
+   "宇宙で怖いのは破裂ではなく、あっという間に来る酸素不足です。",
+   "怖いのは\n<em>酸素不足</em>"
+  ],
+  [
+   "宇宙服のお話、ゲーム『Space Oddity』で見てみてください。",
+   "ゲームで見てみて"
+  ]
+ ],
+ "zh": [
+  [
+   "不穿宇航服走进太空，身体会像电影里那样爆开吗？",
+   "不穿宇航服\n<em>会爆开吗？</em>"
+  ],
+  [
+   "不会爆开。皮肤会把身体兜住，身体会肿起来，但不会爆开。",
+   "身体\n<em>不会爆开</em>"
+  ],
+  [
+   "不过，唾液这样的体液，在体温下就会开始沸腾。",
+   "体温下\n<em>唾液沸腾</em>"
+  ],
+  [
+   "也不会马上冻住。真空里没有空气带走热量，身体只会慢慢变冷。",
+   "也不会\n<em>马上冻住</em>"
+  ],
+  [
+   "真正的敌人是缺氧。血液里的氧气不够，大约15秒就会失去意识。",
+   "约15秒后\n<em>失去意识</em>"
+  ],
+  [
+   "这时憋气会更危险。肺里的空气会膨胀，可能伤到肺。",
+   "憋气\n<em>会伤到肺</em>"
+  ],
+  [
+   "1966年，NASA的一次真空测试中，宇航服突然失去了气压。",
+   "1966年\n<em>真实事故</em>"
+  ],
+  [
+   "勒布朗记得，舌头上的唾液好像在沸腾。他大约15秒倒下，大约27秒恢复了意识。",
+   "约27秒后\n<em>恢复意识</em>"
+  ],
+  [
+   "太空里可怕的不是爆开，而是转眼就来的缺氧。",
+   "可怕的是\n<em>缺氧</em>"
+  ],
+  [
+   "宇航服的故事，来游戏《Space Oddity》里看看吧。",
+   "来游戏里看看吧"
+  ]
+ ]
+}

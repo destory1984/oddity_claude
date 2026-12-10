@@ -168,6 +168,10 @@
 | `public/assets/scopeFuel/webbModel.webp` | NASA, 제임스 웹 망원경 그림(줄임). https://commons.wikimedia.org/wiki/File:JWST_spacecraft_model_2.png | 퍼블릭 도메인(Public domain, Wikimedia Commons의 표시대로). |
 | `public/assets/scopeFuel/sunshield.webp` | NASA/Chris Gunn, 시험 중인 웹의 차양(줄임). https://commons.wikimedia.org/wiki/File:James_Webb_telescope_sunshield.jpg | 퍼블릭 도메인(Public domain, Wikimedia Commons의 표시대로). |
 | `public/assets/courses/scopeFuel.jpg` | NASA/Bill Ingalls, 위 webbLaunch와 같은 사진(줄임). | 퍼블릭 도메인(Public domain, Wikimedia Commons의 표시대로). |
+| `public/assets/blackholeTime/m87.webp` | Event Horizon Telescope Collaboration, M87 블랙홀의 그림자(2019, 줄임). https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg | CC BY 4.0 (출처 표시) https://creativecommons.org/licenses/by/4.0/ |
+| `public/assets/courses/blackholeTime.jpg` | Event Horizon Telescope Collaboration, 위 m87과 같은 사진(잘라 줄임). | CC BY 4.0 (출처 표시) https://creativecommons.org/licenses/by/4.0/ |
+| `public/assets/blackholeTime/gps.webp` | NASA, GPS 위성 그림(줄임). https://commons.wikimedia.org/wiki/File:GPS_Satellite_NASA_art-iif.jpg | 퍼블릭 도메인(Public domain, Wikimedia Commons의 표시대로). |
+| `public/assets/blackholeTime/einstein.webp` | Ferdinand Schmutzer(1921), Adam Cuerden 복원, 아인슈타인(줄임). https://commons.wikimedia.org/wiki/File:Einstein_1921_by_F_Schmutzer_-_restoration.jpg | 퍼블릭 도메인(Public domain, Wikimedia Commons의 표시대로). |
 | `public/assets/sunSiblings/gaiaSky.webp` | ESA/Gaia/DPAC, 가이아가 그린 우리 은하의 별 지도(eso1908e, 줄임). https://commons.wikimedia.org/wiki/File:Gaia%E2%80%99s_View_of_the_Milky_Way_(eso1908e).jpg | CC BY-SA 3.0 IGO (출처 표시, 같은 조건) https://creativecommons.org/licenses/by-sa/3.0/igo/ |
 | `public/assets/sunSiblings/m67.webp` | NASA/JPL-Caltech (GALEX), 자외선으로 본 M67 별무리(줄임). https://commons.wikimedia.org/wiki/File:Messier_67_in_UV_by_GALEX.png | 퍼블릭 도메인(Public domain, Wikimedia Commons의 표시대로). |
 | `public/assets/sunSiblings/hercules.webp` | Sidney Hall, 「Urania's Mirror」의 헤라클레스자리와 북쪽왕관자리(1824년, 줄임). https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Hercules_and_Corona_Borealis.jpg | 퍼블릭 도메인(Public domain, Wikimedia Commons의 표시대로). |

@@ -21,10 +21,25 @@ export const PARTS = {
   beyond: [126, 144],
 };
 export const END = 144;
-// The course's seconds → the stage's own (one line every 9 s until 하린 reads them). [course, stage]
+// The course's seconds → the stage's own: each line held for its 이본 voice + 2 s, at least 6.5 s. [course, stage]
 export const KNOTS = [
-  [0, 0],
-  [END, END],
+  [0.0, 0],
+  [7.95, 9],
+  [14.47, 18],
+  [24.14, 27],
+  [31.77, 36],
+  [41.26, 45],
+  [49.38, 54],
+  [58.77, 63],
+  [65.91, 72],
+  [75.48, 81],
+  [81.98, 90],
+  [90.92, 99],
+  [100.2, 108],
+  [111.05, 117],
+  [118.92, 126],
+  [127.74, 135],
+  [137.51, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {

@@ -10,6 +10,15 @@ const WORDS = {
   ko: { leaving: '2019년 1월 · 착륙선에서 내려오는 옥토끼 2호', pano: '창어 4호가 찍은 달 뒷면', credit: '사진: CNSA · IAU',
     drawn: '그림', change: '항아 → 창어 4호', yutu: '옥토끼 → 옥토끼 2호', m80: '약 80m', hut: '신비한 오두막', alien: '외계인 기지?',
     day: '낮: 조심조심 간다', night: '밤: 쉰다', weeks: '낮 약 2주 · 밤 약 2주', rock: '토끼 닮은 바위', carrot: '당근?', rover: '옥토끼 2호', named: '옥토끼 바위' },
+  en: { leaving: 'January 2019 · Yutu-2 rolling off the lander', pano: "The far side, photographed by Chang'e 4", credit: 'Photos: CNSA · IAU',
+    drawn: 'Drawing', change: "Chang'e → Chang'e 4", yutu: 'Jade Rabbit → Yutu-2', m80: 'about 80 m', hut: 'Mystery hut', alien: 'Alien base?',
+    day: 'Day: drive with care', night: 'Night: rest', weeks: 'Day ~2 weeks · Night ~2 weeks', rock: 'Rabbit-shaped rock', carrot: 'Carrots?', rover: 'Yutu-2', named: 'Jade Rabbit rock' },
+  ja: { leaving: '2019年1月・着陸機から降りる玉兎2号', pano: '嫦娥4号が撮った月の裏側', credit: '写真：CNSA・IAU',
+    drawn: 'イラスト', change: '嫦娥 → 嫦娥4号', yutu: '玉兎 → 玉兎2号', m80: '約80m', hut: '謎の小屋', alien: '宇宙人の基地？',
+    day: '昼：慎重に進む', night: '夜：休む', weeks: '昼 約2週間・夜 約2週間', rock: 'ウサギに似た岩', carrot: 'ニンジン？', rover: '玉兎2号', named: '玉兎の岩' },
+  zh: { leaving: '2019年1月 · 驶下着陆器的玉兔二号', pano: '嫦娥四号拍摄的月球背面', credit: '图片：CNSA · IAU',
+    drawn: '示意图', change: '嫦娥 → 嫦娥四号', yutu: '玉兔 → 玉兔二号', m80: '约80米', hut: '神秘小屋', alien: '外星人基地？',
+    day: '白天：小心前进', night: '夜晚：休息', weeks: '白天约2周 · 夜晚约2周', rock: '像兔子的石头', carrot: '胡萝卜？', rover: '玉兔二号', named: '玉兔石' },
 };
 const w = WORDS[lang] ?? WORDS.ko;
 const T = (str, x, y, o = {}) => text(str, x, y, { ...o, size: (o.size ?? 14) * 1.35 });

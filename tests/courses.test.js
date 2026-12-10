@@ -31,6 +31,7 @@ import { PARTS as MSP_PARTS, END as MSP_END, KNOTS as MSP_KNOTS } from '../src/r
 import { PARTS as SCL_PARTS, END as SCL_END, KNOTS as SCL_KNOTS } from '../src/render/spaceColorStage.js';
 import { PARTS as GC_PARTS, END as GC_END, KNOTS as GC_KNOTS } from '../src/render/galaxyCountStage.js';
 import { PARTS as SS_PARTS, END as SS_END, KNOTS as SS_KNOTS } from '../src/render/sunSiblingsStage.js';
+import { PARTS as SF_PARTS, END as SF_END, KNOTS as SF_KNOTS } from '../src/render/scopeFuelStage.js';
 import { PARTS as AURORA_PARTS, END as AURORA_END, KNOTS as AURORA_KNOTS, COURSE_END as AURORA_COURSE_END } from '../src/render/auroraColorsStage.js';
 
 const body = (id) => BODIES.find((b) => b.id === id);
@@ -45,10 +46,10 @@ const velocity = ({ orientation, slide }) => {
 };
 
 test('twenty-eight rounds, the aurora first, then the one the user was flying, each of a known body', () => {
-  assert.equal(COURSES.length, 50);
+  assert.equal(COURSES.length, 51);
   assert.equal(COURSES[0].id, 'auroraDrift');
   assert.equal(COURSES[1].id, 'earthRound');
-  assert.equal(new Set(COURSES.map((c) => c.id)).size, 50);
+  assert.equal(new Set(COURSES.map((c) => c.id)).size, 51);
   for (const c of COURSES) {
     assert.ok(body(c.body), c.id);
     assert.ok(c.name && c.todo, c.id);
@@ -611,6 +612,23 @@ test('the sun-siblings course: its parts follow one another inside the lap, capt
   assert.equal(parts.at(-1)[1], SS_END);
   assert.equal(SS_KNOTS.at(-1)[1], SS_END);
   assert.ok(c.lapS >= SS_KNOTS.at(-1)[0]);
+  const at = c.rail.captions.map((x) => x.at);
+  assert.equal(at.length, 16);
+  assert.deepEqual(at, [...at].sort((a, b) => a - b));
+  assert.ok(at.at(-1) < c.lapS - 4);
+});
+
+test('the telescope-fuel course: its parts follow one another inside the lap, captions in order', () => {
+  const c = courseById('scopeFuel');
+  assert.ok(c.learn);
+  const parts = Object.values(SF_PARTS);
+  parts.forEach(([a, b], i) => {
+    assert.ok(b > a);
+    if (i) assert.equal(a, parts[i - 1][1]);
+  });
+  assert.equal(parts.at(-1)[1], SF_END);
+  assert.equal(SF_KNOTS.at(-1)[1], SF_END);
+  assert.ok(c.lapS >= SF_KNOTS.at(-1)[0]);
   const at = c.rail.captions.map((x) => x.at);
   assert.equal(at.length, 16);
   assert.deepEqual(at, [...at].sort((a, b) => a - b));

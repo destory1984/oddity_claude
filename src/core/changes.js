@@ -16,6 +16,7 @@ import { t } from './i18n.js';
 // carry a `link`, an address written after it that can be pressed (the user, 2026-10-14,
 // of the promo video's line: "쇼츠 주소는? 링크도 올려야지").
 export const CHANGES = [
+  { day: '2026-12-10', text: t('우주 상식에 웹과 로먼은 어떻게 연료를 두 배로 남겼을까가 생겼습니다. 아낀 연료로 관측 기간이 늘어난 이야기입니다.'), go: { course: 'scopeFuel' } },
   { day: '2026-12-08', text: t('우주 상식에 태양의 형제 별들은 어디로 갔을까가 생겼습니다. 함께 태어나 흩어진 별들을 찾아온 길을 따라갑니다.'), go: { course: 'sunSiblings' } },
   { day: '2026-12-08', text: t('우주 상식에 우주에 은하는 몇 개일까가 생겼습니다. 하나뿐이라던 은하가 수천억 개가 되기까지를 따라갑니다.'), go: { course: 'galaxyCount' } },
   { day: '2026-12-08', text: t('우주 상식에 우주 사진의 색은 진짜일까가 생겼습니다. 눈에 안 보이는 빛을 색으로 옮기는 법을 따라갑니다.'), go: { course: 'spaceColor' } },

@@ -280,6 +280,8 @@ const MORE_TITLES = {
   lensMirror: { ko: '은하 한 조각이\n<em>네 번 찍혔다?</em>' },
   // (NASA 망원경, 연료가 2배로 남은 이유?: build/promo/fuelTwice-lines.json; the user, 2026-12-10: "이본 목소리로 만들어").
   fuelTwice: { ko: 'NASA 망원경\n연료 <em>2배</em> 남은 이유?' },
+  // (달 뒷면 오두막의 정체는?: build/promo/rabbitHut-lines.json; the user, 2026-12-10: "옥토끼 신비한 오두막으로 쇼츠 만들어").
+  rabbitHut: { ko: '달 뒷면\n<em>오두막</em>의 정체는?' },
   romanFirst: { ko: '제임스 웹 사진이\n<em>여기선 점 하나?</em>', en: "Webb's Photo\n<em>Just a Speck Here?</em>", ja: 'ウェッブの名写真が\n<em>ここでは点ひとつ？</em>', zh: '韦布的名照\n<em>在这里只是一个点？</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {

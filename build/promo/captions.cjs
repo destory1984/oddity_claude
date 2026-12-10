@@ -276,6 +276,10 @@ const MORE_TITLES = {
   spacesuitOut: { ko: '우주복 없이 나가면\n<em>몸이 터질까?</em>', en: 'No Spacesuit\n<em>Would You Burst?</em>', ja: '宇宙服なしで出たら\n<em>体は破裂する？</em>', zh: '不穿宇航服进太空\n<em>身体会爆开吗？</em>' },
   eclipseLuck: { ko: '해와 달이 딱 맞는 건\n<em>우연일까?</em>', en: 'A Perfect Eclipse\n<em>by Chance?</em>', ja: '太陽と月がぴったり\n<em>偶然？</em>', zh: '太阳和月亮刚好吻合\n<em>是巧合吗？</em>' },
   ringsYoung: { ko: '토성 고리는\n<em>상어보다 젊다?</em>', en: 'Rings Younger\n<em>Than Sharks?</em>', ja: '土星の輪は\n<em>サメより若い？</em>', zh: '土星环\n<em>比鲨鱼还年轻？</em>' },
+  // (은하 한 조각이 네 번 찍혔다: build/promo/lensMirror-lines.json; the user, 2026-12-10: "넣고 만들어").
+  lensMirror: { ko: '은하 한 조각이\n<em>네 번 찍혔다?</em>' },
+  // (NASA 망원경, 연료가 2배로 남은 이유?: build/promo/fuelTwice-lines.json; the user, 2026-12-10: "이본 목소리로 만들어").
+  fuelTwice: { ko: 'NASA 망원경\n연료 <em>2배</em> 남은 이유?' },
   romanFirst: { ko: '제임스 웹 사진이\n<em>여기선 점 하나?</em>', en: "Webb's Photo\n<em>Just a Speck Here?</em>", ja: 'ウェッブの名写真が\n<em>ここでは点ひとつ？</em>', zh: '韦布的名照\n<em>在这里只是一个点？</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {

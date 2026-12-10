@@ -11,9 +11,9 @@ ROOT = os.path.join(os.path.dirname(__file__), '..', '..', 'assets', 'promo')
 SIZE = (1080, 1920)
 START_S = 0.1
 # Seconds of the shot used, each shot its own (a Short runs 60 s at most, end card too).
-SHOT_S = {'auroraDrift': 24.9, 'orbits': 47.9, 'moon': 52.5, 'sides': 60.0, 'sunlight': 60.0, 'figures': 60.0, 'redAurora': 60.0, 'galaxyHold': 60.0, 'milkyBand': 60.0, 'parallax': 60.0, 'liftoff': 60.0, 'expansion': 60.0, 'ocean': 60.0, 'gold': 60.0, 'theia': 60.0, 'moonIllusion': 60.0, 'sameWay': 60.0, 'plutoMass': 60.0, 'cydoniaFace': 60.0, 'stationAir': 60.0, 'marsBlue': 60.0, 'sunWhite': 60.0, 'meteorSand': 60.0, 'twinkleAir': 60.0, 'photoColor': 60.0, 'spacesuitOut': 60.0, 'eclipseLuck': 60.0, 'ringsYoung': 60.0, 'romanFirst': 60.0}
+SHOT_S = {'auroraDrift': 24.9, 'orbits': 47.9, 'moon': 52.5, 'sides': 60.0, 'sunlight': 60.0, 'figures': 60.0, 'redAurora': 60.0, 'galaxyHold': 60.0, 'milkyBand': 60.0, 'parallax': 60.0, 'liftoff': 60.0, 'expansion': 60.0, 'ocean': 60.0, 'gold': 60.0, 'theia': 60.0, 'moonIllusion': 60.0, 'sameWay': 60.0, 'plutoMass': 60.0, 'cydoniaFace': 60.0, 'stationAir': 60.0, 'marsBlue': 60.0, 'sunWhite': 60.0, 'meteorSand': 60.0, 'twinkleAir': 60.0, 'photoColor': 60.0, 'spacesuitOut': 60.0, 'eclipseLuck': 60.0, 'ringsYoung': 60.0, 'romanFirst': 60.0, 'lensMirror': 60.0, 'fuelTwice': 60.0}
 # The end card's seconds (the Moon's is longer: 하린 reads its last line over it).
-END_S = {'moon': 6.1, 'sides': 6.0, 'sunlight': 6.0, 'figures': 6.0, 'redAurora': 6.0, 'galaxyHold': 6.0, 'milkyBand': 6.0, 'parallax': 6.0, 'liftoff': 6.0, 'expansion': 6.0, 'ocean': 6.0, 'gold': 6.0, 'theia': 6.0, 'moonIllusion': 6.0, 'sameWay': 6.0, 'plutoMass': 6.0, 'cydoniaFace': 6.0, 'stationAir': 6.0, 'marsBlue': 6.0, 'sunWhite': 6.0, 'meteorSand': 6.0, 'twinkleAir': 6.0, 'photoColor': 6.0, 'spacesuitOut': 6.0, 'eclipseLuck': 6.0, 'ringsYoung': 6.0, 'romanFirst': 6.0}
+END_S = {'moon': 6.1, 'sides': 6.0, 'sunlight': 6.0, 'figures': 6.0, 'redAurora': 6.0, 'galaxyHold': 6.0, 'milkyBand': 6.0, 'parallax': 6.0, 'liftoff': 6.0, 'expansion': 6.0, 'ocean': 6.0, 'gold': 6.0, 'theia': 6.0, 'moonIllusion': 6.0, 'sameWay': 6.0, 'plutoMass': 6.0, 'cydoniaFace': 6.0, 'stationAir': 6.0, 'marsBlue': 6.0, 'sunWhite': 6.0, 'meteorSand': 6.0, 'twinkleAir': 6.0, 'photoColor': 6.0, 'spacesuitOut': 6.0, 'eclipseLuck': 6.0, 'ringsYoung': 6.0, 'romanFirst': 6.0, 'lensMirror': 6.0, 'fuelTwice': 6.0}
 FADE_S = 2.5
 # From and to (s) of each caption of a take: <shot>-<take>-<n>.png (captions.cjs).
 TAKES = {
@@ -54,18 +54,20 @@ TAKES = {
     'eclipseLuck': {'1': []},
     'ringsYoung': {'1': []},
     'romanFirst': {'1': []},
+    'lensMirror': {'1': []},
+    'fuelTwice': {'1': []},
     'gold': {'1': []},
     'theia': {'1': []},
 }
 # A shot drawn frame by frame takes its sound from another shot.
-MUSIC = {'orbits': 'music60', 'moon': 'music60', 'sides': 'music60', 'sunlight': 'music60', 'figures': 'music60', 'redAurora': 'music60', 'galaxyHold': 'music60', 'milkyBand': 'music60', 'parallax': 'music60', 'liftoff': 'music60', 'expansion': 'music60', 'ocean': 'music60', 'gold': 'music60', 'theia': 'music60', 'moonIllusion': 'music60', 'sameWay': 'music60', 'plutoMass': 'music60', 'cydoniaFace': 'starryPiano', 'stationAir': 'starryPiano', 'marsBlue': 'starryPiano', 'sunWhite': 'starryPiano', 'meteorSand': 'starryPiano', 'twinkleAir': 'starryPiano', 'photoColor': 'starryPiano', 'spacesuitOut': 'starryPiano', 'eclipseLuck': 'starryPiano', 'ringsYoung': 'starryPiano', 'romanFirst': 'starryPiano'}
+MUSIC = {'orbits': 'music60', 'moon': 'music60', 'sides': 'music60', 'sunlight': 'music60', 'figures': 'music60', 'redAurora': 'music60', 'galaxyHold': 'music60', 'milkyBand': 'music60', 'parallax': 'music60', 'liftoff': 'music60', 'expansion': 'music60', 'ocean': 'music60', 'gold': 'music60', 'theia': 'music60', 'moonIllusion': 'music60', 'sameWay': 'music60', 'plutoMass': 'music60', 'cydoniaFace': 'starryPiano', 'stationAir': 'starryPiano', 'marsBlue': 'starryPiano', 'sunWhite': 'starryPiano', 'meteorSand': 'starryPiano', 'twinkleAir': 'starryPiano', 'photoColor': 'starryPiano', 'spacesuitOut': 'starryPiano', 'eclipseLuck': 'starryPiano', 'ringsYoung': 'starryPiano', 'romanFirst': 'starryPiano', 'lensMirror': 'starryPiano', 'fuelTwice': 'starryPiano'}
 # A voice over the music: when (s) each line starts, its file
 # assets/promo/<lang>/voice/<name>Short2-<nn>-<lang>.mp3 (하린, made by the TTS session),
 # the last over the end card; the film's parts and captions are timed to these lines
 # (build/promo/moon.cjs PARTS). The music is turned down under it.
 # Which take of 하린's lines a Short reads (the Milky Way's script was rewritten simpler: Short3).
-VOICE_TAKE = {'milkyBand': 'Short3', 'plutoMass': '', 'cydoniaFace': '', 'stationAir': '', 'marsBlue': '', 'sunWhite': '', 'meteorSand': '', 'twinkleAir': '', 'photoColor': '', 'spacesuitOut': '', 'eclipseLuck': '', 'ringsYoung': '', 'romanFirst': ''}
-VOICE = {'sides': [], 'sunlight': [], 'figures': [], 'redAurora': [], 'galaxyHold': [], 'milkyBand': [], 'parallax': [], 'liftoff': [], 'expansion': [], 'ocean': [], 'gold': [], 'theia': [], 'moon': [0.45, 2.82, 5.75, 7.65, 12.35, 17.75, 23.15, 27.54, 30.55, 33.83, 36.79, 39.55, 43.05, 45.04, 48.95, 53.1], 'moonIllusion': [], 'sameWay': [], 'plutoMass': [], 'cydoniaFace': [], 'stationAir': [], 'marsBlue': [], 'sunWhite': [], 'meteorSand': [], 'twinkleAir': [], 'photoColor': [], 'spacesuitOut': [], 'eclipseLuck': [], 'ringsYoung': [], 'romanFirst': []}
+VOICE_TAKE = {'milkyBand': 'Short3', 'plutoMass': '', 'cydoniaFace': '', 'stationAir': '', 'marsBlue': '', 'sunWhite': '', 'meteorSand': '', 'twinkleAir': '', 'photoColor': '', 'spacesuitOut': '', 'eclipseLuck': '', 'ringsYoung': '', 'romanFirst': '', 'lensMirror': '', 'fuelTwice': ''}
+VOICE = {'sides': [], 'sunlight': [], 'figures': [], 'redAurora': [], 'galaxyHold': [], 'milkyBand': [], 'parallax': [], 'liftoff': [], 'expansion': [], 'ocean': [], 'gold': [], 'theia': [], 'moon': [0.45, 2.82, 5.75, 7.65, 12.35, 17.75, 23.15, 27.54, 30.55, 33.83, 36.79, 39.55, 43.05, 45.04, 48.95, 53.1], 'moonIllusion': [], 'sameWay': [], 'plutoMass': [], 'cydoniaFace': [], 'stationAir': [], 'marsBlue': [], 'sunWhite': [], 'meteorSand': [], 'twinkleAir': [], 'photoColor': [], 'spacesuitOut': [], 'eclipseLuck': [], 'ringsYoung': [], 'romanFirst': [], 'lensMirror': [], 'fuelTwice': []}
 MUSIC_UNDER_VOICE = 0.5
 # Shorts with no end card: the film stops on its last line and loops straight back to the title;
 # the line read over the end card is not said (the user, 2026-12-07: "게임 소개는 아예 뺄까", "그래 빼").

@@ -34,6 +34,7 @@
   "spacesuitOut": {"ko": ["우주복", "진공", "우주 비행사", "NASA"], "en": ["spacesuit", "vacuum", "astronaut", "NASA"], "ja": ["宇宙服", "真空", "宇宙飛行士", "NASA"], "zh": ["宇航服", "真空", "宇航员", "NASA"]},
   "eclipseLuck": {"ko": ["개기일식", "일식", "달", "태양", "금환일식"], "en": ["total solar eclipse", "eclipse", "Moon", "Sun", "annular eclipse"], "ja": ["皆既日食", "日食", "月", "太陽", "金環日食"], "zh": ["日全食", "日食", "月亮", "太阳", "日环食"]},
   "ringsYoung": {"ko": ["토성", "토성 고리", "카시니", "상어"], "en": ["Saturn", "Saturn's rings", "Cassini", "sharks"], "ja": ["土星", "土星の輪", "カッシーニ", "サメ"], "zh": ["土星", "土星环", "卡西尼", "鲨鱼"]},
-  "romanFirst": {"ko": ["로먼 우주망원경", "제임스 웹", "우주 절벽", "용골자리 성운", "NASA"], "en": ["Roman Space Telescope", "James Webb", "Cosmic Cliffs", "Carina Nebula", "NASA"], "ja": ["ローマン宇宙望遠鏡", "ジェームズ・ウェッブ", "宇宙の断崖", "りゅうこつ座星雲", "NASA"], "zh": ["罗曼太空望远镜", "詹姆斯·韦布", "宇宙峭壁", "船底座星云", "NASA"]}
+  "romanFirst": {"ko": ["로먼 우주망원경", "제임스 웹", "우주 절벽", "용골자리 성운", "NASA"], "en": ["Roman Space Telescope", "James Webb", "Cosmic Cliffs", "Carina Nebula", "NASA"], "ja": ["ローマン宇宙望遠鏡", "ジェームズ・ウェッブ", "宇宙の断崖", "りゅうこつ座星雲", "NASA"], "zh": ["罗曼太空望远镜", "詹姆斯·韦布", "宇宙峭壁", "船底座星云", "NASA"]},
+  "fuelTwice": {"ko": ["제임스 웹", "로먼 우주망원경", "망원경 연료", "NASA"], "en": ["James Webb", "Roman Space Telescope", "telescope fuel", "NASA"], "ja": ["ジェームズ・ウェッブ", "ローマン宇宙望遠鏡", "望遠鏡の燃料", "NASA"], "zh": ["詹姆斯·韦布", "罗曼太空望远镜", "望远镜燃料", "NASA"]}
  }
 }

@@ -171,25 +171,44 @@ export function createBlackholeTimeStage(canvas, { maxDpr = 2 } = {}) {
     ctx.fillStyle = rgba(col, 1); ctx.beginPath(); ctx.arc(x, y, 3 * dpr, 0, Math.PI * 2); ctx.fill();
     ctx.restore();
   }
-  // A drawn black hole: the dark centre, a glowing ring, a slanting disc; `spin` turns the disc's streaks.
+  // A drawn black hole as a thin disc of hot gas seen nearly edge-on, the way gravity bends its
+  // light (the user, 2026-12-10: "가르강튀아.. 영화랑 좀 다르게 생겼는데?"): the disc's far half
+  // behind the dark centre, the same far half's light bent up over the top and down under the
+  // bottom as two glowing arcs, and the near half crossing in front. `spin` turns the streaks.
   function hole(x, y, r, T, spin = 0.2, a = 1) {
     if (a <= 0) return;
     ctx.save(); ctx.globalAlpha *= a;
     glow(x, y, r * 3.2, ORANGE, 0.35);
-    ctx.save(); ctx.translate(x, y); ctx.scale(1, 0.26);
-    for (let i = 0; i < 3; i++) {
-      ctx.strokeStyle = rgba([255, 190 - i * 30, 110 - i * 30], 0.75 - i * 0.18); ctx.lineWidth = (6 - i * 1.5) * dpr;
-      ctx.beginPath(); ctx.arc(0, 0, r * (1.7 + i * 0.5), 0, Math.PI * 2); ctx.stroke();
-    }
-    ctx.strokeStyle = 'rgba(255, 245, 220, 0.8)'; ctx.lineWidth = 2 * dpr;
-    for (let i = 0; i < 6; i++) {
-      const s = T * spin * 3 + i;
-      ctx.beginPath(); ctx.arc(0, 0, r * 2.1, s, s + 0.35); ctx.stroke();
-    }
-    ctx.restore();
+    const disc = (from, to) => {
+      ctx.save(); ctx.translate(x, y); ctx.scale(1, 0.12);
+      for (let i = 0; i < 4; i++) {
+        ctx.strokeStyle = rgba([255, 225 - i * 30, 170 - i * 40], 0.9 - i * 0.18); ctx.lineWidth = (9 - i * 1.8) * dpr;
+        ctx.beginPath(); ctx.arc(0, 0, r * (1.45 + i * 0.55), from, to); ctx.stroke();
+      }
+      ctx.strokeStyle = 'rgba(255, 250, 235, 0.85)'; ctx.lineWidth = 2 * dpr;
+      for (let i = 0; i < 8; i++) {
+        const s0 = (T * spin * 3 + i * 0.8) % (Math.PI * 2);
+        const a0 = Math.max(from, s0), a1 = Math.min(to, s0 + 0.3);
+        if (a1 > a0) { ctx.beginPath(); ctx.arc(0, 0, r * 2.2, a0, a1); ctx.stroke(); }
+      }
+      ctx.restore();
+    };
+    disc(Math.PI, Math.PI * 2);
     ctx.fillStyle = '#000'; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
-    ctx.strokeStyle = 'rgba(255, 220, 160, 0.9)'; ctx.lineWidth = 2 * dpr;
-    ctx.beginPath(); ctx.arc(x, y, r * 1.05, 0, Math.PI * 2); ctx.stroke();
+    // The far half's light bent over the top (wide, bright) and under the bottom (thinner).
+    ctx.save(); ctx.translate(x, y);
+    const arc = (rx, ry, from, to, w, al) => {
+      for (let i = 0; i < 3; i++) {
+        ctx.strokeStyle = rgba([255, 215 - i * 35, 150 - i * 45], al * (1 - i * 0.3)); ctx.lineWidth = (w - i * w * 0.3) * dpr;
+        ctx.beginPath(); ctx.ellipse(0, 0, rx * (1 + i * 0.12), ry * (1 + i * 0.14), 0, from, to); ctx.stroke();
+      }
+    };
+    arc(r * 1.55, r * 1.35, Math.PI, Math.PI * 2, 6, 0.95);
+    arc(r * 1.3, r * 1.15, 0, Math.PI, 3.5, 0.8);
+    ctx.strokeStyle = 'rgba(255, 240, 210, 0.95)'; ctx.lineWidth = 1.5 * dpr;
+    ctx.beginPath(); ctx.arc(0, 0, r * 1.04, 0, Math.PI * 2); ctx.stroke();
+    ctx.restore();
+    disc(0, Math.PI);
     ctx.restore();
   }
   function ring(x, y, r, col, a, dash = null, sy = 1) {
@@ -290,7 +309,7 @@ export function createBlackholeTimeStage(canvas, { maxDpr = 2 } = {}) {
       const x = W / 2, y = midY, r = Math.min(W * 0.2, bh * 0.2);
       hole(x, y, r, T, 0.4);
       ring(x, y, r * 1.08, EARTH, smooth(from + 3, from + 4, T), [4, 4]);
-      if (T > from + 3.5) label(21, w.sunSize, x + r * 1.1, y - r * 0.95, rgba(EARTH, 1), 12, 'left');
+      if (T > from + 3.5) label(21, w.sunSize, x + r * 1.15, y - r * 1.75, rgba(EARTH, 1), 12, 'left');
       label(22, w.gargantua, x, by + bh * 0.08, rgba(GOLD, 1), 15);
       label(23, w.sun1e8, W / 2, low, '#ffffff', 13, 'center', true);
     } else if (line === 9 || line === 10) {

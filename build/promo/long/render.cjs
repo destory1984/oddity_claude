@@ -24,6 +24,8 @@ const FADE = 0.6; // seconds of a cross-fade between scenes
   const dir = path.join(__dirname, '..', '..', '..', 'assets', 'promo', 'long', name);
   const timing = JSON.parse(fs.readFileSync(path.join(dir, `${lang}-timing.json`), 'utf8'));
   const script = fs.readFileSync(path.join(__dirname, `${name}.js`), 'utf8');
+  const trFile = path.join(__dirname, `${name}-i18n.json`); // on-screen words in other languages, keyed by the Korean
+  const TR = fs.existsSync(trFile) ? JSON.parse(fs.readFileSync(trFile, 'utf8')) : {};
   const imgs = {};
   for (const f of fs.readdirSync(path.join(dir, 'img'))) {
     if (f.endsWith('.jpg')) imgs[f.slice(0, -4)] = `data:image/jpeg;base64,${fs.readFileSync(path.join(dir, 'img', f)).toString('base64')}`;
@@ -33,7 +35,7 @@ const FADE = 0.6; // seconds of a cross-fade between scenes
   try {
     const p = await (await browser.newContext({ viewport: { width: 960, height: 540 } })).newPage();
     await p.goto(`${DEV}fonts/gaegu/400.css`);
-    await p.evaluate(async ([dev, imgs, script, lang, font, timing, FADE]) => {
+    await p.evaluate(async ([dev, imgs, script, lang, font, timing, FADE, TR]) => {
       document.documentElement.innerHTML = `<head><link rel="stylesheet" href="${dev}fonts/pretendard/pretendardvariable-dynamic-subset.css"><link rel="stylesheet" href="${dev}fonts/gaegu/400.css"><link rel="stylesheet" href="${dev}fonts/jalnan/jalnan.css"></head><body style="margin:0;background:#000"><canvas id="g" width="1920" height="1080"></canvas><canvas id="b" width="1920" height="1080" style="display:none"></canvas></body>`;
       for (const w of ['900', '800', '700', '600', '500']) await document.fonts.load(`${w} 11px 'Pretendard Variable'`).catch(() => {});
       await document.fonts.load("400 11px 'Gaegu'").catch(() => {});
@@ -81,6 +83,11 @@ const FADE = 0.6; // seconds of a cross-fade between scenes
       L.text = (s, x, y, { size = 40, weight = 700, color = '#fff', align = 'center', back = false, alpha = 1, hand = false, base = 'middle' } = {}) => {
         ctx.save(); ctx.globalAlpha = alpha;
         ctx.font = hand ? `400 ${size}px Gaegu, ${font}` : `${weight} ${size}px ${font}`; ctx.textAlign = align; ctx.textBaseline = base;
+        // Translations run longer than the Korean: shrink a line that would leave the frame (Korean frames stay as they were).
+        if (lang !== 'ko') {
+          const room = align === 'left' ? W - 24 - x : align === 'right' ? x - 24 : 2 * Math.min(x, W - x) - 48, w0 = ctx.measureText(s).width;
+          if (w0 > room && room > 40) { size = Math.floor(size * room / w0); ctx.font = hand ? `400 ${size}px Gaegu, ${font}` : `${weight} ${size}px ${font}`; }
+        }
         if (back) {
           const tw = ctx.measureText(s).width + size * 0.8, th = size * 1.5;
           const bx = align === 'center' ? x - tw / 2 : align === 'left' ? x - size * 0.4 : x - tw + size * 0.4;
@@ -121,7 +128,7 @@ const FADE = 0.6; // seconds of a cross-fade between scenes
       // A section card's corner tag ("① 용골자리 성운") over the picture.
       L.tag = (s, a = 1) => L.text(s, 60, 70, { size: 34, align: 'left', back: 'rgba(0,0,0,0.55)', alpha: a, color: 'rgb(255,214,120)' });
       L.credit = (s, a = 1) => L.text(s, W - 40, H - 196, { size: 20, weight: 500, align: 'right', color: 'rgba(255,255,255,0.75)', alpha: a });
-      Object.assign(L, { W, H, clamp, ease, lerp, IMG: window.IMG, lang, font, GOLD: 'rgb(255,214,120)', CYAN: 'rgb(140,225,255)', lines: timing.lines });
+      Object.assign(L, { W, H, clamp, ease, lerp, IMG: window.IMG, lang, font, TR, GOLD: 'rgb(255,214,120)', CYAN: 'rgb(140,225,255)', lines: timing.lines });
       Object.defineProperty(L, 'ctx', { get: () => ctx });
       window.L = L;
       new Function(script)();
@@ -132,8 +139,18 @@ const FADE = 0.6; // seconds of a cross-fade between scenes
       // Subtitles: the line being read, wrapped to at most two lines, at the bottom.
       const wrap = (s, max) => {
         ctx.font = `600 44px ${font}`;
-        const words = s.split(' '), out = [''];
-        for (const w of words) { const t = out[out.length - 1] ? out[out.length - 1] + ' ' + w : w; if (ctx.measureText(t).width > max && out[out.length - 1]) out.push(w); else out[out.length - 1] = t; }
+        // Japanese and Chinese have no spaces: wrap between characters (keeping punctuation off a line's start).
+        const words = lang === 'ja' || lang === 'zh' ? s.match(/.[、。，．,.!?！？」』）)]*/gu) : s.split(' '), out = [''];
+        const sep = lang === 'ja' || lang === 'zh' ? '' : ' ';
+        for (const w of words) { const t = out[out.length - 1] ? out[out.length - 1] + sep + w : w; if (ctx.measureText(t).width > max && out[out.length - 1]) out.push(w); else out[out.length - 1] = t; }
+        // Japanese and Chinese: two rows of even length (no lone 「す。」 on the second row), breaking after punctuation near the middle.
+        if (sep === '' && out.length === 2) {
+          const all = [...s], mid = Math.round(all.length / 2);
+          let cut = mid;
+          for (let d = 0; d <= 6; d++) { if (/[、。，,！？!?]/.test(all[mid + d - 1] || '')) { cut = mid + d; break; } if (/[、。，,！？!?]/.test(all[mid - d - 1] || '')) { cut = mid - d; break; } }
+          const r = [all.slice(0, cut).join(''), all.slice(cut).join('')];
+          if (r.every((x) => ctx.measureText(x).width <= max)) return r;
+        }
         return out;
       };
       const subtitle = (t) => {
@@ -143,7 +160,7 @@ const FADE = 0.6; // seconds of a cross-fade between scenes
         if (rows.length > 2) { // split into halves read one after the other
           const half = Math.ceil(rows.length / 2), mid = ln.s + (ln.e - ln.s) * (half / rows.length);
           rows = t < mid ? rows.slice(0, half) : rows.slice(half);
-          if (rows.length > 2) rows = [rows[0], rows.slice(1).join(' ')];
+          if (rows.length > 2) rows = [rows[0], rows.slice(1).join(lang === 'ja' || lang === 'zh' ? '' : ' ')];
         }
         ctx.save(); ctx.font = `600 44px ${font}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
         const wmax = Math.max(...rows.map((r) => ctx.measureText(r).width)) + 56, hh = rows.length * 62 + 26;
@@ -172,7 +189,7 @@ const FADE = 0.6; // seconds of a cross-fade between scenes
         subtitle(t);
         return g.toDataURL('image/jpeg', 0.9);
       };
-    }, [DEV, imgs, script, lang, font, timing, FADE]);
+    }, [DEV, imgs, script, lang, font, timing, FADE, TR]);
     const total = await p.evaluate(() => window.TOTAL);
     if (process.env.SHOT) {
       const peek = path.join(dir, 'peek');

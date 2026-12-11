@@ -11,7 +11,7 @@
 //   born:       born with others? Orion's cloud; the Pleiades; the Sun in its cluster.
 //   spread:     the meteorite's traces; a heavy star nearby?; the cluster comes apart, 20 laps; Gaia's sky.
 //   clues:      the same make-up; the same age and nearby paths; M67, not the home.
-//   candidates: HD 162826 (2014), its motion does not fit (2020); HD 186302 neither.
+//   candidates: HD 162826 (2014), its motion makes it very unlikely (2016); HD 186302 (2018), its orbit does not fit (2020).
 //   now:        none confirmed, Gaia's data; the small siblings may still shine.
 // Course seconds (core/courses.js keeps its captions to these).
 import { topLine } from './clockZone.js';
@@ -38,10 +38,10 @@ export const KNOTS = [
   [83.26, 90],
   [92.86, 99],
   [103.24, 108],
-  [110.73, 117],
-  [119.56, 126],
-  [129.65, 135],
-  [140.09, END],
+  [111.74, 117],
+  [122.83, 126],
+  [132.92, 135],
+  [143.36, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {
@@ -136,8 +136,8 @@ export function createSunSiblingsStage(canvas, { maxDpr = 2 } = {}) {
     age: '나이', age46: '46억 살쯤', paths: '지나온 길', meet: '태양 곁에서 만나야 한다',
     m67: 'M67 별무리 · 나이와 성분이 비슷', notHome: '2012년 연구: 고향일 가능성 낮다',
     hercules: '헤라클레스자리', vega: '직녀성', hd1: 'HD 162826 · 약 110광년', hd1Year: '2014년 · 형제 후보로 발표',
-    binoculars: '쌍안경으로 보이는 별', itsPath: '이 별이 지나온 길', sunPath: '태양이 지나온 길', noFit: '2020년 연구: 형제의 조건에 맞지 않는다',
-    cand1: 'HD 162826 · 2014년 · 헤라클레스자리', cand2: 'HD 186302 · 2018년 · 공작자리', fails: '조건에 맞지 않음 · 2020년 연구', sameStudy: '같은 연구에서 둘 다',
+    binoculars: '쌍안경으로 보이는 별', itsPath: '이 별이 지나온 길', sunPath: '태양이 지나온 길', noFit: '2016년 연구: 형제일 가능성 아주 낮다',
+    cand1: 'HD 162826 · 2014년 · 헤라클레스자리', cand2: 'HD 186302 · 2018년 · 공작자리', fails1: '가능성 아주 낮음 · 2016년 연구', fails2: '조건에 맞지 않음 · 2020년 연구', both: '두 별 모두 형제로 보기 어렵다',
     gaiaCraft: '가이아 위성 · 2025년 관측을 마침', none: '확정된 형제: 아직 없음', search: '별 수십억 개의 자료로 계속 찾는다',
     bigGone: '무거운 형제 별은 먼저 죽었다', smallShine: '작은 형제 별은 지금도 어딘가에서?',
   };
@@ -445,17 +445,17 @@ export function createSunSiblingsStage(canvas, { maxDpr = 2 } = {}) {
       if (k > 0.95) cross((x1 + W * 0.3) / 2, (sunY(0.85) + hdY(0.85)) / 2, 12 * dpr, smooth(from + 5, from + 5.6, T));
       label(41, w.noFit, W / 2, low, '#ffffff', 13, 'center', true);
     } else if (line === 14) {
-      // 14: the two candidates, one under the other, both crossed out by the same study.
+      // 14: the two candidates, one under the other, crossed out: HD 162826 by a 2016 study, HD 186302 by a 2020 one.
       const rows = [[w.cand1, 0.5], [w.cand2, 1.5]], y0 = by + bh * 0.28, gap = Math.min(bh * 0.32, 70 * dpr);
       rows.forEach(([name, at], i) => {
         const y = y0 + i * gap, kf = smooth(from + 3 + i * 0.6, from + 3.6 + i * 0.6, T);
         label(42 + i * 2, name, W / 2, y, i ? rgba(CYAN, 1) : '#ffffff', 13);
         if (smooth(from + at, from + at + 0.5, T) > 0 && kf > 0) {
           ctx.save(); ctx.strokeStyle = rgba(RED, kf * 0.75); ctx.lineWidth = 1.5 * dpr; ctx.beginPath(); ctx.moveTo(W * 0.12, y); ctx.lineTo(W * 0.12 + W * 0.76 * kf, y); ctx.stroke(); ctx.restore();
-          label(43 + i * 2, w.fails, W / 2, y + 22 * dpr, rgba(RED, 1), 12);
+          label(43 + i * 2, i ? w.fails2 : w.fails1, W / 2, y + 22 * dpr, rgba(RED, 1), 12);
         }
       });
-      label(46, w.sameStudy, W / 2, low, '#ffffff', 13, 'center', true);
+      label(46, w.both, W / 2, low, '#ffffff', 13, 'center', true);
     } else if (line === 15) {
       // 15: the Gaia spacecraft.
       photo(art.gaiaCraft, T, from, { fx: 0.62, fy: 0.62, py: 0.4, z0: 1.05, z1: 1.15 });

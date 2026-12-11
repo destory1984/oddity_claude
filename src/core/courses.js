@@ -763,7 +763,7 @@ export const COURSES = [
   ] }, name: t('우주에 은하는 몇 개일까'), todo: t('100년 전에는 우리 은하가 우주의 전부라고 여기는 천문학자가 많았습니다. 은하를 세어 온 길을 따라갑니다.') },
   // Where did the Sun's sibling stars go? (the user, 2026-12-08: "상식으로 만들어봐"; the captions checked
   // three times by GPT, assets/codex/sunSiblings), drawn by render/sunSiblingsStage.js.
-  { id: 'sunSiblings', learn: true, body: 'earth', lapS: 140.09, rail: { voice: ['ko', 'en', 'ja', 'zh'], sunSiblings: true, stage: [[-2, 150.09]], latDeg: 0, atKm: 0, sunwardKm: 0, highKm: 2000, rangeKm: 300, cabin: 'assets/tours/none.webp', cabins: [{ at: -100, cabin: 'assets/tours/none.webp', captionY: 76 }], floaters: [], loops: true, startS: -1, fades: [139.99], still: [[-60, 150.09]], phases: [[-1, t('함께 태어난 별들')], [30.58, t('흩어진 형제')], [66.58, t('형제를 알아보는 단서')], [92.86, t('형제 후보들')], [119.56, t('아직 찾는 중')]], captions: [
+  { id: 'sunSiblings', learn: true, body: 'earth', lapS: 143.36, rail: { voice: ['ko', 'en', 'ja', 'zh'], sunSiblings: true, stage: [[-2, 153.36]], latDeg: 0, atKm: 0, sunwardKm: 0, highKm: 2000, rangeKm: 300, cabin: 'assets/tours/none.webp', cabins: [{ at: -100, cabin: 'assets/tours/none.webp', captionY: 76 }], floaters: [], loops: true, startS: -1, fades: [143.26], still: [[-60, 153.36]], phases: [[-1, t('함께 태어난 별들')], [30.58, t('흩어진 형제')], [66.58, t('형제를 알아보는 단서')], [92.86, t('형제 후보들')], [122.83, t('아직 찾는 중')]], captions: [
     { at: 0, text: t('태양은 혼자 태어났을까요? 46억 년 전, 다른 별들과 함께 태어났을 것입니다.') },
     { at: 8.27, text: t('별은 가스 구름 속에서 무리 지어 태어납니다. 오리온 성운에서는 지금도 별이 태어납니다.') },
     { at: 16.5, text: t('플레이아데스처럼, 함께 태어난 별들이 아직 모여 있는 별무리도 볼 수 있습니다.') },
@@ -776,10 +776,10 @@ export const COURSES = [
     { at: 75.01, text: t('나이와 움직임도 맞아야 합니다. 태양과 나이가 비슷하고, 지나온 길도 가까워야 합니다.') },
     { at: 83.26, text: t('나이와 성분이 비슷한 M67 별무리는 고향 후보였지만, 2012년 연구는 가능성이 낮다고 봤습니다.') },
     { at: 92.86, text: t('2014년, 헤라클레스자리의 별 HD 162826이 형제 후보로 발표됐습니다. 쌍안경으로 보이는 별입니다.') },
-    { at: 103.24, text: t('하지만 2020년 연구는 이 별의 움직임이 형제의 조건에 맞지 않는다고 봤습니다.') },
-    { at: 110.73, text: t('2018년에 나온 공작자리의 후보 HD 186302도, 같은 연구에서 조건에 맞지 않았습니다.') },
-    { at: 119.56, text: t('아직 확정된 형제는 없습니다. 가이아 위성이 2025년까지 잰 별 수십억 개의 자료로 계속 찾고 있습니다.') },
-    { at: 129.65, text: t('무거운 형제 별은 먼저 죽었겠지만, 작은 형제 별들은 지금도 어딘가에서 빛나고 있을지 모릅니다.') },
+    { at: 103.24, text: t('하지만 2016년 연구는 이 별의 움직임으로 보아, 형제일 가능성이 아주 낮다고 봤습니다.') },
+    { at: 111.74, text: t('2018년에 나온 공작자리의 후보 HD 186302도, 2020년 연구에서 궤도가 형제의 조건에 맞지 않았습니다.') },
+    { at: 122.83, text: t('아직 확정된 형제는 없습니다. 가이아 위성이 2025년까지 잰 별 수십억 개의 자료로 계속 찾고 있습니다.') },
+    { at: 132.92, text: t('무거운 형제 별은 먼저 죽었겠지만, 작은 형제 별들은 지금도 어딘가에서 빛나고 있을지 모릅니다.') },
   ] }, name: t('태양의 형제 별들은 어디로 갔을까'), todo: t('태양은 46억 년 전 다른 별들과 함께 태어났을 것입니다. 흩어진 형제 별을 찾아온 길을 따라갑니다.') },
   // Why do Webb and Roman have fuel for twice their goal? (the user, 2026-12-10: "상식에 먼저 넣자"; the captions
   // checked twice by GPT, assets/codex/scopeFuel), drawn by render/scopeFuelStage.js.

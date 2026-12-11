@@ -74,27 +74,21 @@ window.PARTS = [
     const r = fit(IMG.htEinstein, W * 0.44, H * 0.47, W * 0.7, H * 0.34, 1 + 0.04 * k);
     T(w.einstein, W * 0.44, r.y + r.h + 26 * d, { size: 12, color: GOLD, back: true }); credit(w.einsteinCredit, r.y + r.h + 52 * d);
   },
-  // 4: a GPS satellite.
-  (s, film, k) => {
-    sky(0.8);
-    const r = fit(IMG.htGps, W * 0.44, H * 0.46, W * 0.8, H * 0.3, 1 + 0.05 * k);
-    T(w.gps, W * 0.44, r.y + r.h + 26 * d, { size: 11, back: true }); credit(w.gpsCredit, r.y + r.h + 52 * d);
-  },
-  // 5: drawn: a black hole that does not spin; the closest steady orbit is well out.
+  // 4: drawn: a black hole that does not spin; the closest steady orbit is well out.
   (s, film, k) => {
     sky(0.5); drawnBadge();
     holeOrbit(W * 0.44, H * 0.47, 30 * d, 92 * d, k, false);
     T(w.still, W * 0.44, H * 0.6, { size: 12, back: true });
     if (k > 0.35) T(w.x14, W * 0.44, H * 0.64, { size: 14, color: CYAN, back: true });
   },
-  // 6: drawn: a black hole spinning almost as fast as it can; the orbit hugs it.
+  // 5: drawn: a black hole spinning almost as fast as it can; the orbit hugs it.
   (s, film, k) => {
     sky(0.5); drawnBadge();
     holeOrbit(W * 0.44, H * 0.47, 30 * d, 40 * d, k, true);
     T(w.spin, W * 0.44, H * 0.6, { size: 12, back: true });
     if (k > 0.45) T(w.xMany, W * 0.44, H * 0.64, { size: 14, color: GOLD, back: true });
   },
-  // 7: drawn: the film's 60,000 times against about 11 times.
+  // 6: drawn: the film's 60,000 times against about 11 times.
   (s, film, k) => {
     sky(0.6); drawnBadge();
     const b = ease(clamp((k - 0.3) / 0.25));
@@ -108,7 +102,7 @@ window.PARTS = [
       ctx.restore();
     }
   },
-  // 8: M87 again.
+  // 7: M87 again.
   (s, film, k) => {
     sky(); focus(IMG.m87, 0.5, 0.55, 1.2 + 0.1 * k); shade(0.7, 0.36);
     if (k > 0.2) T(w.trueTime, W * 0.44, H * 0.64, { size: 12, color: GOLD, back: true });

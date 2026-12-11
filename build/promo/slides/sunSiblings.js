@@ -45,13 +45,7 @@ window.PARTS = [
     sky(); focus(IMG.ssPleiades, 0.5, 0.5, 1.05 + 0.08 * k); shade(0.7, 0.36);
     T(w.pleiades, W * 0.44, H * 0.62, { size: 11.5, back: true }); credit(w.pleiadesCredit);
   },
-  // 3: the Allende meteorite.
-  (s, film, k) => {
-    sky(0.6);
-    const r = fit(IMG.ssAllende, W * 0.44, H * 0.47, W * 0.76, H * 0.32, 1 + 0.05 * k);
-    T(w.allende, W * 0.44, r.y + r.h + 26 * d, { size: 11, back: true }); credit(w.allendeCredit, r.y + r.h + 52 * d);
-  },
-  // 4: drawn: the Sun goes round the Galaxy and its siblings spread along the way.
+  // 3: drawn: the Sun goes round the Galaxy and its siblings spread along the way.
   (s, film, k) => {
     sky(0.4); drawnBadge();
     const cx = W * 0.44, cy = H * 0.47, R = 120 * d;
@@ -70,19 +64,19 @@ window.PARTS = [
     T(w.sun, cx + Math.cos(sa) * R, cy + Math.sin(sa) * R * 0.55 - 18 * d, { size: 10.5, color: GOLD });
     if (k > 0.4) T(w.laps, cx, H * 0.64, { size: 13, color: GOLD, back: true });
   },
-  // 5: Gaia's map of the sky, in a band.
+  // 4: Gaia's map of the sky, in a band.
   (s, film, k) => {
     sky(0.6);
     const r = fit(IMG.ssGaiaSky, W * 0.44, H * 0.46, W * 0.84, H * 0.3, 1);
     T(w.gaia, W * 0.44, r.y + r.h + 26 * d, { size: 11.5, back: true }); credit(w.gaiaCredit, r.y + r.h + 52 * d);
   },
-  // 6: Hercules in Urania's Mirror.
+  // 5: Hercules in Urania's Mirror.
   (s, film, k) => {
     sky(0.6);
     const r = fit(IMG.ssHercules, W * 0.44, H * 0.46, W * 0.84, H * 0.32, 1 + 0.04 * k);
     T(w.hercules, W * 0.44, r.y + r.h + 26 * d, { size: 11.5, color: GOLD, back: true }); credit(w.herculesCredit, r.y + r.h + 52 * d);
   },
-  // 7: the same, struck out.
+  // 6: the same, struck out.
   (s, film, k) => {
     sky(0.6);
     const r = fit(IMG.ssHercules, W * 0.44, H * 0.46, W * 0.84, H * 0.32, 1.04);
@@ -92,7 +86,7 @@ window.PARTS = [
     ctx.beginPath(); ctx.moveTo(cx - h, cy - h); ctx.lineTo(cx + h, cy + h); ctx.moveTo(cx + h, cy - h); ctx.lineTo(cx - h, cy + h); ctx.stroke();
     if (k > 0.3) T(w.no, W * 0.44, r.y + r.h + 26 * d, { size: 12, color: RED, back: true });
   },
-  // 8: the Gaia spacecraft.
+  // 7: the Gaia spacecraft.
   (s, film, k) => {
     sky(0.6);
     const r = fit(IMG.ssGaiaCraft, W * 0.44, H * 0.46, W * 0.84, H * 0.32, 1 + 0.05 * k);

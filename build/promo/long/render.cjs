@@ -127,7 +127,7 @@ const FADE = 0.6; // seconds of a cross-fade between scenes
       };
       // A section card's corner tag ("① 용골자리 성운") over the picture.
       L.tag = (s, a = 1) => L.text(s, 60, 70, { size: 34, align: 'left', back: 'rgba(0,0,0,0.55)', alpha: a, color: 'rgb(255,214,120)' });
-      L.credit = (s, a = 1) => L.text(s, W - 40, H - 196, { size: 20, weight: 500, align: 'right', color: 'rgba(255,255,255,0.75)', alpha: a });
+      L.credit = (s, a = 1) => L.text(s, W - 40, H - 228, { size: 20, weight: 500, align: 'right', color: 'rgba(255,255,255,0.75)', alpha: a });
       Object.assign(L, { W, H, clamp, ease, lerp, IMG: window.IMG, lang, font, TR, GOLD: 'rgb(255,214,120)', CYAN: 'rgb(140,225,255)', lines: timing.lines });
       Object.defineProperty(L, 'ctx', { get: () => ctx });
       window.L = L;
@@ -156,11 +156,25 @@ const FADE = 0.6; // seconds of a cross-fade between scenes
       const subtitle = (t) => {
         const ln = timing.lines.find((l) => t >= l.s - 0.15 && t <= l.e + 0.35);
         if (!ln) return;
+        // A long line is shown as pages of at most two rows, read one after the other, each page ending at
+        // a sentence's end where it can (the user, 2026-12-12: a page that ended mid-sentence on "그 별"
+        // and went on with "하나하나가…" read as if the line ran off the screen). A page's time is its
+        // share of the letters.
         let rows = wrap(ln.text, 1560);
-        if (rows.length > 2) { // split into halves read one after the other
-          const half = Math.ceil(rows.length / 2), mid = ln.s + (ln.e - ln.s) * (half / rows.length);
-          rows = t < mid ? rows.slice(0, half) : rows.slice(half);
-          if (rows.length > 2) rows = [rows[0], rows.slice(1).join(lang === 'ja' || lang === 'zh' ? '' : ' ')];
+        if (rows.length > 2) {
+          const sents = ln.text.match(/[^.?!。？！]+[.?!。？！]*\s*/g) || [ln.text], pages = [];
+          let cur = '';
+          for (const s of sents) {
+            const tryIt = cur + s;
+            if (!cur || wrap(tryIt.trim(), 1560).length <= 2) cur = tryIt; else { pages.push(cur.trim()); cur = s; }
+          }
+          if (cur.trim()) pages.push(cur.trim());
+          const split = [];
+          for (const pg of pages) { const r = wrap(pg, 1560); for (let i = 0; i < r.length; i += 2) split.push(r.slice(i, i + 2)); }
+          const sizes = split.map((r) => r.join('').length), all = sizes.reduce((a, c) => a + c, 0);
+          let acc = 0, at = split.length - 1;
+          for (let i = 0; i < split.length; i++) { acc += sizes[i]; if (t < ln.s + (ln.e - ln.s) * acc / all) { at = i; break; } }
+          rows = split[at];
         }
         ctx.save(); ctx.font = `600 44px ${font}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
         const wmax = Math.max(...rows.map((r) => ctx.measureText(r).width)) + 56, hh = rows.length * 62 + 26;

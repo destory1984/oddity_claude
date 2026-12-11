@@ -1,21 +1,17 @@
 {
- "_": "Short sunSiblings: the Sun was born with sibling stars 4.6 billion years ago, and none has been confirmed yet. From the 우주 상식 course sunSiblings (src/core/courses.js). The user, 2026-12-11: \"은하는 몇 개, 블랙홀, 태양의 형제별은 쇼츠로 만들어\". Read in the 하린 voice. The last line is the end card.",
+ "_": "Short sunSiblings: the Sun was born with sibling stars 4.6 billion years ago, and none has been confirmed yet. From the 우주 상식 course sunSiblings (src/core/courses.js). The user, 2026-12-11: \"은하는 몇 개, 블랙홀, 태양의 형제별은 쇼츠로 만들어\". Read in the 하린 voice. The last line is the end card. 2026-12-12: the meteorite line taken out and the Pleiades line shortened to keep Korean near 50 s (the user: \"응 그렇게 해\").",
  "ko": [
   [
    "별은 이렇게 가스 구름 속에서 무리 지어 태어납니다. 태양도 46억 년 전, 형제 별들과 함께 태어났을 것입니다.",
    "태양에게도\n<em>형제 별</em>이?"
   ],
   [
-   "플레이아데스처럼, 함께 태어난 별들이 아직 모여 있는 별무리도 있습니다.",
+   "플레이아데스처럼 아직 모여 있는 별무리도 있습니다.",
    "아직 모여 사는\n<em>형제들</em>"
   ],
   [
-   "운석에 남은 흔적을 보면, 갓 태어난 태양 가까이에 무거운 별이 있었을 수도 있습니다.",
-   "운석에 남은\n<em>흔적</em>"
-  ],
-  [
    "하지만 별무리는 시간이 지나며 풀어집니다. 46억 년 동안 태양은 은하를 약 20바퀴 돌았고, 형제들은 흩어졌습니다.",
-   "은하를\n<em>20바퀴</em>"
+   "46억 년 동안\n은하를 <em>20바퀴</em>"
   ],
   [
    "수천억 개 별 사이에서 형제를 어떻게 찾을까요? 성분과 나이가 비슷하고, 지나온 길도 가까워야 합니다.",

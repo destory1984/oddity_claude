@@ -1,36 +1,28 @@
 {
- "_": "Short holeTime: Interstellar's one hour = seven years; true in principle, but only beside a black hole spinning almost as fast as it can. From the 우주 상식 course blackholeTime (src/core/courses.js). The user, 2026-12-11: \"은하는 몇 개, 블랙홀, 태양의 형제별은 쇼츠로 만들어\". Read in the 하린 voice. The last line is the end card.",
+ "_": "Short holeTime: Interstellar's one hour = seven years; true in principle, but only beside a black hole spinning almost as fast as it can. From the 우주 상식 course blackholeTime (src/core/courses.js). The user, 2026-12-11: \"은하는 몇 개, 블랙홀, 태양의 형제별은 쇼츠로 만들어\". Read in the 하린 voice. The last line is the end card. 2026-12-12: the GPS line taken out and the Kip Thorne line shortened to keep Korean near 50 s (the user: \"응 그렇게 해\"). 2026-12-12 rewritten simpler (the user: \"너무 어려워.. 일반인이 이해 못 함\", \"쇼츠는 짧은 시간 내에 결론에 다다라야\"): one everyday example (GPS), no 1.4x / 11x / orbits; the previous lines kept in assets/codex/shortTrim/holeTime-ko-old2.json. Dropped 12-12: \"블랙홀 쇼츠는 만들지 말자\".",
  "ko": [
   [
-   "영화 인터스텔라에는, 블랙홀 곁의 행성에서 1시간이 지구의 7년이 된다는 설정이 나옵니다.",
-   "1시간이\n<em>7년</em>?"
+   "영화 인터스텔라에는, 블랙홀 곁 행성의 1시간이 지구의 7년이라는 장면이 나옵니다.",
+   "블랙홀 곁의 1시간이\n<em>지구의 7년</em>?"
   ],
   [
-   "시간이 약 6만 배 느리게 가는 셈입니다. 정말 이런 일이 일어날 수 있을까요?",
-   "<em>6만 배</em>\n느린 시간"
-  ],
-  [
-   "아인슈타인의 일반 상대성 이론에 따르면, 중력이 센 곳일수록 시간은 느리게 갑니다.",
+   "정말 그럴 수 있을까요? 아인슈타인의 이론에 따르면, 중력이 셀수록 시간이 느리게 갑니다.",
    "중력이 세면\n<em>시간이 느리다</em>"
   ],
   [
-   "지구에서도 일어납니다. GPS 위성의 시계는 땅 위의 시계보다 하루에 약 100만분의 38초 빨리 갑니다.",
-   "GPS 시계도\n<em>매일 빨라진다</em>"
+   "이건 지구에서도 일어납니다. 산꼭대기 시계는 바닷가 시계보다 아주 조금 빨리 갑니다.",
+   "산꼭대기 시계가\n<em>더 빠르다</em>"
   ],
   [
-   "하지만 돌지 않는 블랙홀이라면, 행성이 안정되게 돌 수 있는 가장 안쪽 궤도에서도 시간은 약 1.4배만 느려집니다.",
-   "돌지 않으면\n<em>1.4배</em>뿐"
+   "GPS 위성은 이 차이를 늘 고쳐 씁니다. 안 고치면 내비게이션이 하루에 10km씩 어긋납니다.",
+   "안 고치면\n<em>하루 10km</em> 어긋난다"
   ],
   [
-   "그래서 과학 자문을 맡은 킵 손은 영화 속 블랙홀을, 이론상 최대 속도에 아주 가깝게 도는 블랙홀로 정했습니다. 그러면 시간이 수만 배 느려질 수 있습니다.",
-   "빨리 돌면\n<em>수만 배</em>"
+   "블랙홀 곁에서는 이 차이가 어마어마해집니다. 영화만큼 되려면, 블랙홀이 거의 한계 빠르기로 돌아야 합니다.",
+   "영화만큼 되려면\n<em>아주 빨리 도는 블랙홀</em>"
   ],
   [
-   "하지만 가스를 빨아들이는 블랙홀은 최대 속도에 조금 못 미치게 돈다는 계산이 있어, 그때는 가장 안쪽 궤도에서 약 11배 느려집니다.",
-   "현실적으론\n<em>11배</em>쯤"
-  ],
-  [
-   "6만 배는 극단적인 설정이지만, 블랙홀 곁에서 시간이 느려지는 것은 진짜입니다.",
+   "1시간이 7년은 극단적인 설정이지만, 시간이 느려지는 것 자체는 진짜입니다.",
    "느려지는 시간은\n<em>진짜</em>"
   ],
   [

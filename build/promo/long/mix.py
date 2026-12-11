@@ -9,6 +9,14 @@ HERE = os.path.dirname(__file__)
 ROOT = os.path.join(HERE, '..', '..', '..')
 MUSIC = os.path.join(ROOT, 'assets', 'promo', 'ko', 'starryPiano', 'audio.webm')
 MUSIC_UNDER_VOICE = 0.22
+# Another music track (already shaped, e.g. louder where nobody speaks): MIX_MUSIC=<file> MIX_VOL=1.0.
+MUSIC = os.environ.get('MIX_MUSIC', MUSIC)
+MUSIC_UNDER_VOICE = float(os.environ.get('MIX_VOL', MUSIC_UNDER_VOICE))
+# MIX_GAIN=<dB>: a fixed gain and a limiter in place of loudnorm. loudnorm in one pass evens out
+# the loudness as it goes, so a quiet stretch of music with no voice (milkyLong's 8 minutes of
+# photos) came out as loud as the speech; a fixed gain keeps the levels as mixed.
+GAIN = os.environ.get('MIX_GAIN')
+NORM = f'volume={GAIN}dB,alimiter=limit=0.89:level=disabled' if GAIN else 'loudnorm=I=-14:TP=-1.5:LRA=11'
 
 
 def main(name, lang='ko'):
@@ -36,7 +44,7 @@ def main(name, lang='ko'):
     music = (f'[2:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.3f},asetpts=PTS-STARTPTS,'
              f'afade=t=in:d=2,afade=t=out:st={total - 4:.3f}:d=4,volume={MUSIC_UNDER_VOICE}[m]')
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', video, '-i', track, '-stream_loop', '-1', '-i', MUSIC,
-                    '-filter_complex', music + ';[1:a][m]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]',
+                    '-filter_complex', music + ';[1:a][m]amix=inputs=2:normalize=0:duration=first,' + NORM + ',aresample=48000[a]',
                     '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', f'{total:.3f}', out], check=True)
     print(out, f'{total:.1f} s')
 

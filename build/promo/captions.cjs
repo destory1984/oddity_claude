@@ -279,9 +279,11 @@ const MORE_TITLES = {
   // (은하 한 조각이 네 번 찍혔다: build/promo/lensMirror-lines.json; the user, 2026-12-10: "넣고 만들어").
   lensMirror: { ko: '은하 한 조각이\n<em>네 번 찍혔다?</em>' },
   // (NASA 망원경, 연료가 2배로 남은 이유?: build/promo/fuelTwice-lines.json; the user, 2026-12-10: "이본 목소리로 만들어").
-  fuelTwice: { ko: 'NASA 망원경\n연료 <em>2배</em> 남은 이유?' },
+  fuelTwice: { ko: 'NASA 망원경\n연료 <em>2배</em> 남은 이유?', en: 'Why NASA Telescopes Have\n<em>Twice</em> the Fuel Left', ja: 'NASA望遠鏡の燃料が\n<em>2倍</em>残った理由は？', zh: 'NASA望远镜为何\n还剩<em>两倍多</em>燃料？' },
   // (달 뒷면 오두막의 정체는?: build/promo/rabbitHut-lines.json; the user, 2026-12-10: "옥토끼 신비한 오두막으로 쇼츠 만들어").
   rabbitHut: { ko: '달 뒷면\n<em>오두막</em>의 정체는?', en: 'A Hut on the\n<em>Far Side of the Moon?</em>', ja: '月の裏側の\n<em>小屋</em>の正体は？', zh: '月球背面的\n<em>小屋</em>是什么？' },
+  // (인터스텔라 블랙홀은 일부러 덜 정확하게: build/promo/lopsidedHole-lines.json; the user, 2026-12-11: "1번으로 쇼츠 만들어").
+  lopsidedHole: { ko: '인터스텔라 블랙홀\n<em>일부러</em> 틀리게 그렸다?' },
   romanFirst: { ko: '제임스 웹 사진이\n<em>여기선 점 하나?</em>', en: "Webb's Photo\n<em>Just a Speck Here?</em>", ja: 'ウェッブの名写真が\n<em>ここでは点ひとつ？</em>', zh: '韦布的名照\n<em>在这里只是一个点？</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {

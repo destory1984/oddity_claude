@@ -11,6 +11,18 @@ const WORDS = {
     load: '로켓이 실을 수 있는 무게', mirror: '거울', instr: '장비', fuel: '연료', yrs10: '10년', yrs20: '20년 넘게', yrs22: '22년 넘게',
     ariane: '2021년 12월 25일 · 아리안 5', falcon: '2026년 8월 30일 · 팰컨 헤비', plan: '계산한 무게 9.8톤', real: '실제 무게 8.1톤',
     kg200: '예상 200kg', kg18: '실제 18kg', romanArt: '로먼 우주망원경 · NASA 그림' },
+  en: { sun: 'Sun', earth: 'Earth', l2: 'L2', km: '1.5 million km', webb: 'Webb · every ~3 weeks', roman: 'Roman · every ~4 weeks', burn: 'a thruster burn',
+    load: 'What the rocket can carry', mirror: 'Mirror', instr: 'Instruments', fuel: 'Fuel', yrs10: '10 years', yrs20: '20+ years', yrs22: '22+ years',
+    ariane: 'Dec 25, 2021 · Ariane 5', falcon: 'Aug 30, 2026 · Falcon Heavy', plan: 'Planned 9.8 t', real: 'Actual 8.1 t',
+    kg200: 'Expected 200 kg', kg18: 'Used 18 kg', romanArt: 'Roman Space Telescope · NASA illustration' },
+  ja: { sun: '太陽', earth: '地球', l2: 'L2', km: '150万km', webb: 'ウェッブ・約3週間ごと', roman: 'ローマン・約4週間ごと', burn: 'スラスター噴射',
+    load: 'ロケットが運べる重さ', mirror: '鏡', instr: '機器', fuel: '燃料', yrs10: '10年', yrs20: '20年以上', yrs22: '22年以上',
+    ariane: '2021年12月25日・アリアン5', falcon: '2026年8月30日・ファルコン・ヘビー', plan: '見込み 9.8トン', real: '実際 8.1トン',
+    kg200: '見込み 200kg', kg18: '実際 18kg', romanArt: 'ローマン宇宙望遠鏡・NASAのイラスト' },
+  zh: { sun: '太阳', earth: '地球', l2: 'L2', km: '150万公里', webb: '韦布 · 约每3周', roman: '罗曼 · 约每4周', burn: '推进器修正',
+    load: '火箭能运的重量', mirror: '镜面', instr: '仪器', fuel: '燃料', yrs10: '10年', yrs20: '20多年', yrs22: '22年以上',
+    ariane: '2021年12月25日 · 阿丽亚娜5号', falcon: '2026年8月30日 · 猎鹰重型', plan: '估计 9.8吨', real: '实际 8.1吨',
+    kg200: '预计 200公斤', kg18: '实际 18公斤', romanArt: '罗曼太空望远镜 · NASA示意图' },
 };
 const w = WORDS[lang] ?? WORDS.ko;
 // Names a third bigger than the library's, to read on a phone.

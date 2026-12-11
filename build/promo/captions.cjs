@@ -283,7 +283,15 @@ const MORE_TITLES = {
   // (달 뒷면 오두막의 정체는?: build/promo/rabbitHut-lines.json; the user, 2026-12-10: "옥토끼 신비한 오두막으로 쇼츠 만들어").
   rabbitHut: { ko: '달 뒷면\n<em>오두막</em>의 정체는?', en: 'A Hut on the\n<em>Far Side of the Moon?</em>', ja: '月の裏側の\n<em>小屋</em>の正体は？', zh: '月球背面的\n<em>小屋</em>是什么？' },
   // (인터스텔라 블랙홀은 일부러 덜 정확하게: build/promo/lopsidedHole-lines.json; the user, 2026-12-11: "1번으로 쇼츠 만들어").
-  lopsidedHole: { ko: '인터스텔라 블랙홀\n<em>일부러</em> 틀리게 그렸다?' },
+  lopsidedHole: { ko: '인터스텔라 블랙홀\n<em>일부러</em> 틀리게 그렸다?', en: 'Interstellar Drew It\n<em>Wrong on Purpose</em>?', ja: 'インターステラー\n<em>わざと</em>違えた？', zh: '《星际穿越》黑洞\n<em>故意</em>画错了？' },
+  // (허블엔 검은 기둥, 웹엔 별이 가득: build/promo/catNebula-lines.json; the user, 2026-12-11: "응 둘 다 만들어").
+  catNebula: { ko: '허블엔 검은 기둥\n웹엔 <em>별이 가득</em>?', en: 'A dark pillar to Hubble;\n<em>full of stars</em> to Webb?', ja: 'ハッブルでは黒い柱\nウェッブでは<em>星だらけ</em>？', zh: '哈勃看到黑柱\n韦布看到<em>繁星</em>？' },
+  // (블랙홀 곁에서 물이: build/promo/coreWater-lines.json; the user, 2026-12-11: "응 둘 다 만들어").
+  coreWater: { ko: '블랙홀 바로 옆에서\n<em>물</em>이 발견됐다?' },
+  // (우주에 은하는 몇 개일까 / 블랙홀 곁의 시간 / 태양의 형제 별: build/promo/<name>-lines.json; the user, 2026-12-11: "은하는 몇 개, 블랙홀, 태양의 형제별은 쇼츠로 만들어").
+  galaxyCount: { ko: '우주에 은하는\n<em>몇 개</em>일까?' },
+  holeTime: { ko: '블랙홀 곁의 1시간이\n지구의 <em>7년</em>?' },
+  sunSiblings: { ko: '태양의 <em>형제 별</em>은\n어디로 갔을까?' },
   romanFirst: { ko: '제임스 웹 사진이\n<em>여기선 점 하나?</em>', en: "Webb's Photo\n<em>Just a Speck Here?</em>", ja: 'ウェッブの名写真が\n<em>ここでは点ひとつ？</em>', zh: '韦布的名照\n<em>在这里只是一个点？</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {

@@ -14,6 +14,24 @@ const WORDS = {
     speed: '빛에 가까운 속도', toward: '다가오는 쪽', away: '멀어지는 쪽', bright: '밝고 푸르게', dim: '어둡고 붉게',
     colour: '색 변화만 넣은 계산', truth: '밝기 변화까지 넣은 계산', filmShort: '영화', calc: '계산대로', cut: '이 효과를 뺐다',
     same: '다가오는 쪽이 밝다' },
+  en: { m87: 'Black hole in galaxy M87 · first photo, 2019', eht: 'Photo: Event Horizon Telescope (CC BY 4.0)', brighter: 'Brighter',
+    film: 'In the film · brightness change left out', paper: 'Figure: James et al. 2015, Class. Quantum Grav. (CC BY 3.0)',
+    thorne: 'Kip Thorne', dneg: 'VFX team', rays: 'Light paths computed one by one', drawn: 'Drawing',
+    speed: 'Nearly light speed', toward: 'Approaching', away: 'Moving away', bright: 'Brighter, bluer', dim: 'Dimmer, redder',
+    colour: 'Computed with colour shift only', truth: 'Computed with brightness change too', filmShort: 'Film', calc: 'As computed', cut: 'Effect left out',
+    same: 'The approaching side is brighter' },
+  ja: { m87: 'M87のブラックホール · 2019年初撮影', eht: '写真：Event Horizon Telescope (CC BY 4.0)', brighter: 'より明るい',
+    film: '映画で使った描き方 · 明るさの変化を外した', paper: '図：James ほか 2015, Class. Quantum Grav. (CC BY 3.0)',
+    thorne: 'キップ・ソーン', dneg: '視覚効果チーム', rays: '曲がる光の道を一本ずつ計算', drawn: 'イラスト',
+    speed: '光に近い速さ', toward: '近づく側', away: '遠ざかる側', bright: '明るく青く', dim: '暗く赤く',
+    colour: '色の変化だけ入れた計算', truth: '明るさの変化まで入れた計算', filmShort: '映画', calc: '計算どおり', cut: 'この効果を外した',
+    same: '近づく側が明るい' },
+  zh: { m87: 'M87黑洞 · 2019年首张照片', eht: '照片：Event Horizon Telescope (CC BY 4.0)', brighter: '更亮',
+    film: '电影采用的画法 · 去掉了亮度变化', paper: '图：James 等 2015, Class. Quantum Grav. (CC BY 3.0)',
+    thorne: '基普·索恩 · 物理学家', dneg: '视觉特效团队', rays: '逐条计算弯曲的光线', drawn: '示意图',
+    speed: '接近光速', toward: '靠近的一侧', away: '远离的一侧', bright: '更亮更蓝', dim: '更暗更红',
+    colour: '只算颜色变化', truth: '连亮度变化也算进去', filmShort: '电影', calc: '按计算', cut: '去掉了这个效应',
+    same: '靠近的一侧更亮' },
 };
 const w = WORDS[lang] ?? WORDS.ko;
 const T = (str, x, y, o = {}) => text(str, x, y, { ...o, size: (o.size ?? 14) * 1.35 });
@@ -123,7 +141,7 @@ window.PARTS = [
     arrow(cx + 30 * d, cy - 60 * d, cx + 110 * d, cy - 60 * d, RED, a);
     if (a > 0.3) {
       T(w.toward, W * 0.18, H * 0.6, { size: 12, color: CYAN }); T(w.bright, W * 0.18, H * 0.63, { size: 13, color: CYAN });
-      T(w.away, W * 0.68, H * 0.37, { size: 12, color: RED }); T(w.dim, W * 0.68, H * 0.4, { size: 13, color: RED });
+      T(w.away, W * 0.68, H * 0.335, { size: 12, color: RED }); T(w.dim, W * 0.68, H * 0.365, { size: 13, color: RED });
     }
   },
   // 6: the computed disc with colour and brightness shifts: lopsided (figure 15c).

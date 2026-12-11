@@ -37,5 +37,119 @@
    "우주 상식은 게임 스페이스 오디티에서 만나 보세요.",
    "게임에서 만나 보세요"
   ]
+ ],
+ "en": [
+  [
+   "This is the first photo of a black hole, released in 2019. Its ring of light is brighter at the bottom.",
+   "A real black hole is\n<em>brighter on one side</em>"
+  ],
+  [
+   "But the black hole in the movie Interstellar glows almost evenly all the way around.",
+   "In the film:\n<em>almost even</em>"
+  ],
+  [
+   "Kip Thorne and the visual effects team built software that traced how light bends, and drew the black hole with it.",
+   "Drawn by\n<em>calculation</em>"
+  ],
+  [
+   "By those calculations, the gas around the black hole whirls at nearly the speed of light.",
+   "Gas at\n<em>nearly light speed</em>"
+  ],
+  [
+   "The side coming toward us should look brighter and bluer, and the side moving away dimmer and redder.",
+   "Approaching side:\n<em>brighter, bluer</em>"
+  ],
+  [
+   "With that effect added, the result was lopsided: one side dazzling, the other side faint.",
+   "The result:\n<em>one side dazzles</em>"
+  ],
+  [
+   "But one side that bright could confuse the audience, so the film left this effect out.",
+   "Left out\n<em>on purpose</em>"
+  ],
+  [
+   "This same effect can also explain why the real photo is brighter on one side.",
+   "The real photo:\n<em>the same effect</em>"
+  ],
+  [
+   "Find more space facts in the game Space Oddity.",
+   "Play it in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "2019年に初めて公開された、ブラックホールの写真です。光の輪は、下側のほうが明るく見えます。",
+   "本物は\n<em>片側だけ明るい</em>"
+  ],
+  [
+   "ところが映画『インターステラー』のブラックホールは、まわりがほぼ均等に光っています。",
+   "映画では\n<em>ほぼ均等</em>に光る"
+  ],
+  [
+   "キップ・ソーンと視覚効果チームが作ったプログラムで、光の曲がる道筋を計算して描いたブラックホールです。",
+   "<em>計算</em>で描いた\nブラックホール"
+  ],
+  [
+   "計算によると、ブラックホールのまわりのガスは、光に近い速さで回っています。",
+   "ガスは\n<em>光に近い速さ</em>で"
+  ],
+  [
+   "こちらへ近づく側は明るく青っぽく、遠ざかる側は暗く赤っぽく見えるはずです。",
+   "近づくと\n<em>明るく青く</em>"
+  ],
+  [
+   "その効果まで入れて計算すると、片側はまぶしく反対側はかすんだ、片寄ったブラックホールになりました。",
+   "計算結果は\n<em>片側だけまぶしい</em>"
+  ],
+  [
+   "でも片側だけ明るすぎると観客が混乱しかねないので、映画ではこの効果を外して描きました。",
+   "観客のために\n<em>わざと外した</em>"
+  ],
+  [
+   "本物のブラックホール写真の片側が明るいのも、この効果で説明できます。",
+   "本物の写真も\n<em>同じ効果</em>"
+  ],
+  [
+   "宇宙の豆知識は、ゲーム『Space Oddity』で確かめてみてください。",
+   "ゲームで確かめてみて"
+  ]
+ ],
+ "zh": [
+  [
+   "这是2019年首次公开的黑洞照片。光环的下方更亮。",
+   "真正的黑洞\n<em>一侧更亮</em>"
+  ],
+  [
+   "可是电影《星际穿越》里的黑洞，一圈几乎亮得一样均匀。",
+   "电影里的黑洞\n亮得<em>很均匀</em>"
+  ],
+  [
+   "这是基普·索恩和视觉特效团队用程序计算光线弯曲的路径，画出来的黑洞。",
+   "用<em>计算</em>画出的黑洞"
+  ],
+  [
+   "按照计算，黑洞周围的气体以接近光速的速度旋转。",
+   "气体以\n<em>接近光速</em>旋转"
+  ],
+  [
+   "朝我们靠近的一侧应该更亮、更蓝，远离的一侧则更暗、更红。",
+   "靠近的一侧\n<em>更亮更蓝</em>"
+  ],
+  [
+   "把这个效应也算进去，结果是一侧耀眼、另一侧暗淡，偏向一边的黑洞。",
+   "计算结果\n<em>只有一侧耀眼</em>"
+  ],
+  [
+   "但一侧太亮可能让观众看不懂，所以电影去掉了这个效应。",
+   "为了观众\n<em>故意去掉</em>"
+  ],
+  [
+   "真实黑洞照片一侧更亮，也可以用这个效应来解释。",
+   "真实照片\n<em>也是同一效应</em>"
+  ],
+  [
+   "更多太空常识，来游戏《Space Oddity》里看看吧。",
+   "来游戏里看看吧"
+  ]
  ]
 }

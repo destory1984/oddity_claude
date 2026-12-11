@@ -36,6 +36,8 @@
   "ringsYoung": {"ko": ["토성", "토성 고리", "카시니", "상어"], "en": ["Saturn", "Saturn's rings", "Cassini", "sharks"], "ja": ["土星", "土星の輪", "カッシーニ", "サメ"], "zh": ["土星", "土星环", "卡西尼", "鲨鱼"]},
   "romanFirst": {"ko": ["로먼 우주망원경", "제임스 웹", "우주 절벽", "용골자리 성운", "NASA"], "en": ["Roman Space Telescope", "James Webb", "Cosmic Cliffs", "Carina Nebula", "NASA"], "ja": ["ローマン宇宙望遠鏡", "ジェームズ・ウェッブ", "宇宙の断崖", "りゅうこつ座星雲", "NASA"], "zh": ["罗曼太空望远镜", "詹姆斯·韦布", "宇宙峭壁", "船底座星云", "NASA"]},
   "fuelTwice": {"ko": ["제임스 웹", "로먼 우주망원경", "망원경 연료", "NASA"], "en": ["James Webb", "Roman Space Telescope", "telescope fuel", "NASA"], "ja": ["ジェームズ・ウェッブ", "ローマン宇宙望遠鏡", "望遠鏡の燃料", "NASA"], "zh": ["詹姆斯·韦布", "罗曼太空望远镜", "望远镜燃料", "NASA"]},
+  "lopsidedHole": {"ko": ["블랙홀", "인터스텔라", "도플러 효과", "킵 손", "M87"], "en": ["black hole", "Interstellar", "Doppler beaming", "Kip Thorne", "M87"], "ja": ["ブラックホール", "インターステラー", "ドップラー効果", "キップ・ソーン", "M87"], "zh": ["黑洞", "星际穿越", "多普勒效应", "基普·索恩", "M87"]},
+  "catNebula": {"ko": ["제임스 웹", "허블", "고양이 머리 성운", "용골자리 성운", "적외선"], "en": ["James Webb", "Hubble", "Cat's Head Nebula", "Carina Nebula", "infrared"], "ja": ["ジェームズ・ウェッブ", "ハッブル", "猫の頭星雲", "りゅうこつ座星雲", "赤外線"], "zh": ["詹姆斯·韦布", "哈勃", "猫头星云", "船底座星云", "红外线"]},
   "rabbitHut": {"ko": ["옥토끼 2호", "창어 4호", "달 뒷면", "신비한 오두막", "항아"], "en": ["Yutu-2", "Chang'e 4", "far side of the Moon", "mystery hut", "Chang'e"], "ja": ["玉兎2号", "嫦娥4号", "月の裏側", "謎の小屋", "嫦娥"], "zh": ["玉兔二号", "嫦娥四号", "月球背面", "神秘小屋", "嫦娥"]}
  }
 }

@@ -347,6 +347,8 @@ ${CJK[lang] ?? ''}
   // (From the dev server's own origin, or the fonts are refused as another site's.)
   await p.goto(`${DEV}fonts/gaegu/400.css`);
   for (const [key, line] of Object.entries(lines)) {
+    // (ONLY=<name>: just one Short's pictures.)
+    if (process.env.ONLY && !key.includes(process.env.ONLY)) continue;
     const body = key.startsWith('end')
       ? `<div class="end">${line.lead ? `<div class="lead">${line.lead.replace(/\n/g, '<br>')}</div>` : ''}<img src="${DEV}assets/seora-sprites/cheer-big-1.webp"><div class="name">Space Oddity</div><div class="title">${line.title}</div>${line.note ? `<div class="note">${line.note.replace(/\n/g, '<br>')}</div>` : ''}<div class="find">${line.find}<b>${line.store}</b></div></div>`
       : `<div class="band"><div class="kick">SPACE ODDITY</div><div class="line">${line.replace(/\n/g, '<br>')}</div></div>`;

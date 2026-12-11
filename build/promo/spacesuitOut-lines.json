@@ -1,5 +1,5 @@
 {
- "_": "우주복 없이 나가면 터질까 (assets/codex/spacesuitShort/check1-2; the user, 2026-12-09: \"그대로 만들어\") Lines shortened to fit 60 s in Japanese, checked by GPT (assets/codex/spacesuitShort/check3-answer.md).",
+ "_": "우주복 없이 나가면 터질까 (assets/codex/spacesuitShort/check1-2; the user, 2026-12-09: \"그대로 만들어\") Lines shortened to fit 60 s in Japanese, checked by GPT (assets/codex/spacesuitShort/check3-answer.md). 2026-12-11: line 5 shortened and line 6 added, the lungs as an oxygen store that empties in space (the user: \"그 문장 넣어서 다시 만들어\"; GPT check assets/codex/spacesuitShort/check4). Line 4 (no instant freezing) taken out and the LeBlanc line shortened to keep Korean under 50 s (the user: \"4번 빼고 9번 줄여\"). 2026-12-12: lines 4-7 rewritten (the user: \"숨을 다 내쉬고나서도 15초 넘게 버티잖아\"): on Earth the air left after breathing out still holds oxygen; in a vacuum it escapes and the lungs pull oxygen out of the blood; the old breath-holding line back as line 6 (GPT check assets/codex/spacesuitShort/check9).",
  "ko": [
   [
    "우주복 없이 우주로 나가면, 영화처럼 몸이 터질까요?",
@@ -14,12 +14,12 @@
    "체온에서\n<em>침이 끓는다</em>"
   ],
   [
-   "바로 얼지도 않습니다. 진공에는 열을 빼앗아 갈 공기가 없어, 몸이 천천히 식습니다.",
-   "바로 얼지도\n<em>않는다</em>"
+   "진짜 위험은 산소입니다. 지구에선 숨을 다 내쉬어도 한동안 버팁니다. 허파에 남은 공기에도 산소가 있으니까요.",
+   "숨을 다 내쉬어도\n<em>한동안 버틴다</em>"
   ],
   [
-   "진짜 적은 산소입니다. 피에 산소가 모자라, 15초 안팎이면 정신을 잃습니다.",
-   "15초 안에\n<em>정신을 잃는다</em>"
+   "진공에서는 그 공기마저 빠져나가, 허파가 거꾸로 피의 산소를 빼앗습니다. 그래서 15초면 쓰러집니다.",
+   "허파가 거꾸로\n<em>피의 산소를 빼앗는다</em>"
   ],
   [
    "이때 숨을 참으면 더 위험합니다. 허파 속 공기가 부풀어 허파가 다칠 수 있습니다.",
@@ -30,7 +30,7 @@
    "1966년\n<em>실제 사고</em>"
   ],
   [
-   "르블랑은 혀 위의 침이 끓는 듯한 느낌을 기억합니다. 15초쯤에 쓰러졌고, 27초쯤 의식을 되찾았습니다.",
+   "르블랑은 15초쯤에 쓰러졌고, 27초쯤 의식을 되찾았습니다.",
    "27초 만에\n<em>의식을 되찾다</em>"
   ],
   [
@@ -56,12 +56,12 @@
    "At Body Heat\n<em>Saliva Boils</em>"
   ],
   [
-   "You wouldn't freeze at once either. A vacuum has no air to carry heat away, so the body cools slowly.",
-   "No Instant\n<em>Freezing Either</em>"
+   "The real danger is oxygen. On Earth, even after breathing all the way out, you can last a while: the air left in your lungs still holds oxygen.",
+   "Even Breathed Out\n<em>You Last a While</em>"
   ],
   [
-   "The real enemy is lack of oxygen. Your blood runs short of it, and in about 15 seconds you pass out.",
-   "Out Cold\n<em>In About 15 Seconds</em>"
+   "In a vacuum, even that air escapes, and your lungs pull oxygen out of your blood instead. So you pass out in about 15 seconds.",
+   "Your Lungs Drain\n<em>Oxygen from Your Blood</em>"
   ],
   [
    "Holding your breath makes it worse. The air in your lungs expands and can damage them.",
@@ -72,7 +72,7 @@
    "1966\n<em>A Real Accident</em>"
   ],
   [
-   "LeBlanc remembers his saliva feeling like it was boiling on his tongue. He passed out at about 15 seconds and came to at about 27.",
+   "LeBlanc passed out at about 15 seconds and came to at about 27.",
    "Awake Again\n<em>After 27 Seconds</em>"
   ],
   [
@@ -98,12 +98,12 @@
    "体温で\n<em>つばが沸く</em>"
   ],
   [
-   "すぐに凍ることもありません。真空には熱を奪う空気がないので、体はゆっくり冷えます。",
-   "すぐには\n<em>凍らない</em>"
+   "本当の危険は酸素です。地球では息を吐ききっても、しばらく耐えられます。肺に残った空気にも酸素があるからです。",
+   "息を吐ききっても\n<em>しばらく耐えられる</em>"
   ],
   [
-   "本当の敵は酸素です。血液の酸素が足りなくなり、15秒ほどで意識を失います。",
-   "15秒で\n<em>意識を失う</em>"
+   "真空では、その空気まで抜けてしまい、肺が逆に血液の酸素を奪います。だから15秒ほどで倒れます。",
+   "肺が逆に\n<em>血液の酸素を奪う</em>"
   ],
   [
    "このとき息を止めると、もっと危険です。肺の空気がふくらみ、肺を傷つけることがあります。",
@@ -114,7 +114,7 @@
    "1966年\n<em>本当の事故</em>"
   ],
   [
-   "ルブランは、舌の上のつばが沸くような感覚を覚えています。15秒ほどで倒れ、27秒ほどで意識が戻りました。",
+   "ルブランは15秒ほどで倒れ、27秒ほどで意識が戻りました。",
    "27秒で\n<em>意識が戻る</em>"
   ],
   [
@@ -140,12 +140,12 @@
    "体温下\n<em>唾液沸腾</em>"
   ],
   [
-   "也不会马上冻住。真空里没有空气带走热量，身体只会慢慢变冷。",
-   "也不会\n<em>马上冻住</em>"
+   "真正的危险是缺氧。在地球上，就算把气全呼出去，也能撑一会儿，因为肺里剩下的空气还有氧气。",
+   "气全呼出去\n<em>也能撑一会儿</em>"
   ],
   [
-   "真正的敌人是缺氧。血液里的氧气不够，大约15秒就会失去意识。",
-   "约15秒后\n<em>失去意识</em>"
+   "在真空里，连这些空气也会跑掉，肺反过来夺走血液里的氧气。所以大约15秒就会倒下。",
+   "肺反过来\n<em>夺走血里的氧气</em>"
   ],
   [
    "这时憋气会更危险。肺里的空气会膨胀，可能伤到肺。",
@@ -156,7 +156,7 @@
    "1966年\n<em>真实事故</em>"
   ],
   [
-   "勒布朗记得，舌头上的唾液好像在沸腾。他大约15秒倒下，大约27秒恢复了意识。",
+   "勒布朗大约15秒倒下，大约27秒恢复了意识。",
    "约27秒后\n<em>恢复意识</em>"
   ],
   [

@@ -1,0 +1,41 @@
+{
+ "_": "Short christmasStar: the Star of Bethlehem and the 2020 great conjunction of Jupiter and Saturn, posted 2026-12-24 21:00 KST (the user, 2026-12-12: \"베들레헴의 별, 2020년 크리스마스에 다시 떴다\", \"콘티 만들어 와\", \"24일에 올리는게 맞지않나?\", \"베들레헴의 별 쇼츠\"). Read in the 하린 voice. GPT check1 (assets/codex/christmasStar): Matthew 2 gives no brightness or shape, only that the star went before them and stopped; Kepler computed the 7 BC triple conjunction (and himself favoured a nova after it), so line 5 says the theory came from there; 2020-12-21 the closest since 1623 (397 years); about 720 million km apart; the next as close is 2080 (they meet every 20 years). check2: the same lines settled. 2026-12-12 22:07 line 5 (\"박사들이 본 별이 바로 이 만남이었다는 설이 여기서 나왔습니다\") dropped to bring the Korean under 52 s (the user: \"응 빼고 다시 구워\").",
+ "ko": [
+  [
+   "크리스마스트리 꼭대기의 별은, 박사들을 아기 예수에게 이끈 베들레헴의 별입니다.",
+   "트리 꼭대기의 별\n<em>베들레헴의 별</em>"
+  ],
+  [
+   "그런데 성경에는 별이 밝았다는 말도, 생김새도 없습니다. 앞서 가다 멈췄다는 말뿐입니다.",
+   "성경엔\n<em>생김새가 없다</em>"
+  ],
+  [
+   "그래서 화가들은 혜성으로, 해처럼, 저마다 다르게 그렸습니다.",
+   "화가마다\n<em>다른 별</em>"
+  ],
+  [
+   "400년 전 케플러는, 기원전 7년에 목성과 토성이 세 번이나 가까이 붙었다는 것을 계산해 냈습니다.",
+   "기원전 7년\n<em>세 번의 만남</em>"
+  ],
+  [
+   "2020년 12월 21일, 목성과 토성이 397년 만에 가장 가깝게 붙었습니다. 이름하여, 크리스마스의 별.",
+   "2020년\n<em>크리스마스의 별</em>"
+  ],
+  [
+   "눈으로는 별 하나, 망원경으로는 줄무늬 목성과 고리 달린 토성입니다.",
+   "확대하면\n<em>둘</em>"
+  ],
+  [
+   "같은 방향에 있을 뿐, 둘은 7억 km 넘게 떨어져 있습니다.",
+   "<em>7억 km</em>\n떨어진 둘"
+  ],
+  [
+   "정말 이것이었는지는 아무도 모릅니다. 이만큼 가까운 다음 만남은 2080년입니다.",
+   "다음은\n<em>2080년</em>"
+  ],
+  [
+   "우주 상식은 게임 스페이스 오디티에서 만나 보세요.",
+   "게임에서 만나 보세요"
+  ]
+ ]
+}

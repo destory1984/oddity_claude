@@ -1,5 +1,5 @@
 {
- "_": "우주복 없이 나가면 터질까 (assets/codex/spacesuitShort/check1-2; the user, 2026-12-09: \"그대로 만들어\") Lines shortened to fit 60 s in Japanese, checked by GPT (assets/codex/spacesuitShort/check3-answer.md). 2026-12-11: line 5 shortened and line 6 added, the lungs as an oxygen store that empties in space (the user: \"그 문장 넣어서 다시 만들어\"; GPT check assets/codex/spacesuitShort/check4). Line 4 (no instant freezing) taken out and the LeBlanc line shortened to keep Korean under 50 s (the user: \"4번 빼고 9번 줄여\"). 2026-12-12: lines 4-7 rewritten (the user: \"숨을 다 내쉬고나서도 15초 넘게 버티잖아\"): on Earth the air left after breathing out still holds oxygen; in a vacuum it escapes and the lungs pull oxygen out of the blood; the old breath-holding line back as line 6 (GPT check assets/codex/spacesuitShort/check9).",
+ "_": "우주복 없이 나가면 터질까 (assets/codex/spacesuitShort/check1-2; the user, 2026-12-09: \"그대로 만들어\") Lines shortened to fit 60 s in Japanese, checked by GPT (assets/codex/spacesuitShort/check3-answer.md). 2026-12-11: line 5 shortened and line 6 added, the lungs as an oxygen store that empties in space (the user: \"그 문장 넣어서 다시 만들어\"; GPT check assets/codex/spacesuitShort/check4). Line 4 (no instant freezing) taken out and the LeBlanc line shortened to keep Korean under 50 s (the user: \"4번 빼고 9번 줄여\"). 2026-12-12: lines 4-7 rewritten (the user: \"숨을 다 내쉬고나서도 15초 넘게 버티잖아\"): on Earth the air left after breathing out still holds oxygen; in a vacuum it escapes and the lungs pull oxygen out of the blood; the old breath-holding line back as line 6 (GPT check assets/codex/spacesuitShort/check9). 2026-12-13: line 7 added, the plane that loses pressure and the oxygen mask you put on first (the user asked for a choking example; I said a plane is safer for YouTube and the same cause; \"응 그렇게 해\"); en 2, 4 and ja 2, 8 shortened to keep 60 s. GPT check10.",
  "ko": [
   [
    "우주복 없이 우주로 나가면, 영화처럼 몸이 터질까요?",
@@ -26,6 +26,10 @@
    "숨을 참으면\n<em>허파가 다친다</em>"
   ],
   [
+   "높이 나는 비행기도 기압이 갑자기 빠지면, 수십 초 만에 정신을 잃을 수 있습니다. 그래서 산소마스크는 내 것부터 씁니다.",
+   "산소마스크는\n<em>내 것부터</em>"
+  ],
+  [
    "1966년 나사의 진공 시험 중, 우주복 압력이 사라지는 사고가 있었습니다.",
    "1966년\n<em>실제 사고</em>"
   ],
@@ -48,7 +52,7 @@
    "No Spacesuit\n<em>Would You Burst?</em>"
   ],
   [
-   "No, it wouldn't. Your skin holds your body together. You'd swell up, but you wouldn't burst.",
+   "No. Your skin holds you together. You'd swell, but you wouldn't burst.",
    "Your Body\n<em>Doesn't Burst</em>"
   ],
   [
@@ -56,7 +60,7 @@
    "At Body Heat\n<em>Saliva Boils</em>"
   ],
   [
-   "The real danger is oxygen. On Earth, even after breathing all the way out, you can last a while: the air left in your lungs still holds oxygen.",
+   "The real danger is oxygen. On Earth, even after breathing out, the air left in your lungs keeps you going a while.",
    "Even Breathed Out\n<em>You Last a While</em>"
   ],
   [
@@ -66,6 +70,10 @@
   [
    "Holding your breath makes it worse. The air in your lungs expands and can damage them.",
    "Holding Breath\n<em>Can Hurt Lungs</em>"
+  ],
+  [
+   "If a plane loses pressure up high, you can black out within tens of seconds. That's why you put on your own oxygen mask first.",
+   "Your Mask\n<em>Goes On First</em>"
   ],
   [
    "In 1966, during a NASA vacuum test, a spacesuit suddenly lost its pressure.",
@@ -90,7 +98,7 @@
    "宇宙服なしで出たら\n<em>破裂する？</em>"
   ],
   [
-   "破裂はしません。皮ふが体をつなぎとめるので、むくんでも破裂はしません。",
+   "破裂はしません。皮ふが体をつなぎとめ、むくむだけです。",
    "体は\n<em>破裂しない</em>"
   ],
   [
@@ -110,7 +118,11 @@
    "息を止めると\n<em>肺を傷つけることも</em>"
   ],
   [
-   "1966年、NASAの真空試験中に、宇宙服の圧力が突然失われる事故がありました。",
+   "高く飛ぶ飛行機でも、気圧が急に下がると、数十秒で意識を失うことがあります。だから酸素マスクは、まず自分から着けます。",
+   "酸素マスクは\n<em>まず自分から</em>"
+  ],
+  [
+   "1966年、NASAの真空試験中に、宇宙服の圧力が失われる事故がありました。",
    "1966年\n<em>本当の事故</em>"
   ],
   [
@@ -150,6 +162,10 @@
   [
    "这时憋气会更危险。肺里的空气会膨胀，可能伤到肺。",
    "憋气\n<em>会伤到肺</em>"
+  ],
+  [
+   "高空飞行的飞机突然失压，几十秒内就可能失去意识。所以氧气面罩要先给自己戴上。",
+   "氧气面罩\n<em>先给自己戴</em>"
   ],
   [
    "1966年，NASA的一次真空测试中，宇航服突然失去了气压。",

@@ -1,0 +1,155 @@
+{
+ "_": "Short exoCount: the exoplanets in the news are mostly illustrations; real photos show a dot. From the 우주 상식 course exoCount (src/core/courses.js). The user, 2026-12-13: \"쇼츠 콘티 만들어 와\", \"콘티대로 만들어\". Read in the 하린 voice. The last line is the end card (not read: tour.py END_CARD = False).",
+ "ko": [
+  [
+   "이게 진짜 외계 행성 사진입니다. 표시된 네 점이 모두 행성입니다.",
+   "진짜 외계 행성 사진은\n<em>점 하나</em>"
+  ],
+  [
+   "뉴스나 과학 잡지에서 본 외계 행성은 이렇게 생겼죠. 하지만 대부분 사람이 그린 상상화입니다.",
+   "뉴스 속 외계 행성은\n대부분 <em>상상화</em>"
+  ],
+  [
+   "우리 은하의 별은 약 18억 개를 기록했는데, 확인한 외계 행성은 6,000개 남짓입니다.",
+   "별 <em>18억</em> 개,\n행성 <em>6,000</em> 개"
+  ],
+  [
+   "행성은 별보다 훨씬 어둡고, 별 바로 곁에 붙어 있습니다. 등대 불빛 옆의 반딧불이를 찍는 셈입니다.",
+   "등대 불빛 옆의\n<em>반딧불이</em>"
+  ],
+  [
+   "허블 우주망원경으로 찍은 명왕성도 고작 이 정도입니다. 외계 행성은 그보다 수천 배 넘게 멀리 있습니다.",
+   "허블이 찍은 명왕성도\n<em>고작 이 정도</em>"
+  ],
+  [
+   "그래서 사진으로 찍어서 찾은 행성은 100개가 안 됩니다. 가장 가까운 것도 12광년 떨어진 점 하나입니다.",
+   "사진으로 찾은 행성\n<em>100개</em>도 안 된다"
+  ],
+  [
+   "나머지는 대부분, 행성이 별 앞을 지나갈 때 별빛이 살짝 어두워지는 것을 보고 찾았습니다.",
+   "별빛이\n<em>살짝 어두워지면</em>"
+  ],
+  [
+   "행성이 적은 게 아니라, 찾기가 어려운 것입니다.",
+   "적은 게 아니라\n<em>찾기 어려운 것</em>"
+  ],
+  [
+   "우주 상식은 게임 스페이스 오디티에서 만나 보세요.",
+   "게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "This is a real photo of planets around another star. All four marked dots are planets.",
+   "A Real Exoplanet Photo:\n<em>Just Dots</em>"
+  ],
+  [
+   "The exoplanets you see in the news and science magazines look like this. But most of them are artist's impressions.",
+   "Exoplanets in the News:\nMostly <em>Imagined</em>"
+  ],
+  [
+   "About 1.8 billion stars in our galaxy have been charted, but only about 6,000 exoplanets have been confirmed.",
+   "<em>1.8 Billion</em> Stars,\n<em>6,000</em> Planets"
+  ],
+  [
+   "Planets are far dimmer than their stars, and sit right beside them. It's like photographing a firefly next to a lighthouse.",
+   "A <em>Firefly</em>\nby a Lighthouse"
+  ],
+  [
+   "Even Pluto, photographed by the Hubble Space Telescope, looks only this sharp. Exoplanets are thousands of times farther away.",
+   "Hubble's Pluto:\n<em>That's All</em>"
+  ],
+  [
+   "So fewer than 100 planets have been found in photos. Even the nearest is a single dot, 12 light-years away.",
+   "Found in Photos:\n<em>Under 100</em>"
+  ],
+  [
+   "Most of the rest were found when a planet crossed in front of its star, and the starlight dimmed just a little.",
+   "When Starlight\n<em>Dims a Little</em>"
+  ],
+  [
+   "It's not that planets are few. They're just hard to find.",
+   "Not Few,\n<em>Hard to Find</em>"
+  ],
+  [
+   "Find more space facts in the game Space Oddity.",
+   "Find more in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "これが本物の系外惑星の写真です。印のついた四つの点が、すべて惑星です。",
+   "本物の系外惑星の写真は\n<em>ただの点</em>"
+  ],
+  [
+   "ニュースや科学雑誌で見る系外惑星は、こんな姿ですよね。でも、ほとんどは人が描いた想像図です。",
+   "ニュースの系外惑星は\nほとんど<em>想像図</em>"
+  ],
+  [
+   "天の川銀河では、約18億個の星が記録されましたが、確認された系外惑星は6,000個あまりです。",
+   "星<em>18億</em>個、\n惑星<em>6,000</em>個"
+  ],
+  [
+   "惑星は星よりずっと暗く、星のすぐそばにあります。灯台の光のそばのホタルを撮るようなものです。",
+   "灯台の光のそばの\n<em>ホタル</em>"
+  ],
+  [
+   "ハッブル宇宙望遠鏡で撮った冥王星でさえ、これくらいです。系外惑星は、それより何千倍も遠くにあります。",
+   "ハッブルの冥王星も\n<em>これくらい</em>"
+  ],
+  [
+   "だから写真で見つかった惑星は、100個もありません。いちばん近いものでも、12光年先の点ひとつです。",
+   "写真で見つかった惑星\n<em>100個</em>もない"
+  ],
+  [
+   "残りのほとんどは、惑星が星の前を横切るとき、星の光がわずかに暗くなる現象から見つかりました。",
+   "星の光が\n<em>わずかに暗くなる</em>"
+  ],
+  [
+   "惑星が少ないのではなく、見つけるのが難しいのです。",
+   "少ないのではなく\n<em>見つけにくい</em>"
+  ],
+  [
+   "宇宙の豆知識は、ゲーム『Space Oddity』で確かめてみてください。",
+   "ゲームで見てね"
+  ]
+ ],
+ "zh": [
+  [
+   "这是真正的系外行星照片。标出的四个点，全都是行星。",
+   "真正的系外行星照片\n<em>只是几个点</em>"
+  ],
+  [
+   "新闻和科学杂志里的系外行星，长这个样子。但大多是人画的想象图。",
+   "新闻里的系外行星\n大多是<em>想象图</em>"
+  ],
+  [
+   "银河系里已记录约18亿颗恒星，确认的系外行星却只有6,000颗左右。",
+   "恒星<em>18亿</em>颗，\n行星<em>6,000</em>颗"
+  ],
+  [
+   "行星比恒星暗得多，又紧挨着恒星。就像在灯塔旁边拍一只萤火虫。",
+   "灯塔旁的\n<em>萤火虫</em>"
+  ],
+  [
+   "哈勃太空望远镜拍的冥王星，也不过如此。系外行星比它远几千倍以上。",
+   "哈勃拍的冥王星\n<em>也不过如此</em>"
+  ],
+  [
+   "所以靠拍照找到的行星不到100颗。最近的一颗，也只是12光年外的一个点。",
+   "靠拍照找到的行星\n<em>不到100颗</em>"
+  ],
+  [
+   "其余大多是在行星从恒星前面经过、星光稍稍变暗时找到的。",
+   "星光\n<em>稍稍变暗</em>"
+  ],
+  [
+   "不是行星少，而是很难找到。",
+   "不是少\n<em>是难找</em>"
+  ],
+  [
+   "更多太空常识，来游戏《Space Oddity》里看看吧。",
+   "游戏里见"
+  ]
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "_": "Short christmasStar: the Star of Bethlehem and the 2020 great conjunction of Jupiter and Saturn, posted 2026-12-24 21:00 KST (the user, 2026-12-12: \"베들레헴의 별, 2020년 크리스마스에 다시 떴다\", \"콘티 만들어 와\", \"24일에 올리는게 맞지않나?\", \"베들레헴의 별 쇼츠\"). Read in the 하린 voice. GPT check1 (assets/codex/christmasStar): Matthew 2 gives no brightness or shape, only that the star went before them and stopped; Kepler computed the 7 BC triple conjunction (and himself favoured a nova after it), so line 5 says the theory came from there; 2020-12-21 the closest since 1623 (397 years); about 720 million km apart; the next as close is 2080 (they meet every 20 years). check2: the same lines settled. 2026-12-12 22:07 line 5 (\"박사들이 본 별이 바로 이 만남이었다는 설이 여기서 나왔습니다\") dropped to bring the Korean under 52 s (the user: \"응 빼고 다시 구워\").",
+ "_": "Short christmasStar: the Star of Bethlehem and the 2020 great conjunction of Jupiter and Saturn, posted 2026-12-24 21:00 KST (the user, 2026-12-12: \"베들레헴의 별, 2020년 크리스마스에 다시 떴다\", \"콘티 만들어 와\", \"24일에 올리는게 맞지않나?\", \"베들레헴의 별 쇼츠\"). Read in the 하린 voice. GPT check1 (assets/codex/christmasStar): Matthew 2 gives no brightness or shape, only that the star went before them and stopped; Kepler computed the 7 BC triple conjunction (and himself favoured a nova after it), so line 5 says the theory came from there; 2020-12-21 the closest since 1623 (397 years); about 720 million km apart; the next as close is 2080 (they meet every 20 years). check2: the same lines settled. 2026-12-12 22:07 line 5 (\"박사들이 본 별이 바로 이 만남이었다는 설이 여기서 나왔습니다\") dropped to bring the Korean under 52 s (the user: \"응 빼고 다시 구워\"). 2026-12-13 a greeting line 9 (\"메리 크리스마스!\") over the 2020 photo, before the unread game line (the user: \"그냥 인사만 해\"). 01:22 the greeting taken out again (the user: \"메리 크리스마스 삭제\", the whole part). 2026-12-13 en/ja/zh checked by GPT (check4); ja lines 1, 2, 4, 5, 8 and zh line 8 taken as it proposed.",
  "ko": [
   [
    "크리스마스트리 꼭대기의 별은, 박사들을 아기 예수에게 이끈 베들레헴의 별입니다.",
@@ -36,6 +36,120 @@
   [
    "우주 상식은 게임 스페이스 오디티에서 만나 보세요.",
    "게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "The star on top of a Christmas tree is the Star of Bethlehem, which led the wise men to the baby Jesus.",
+   "The star on the tree:\n<em>Bethlehem's star</em>"
+  ],
+  [
+   "But the Bible never says it was bright, or what it looked like. Only that it went ahead of them and stopped.",
+   "The Bible:\n<em>no description</em>"
+  ],
+  [
+   "So painters each drew it their own way: as a comet, or like a sun.",
+   "Every painter,\n<em>a different star</em>"
+  ],
+  [
+   "400 years ago, Kepler worked out that in 7 BC, Jupiter and Saturn came close together three times.",
+   "7 BC:\n<em>three meetings</em>"
+  ],
+  [
+   "On December 21, 2020, Jupiter and Saturn came closer than at any time in 397 years. People called it the Christmas Star.",
+   "2020:\n<em>the Christmas Star</em>"
+  ],
+  [
+   "To the eye, one star. Through a telescope, striped Jupiter and ringed Saturn.",
+   "Zoom in:\n<em>two</em>"
+  ],
+  [
+   "They only lie in the same direction. They're more than 700 million km apart.",
+   "<em>700 million km</em>\napart"
+  ],
+  [
+   "Nobody knows if this was really it. The next meeting this close is in 2080.",
+   "Next:\n<em>2080</em>"
+  ],
+  [
+   "Find more space facts in the game Space Oddity.",
+   "Find more in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "クリスマスツリーのてっぺんの星は、博士たちを幼子イエスへ導いたベツレヘムの星です。",
+   "ツリーのてっぺんの星\n<em>ベツレヘムの星</em>"
+  ],
+  [
+   "でも聖書には、星の明るさも姿も書かれていません。先に進んで止まった、とあるだけです。",
+   "聖書には\n<em>姿が書かれていない</em>"
+  ],
+  [
+   "だから画家たちは、彗星として、太陽のように、それぞれ違う姿で描きました。",
+   "画家ごとに\n<em>違う星</em>"
+  ],
+  [
+   "400年前、ケプラーは紀元前7年に木星と土星が3回近づいたと計算しました。",
+   "紀元前7年\n<em>3回の接近</em>"
+  ],
+  [
+   "2020年12月21日、木星と土星が397年ぶりの大接近。人々は「クリスマスの星」と呼びました。",
+   "2020年\n<em>クリスマスの星</em>"
+  ],
+  [
+   "目で見れば一つの星、望遠鏡で見れば、しま模様の木星と、輪のある土星です。",
+   "拡大すると\n<em>二つ</em>"
+  ],
+  [
+   "同じ方向にあるだけで、二つは7億km以上離れています。",
+   "<em>7億km</em>\n離れた二つ"
+  ],
+  [
+   "本当にベツレヘムの星だったのか、誰にもわかりません。次の大接近は2080年です。",
+   "次は\n<em>2080年</em>"
+  ],
+  [
+   "宇宙の豆知識は、ゲーム『Space Oddity』で確かめてみてください。",
+   "ゲームで見てね"
+  ]
+ ],
+ "zh": [
+  [
+   "圣诞树顶上的星星，就是引领博士们找到婴儿耶稣的伯利恒之星。",
+   "树顶的星星\n<em>伯利恒之星</em>"
+  ],
+  [
+   "可是圣经里既没说这颗星很亮，也没说它长什么样，只说它在前面领路，然后停住了。",
+   "圣经里\n<em>没写样子</em>"
+  ],
+  [
+   "所以画家们各画各的：有的画成彗星，有的画得像太阳。",
+   "每位画家\n<em>不同的星</em>"
+  ],
+  [
+   "400年前，开普勒算出：公元前7年，木星和土星曾三次靠得很近。",
+   "公元前7年\n<em>三次相会</em>"
+  ],
+  [
+   "2020年12月21日，木星和土星靠得最近，是397年来之最。人们称它为圣诞之星。",
+   "2020年\n<em>圣诞之星</em>"
+  ],
+  [
+   "肉眼看是一颗星，用望远镜看，是带条纹的木星和有光环的土星。",
+   "放大看\n<em>是两颗</em>"
+  ],
+  [
+   "它们只是方向相同，实际相距超过7亿公里。",
+   "相距\n<em>7亿公里</em>"
+  ],
+  [
+   "这是否真是伯利恒之星，没有人知道。下一次这么近的相会，在2080年。",
+   "下一次\n<em>2080年</em>"
+  ],
+  [
+   "更多太空常识，来游戏《Space Oddity》里看看吧。",
+   "游戏里见"
   ]
  ]
 }

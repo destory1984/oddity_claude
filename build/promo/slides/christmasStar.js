@@ -14,12 +14,31 @@ const WORDS = {
     kepler: '요하네스 케플러 (1571 → 1630)', pisces: '기원전 7년, 물고기자리', jup: '목성', sat: '토성', times: ['1번', '2번', '3번'],
     magi: '박사들이 본 별?', scope: '망원경으로 본 목성과 토성 (2020년 12월 21일)', scopeCredit: '사진: Giuseppe Donatiello (CC0)',
     earth: '지구', far: '7억 km 넘게', sameWay: '같은 방향', lake: '2020년 12월, 미국 버지니아의 목성과 토성', lakeCredit: '사진: NASA/Bill Ingalls (퍼블릭 도메인)', pair: '목성과 토성' },
+  en: { gemini: 'Dec 2020: Jupiter and Saturn over Maunakea', geminiCredit: 'Photo: International Gemini Observatory/NOIRLab/NSF/AURA (CC BY 4.0)',
+    drawn: 'Drawing', book: 'Matthew 2', bright: 'Brightness', shape: 'Shape', move: 'Went ahead, stopped', none: 'none', yes: 'yes',
+    giotto: 'Giotto (c. 1305) · a comet with a tail', sassetta: 'Sassetta (c. 1435) · a golden star', burne: 'Burne-Jones (c. 1890) · held by an angel', paintCredit: 'Public domain',
+    kepler: 'Johannes Kepler (1571 → 1630)', pisces: '7 BC, in Pisces', jup: 'Jupiter', sat: 'Saturn', times: ['1st', '2nd', '3rd'],
+    magi: 'The wise men\'s star?', scope: 'Jupiter and Saturn by telescope (Dec 21, 2020)', scopeCredit: 'Photo: Giuseppe Donatiello (CC0)',
+    earth: 'Earth', far: 'over 700 million km', sameWay: 'Same direction', lake: 'Dec 2020: Jupiter and Saturn over Virginia', lakeCredit: 'Photo: NASA/Bill Ingalls (public domain)', pair: 'Jupiter and Saturn' },
+  ja: { gemini: '2020年12月、ハワイ・マウナケアの空の木星と土星', geminiCredit: '写真：International Gemini Observatory/NOIRLab/NSF/AURA (CC BY 4.0)',
+    drawn: 'イラスト', book: 'マタイによる福音書 2章', bright: '明るさ', shape: '姿', move: '先に進み、止まった', none: 'なし', yes: 'あり',
+    giotto: 'ジョット（1305年ごろ）· 尾のある彗星', sassetta: 'サセッタ（1435年ごろ）· 金色の星', burne: 'バーン＝ジョーンズ（1890年ごろ）· 天使が持つ星', paintCredit: 'パブリックドメイン',
+    kepler: 'ヨハネス・ケプラー（1571 → 1630）', pisces: '紀元前7年、うお座', jup: '木星', sat: '土星', times: ['1回目', '2回目', '3回目'],
+    magi: '東方の博士たちが見た星？', scope: '望遠鏡で見た木星と土星（2020年12月21日）', scopeCredit: '写真：Giuseppe Donatiello (CC0)',
+    earth: '地球', far: '7億km以上', sameWay: '同じ方向', lake: '2020年12月、アメリカ・バージニアの木星と土星', lakeCredit: '写真：NASA/Bill Ingalls（パブリックドメイン）', pair: '木星と土星' },
+  zh: { gemini: '2020年12月，夏威夷莫纳克亚山上空的木星和土星', geminiCredit: '照片：International Gemini Observatory/NOIRLab/NSF/AURA (CC BY 4.0)',
+    drawn: '示意图', book: '马太福音 第2章', bright: '亮度', shape: '样子', move: '在前领路、停住', none: '没写', yes: '有写',
+    giotto: '乔托（约1305年）· 拖着尾巴的彗星', sassetta: '萨塞塔（约1435年）· 金色的星', burne: '伯恩-琼斯（约1890年）· 天使手中的星', paintCredit: '公有领域',
+    kepler: '约翰内斯·开普勒（1571 → 1630）', pisces: '公元前7年，双鱼座', jup: '木星', sat: '土星', times: ['第1次', '第2次', '第3次'],
+    magi: '东方博士看到的星？', scope: '望远镜里的木星和土星（2020年12月21日）', scopeCredit: '照片：Giuseppe Donatiello (CC0)',
+    earth: '地球', far: '超过7亿公里', sameWay: '同一方向', lake: '2020年12月，美国弗吉尼亚州上空的木星和土星', lakeCredit: '照片：NASA/Bill Ingalls（公有领域）', pair: '木星和土星' },
 };
 const w = WORDS[lang] ?? WORDS.ko;
 const T = (str, x, y, o = {}) => text(str, x, y, { ...o, size: (o.size ?? 14) * 1.35 });
 const MID = H * 0.5;
 function drawnBadge(x = W * 0.08, y = H * 0.31) { T(w.drawn, x, y, { size: 12, align: 'left', back: true, color: 'rgba(255,255,255,0.9)' }); }
-function credit(s, y = H * 0.66) { T(s, W * 0.44, y, { size: 8, color: 'rgba(255,255,255,0.7)' }); }
+// (Size 7: at 8 the Gemini credit ran off the left edge.)
+function credit(s, y = H * 0.66) { T(s, W * 0.44, y, { size: 7, color: 'rgba(255,255,255,0.7)' }); }
 function focus(im, fx, fy, z = 1, sx = W * 0.45, sy = MID) {
   const s = Math.max(W / im.naturalWidth, H / im.naturalHeight) * z;
   const iw = im.naturalWidth * s, ih = im.naturalHeight * s;

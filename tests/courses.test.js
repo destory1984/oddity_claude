@@ -33,6 +33,7 @@ import { PARTS as GC_PARTS, END as GC_END, KNOTS as GC_KNOTS } from '../src/rend
 import { PARTS as SS_PARTS, END as SS_END, KNOTS as SS_KNOTS } from '../src/render/sunSiblingsStage.js';
 import { PARTS as SF_PARTS, END as SF_END, KNOTS as SF_KNOTS } from '../src/render/scopeFuelStage.js';
 import { PARTS as BT_PARTS, END as BT_END, KNOTS as BT_KNOTS } from '../src/render/blackholeTimeStage.js';
+import { PARTS as EC_PARTS, END as EC_END, KNOTS as EC_KNOTS, YEARS as EC_YEARS, METHODS as EC_METHODS } from '../src/render/exoCountStage.js';
 import { PARTS as AURORA_PARTS, END as AURORA_END, KNOTS as AURORA_KNOTS, COURSE_END as AURORA_COURSE_END } from '../src/render/auroraColorsStage.js';
 
 const body = (id) => BODIES.find((b) => b.id === id);
@@ -47,10 +48,10 @@ const velocity = ({ orientation, slide }) => {
 };
 
 test('twenty-eight rounds, the aurora first, then the one the user was flying, each of a known body', () => {
-  assert.equal(COURSES.length, 52);
+  assert.equal(COURSES.length, 53);
   assert.equal(COURSES[0].id, 'auroraDrift');
   assert.equal(COURSES[1].id, 'earthRound');
-  assert.equal(new Set(COURSES.map((c) => c.id)).size, 52);
+  assert.equal(new Set(COURSES.map((c) => c.id)).size, 53);
   for (const c of COURSES) {
     assert.ok(body(c.body), c.id);
     assert.ok(c.name && c.todo, c.id);
@@ -651,4 +652,24 @@ test('the black-hole-time course: its parts follow one another inside the lap, c
   assert.equal(at.length, 16);
   assert.deepEqual(at, [...at].sort((a, b) => a - b));
   assert.ok(at.at(-1) < c.lapS - 4);
+});
+
+test('the exoplanet-count course: its parts follow one another inside the lap, captions in order, counts add up', () => {
+  const c = courseById('exoCount');
+  assert.ok(c.learn);
+  const parts = Object.values(EC_PARTS);
+  parts.forEach(([a, b], i) => {
+    assert.ok(b > a);
+    if (i) assert.equal(a, parts[i - 1][1]);
+  });
+  assert.equal(parts.at(-1)[1], EC_END);
+  assert.equal(EC_KNOTS.at(-1)[1], EC_END);
+  assert.ok(c.lapS >= EC_KNOTS.at(-1)[0]);
+  const at = c.rail.captions.map((x) => x.at);
+  assert.equal(at.length, 22);
+  assert.deepEqual(at, [...at].sort((a, b) => a - b));
+  assert.ok(at.at(-1) < c.lapS - 4);
+  // The grid's dots and the yearly bars both add up to the 6,477 counted on 2026-12-13.
+  assert.equal(EC_METHODS.reduce((s, [, n]) => s + n, 0), 6477);
+  assert.equal(EC_YEARS.reduce((s, [, n]) => s + n, 0), 6477);
 });

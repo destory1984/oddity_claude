@@ -2,10 +2,10 @@
 // build/promo/slides.cjs: one part to each line. Photos: NASA, public domain (THIRD-PARTY.md).
 const { ctx, W, H, d, clamp, ease, photo, shade, text, sky, feather, IMG, lang, GOLD } = window.LIB;
 const WORDS = {
-  ko: { earth: '지구', toBlood: '허파 → 피', vacuum: '진공', outOf: '피 → 허파 → 밖', swell: '붓지만', hold: '피부가 붙잡는다', body: '체온 37°C', boil: '침 같은 물기가 끓는다', out: '정신을 잃기까지', sec: '초', breath: '숨을 참으면', lungHurt: '허파가 다친다', chamber: '나사 존슨 우주센터의 진공 시험실', sameCentre: '(사고가 난 방은 아님)', t0: '압력이 사라짐', t15: '쓰러짐', t27: '깨어남', s0: '0초', s15: '15초', s27: '27초' },
-  en: { earth: 'Earth', toBlood: 'lungs → blood', vacuum: 'Vacuum', outOf: 'blood → lungs → out', swell: 'It swells,', hold: 'but the skin holds', body: 'Body heat 37°C', out: 'until you pass out', sec: 'seconds', chamber: 'A vacuum chamber at NASA Johnson', sameCentre: '(not the room of the accident)', t0: 'pressure lost', t15: 'passed out', t27: 'came to', s0: '0 s', s15: '15 s', s27: '27 s' },
-  ja: { earth: '地球', toBlood: '肺 → 血液', vacuum: '真空', outOf: '血液 → 肺 → 外', swell: 'むくんでも', hold: '皮ふがつなぎとめる', body: '体温 37°C', out: '意識を失うまで', sec: '秒', chamber: 'NASAジョンソン宇宙センターの真空試験室', sameCentre: '（事故の部屋ではない）', t0: '圧力が消える', t15: '倒れる', t27: '意識が戻る', s0: '0秒', s15: '15秒', s27: '27秒' },
-  zh: { earth: '地球', toBlood: '肺 → 血液', vacuum: '真空', outOf: '血液 → 肺 → 外面', swell: '会肿起来', hold: '但皮肤兜得住', body: '体温 37°C', out: '到失去意识', sec: '秒', chamber: 'NASA约翰逊航天中心的真空舱', sameCentre: '（不是出事的那间）', t0: '失去气压', t15: '倒下', t27: '恢复意识', s0: '0秒', s15: '15秒', s27: '27秒' },
+  ko: { earth: '지구', toBlood: '허파 → 피', vacuum: '진공', outOf: '피 → 허파 → 밖', swell: '붓지만', hold: '피부가 붙잡는다', body: '체온 37°C', boil: '침 같은 물기가 끓는다', out: '정신을 잃기까지', sec: '초', breath: '숨을 참으면', lungHurt: '허파가 다친다', chamber: '나사 존슨 우주센터의 진공 시험실', sameCentre: '(사고가 난 방은 아님)', mask: '비행기 객실에 내려온 산소마스크', maskCredit: '사진: DemonDays64 (CC BY 4.0)', t0: '압력이 사라짐', t15: '쓰러짐', t27: '깨어남', s0: '0초', s15: '15초', s27: '27초' },
+  en: { earth: 'Earth', toBlood: 'lungs → blood', vacuum: 'Vacuum', outOf: 'blood → lungs → out', swell: 'It swells,', hold: 'but the skin holds', body: 'Body heat 37°C', out: 'until you pass out', sec: 'seconds', chamber: 'A vacuum chamber at NASA Johnson', sameCentre: '(not the room of the accident)', mask: 'Oxygen masks dropped in a plane cabin', maskCredit: 'Photo: DemonDays64 (CC BY 4.0)', t0: 'pressure lost', t15: 'passed out', t27: 'came to', s0: '0 s', s15: '15 s', s27: '27 s' },
+  ja: { earth: '地球', toBlood: '肺 → 血液', vacuum: '真空', outOf: '血液 → 肺 → 外', swell: 'むくんでも', hold: '皮ふがつなぎとめる', body: '体温 37°C', out: '意識を失うまで', sec: '秒', chamber: 'NASAジョンソン宇宙センターの真空試験室', sameCentre: '（事故の部屋ではない）', mask: '飛行機の客室に下りた酸素マスク', maskCredit: '写真：DemonDays64（CC BY 4.0）', t0: '圧力が消える', t15: '倒れる', t27: '意識が戻る', s0: '0秒', s15: '15秒', s27: '27秒' },
+  zh: { earth: '地球', toBlood: '肺 → 血液', vacuum: '真空', outOf: '血液 → 肺 → 外面', swell: '会肿起来', hold: '但皮肤兜得住', body: '体温 37°C', out: '到失去意识', sec: '秒', chamber: 'NASA约翰逊航天中心的真空舱', sameCentre: '（不是出事的那间）', mask: '飞机客舱里落下的氧气面罩', maskCredit: '照片：DemonDays64（CC BY 4.0）', t0: '失去气压', t15: '倒下', t27: '恢复意识', s0: '0秒', s15: '15秒', s27: '27秒' },
 };
 const w = WORDS[lang] ?? WORDS.ko;
 const MID = H * 0.5; // the middle of the clear band (28 → 70%)
@@ -144,13 +144,19 @@ window.PARTS = [
       ctx.restore();
     }
   },
-  // 7. NASA Johnson's Chamber A: the same centre, not the room of the accident.
+  // 7. Oxygen masks dropped in a plane cabin (a real photo; they fell by mistake during boarding).
+  (s, film, k) => {
+    photo(IMG.maskCabin, { k, zoom: 0.1, ay: 0.35 }); shade(0.7);
+    text(w.mask, W / 2, H * 0.64, { size: 14, back: true });
+    text(w.maskCredit, W / 2, H * 0.675, { size: 9.5, back: true, color: 'rgba(255,255,255,0.85)' });
+  },
+  // 8. NASA Johnson's Chamber A: the same centre, not the room of the accident.
   (s, film, k) => {
     photo(IMG.chamber, { k, zoom: 0.08, ay: 0.4 }); shade(0.7);
     text(w.chamber, W / 2, H * 0.62, { size: 13, back: true });
     text(w.sameCentre, W / 2, H * 0.62 + 30 * d, { size: 12, back: true, color: 'rgba(255,255,255,0.85)' });
   },
-  // 8. LeBlanc's half minute: the pressure gone at 0 s, down at about 15, awake at about 27.
+  // 9. LeBlanc's half minute: the pressure gone at 0 s, down at about 15, awake at about 27.
   (s, film, k) => {
     sky(0.7);
     const x0 = 40 * d, x1 = W - 70 * d, y = MID;
@@ -171,6 +177,6 @@ window.PARTS = [
       ctx.globalAlpha = 1;
     }
   },
-  // 9. Back to the man floating free.
+  // 10. Back to the man floating free.
   (s, film, k) => { sky(0.6); photo(IMG.mmu, { k: 1 - k, zoom: 0.1, ay: 0.4, box: [0, H * 0.16, W, H * 0.84] }); shade(0.65); },
 ];

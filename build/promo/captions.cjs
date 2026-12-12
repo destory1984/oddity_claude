@@ -293,8 +293,9 @@ const MORE_TITLES = {
   coreNight: { ko: '은하 중심엔\n<em>밤이 없다</em>?' },
   holeTime: { ko: '블랙홀 곁의 1시간이\n지구의 <em>7년</em>?' },
   geminids: { ko: '쌍둥이자리 유성우\n<em>부모</em>가 다르다?', en: 'The Geminids Have\n<em>an Odd Parent</em>?', ja: 'ふたご座流星群\n<em>親</em>が違う？', zh: '双子座流星雨\n<em>母体</em>不一样？' },
-  christmasStar: { ko: '베들레헴의 별\n2020년에 <em>다시 떴다</em>?' },
+  christmasStar: { ko: '베들레헴의 별\n2020년에 <em>다시 떴다</em>?', en: "Bethlehem's Star\n<em>Back in 2020</em>?", ja: 'ベツレヘムの星\n2020年に<em>再び</em>？', zh: '伯利恒之星\n2020年<em>重现</em>？' },
   sunSiblings: { ko: '태양의 <em>형제 별</em>은\n어디로 갔을까?' },
+  exoCount: { ko: '외계 행성 사진\n<em>다 그림</em>이었다?', en: 'Exoplanet Photos:\n<em>All Imagined</em>?', ja: '系外惑星の写真\n<em>全部絵</em>だった？', zh: '系外行星照片\n<em>全是画的</em>？' },
   romanFirst: { ko: '제임스 웹 사진이\n<em>여기선 점 하나?</em>', en: "Webb's Photo\n<em>Just a Speck Here?</em>", ja: 'ウェッブの名写真が\n<em>ここでは点ひとつ？</em>', zh: '韦布的名照\n<em>在这里只是一个点？</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {

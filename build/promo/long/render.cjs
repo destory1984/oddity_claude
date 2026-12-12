@@ -155,7 +155,7 @@ const FADE = 0.6; // seconds of a cross-fade between scenes
       };
       const subtitle = (t) => {
         const ln = timing.lines.find((l) => t >= l.s - 0.15 && t <= l.e + 0.35);
-        if (!ln) return;
+        if (!ln || !ln.text.trim()) return; // an empty line (a music video's) draws no subtitle
         // A long line is shown as pages of at most two rows, read one after the other, each page ending at
         // a sentence's end where it can (the user, 2026-12-12: a page that ended mid-sentence on "그 별"
         // and went on with "하나하나가…" read as if the line ran off the screen). A page's time is its
@@ -190,7 +190,7 @@ const FADE = 0.6; // seconds of a cross-fade between scenes
         const line = (n) => ({ s: timing.lines[n - 1].s - t0, e: timing.lines[n - 1].e - t0 });
         const k = (n, pad = 0) => { const l = line(n); return clamp((t - t0 - l.s + pad) / (l.e - l.s + pad)); };
         const after = (n, d = 0.8) => clamp((t - t0 - line(n).s) / d);
-        s.draw({ t: t - t0, dur: t1 - t0, K: (t - t0) / (t1 - t0), line, k, after });
+        s.draw({ t: t - t0, dur: t1 - t0, K: (t - t0) / (t1 - t0), line, k, after, at: t });
         ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1;
       };
       window.frame = (t) => {

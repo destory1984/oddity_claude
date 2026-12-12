@@ -13,6 +13,11 @@ GAP = 0.45      # between lines
 SECTION = 1.1   # more before a line that opens a section ([...] above it in final-ko.md)
 TAIL = 4.0      # after the last line
 # More seconds after some lines, to hold a picture (build/promo/long/<name>-hold.json: {"16": 3.5}).
+# NOVOICE=1: a video with no voice, its lines only read on screen (the user, 2026-12-12, milkyLong as a
+# music video: "목소리 없애고, 자막만으로 처리하고"). Each line stays up long enough to read at an
+# easy pace, READ letters a second, and at least SHORTEST seconds.
+NOVOICE = os.environ.get('NOVOICE') == '1'
+READ, SHORTEST = 5.5, 3.5
 
 
 def length(path):
@@ -41,7 +46,9 @@ def main(name, lang='ko'):
         if i and i in opens:
             t += SECTION
         f = os.path.join(folder, f'{name}-{i + 1:03d}-{lang}.mp3')
-        if os.path.exists(f):
+        if NOVOICE:
+            d = max(SHORTEST, len(re.sub(r'\s', '', said)) / READ + 1.0)
+        elif os.path.exists(f):
             d = length(f)
         else:
             d = len(re.sub(r'\s', '', said)) / 6.3 + 0.3
@@ -50,7 +57,7 @@ def main(name, lang='ko'):
         t += d + GAP + hold.get(i + 1, 0)
     total = round(t - GAP + TAIL, 2)
     json.dump({'lines': out, 'total': total}, open(os.path.join(ROOT, 'assets', 'promo', 'long', name, f'{lang}-timing.json'), 'w', encoding='utf-8'), ensure_ascii=False)
-    print(name, lang, f'{len(lines)} lines, {total:.1f} s ({total / 60:.1f} min)', f'{guessed} guessed' if guessed else 'all voiced')
+    print(name, lang, f'{len(lines)} lines, {total:.1f} s ({total / 60:.1f} min)', 'read on screen' if NOVOICE else f'{guessed} guessed' if guessed else 'all voiced')
 
 
 main(*sys.argv[1:])

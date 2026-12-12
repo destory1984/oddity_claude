@@ -24,18 +24,20 @@ def main(name, lang='ko'):
     timing = json.load(open(os.path.join(d, f'{lang}-timing.json'), encoding='utf-8'))
     total = timing['total']
     voices = []
-    for i, ln in enumerate(timing['lines'], 1):
+    # MIX_NOVOICE=1: no voices at all (a music video whose lines are only read on screen); the music
+    # is then the whole sound.
+    for i, ln in enumerate([] if os.environ.get('MIX_NOVOICE') == '1' else timing['lines'], 1):
         f = os.path.join(d, 'voice', f'{name}-{i:03d}-{lang}.mp3')
         if not os.path.exists(f):
             sys.exit(f'missing voice {f}')
         voices.append((f, ln['s']))
     # Many inputs: mix the voices in a first pass into one track (an ffmpeg filter per voice).
     track = os.path.join(d, f'{lang}-voices.wav')
-    args, graph = [], []
-    for n, (f, at) in enumerate(voices):
+    args, graph = ['-f', 'lavfi', '-t', f'{total:.3f}', '-i', 'anullsrc=r=48000:cl=stereo'], ['[0:a]anull[v0]']
+    for n, (f, at) in enumerate(voices, 1):
         args += ['-i', f]
         graph.append(f'[{n}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={int(at * 1000)}:all=1[v{n}]')
-    graph.append(''.join(f'[v{n}]' for n in range(len(voices))) + f'amix=inputs={len(voices)}:normalize=0:duration=longest,apad=whole_dur={total:.3f}[a]')
+    graph.append(''.join(f'[v{n}]' for n in range(len(voices) + 1)) + f'amix=inputs={len(voices) + 1}:normalize=0:duration=longest,apad=whole_dur={total:.3f}[a]')
     script = os.path.join(d, f'{lang}-voices.txt')
     open(script, 'w', encoding='utf-8').write(';\n'.join(graph))
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', *args, '-/filter_complex', script, '-map', '[a]', '-t', f'{total:.3f}', track], check=True)

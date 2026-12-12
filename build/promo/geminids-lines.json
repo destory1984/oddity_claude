@@ -1,0 +1,155 @@
+{
+ "_": "Short geminids: the Geminid meteor shower comes from an asteroid, 3200 Phaethon, not a comet. Posted 2026-12-13 21:00 KST, the day before the peak (the user, 2026-12-12: \"쌍둥이자리 유성우 12/13\", \"유성우 쇼츠 콘티 만들어 와\", \"콘티 다 되면 상식 만들어놔\"). Read in the 하린 voice. GPT check1 (assets/codex/geminids): \"one of the most active\" not \"the most\"; the dust's origin is not settled (thermal cracking is only one idea), so line 5 calls it a mystery; DESTINY+ launches FY2028 and flies past Phaethon about 2030. check2: peak 14 Dec about 23:00 KST, the Moon sets 21:52 (KASI). 2026-12-12 19:43 the user moved it to that evening (\"오늘 쇼츠는 이걸로 올려\"): line 1 says \"곧\" (soon) instead of \"내일 밤\".",
+ "ko": [
+  [
+   "곧, 한 해 가장 화려한 유성우 가운데 하나인 쌍둥이자리 유성우가 찾아옵니다.",
+   "곧 찾아온다\n<em>쌍둥이자리 유성우</em>"
+  ],
+  [
+   "유성우는 대부분 혜성이 흘린 먼지입니다. 그런데 이 유성우만은 다릅니다.",
+   "유성우는 대부분\n<em>혜성</em>의 먼지"
+  ],
+  [
+   "부모가 혜성이 아니라, 파에톤이라는 돌덩이 소행성입니다.",
+   "부모는\n<em>소행성 파에톤</em>"
+  ],
+  [
+   "파에톤은 수성보다 해에 더 가까이 다가가, 겉이 700도 넘게 달궈집니다.",
+   "겉이\n<em>700도</em> 넘게"
+  ],
+  [
+   "이 돌덩이가 어떻게 먼지를 흘렸는지는 아직 수수께끼입니다. 이름도 해에 너무 가까이 갔다 떨어진 신화 속 소년, 파에톤입니다.",
+   "먼지를 흘린 방법은\n<em>수수께끼</em>"
+  ],
+  [
+   "지구는 해마다 12월 중순, 그 먼지 길을 지나갑니다.",
+   "12월 중순, 지구가\n<em>먼지 길</em>을 지난다"
+  ],
+  [
+   "올해 절정은 14일 밤 11시 무렵. 달이 밤 10시 전에 져서 조건이 아주 좋습니다. 어두운 곳에서 하늘을 넓게 보세요.",
+   "절정은\n<em>12월 14일 밤 11시</em>"
+  ],
+  [
+   "일본은 2030년쯤 파에톤 곁을 스쳐 지나갈 탐사선, 데스티니 플러스를 준비하고 있습니다.",
+   "일본 탐사선\n<em>데스티니 플러스</em>"
+  ],
+  [
+   "우주 상식은 게임 스페이스 오디티에서 만나 보세요.",
+   "게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "The Geminids, one of the year's best meteor showers, peak around December 14.",
+   "Around Dec 14:\n<em>the Geminids</em>"
+  ],
+  [
+   "Most meteor showers are dust shed by comets. But this one is different.",
+   "Most showers are\n<em>comet dust</em>"
+  ],
+  [
+   "Its parent isn't a comet, but a rocky asteroid called Phaethon.",
+   "Its parent:\n<em>asteroid Phaethon</em>"
+  ],
+  [
+   "Phaethon swings closer to the Sun than Mercury, and its surface heats past 700 degrees Celsius.",
+   "Its surface tops\n<em>700 °C</em>"
+  ],
+  [
+   "How this rock shed its dust is still a mystery. Even its name fits: Phaethon, the boy in Greek myth who flew too close to the Sun and fell.",
+   "How it shed dust:\n<em>a mystery</em>"
+  ],
+  [
+   "Every year in mid-December, Earth passes through that trail of dust.",
+   "Mid-December, Earth\ncrosses <em>the dust trail</em>"
+  ],
+  [
+   "Watch on the nights of December 13 and 14. The Moon sets early, so conditions are great. Find a dark spot and take in the whole sky.",
+   "Best nights:\n<em>Dec 13 & 14</em>"
+  ],
+  [
+   "Japan is preparing DESTINY+, a probe that will fly past Phaethon around 2030.",
+   "Japan's probe\n<em>DESTINY+</em>"
+  ],
+  [
+   "Find more space facts in the game Space Oddity.",
+   "Find more in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "まもなく、一年でも指折りの流星群、ふたご座流星群がやってきます。",
+   "まもなく\n<em>ふたご座流星群</em>"
+  ],
+  [
+   "流星群の多くは、彗星がまき散らしたちりです。でも、この流星群だけは違います。",
+   "流星群の多くは\n<em>彗星のちり</em>"
+  ],
+  [
+   "親は彗星ではなく、フェートンという岩の小惑星です。",
+   "親は\n<em>小惑星フェートン</em>"
+  ],
+  [
+   "フェートンは水星よりも太陽に近づき、表面は700度以上に熱せられます。",
+   "表面は\n<em>700度</em>以上"
+  ],
+  [
+   "この岩がどうやってちりを出したのかは、まだ謎です。名前も、太陽に近づきすぎて落ちた神話の少年、フェートンです。",
+   "ちりを出した方法は\n<em>まだ謎</em>"
+  ],
+  [
+   "地球は毎年12月中旬、そのちりの道を通り抜けます。",
+   "12月中旬、地球が\n<em>ちりの道</em>を通る"
+  ],
+  [
+   "今年のピークは12月14日の夜11時ごろ。月が早く沈むので、条件は最高です。暗い場所で、空を広く見渡してください。",
+   "ピークは\n<em>12月14日 夜11時</em>"
+  ],
+  [
+   "日本は、2030年ごろフェートンのそばを通り過ぎる探査機、デスティニー・プラスを準備しています。",
+   "日本の探査機\n<em>DESTINY+</em>"
+  ],
+  [
+   "宇宙の豆知識は、ゲーム『Space Oddity』で確かめてみてください。",
+   "ゲームで見てね"
+  ]
+ ],
+ "zh": [
+  [
+   "一年中最壮观的流星雨之一，双子座流星雨即将到来。",
+   "即将到来\n<em>双子座流星雨</em>"
+  ],
+  [
+   "流星雨大多是彗星撒下的尘埃。但这场流星雨不一样。",
+   "流星雨大多是\n<em>彗星的尘埃</em>"
+  ],
+  [
+   "它的母体不是彗星，而是一颗叫法厄同的岩石小行星。",
+   "母体是\n<em>小行星法厄同</em>"
+  ],
+  [
+   "法厄同比水星还要靠近太阳，表面会被烤到七百多度。",
+   "表面超过\n<em>700度</em>"
+  ],
+  [
+   "这块岩石是怎么撒出尘埃的，至今还是个谜。连名字都很贴切：法厄同，就是神话里离太阳太近而坠落的少年。",
+   "怎么撒出尘埃\n<em>还是个谜</em>"
+  ],
+  [
+   "每年12月中旬，地球都会穿过这条尘埃带。",
+   "12月中旬，地球\n穿过<em>尘埃带</em>"
+  ],
+  [
+   "今年的极大在12月14日晚上10点左右。月亮落得早，条件非常好。找个暗的地方，看看整片天空吧。",
+   "极大在\n<em>12月14日晚10点</em>"
+  ],
+  [
+   "日本正在准备DESTINY+探测器，它将在2030年左右飞掠法厄同。",
+   "日本的探测器\n<em>DESTINY+</em>"
+  ],
+  [
+   "更多太空常识，来游戏《Space Oddity》里看看吧。",
+   "游戏里见"
+  ]
+ ]
+}

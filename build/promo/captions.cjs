@@ -292,6 +292,7 @@ const MORE_TITLES = {
   galaxyCount: { ko: '우주에 은하는\n<em>몇 개</em>일까?' },
   coreNight: { ko: '은하 중심엔\n<em>밤이 없다</em>?' },
   holeTime: { ko: '블랙홀 곁의 1시간이\n지구의 <em>7년</em>?' },
+  geminids: { ko: '쌍둥이자리 유성우\n<em>부모</em>가 다르다?', en: 'The Geminids Have\n<em>an Odd Parent</em>?', ja: 'ふたご座流星群\n<em>親</em>が違う？', zh: '双子座流星雨\n<em>母体</em>不一样？' },
   sunSiblings: { ko: '태양의 <em>형제 별</em>은\n어디로 갔을까?' },
   romanFirst: { ko: '제임스 웹 사진이\n<em>여기선 점 하나?</em>', en: "Webb's Photo\n<em>Just a Speck Here?</em>", ja: 'ウェッブの名写真が\n<em>ここでは点ひとつ？</em>', zh: '韦布的名照\n<em>在这里只是一个点？</em>' },
 };

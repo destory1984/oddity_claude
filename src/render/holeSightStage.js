@@ -19,7 +19,7 @@ export const PARTS = {
 };
 export const END = 153;
 // The course's seconds → the stage's own (one line every 9 s until 하린 reads them). [course, stage]
-export const KNOTS = [[0, 0], [END, END]];
+export const KNOTS = [[0, 0], [9, 9], [18.19, 18], [28.56, 27], [38.46, 36], [48.53, 45], [60.39, 54], [72.43, 63], [82.78, 72], [91.85, 81], [104.63, 90], [117.43, 99], [126.43, 108], [139.07, 117], [148.68, 126], [160.42, 135], [169.42, 144], [180.42, END]];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {
   if (t <= 0) return t;
@@ -107,8 +107,8 @@ export function createHoleSightStage(canvas, { maxDpr = 2 } = {}) {
     toXray: '눈에 보이는 빛 → 엑스선', shorter60k: '그 한 점에서 파장이 수만 배 넘게 짧게',
     fast: '빨리 틀면: 초음파', slow: '느리게 틀면: 너무 낮은 소리', song: '노래',
     cmb: '우주 배경 복사', paper: '2016년 논문 · arXiv:1601.02897', cmbCold: '아주 희미한 빛', cmbHot: '한 점으로 몰려 세진 빛', sunFace: '행성 표면 900도 가까이 (2016년 논문 계산)',
-    hard: '얕은 바다는 끓어 없어진다', notShown: '영화는 그리지 않았다',
-    inside: '블랙홀 안: 빛조차 못 나온다', noLight: '아예 보이지 않는다', outside: '밀러 행성은 블랙홀 바깥', escapes: '빛이 빠져나올 수 있다',
+    hard: '바다는 끓어 없어진다', notShown: '영화는 그리지 않았다',
+    inside: '블랙홀 속: 빛조차 못 나온다', noLight: '아예 보이지 않는다', outside: '밀러 행성은 블랙홀 바깥', escapes: '빛이 빠져나올 수 있다',
     shipSide: '우주선에서 본 행성', planetSide: '행성에서 본 바깥', darkShadow: '희미한 빛줄기', fastRays: '빨리 감기 + 방사선',
     opposite: '같은 블랙홀 곁, 정반대의 풍경',
     spinHole: '거의 한계까지 도는 블랙홀', halfLight: '빛의 절반쯤 되는 빠르기로 돈다',

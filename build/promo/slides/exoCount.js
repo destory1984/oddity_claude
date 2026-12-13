@@ -131,7 +131,7 @@ window.PARTS = [
   // 6: the course's real photos: page 1 (2M1207 b, the first), then page 3 with the nearest, Epsilon Indi Ab.
   (s, film, k) => {
     sky(0.5);
-    const box = W * 0.86, x0 = CX - box / 2, y0 = H * 0.47 - box / 2;
+    const box = W * 0.8, x0 = CX - box / 2, y0 = H * 0.5 - box / 2;
     const b = ease(clamp((k - 0.48) / 0.08));
     ctx.drawImage(IMG.exoReal1, x0, y0, box, box);
     if (b > 0) { ctx.save(); ctx.globalAlpha = b; ctx.drawImage(IMG.exoReal3, x0, y0, box, box); ctx.restore(); }

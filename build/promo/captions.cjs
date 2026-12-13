@@ -296,6 +296,8 @@ const MORE_TITLES = {
   christmasStar: { ko: '베들레헴의 별\n2020년에 <em>다시 떴다</em>?', en: "Bethlehem's Star\n<em>Back in 2020</em>?", ja: 'ベツレヘムの星\n2020年に<em>再び</em>？', zh: '伯利恒之星\n2020年<em>重现</em>？' },
   sunSiblings: { ko: '태양의 <em>형제 별</em>은\n어디로 갔을까?' },
   exoCount: { ko: '외계 행성 사진\n<em>다 그림</em>이었다?', en: 'Exoplanet Photos:\n<em>All Imagined</em>?', ja: '系外惑星の写真\n<em>全部絵</em>だった？', zh: '系外行星照片\n<em>全是画的</em>？' },
+  millerHeat: { ko: '인터스텔라 밀러 행성\n실제라면 <em>900도</em>?', en: "Interstellar's Miller's Planet:\nReally <em>900 °C</em>?", ja: 'インターステラーのミラーの惑星\n本当は<em>900度</em>？', zh: '《星际穿越》米勒星球\n真实会是<em>900度</em>？' },
+  millerSight: { ko: '인터스텔라 밀러 행성\n<em>우주선에서 보면</em>?' },
   romanFirst: { ko: '제임스 웹 사진이\n<em>여기선 점 하나?</em>', en: "Webb's Photo\n<em>Just a Speck Here?</em>", ja: 'ウェッブの名写真が\n<em>ここでは点ひとつ？</em>', zh: '韦布的名照\n<em>在这里只是一个点？</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {

@@ -1,0 +1,155 @@
+{
+ "_": "Short millerHeat: the cold cosmic background light becomes about 890 C on Miller's planet (Opatrny, Richterek, Bakala 2016). From the 우주 상식 course holeSight (src/core/courses.js). The user, 2026-12-13: \"밀러 행성 쇼츠 콘티 만들어 와\", \"gpt 검수 받고 하린한테 맡겨\", \"응 장면 그려\". Read in the 하린 voice. The last line is the end card (not read: tour.py END_CARD = False).",
+ "ko": [
+  [
+   "인터스텔라의 밀러 행성. 1시간이 지구의 7년인, 블랙홀 바로 곁의 행성입니다.",
+   "인터스텔라의\n<em>밀러 행성</em>"
+  ],
+  [
+   "영화에서는 파도치는 바다 행성이었죠. 그런데 실제로 계산하면 이야기가 달라집니다.",
+   "영화 속\n<em>바다 행성</em>"
+  ],
+  [
+   "우주는 아주 희미한 빛으로 가득합니다. 우주 배경 복사, 온도로 치면 영하 270도쯤의 차가운 빛입니다.",
+   "우주를 채운\n<em>차가운 빛</em>"
+  ],
+  [
+   "그런데 밀러 행성에서 하늘을 보면, 절반은 블랙홀 그림자이고 바깥의 빛은 아주 작은 한 점으로 몰립니다.",
+   "하늘의 절반은\n<em>그림자</em>"
+  ],
+  [
+   "시간이 6만 배 느린 그곳에서는, 한 점으로 몰린 그 빛이 엄청나게 강해집니다.",
+   "한 점으로 몰려\n<em>엄청나게 강하게</em>"
+  ],
+  [
+   "2016년 체코 연구진이 실제로 계산해 보니, 이 빛만으로 행성 표면이 약 890도까지 달궈집니다.",
+   "논문의 계산\n<em>약 890도</em>"
+  ],
+  [
+   "이 정도면 바다는 끓어 없어지고, 사람도 버틸 수 없습니다.",
+   "바다는 <em>끓어</em>\n없어진다"
+  ],
+  [
+   "영화가 그리지 않은 것. 차가운 우주의 빛이, 블랙홀 곁에서는 불이 됩니다.",
+   "차가운 빛이\n<em>불</em>이 된다"
+  ],
+  [
+   "우주 상식은 게임 스페이스 오디티에서 만나 보세요.",
+   "게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "Miller's planet from Interstellar. A planet right beside a black hole, where one hour is seven years on Earth.",
+   "Interstellar's\n<em>Miller's Planet</em>"
+  ],
+  [
+   "In the film it was an ocean world with giant waves. But if you actually do the math, the story changes.",
+   "The Film's\n<em>Ocean World</em>"
+  ],
+  [
+   "Space is filled with a very faint light: the cosmic microwave background. Its temperature is about minus 270 degrees Celsius.",
+   "The <em>Cold Light</em>\nFilling Space"
+  ],
+  [
+   "But look up from Miller's planet, and half the sky is the black hole's shadow, while the light from outside crowds into one tiny point.",
+   "Half the Sky\nIs in <em>Shadow</em>"
+  ],
+  [
+   "There, where time runs sixty thousand times slower, the light crowded into that point becomes enormously strong.",
+   "Crowded Into a Point,\n<em>Enormously Strong</em>"
+  ],
+  [
+   "In 2016, Czech researchers actually did the calculation: this light alone heats the planet's surface to about 890 degrees Celsius.",
+   "The Paper's Math:\n<em>About 890 °C</em>"
+  ],
+  [
+   "At that heat the oceans boil away, and no one could survive.",
+   "The Oceans\n<em>Boil Away</em>"
+  ],
+  [
+   "What the film didn't show: the cold light of space becomes fire beside a black hole.",
+   "Cold Light\nBecomes <em>Fire</em>"
+  ],
+  [
+   "Find more space facts in the game Space Oddity.",
+   "Find more in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "インターステラーのミラーの惑星。1時間が地球の7年にあたる、ブラックホールのすぐそばの惑星です。",
+   "インターステラーの\n<em>ミラーの惑星</em>"
+  ],
+  [
+   "映画では大波が押し寄せる海の惑星でした。でも実際に計算すると、話は変わります。",
+   "映画の中の\n<em>海の惑星</em>"
+  ],
+  [
+   "宇宙はとてもかすかな光で満ちています。宇宙マイクロ波背景放射、温度にするとマイナス270度ほどの冷たい光です。",
+   "宇宙を満たす\n<em>冷たい光</em>"
+  ],
+  [
+   "ところがミラーの惑星から空を見ると、半分はブラックホールの影で、外の光はとても小さな一点に集まります。",
+   "空の半分は\n<em>影</em>"
+  ],
+  [
+   "時間が6万倍ゆっくり進むそこでは、一点に集まったその光が、とてつもなく強くなります。",
+   "一点に集まり\n<em>とてつもなく強く</em>"
+  ],
+  [
+   "2016年、チェコの研究チームが実際に計算すると、この光だけで惑星の表面が約890度まで熱せられます。",
+   "論文の計算\n<em>約890度</em>"
+  ],
+  [
+   "これでは海は沸騰して消え、人も耐えられません。",
+   "海は<em>沸騰</em>して\n消える"
+  ],
+  [
+   "映画が描かなかったこと。宇宙の冷たい光が、ブラックホールのそばでは炎になります。",
+   "冷たい光が\n<em>炎</em>になる"
+  ],
+  [
+   "宇宙の豆知識は、ゲーム『Space Oddity』で確かめてみてください。",
+   "ゲームで見てね"
+  ]
+ ],
+ "zh": [
+  [
+   "《星际穿越》里的米勒星球。那里的1小时等于地球上的7年，是一颗紧挨着黑洞的行星。",
+   "《星际穿越》的\n<em>米勒星球</em>"
+  ],
+  [
+   "电影里，它是巨浪翻涌的海洋行星。但真正算一算，情况就不一样了。",
+   "电影里的\n<em>海洋行星</em>"
+  ],
+  [
+   "宇宙中充满了非常微弱的光，叫宇宙微波背景辐射。换算成温度，是零下270度左右的冰冷的光。",
+   "充满宇宙的\n<em>冰冷的光</em>"
+  ],
+  [
+   "可是在米勒星球上抬头看，半边天空是黑洞的阴影，外面的光都挤进一个非常小的点。",
+   "半边天空\n是<em>阴影</em>"
+  ],
+  [
+   "在时间慢了6万倍的那里，挤进这一点的光会变得极其强烈。",
+   "挤进一点\n<em>极其强烈</em>"
+  ],
+  [
+   "2016年，捷克的研究团队实际计算发现，这种光就能把行星表面加热到约890度。",
+   "论文的计算\n<em>约890度</em>"
+  ],
+  [
+   "这样的高温下，海洋会沸腾蒸发，人也无法生存。",
+   "海洋会<em>沸腾蒸发</em>"
+  ],
+  [
+   "电影没有画出来的是：宇宙中冰冷的光，在黑洞旁边会变成火。",
+   "冰冷的光\n变成<em>火</em>"
+  ],
+  [
+   "更多太空常识，来游戏《Space Oddity》里看看吧。",
+   "游戏里见"
+  ]
+ ]
+}

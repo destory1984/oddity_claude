@@ -17,6 +17,36 @@ const WORDS = {
     ocean: '바다', boil: '끓어 없어진다',
     fire: '차가운 빛 → 불',
   },
+  en: {
+    m87: 'M87 black hole · real photo', m87Credit: 'Photo: EHT Collaboration (CC BY 4.0)',
+    drawn: 'Drawing', hour: "The planet's 1 hour", years: "Earth's 7 years",
+    cmb: 'Cosmic microwave background', cold: 'About −270 °C', wmapCredit: 'Map: NASA/WMAP Science Team (public domain)',
+    shadow: "The black hole's shadow", point: 'Outside light in one point',
+    coldLight: 'Cold light', strong: 'Enormously strong',
+    paper: '2016 paper · arXiv:1601.02897', heat: 'About 890 °C',
+    ocean: 'Ocean', boil: 'Boils away',
+    fire: 'Cold light → fire',
+  },
+  ja: {
+    m87: 'M87ブラックホール · 本物の写真', m87Credit: '写真：EHT Collaboration（CC BY 4.0）',
+    drawn: 'イラスト', hour: '惑星の1時間', years: '地球の7年',
+    cmb: '宇宙マイクロ波背景放射', cold: 'マイナス270度ほど', wmapCredit: '図：NASA/WMAP Science Team（パブリックドメイン）',
+    shadow: 'ブラックホールの影', point: '外の光が一点に',
+    coldLight: '冷たい光', strong: 'とてつもなく強く',
+    paper: '2016年の論文 · arXiv:1601.02897', heat: '約890度',
+    ocean: '海', boil: '沸騰して消える',
+    fire: '冷たい光 → 炎',
+  },
+  zh: {
+    m87: 'M87黑洞 · 真实照片', m87Credit: '照片：EHT Collaboration（CC BY 4.0）',
+    drawn: '示意图', hour: '行星的1小时', years: '地球的7年',
+    cmb: '宇宙微波背景辐射', cold: '零下270度左右', wmapCredit: '图：NASA/WMAP Science Team（公有领域）',
+    shadow: '黑洞的阴影', point: '外面的光挤进一点',
+    coldLight: '冰冷的光', strong: '极其强烈',
+    paper: '2016年的论文 · arXiv:1601.02897', heat: '约890度',
+    ocean: '海洋', boil: '沸腾蒸发',
+    fire: '冰冷的光 → 火',
+  },
 };
 const w = WORDS[lang] ?? WORDS.ko;
 const T = (str, x, y, o = {}) => text(str, x, y, { ...o, size: (o.size ?? 14) * 1.35 });

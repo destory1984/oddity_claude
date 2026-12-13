@@ -11,7 +11,7 @@ import { readingKey } from '../core/readingQuiz.js';
 import { EXO_PLANETS, exoJournal } from '../core/exo.js';
 import { TOURS, stopName, stampFile, sceneFile } from '../core/tours.js';
 import { stuntStampFile } from '../core/stunts.js';
-import { t } from '../core/i18n.js';
+import { t, language } from '../core/i18n.js';
 import { craftPicture } from '../core/craft.js';
 import { CURIOS, CURIO_ABOUT, nextChilseok } from '../core/curios.js';
 import { CURIO_HINTS } from '../core/lines.js';
@@ -805,7 +805,8 @@ export function createJournal({ bodies, missions, stories = [], craft = [], onGo
     if (!courses) return;
     // The space facts newest first: core/courses.js keeps them in the order they were made
     // (the user, 2026-12-02: "우주 상식은 최신 것을 가장 위에 배치해").
-    const all = courses.all();
+    // Korean-only space facts (koOnly) are left out in the other languages.
+    const all = courses.all().filter((c) => !c.koOnly || language() === 'ko');
     for (const course of [...all.filter((c) => !c.learn), ...all.filter((c) => c.learn).reverse()]) {
       const list = $(course.learn ? 'journalLessons' : 'journalCourses');
       const li = document.createElement('li');

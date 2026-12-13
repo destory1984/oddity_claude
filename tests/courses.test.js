@@ -731,3 +731,15 @@ test('the dark-forest course: its parts follow one another inside the lap, capti
   assert.ok(DF_MESSAGE.every((row) => row.length === 23));
   assert.equal(DF_MESSAGE.length * 23, 1679);
 });
+
+test('a Korean-only space fact is hidden in the other languages and carries only Korean voices', () => {
+  // The user, 2026-12-14: "앞으로 우주 상식은 한국어로만 개발. 나머지 언어는 개발 중단", "코스는 가려".
+  const koOnly = COURSES.filter((c) => c.koOnly).map((c) => c.id);
+  assert.ok(koOnly.includes('darkEnergy') && koOnly.includes('darkForest'), koOnly.join());
+  for (const c of COURSES.filter((c) => c.koOnly)) {
+    assert.ok(c.learn, c.id);
+    assert.deepEqual(c.rail.voice, ['ko'], c.id);
+  }
+  const journal = fs.readFileSync(new URL('../src/ui/journal.js', import.meta.url), 'utf8');
+  assert.match(journal, /courses\.all\(\)\.filter\(\(c\) => !c\.koOnly \|\| language\(\) === 'ko'\)/);
+});

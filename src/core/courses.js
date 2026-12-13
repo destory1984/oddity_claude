@@ -30,6 +30,8 @@
 // learn: an explainer, listed in the journal under 이야기 → 우주 상식, not with the courses
 //   flown for the view (the user, 2026-11-27: "추천 우주멍 코스에서 우주 상식을 별도의 탭으로
 //   빼자", "그럼 이야기에 넣을까", "그래도 우주멍은 위로 올려. 7개로 해").
+// koOnly: a space fact made in Korean only, hidden from the journal in the other languages
+// (the user, 2026-12-14: "앞으로 우주 상식은 한국어로만 개발. 나머지 언어는 개발 중단", "코스는 가려").
 import { orientationFrom, right, up } from './orientation.js';
 import { GALACTIC_CENTRE, GALACTIC_POLE, GALAXIES, NEBULAE, fromEquatorial } from './sky.js';
 import { outOf, sunFrame } from './startSpots.js';
@@ -873,7 +875,7 @@ export const COURSES = [
   // Why is the universe growing faster and faster? (the user, 2026-12-13: "암흑 에너지에 대해서 우주상식
   // 만들어볼까", "1번 물음에 2번 반전으로 해", "가 제목으로 만들어"; the captions checked twice by GPT and
   // Gemini, assets/codex/darkEnergy), drawn by render/darkEnergyStage.js.
-  { id: 'darkEnergy', learn: true, body: 'earth', lapS: 163.08, rail: { voice: ['ko'], darkEnergy: true, stage: [[-2, 173.08]], latDeg: 0, atKm: 0, sunwardKm: 0, highKm: 2000, rangeKm: 300, cabin: 'assets/tours/none.webp', cabins: [{ at: -100, cabin: 'assets/tours/none.webp', captionY: 76 }], floaters: [], loops: true, startS: -1, fades: [162.98], still: [[-60, 173.08]], phases: [[-1, t('느려질까, 빨라질까')], [28, t('별의 폭발로 재다')], [76, t('암흑 에너지')], [108.2, t('먼 미래의 밤하늘')]], captions: [
+  { id: 'darkEnergy', learn: true, koOnly: true, body: 'earth', lapS: 163.08, rail: { voice: ['ko'], darkEnergy: true, stage: [[-2, 173.08]], latDeg: 0, atKm: 0, sunwardKm: 0, highKm: 2000, rangeKm: 300, cabin: 'assets/tours/none.webp', cabins: [{ at: -100, cabin: 'assets/tours/none.webp', captionY: 76 }], floaters: [], loops: true, startS: -1, fades: [162.98], still: [[-60, 173.08]], phases: [[-1, t('느려질까, 빨라질까')], [28, t('별의 폭발로 재다')], [76, t('암흑 에너지')], [108.2, t('먼 미래의 밤하늘')]], captions: [
     { at: 0, text: t('우주는 커지고 있습니다. 그런데 은하들이 멀어지는 빠르기는 점점 느려지고 있을까요, 빨라지고 있을까요?') },
     { at: 9, text: t('위로 던진 공은 지구의 중력에 끌려 점점 느려집니다. 은하들도 서로를 중력으로 당기니, 우주가 커지는 것도 점점 느려질 거라고 과학자들은 예상했습니다.') },
     { at: 19, text: t('1990년대, 두 연구팀이 얼마나 느려지는지 재 보기로 했습니다. 그것을 알면 우주의 앞날을 알 수 있기 때문입니다.') },
@@ -895,7 +897,7 @@ export const COURSES = [
   // 「삼체」 (the user, 2026-12-14: "삼체가 다음달에 시즌2 발표한데... 여기에서 우주상식 만들어볼거 찾아보자",
   // "근데 전파가 너무 약해서 들을 수 있을까?", "응 대본 써"; the captions checked twice by GPT and Gemini,
   // assets/codex/darkForest), drawn by render/darkForestStage.js.
-  { id: 'darkForest', learn: true, body: 'earth', lapS: 161.65, rail: { voice: ['ko'], darkForest: true, stage: [[-2, 171.65]], latDeg: 0, atKm: 0, sunwardKm: 0, highKm: 2000, rangeKm: 300, cabin: 'assets/tours/none.webp', cabins: [{ at: -100, cabin: 'assets/tours/none.webp', captionY: 76 }], floaters: [], loops: true, startS: -1, fades: [161.55], still: [[-60, 171.65]], phases: [[-1, t('암흑의 숲')], [19.79, t('1974년의 외침')], [69.95, t('누가 들을 수 있을까')], [118.03, t('그 뒤로')]], captions: [
+  { id: 'darkForest', learn: true, koOnly: true, body: 'earth', lapS: 161.65, rail: { voice: ['ko'], darkForest: true, stage: [[-2, 171.65]], latDeg: 0, atKm: 0, sunwardKm: 0, highKm: 2000, rangeKm: 300, cabin: 'assets/tours/none.webp', cabins: [{ at: -100, cabin: 'assets/tours/none.webp', captionY: 76 }], floaters: [], loops: true, startS: -1, fades: [161.55], still: [[-60, 171.65]], phases: [[-1, t('암흑의 숲')], [19.79, t('1974년의 외침')], [69.95, t('누가 들을 수 있을까')], [118.03, t('그 뒤로')]], captions: [
     { at: 0, text: t('소설 「삼체」로 널리 알려진 암흑의 숲이라는 생각이 있습니다. 우주의 문명들은 서로를 경계하는 사냥꾼과 같아서, 위치를 들킨 문명은 공격받을 수 있다는 것입니다.') },
     { at: 10.79, text: t('그러니 살아남으려면 숨을 죽이고, 내가 어디 있는지 절대 알리지 말아야 합니다. 물론 소설 속 이야기이고, 정말 그런지는 아무도 모릅니다.') },
     { at: 19.79, text: t('그런데 인류는 이미 소리를 친 적이 있습니다. 1974년, 푸에르토리코의 아레시보 전파 망원경에서였습니다.') },

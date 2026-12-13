@@ -35,6 +35,7 @@ import { PARTS as SF_PARTS, END as SF_END, KNOTS as SF_KNOTS } from '../src/rend
 import { PARTS as BT_PARTS, END as BT_END, KNOTS as BT_KNOTS } from '../src/render/blackholeTimeStage.js';
 import { PARTS as HS_PARTS, END as HS_END, KNOTS as HS_KNOTS } from '../src/render/holeSightStage.js';
 import { PARTS as DE_PARTS, END as DE_END, KNOTS as DE_KNOTS, SHARES as DE_SHARES } from '../src/render/darkEnergyStage.js';
+import { PARTS as DF_PARTS, END as DF_END, KNOTS as DF_KNOTS, MESSAGE as DF_MESSAGE } from '../src/render/darkForestStage.js';
 import { PARTS as EC_PARTS, END as EC_END, KNOTS as EC_KNOTS, YEARS as EC_YEARS, METHODS as EC_METHODS } from '../src/render/exoCountStage.js';
 import { PARTS as AURORA_PARTS, END as AURORA_END, KNOTS as AURORA_KNOTS, COURSE_END as AURORA_COURSE_END } from '../src/render/auroraColorsStage.js';
 
@@ -50,10 +51,10 @@ const velocity = ({ orientation, slide }) => {
 };
 
 test('twenty-eight rounds, the aurora first, then the one the user was flying, each of a known body', () => {
-  assert.equal(COURSES.length, 55);
+  assert.equal(COURSES.length, 56);
   assert.equal(COURSES[0].id, 'auroraDrift');
   assert.equal(COURSES[1].id, 'earthRound');
-  assert.equal(new Set(COURSES.map((c) => c.id)).size, 55);
+  assert.equal(new Set(COURSES.map((c) => c.id)).size, 56);
   for (const c of COURSES) {
     assert.ok(body(c.body), c.id);
     assert.ok(c.name && c.todo, c.id);
@@ -709,4 +710,24 @@ test('the dark-energy course: its parts follow one another inside the lap, capti
   assert.deepEqual(at, [...at].sort((a, b) => a - b));
   assert.ok(at.at(-1) < c.lapS - 4);
   assert.equal(DE_SHARES.reduce((s, [, n]) => s + n, 0), 100);
+});
+
+test('the dark-forest course: its parts follow one another inside the lap, captions in order, the message is 23 x 73 = 1,679 bits', () => {
+  const c = courseById('darkForest');
+  assert.ok(c.learn);
+  const parts = Object.values(DF_PARTS);
+  parts.forEach(([a, b], i) => {
+    assert.ok(b > a);
+    if (i) assert.equal(a, parts[i - 1][1]);
+  });
+  assert.equal(parts.at(-1)[1], DF_END);
+  assert.equal(DF_KNOTS.at(-1)[1], DF_END);
+  assert.ok(c.lapS >= DF_KNOTS.at(-1)[0]);
+  const at = c.rail.captions.map((x) => x.at);
+  assert.equal(at.length, 16);
+  assert.deepEqual(at, [...at].sort((a, b) => a - b));
+  assert.ok(at.at(-1) < c.lapS - 4);
+  assert.equal(DF_MESSAGE.length, 73);
+  assert.ok(DF_MESSAGE.every((row) => row.length === 23));
+  assert.equal(DF_MESSAGE.length * 23, 1679);
 });

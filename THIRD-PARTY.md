@@ -243,6 +243,7 @@
 | `public/assets/courses/darkEnergy.jpg` | 위 `darkEnergy/skyMerge.webp`의 가운데를 잘라 줄임. | 퍼블릭 도메인(Public domain, NASA 그림). |
 | `public/assets/darkForest/arecibo.webp` | Jeff Hitchcock, 아레시보 전파 망원경의 접시(줄임). https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_(J._Hitchcock)_-_Flickr.jpg | CC BY 2.0 (출처 표시) https://creativecommons.org/licenses/by/2.0/ |
 | `public/assets/darkForest/arecibo2.webp` | Jon Evans, 탑 사이에 매달린 아레시보 망원경의 수신기(줄임). https://commons.wikimedia.org/wiki/File:Arecibo_observatory_(J._Evans)_-_Flickr.jpg | CC BY 2.0 (출처 표시) https://creativecommons.org/licenses/by/2.0/ |
+| `public/assets/darkForest/arecibo3.webp` | H. Schweiker/WIYN and NOAO/AURA/NSF, 2012년 12월 하늘에서 본 아레시보 천문대(Upscayl로 4배 키운 뒤 줄임). https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Aerial_View.jpg | CC BY 4.0 (출처 표시) https://creativecommons.org/licenses/by/4.0/ |
 | `public/assets/darkForest/m13.webp` | NASA, STScI, WikiSky, 허블이 찍은 구상 성단 M13의 가운데(줄임). https://commons.wikimedia.org/wiki/File:Messier_13_Hubble_WikiSky.jpg | 퍼블릭 도메인(Public domain, NASA). |
 | `public/assets/courses/darkForest.jpg` | 위 `darkForest/arecibo.webp`를 잘라 줄임. | CC BY 2.0 (출처 표시: Jeff Hitchcock) https://creativecommons.org/licenses/by/2.0/ |
 | `public/assets/exoCount/trappist.webp` | NASA/JPL-Caltech, 트라피스트-1 행성 일곱 상상화(PIA22093, 줄임). https://commons.wikimedia.org/wiki/File:PIA22093-TRAPPIST-1-PlanetLineup-20180205.jpg | 퍼블릭 도메인(Public domain, NASA/JPL 공개 이미지). |

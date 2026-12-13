@@ -115,7 +115,6 @@ export function createDarkEnergyStage(canvas, { maxDpr = 2 } = {}) {
     used.add(i);
   }
   const WORDS = {
-    drawn: '그림',
     deepfield: '허블 울트라 딥 필드 · 은하 약 1만 개', deepCredit: '사진: NASA, ESA, H. Teplitz, M. Rafelski, A. Koekemoer, R. Windhorst, Z. Levay',
     growing: '우주는 커지고 있다', slower: '점점 느려질까?', faster: '점점 빨라질까?',
     ball: '위로 던진 공', pull: '중력이 끌어당긴다', slows: '점점 느려진다', galaxy: '은하', pullEach: '은하들도 서로 끌어당긴다', expect: '예상: 우주도 점점 느려진다',
@@ -248,7 +247,6 @@ export function createDarkEnergyStage(canvas, { maxDpr = 2 } = {}) {
     frameAlpha = base || 1;
     const swap = (at) => smooth(from + at, from + at + 0.8, T);
     const credit = (c, i, text) => { if (c) label(i, text, c.x + c.w / 2, c.y + c.h - 10 * dpr, 'rgba(255, 255, 255, 0.7)', 9); };
-    const badge = () => label(0, w.drawn, bx + 8 * dpr, by + 10 * dpr, 'rgba(255, 255, 255, 0.8)', 11, 'left', true);
     const gx = W * 0.16, gw = W * 0.74, gy = by + bh * 0.1, gh = bh * 0.7;
     space(W, H);
 
@@ -266,7 +264,6 @@ export function createDarkEnergyStage(canvas, { maxDpr = 2 } = {}) {
       }
     } else if (line === 2) {
       // 2: a ball thrown up slows under gravity; galaxies pull on each other the same way.
-      badge();
       const kB = swap(4.6);
       if (kB < 1) {
         ctx.globalAlpha = base * (1 - kB);
@@ -316,7 +313,6 @@ export function createDarkEnergyStage(canvas, { maxDpr = 2 } = {}) {
       if (T > from + 5.5) label(22, w.dimFar, W / 2, low + step * 2, rgba(GOLD, 1), 15, 'center', true);
     } else if (line === 5) {
       // 5: the light of a far supernova left long ago; far away is long ago.
-      badge();
       const ux = W * 0.14, sx = W * 0.84, cy = midY;
       ball(ux, cy, 12 * dpr, [90, 160, 255]);
       const flash = 0.6 + 0.4 * Math.sin((T - from) * 3);
@@ -425,7 +421,6 @@ export function createDarkEnergyStage(canvas, { maxDpr = 2 } = {}) {
       if (T > from + 5) label(59, w.notSure, W / 2, low + step * 2, 'rgba(255, 255, 255, 0.8)', 12, 'center', true);
     } else if (line === 13) {
       // 13: far galaxies run off faster and faster; past the edge their new light never reaches us.
-      badge();
       const cx = W / 2, cy = midY, Rv = Math.min(W * 0.44, bh * 0.48);
       ring(cx, cy, Rv, CYAN, 0.35, [5, 6]);
       galaxy(cx, cy, 16 * dpr, 0.5, [255, 230, 190]);
@@ -463,7 +458,6 @@ export function createDarkEnergyStage(canvas, { maxDpr = 2 } = {}) {
       ctx.globalAlpha = base;
     } else if (line === 15) {
       // 15: hundreds of billions of years on: its own stars, and no other galaxy anywhere.
-      badge();
       space(W, H, 1.6);
       galaxy(W / 2, midY, Math.min(W * 0.3, bh * 0.5), 0.2, [255, 225, 190], 0.9);
       label(71, w.farFuture, W / 2, by + 14 * dpr, '#ffffff', 13);

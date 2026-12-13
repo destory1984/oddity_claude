@@ -2316,6 +2316,10 @@ ${STORY_MORE[target.id]}` : told) };
   let catWay = null;
   let catTurn = -1;
   const CAT_S = 40;
+  // The station's hum only behind a real window frame: under a flat stage (the empty frame,
+  // every space fact) its band of noise was a hiss under the voice (the user, 2026-12-14:
+  // "우주 상식 들을 때에 화이트 노이즈가 심한데").
+  const humIn = (cabin) => Boolean(cabin) && !cabin.endsWith('/none.webp');
   // cabin: the frame picture's path under the site (core/courses.js rail.cabin), or none.
   function cupolaView(cabin) {
     const on = Boolean(cabin);
@@ -2325,6 +2329,7 @@ ${STORY_MORE[target.id]}` : told) };
       const shown = document.getElementById('cupolaFrame');
       shown.dataset.cabin = cabin;
       shown.src = `${import.meta.env.BASE_URL}${cabin}`;
+      sound.cabinHum(humIn(cabin));
       return;
     }
     cupolaOn = on;
@@ -2344,7 +2349,7 @@ ${STORY_MORE[target.id]}` : told) };
     document.getElementById('cupolaCat').hidden = true;
     catFrom = on ? courseTime + 15 : Infinity;
     if (!on && cupolaClock) { cupolaClock = false; simTime = clockNow(); }
-    sound.cabinHum(on);
+    sound.cabinHum(on && humIn(cabin));
     world.setStorms(on);
     // (The logo and the clock stay up in a cabin too, as in any 우주멍: the user, 2026-11-19,
     // "우주멍처럼 로고, 시간 넣어줘. 우주정거장도".)

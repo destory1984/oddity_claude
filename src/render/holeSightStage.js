@@ -87,7 +87,7 @@ export function createHoleSightStage(canvas, { maxDpr = 2 } = {}) {
     used.add(i);
   }
   const WORDS = {
-    drawn: '그림', ship: '우주선', planet: '밀러 행성', hole: '블랙홀',
+    ship: '우주선', planet: '밀러 행성', hole: '블랙홀',
     shipYears: '우주선: 23년', planetHours: '행성: 3시간 남짓',
     hour: '그곳의 1시간', sevenYears: '지구의 7년', times: '약 6만 배',
     stronger: '중력이 센 곳일수록 시간이 느리다', extreme: '6만 배는 영화가 고른 극단적인 값',
@@ -278,7 +278,6 @@ export function createHoleSightStage(canvas, { maxDpr = 2 } = {}) {
     const base = ctx.globalAlpha;
     frameAlpha = base || 1;
     const S = Math.min(bw, bh) / 230; // drawing scale
-    const badge = () => label(1, w.drawn, bx + 8 * dpr, by + 10 * dpr, 'rgba(255, 255, 255, 0.8)', 11, 'left', true);
     space(W, H);
 
     // The black hole high, the planet near it, the ship far off: lines 1-5, 7-8.
@@ -288,7 +287,6 @@ export function createHoleSightStage(canvas, { maxDpr = 2 } = {}) {
 
     if (line === 105 || line === 106) {
       // 105: inside the hole nothing gets out. 106: the planet is outside; its light climbs out, slowly.
-      badge();
       hole(cx, midY - bh * 0.05, HR * 1.5);
       if (line === 105) {
         // A light ray inside the shadow, curling back in.
@@ -308,7 +306,6 @@ export function createHoleSightStage(canvas, { maxDpr = 2 } = {}) {
         if (u > 0.45) label(173, w.escapes, cx, low + step, '#ffffff', 14, 'center', true);
       }
     } else if (line === 1 || line === 4) {
-      badge();
       hole(HX, HY, HR); planet(PX, PY, PR); ship(SX, SY, S * 0.9);
       label(10, w.hole, HX, HY - HR * 2.3, 'rgba(255, 220, 170, 0.9)', 11);
       label(11, w.planet, PX - PR * 1.8, PY + PR + 12 * dpr, rgba(CYAN, 1), 12);
@@ -332,7 +329,6 @@ export function createHoleSightStage(canvas, { maxDpr = 2 } = {}) {
       label(22, '=', cx, midY, '#ffffff', 22);
       if (u > 0.4) label(23, w.times, cx, low, rgba(GOLD, 1), 18, 'center', true);
     } else if (line === 3) {
-      badge();
       hole(cx, midY, HR * 1.2);
       // Clocks slower nearer the hole.
       [[2.6, 1], [4.2, 0.35], [6.2, 0.12]].forEach(([d, sp], i) => {
@@ -343,7 +339,6 @@ export function createHoleSightStage(canvas, { maxDpr = 2 } = {}) {
       if (u > 0.45) label(31, w.extreme, cx, low + step, rgba(GOLD, 1), 13, 'center', true);
     } else if (line === 5 || line === 8) {
       // 5: the lander slows, reddens and fades on its way down. 8: twenty-three years on, it climbs back.
-      badge();
       hole(HX, HY, HR * 0.8, 0.9); planet(PX, PY + HR * 0.8, PR * 1.6); ship(SX, SY, S * 0.9);
       const p0 = [SX + 8 * dpr, SY - 14 * dpr], p1 = [PX - PR * 0.3, PY + HR * 0.8 - PR * 1.9];
       let k, red, alpha;
@@ -357,7 +352,6 @@ export function createHoleSightStage(canvas, { maxDpr = 2 } = {}) {
       } else label(42, w.back, cx, low, rgba(GOLD, 1), 14, 'center', true);
     } else if (line === 6) {
       // Two people on the shallow sea, frozen; then grey: not even seen.
-      badge();
       const sea = midY + bh * 0.18;
       ctx.fillStyle = rgba(SEA, 0.5); ctx.fillRect(bx, sea, bw, by + bh - sea);
       const g = smooth(0.62, 0.8, u), col = mix([235, 240, 245], [40, 42, 50], g);
@@ -426,7 +420,6 @@ export function createHoleSightStage(canvas, { maxDpr = 2 } = {}) {
       }
     } else if (line === 12) {
       // The ticking wave climbing out, stretched on its way up.
-      badge();
       planet(cx, by + bh * 0.88, 30 * S);
       ctx.save(); ctx.translate(cx, by + bh * 0.8); ctx.rotate(-Math.PI / 2);
       wave(0, bh * 0.72, 0, 12 * S, 10 * S, CYAN, -(T - from) * 4, 1, 10 * S + 70 * S * smooth(from + 2, from + 6, T));
@@ -442,7 +435,6 @@ export function createHoleSightStage(canvas, { maxDpr = 2 } = {}) {
       label(141, w.sparse, bx, y2 - 22 * dpr, rgba(RED, 1), 12, 'left');
     } else if (line === 15) {
       // The planet as a black shadow against the hole's glow.
-      badge();
       hole(cx + bw * 0.1, midY - bh * 0.05, HR * 1.4);
       const d = smooth(from + 0.5, from + 3.5, T);
       planet(cx - bw * 0.12, midY + bh * 0.05, 30 * S, d);
@@ -481,7 +473,6 @@ export function createHoleSightStage(canvas, { maxDpr = 2 } = {}) {
       }
     } else if (line === 20) {
       // On the planet: shallow sea, a big wave, the hole in the sky, rays raining down.
-      badge();
       const sea = by + bh * 0.72;
       hole(cx + bw * 0.15, by + bh * 0.25, HR * 1.1);
       ctx.fillStyle = rgba(SEA, 0.55); ctx.fillRect(bx, sea, bw, by + bh - sea);
@@ -497,7 +488,6 @@ export function createHoleSightStage(canvas, { maxDpr = 2 } = {}) {
       if (u > 0.5) label(201, w.notShown, cx, low + step, '#ffffff', 13, 'center', true);
     } else if (line === 201) {
       // 5: the hole spins near its limit; the planet whirls round it at about half light speed.
-      badge();
       const hy = midY - bh * 0.02, R = HR * 1.5;
       hole(cx, hy, R);
       ctx.save(); ctx.strokeStyle = 'rgba(255, 220, 160, 0.5)'; ctx.lineWidth = 2 * dpr;
@@ -510,7 +500,6 @@ export function createHoleSightStage(canvas, { maxDpr = 2 } = {}) {
       if (u > 0.4) label(221, w.halfLight, cx, low + step, rgba(CYAN, 1), 14, 'center', true);
     } else if (line === 202) {
       // 6: a thin bright arc at the shadow's edge; a light path winding round the hole before leaving.
-      badge();
       const hy = midY - bh * 0.02, R = HR * 1.7;
       hole(cx, hy, R);
       const k = smooth(from + 0.5, from + 5, T);
@@ -523,7 +512,6 @@ export function createHoleSightStage(canvas, { maxDpr = 2 } = {}) {
       label(223, w.wound, cx, low, '#ffffff', 14, 'center', true);
     } else if (line === 203) {
       // 7: the colour leaving the planet and the colour arriving: nearly the same.
-      badge();
       const y = midY - bh * 0.05, x0 = bx + bw * 0.2, x1 = bx + bw * 0.8, r = 26 * S;
       planet(x0, y, r);
       ship(x1, y, S * 1.1);

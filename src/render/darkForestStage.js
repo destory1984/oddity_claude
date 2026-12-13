@@ -6,7 +6,7 @@
 // sent once, for under three minutes, on one channel, in one narrow direction: whoever hears it must be
 // listening at that moment. A reply from M13 would take about 50,000 years.
 // Real photos (credited in THIRD-PARTY.md): the Arecibo telescope (Jeff Hitchcock and Jon Evans, Flickr,
-// CC BY 2.0), the middle of M13 (NASA, STScI, WikiSky, public domain). The message itself is drawn
+// CC BY 2.0; from the air, H. Schweiker/WIYN and NOAO/AURA/NSF, CC BY 4.0), the middle of M13 (NASA, STScI, WikiSky, public domain). The message itself is drawn
 // here from its 1,679 bits (23 columns by 73 rows), the colours this stage's own.
 //   forest:  the dark forest of the novel; hide, never tell where you are.
 //   shout:   Arecibo 1974; a narrow, strong beam; the picture; Earth raised; the target M13.
@@ -24,19 +24,19 @@ export const END = 144;
 // The course's seconds → the stage's own (one line every 9 s until 하린 reads them). [course, stage]
 export const KNOTS = [
   [0, 0],
-  [10.12, 9],
-  [28.12, 27],
-  [37.98, 36],
-  [51.28, 45],
-  [69.28, 63],
-  [79.65, 72],
-  [90.34, 81],
-  [99.34, 90],
-  [108.36, 99],
-  [126.36, 117],
-  [136.43, 126],
-  [145.98, 135],
-  [160.98, END],
+  [10.79, 9],
+  [28.79, 27],
+  [38.65, 36],
+  [51.95, 45],
+  [69.95, 63],
+  [80.32, 72],
+  [91.01, 81],
+  [100.01, 90],
+  [109.03, 99],
+  [127.03, 117],
+  [137.1, 126],
+  [146.65, 135],
+  [161.65, END],
 ];
 export const COURSE_END = KNOTS.at(-1)[0];
 function stageTime(t) {
@@ -146,7 +146,7 @@ export function createDarkForestStage(canvas, { maxDpr = 2 } = {}) {
   resize();
 
   const art = {};
-  for (const name of ['arecibo', 'arecibo2', 'm13']) {
+  for (const name of ['arecibo', 'arecibo2', 'arecibo3', 'm13']) {
     const img = new Image();
     img.onload = () => { art[name] = img; };
     img.src = `${base}assets/darkForest/${name}.webp`;
@@ -189,7 +189,6 @@ export function createDarkForestStage(canvas, { maxDpr = 2 } = {}) {
     used.add(i);
   }
   const WORDS = {
-    drawn: '그림',
     novel: '소설 「삼체」 · 암흑의 숲', forestIs: '우주 = 어두운 숲', hunters: '문명 = 서로를 경계하는 사냥꾼', found: '위치를 들키면 공격받을 수 있다',
     hide: '숨을 죽여라', dontTell: '어디 있는지 절대 알리지 마라', onlyNovel: '소설 속 이야기 · 정말인지는 아무도 모른다',
     arecibo: '아레시보 전파 망원경 · 푸에르토리코', areciboCredit: '사진: Jeff Hitchcock (CC BY 2.0)', y1974: '1974년', shouted: '인류는 이미 소리쳤다',
@@ -202,7 +201,7 @@ export function createDarkForestStage(canvas, { maxDpr = 2 } = {}) {
     oneChannel: '채널도 하나뿐', tuned: '마침 그 채널을 맞춰야 들린다',
     moves: 'M13도 은하를 돌며 움직인다', aimed: '처음 겨냥한 곳', later: '2만 5천 년 뒤', shifted: '자리가 조금 달라져 있다',
     leak: 'TV · 라디오 전파는 사방으로 샌다', weaker: '퍼질수록 약해진다', hardFar: '멀리서는 아주 큰 망원경으로도 잡기 어렵다',
-    arecibo2: '아레시보 망원경', arecibo2Credit: '사진: Jon Evans (CC BY 2.0)', ceremony: '새로 고친 망원경의 기념 행사', notReply: '답장을 받으려던 것이 아니었다',
+    arecibo2: '아레시보 망원경', arecibo2Credit: '사진: Jon Evans (CC BY 2.0)', arecibo3Credit: '사진: H. Schweiker/WIYN, NOAO/AURA/NSF (CC BY 4.0)', ceremony: '성능을 크게 높인 망원경의 기념식', notReply: '답장을 받으려던 것이 아니었다',
     y2008: '2008년 · 과자 광고 한 편', radar: '노르웨이 스발바르의 레이더', dipper: '큰곰자리', farStar: '약 46광년 떨어진 별',
     shortShout: '3분도 안 되게 · 한 채널 · 좁은 한 방향', inForest: '어두운 숲에서 몇 번 외친 셈',
     chance: '들었을 가능성: 아주 작다', go: '가는 데 2만 5천 년', back: '돌아오는 데 2만 5천 년', reply: 'M13에서 답장이 온다면: 약 5만 년 뒤',
@@ -329,13 +328,11 @@ export function createDarkForestStage(canvas, { maxDpr = 2 } = {}) {
     const base = ctx.globalAlpha;
     frameAlpha = base || 1;
     const credit = (c, i, text) => { if (c) label(i, text, c.x + c.w / 2, c.y + c.h - 10 * dpr, 'rgba(255, 255, 255, 0.7)', 9); };
-    const badge = () => label(0, w.drawn, bx + 8 * dpr, by + 10 * dpr, 'rgba(255, 255, 255, 0.8)', 11, 'left', true);
     space(W, H);
 
     if (line === 1 || line === 2) {
       // 1: the novel's dark forest: civilizations are hunters who watch each other; found means attacked.
       // 2: so hold your breath and never tell where you are; only a novel, nobody knows.
-      badge();
       forest(W, by + bh * 0.15, by + bh, T, line === 1 ? 1 : 1 - 0.7 * smooth(from + 1, from + 4, T));
       if (line === 2) {
         // A small light in the forest that goes out.
@@ -361,30 +358,36 @@ export function createDarkForestStage(canvas, { maxDpr = 2 } = {}) {
       if (t > 3.5) label(11, w.shouted, W / 2, low + step * 2, rgba(RED, 1), 16, 'center', true);
     } else if (line === 4) {
       // 4: a dish over 300 m across gathered the waves into one narrow beam; among the strongest sent.
-      badge();
-      const gx = W / 2, gy = by + bh * 0.88, dw = Math.min(W * 0.6, bh * 0.7);
-      dish(gx, gy - dw * 0.22, dw);
-      const k = smooth(from + 1, from + 5, T);
-      const reach = (gy - by) * 0.95 * k;
-      ctx.save();
-      const g = ctx.createLinearGradient(0, gy, 0, gy - reach);
-      g.addColorStop(0, rgba(CYAN, 0.55)); g.addColorStop(1, rgba(CYAN, 0.1));
-      ctx.fillStyle = g;
-      ctx.beginPath(); ctx.moveTo(gx - dw * 0.05, gy - dw * 0.3); ctx.lineTo(gx + dw * 0.05, gy - dw * 0.3); ctx.lineTo(gx + dw * 0.02, gy - reach); ctx.lineTo(gx - dw * 0.02, gy - reach); ctx.closePath(); ctx.fill();
-      ctx.restore();
-      for (let i = 0; i < 5; i++) {
-        const p = ((t * 0.4 + i / 5) % 1) * k;
-        const yy = gy - dw * 0.3 - (reach - dw * 0.3) * p;
-        ctx.save(); ctx.strokeStyle = rgba(CYAN, 0.8 * (1 - p)); ctx.lineWidth = 2 * dpr;
-        ctx.beginPath(); ctx.moveTo(gx - 12 * dpr, yy); ctx.quadraticCurveTo(gx, yy - 6 * dpr, gx + 12 * dpr, yy); ctx.stroke(); ctx.restore();
+      // The dish from the air (H. Schweiker/WIYN and NOAO/AURA/NSF, CC BY 4.0, upscaled 4x;
+      // the user, 2026-12-14: "그림은 3번"), the beam drawn rising from its middle.
+      const c = card(art.arecibo3, bx, by, bw, bh, 1, zoom, 0.48, 0.5);
+      credit(c, 62, w.arecibo3Credit);
+      if (c) {
+        const [gx, gy] = c.at(0.48, 0.5);
+        const k = smooth(from + 1, from + 5, T);
+        // Out of the photo and on up into the sky above it.
+        const reach = (gy - Math.max(by * 0.5, c.y - 70 * dpr)) * k;
+        const half = c.w * 0.025;
+        ctx.save();
+        const g = ctx.createLinearGradient(0, gy, 0, gy - reach);
+        g.addColorStop(0, rgba(CYAN, 0.6)); g.addColorStop(1, rgba(CYAN, 0.12));
+        ctx.fillStyle = g;
+        ctx.beginPath(); ctx.moveTo(gx - half, gy); ctx.lineTo(gx + half, gy); ctx.lineTo(gx + half * 0.4, gy - reach); ctx.lineTo(gx - half * 0.4, gy - reach); ctx.closePath(); ctx.fill();
+        for (let i = 0; i < 5; i++) {
+          const p = ((t * 0.4 + i / 5) % 1) * k;
+          const yy = gy - reach * p;
+          ctx.strokeStyle = rgba(CYAN, 0.85 * (1 - p)); ctx.lineWidth = 2 * dpr;
+          ctx.beginPath(); ctx.moveTo(gx - 12 * dpr, yy); ctx.quadraticCurveTo(gx, yy - 6 * dpr, gx + 12 * dpr, yy); ctx.stroke();
+        }
+        ctx.restore();
+        const [lx, ly] = c.at(0.24, 0.72);
+        label(12, w.dish, lx, ly, '#ffffff', 12, 'center', true);
       }
-      label(12, w.dish, gx, gy + 12 * dpr, '#ffffff', 12);
       label(13, w.beam, W / 2, low, rgba(CYAN, 1), 14, 'center', true);
       if (t > 4.5) label(14, w.strong, W / 2, low + step, rgba(GOLD, 1), 13, 'center', true);
     } else if (line === 5 || line === 6) {
       // 5: the message: 1,679 bits drawn as a picture: numbers, elements, DNA, a person, the solar system, the telescope.
       // 6: in the solar system row Earth alone is raised: we live here.
-      badge();
       const s = Math.min(bh / 73, (W * 0.34) / 23);
       const mx = W * 0.3 - (23 * s) / 2, my = midY - (73 * s) / 2;
       const focusSolar = line === 6 ? (r) => r >= 56 && r <= 59 : null;
@@ -416,7 +419,6 @@ export function createDarkForestStage(canvas, { maxDpr = 2 } = {}) {
       if (t > 3.5) label(29, w.m13Stars, W / 2, low + step, rgba(GOLD, 1), 14, 'center', true);
     } else if (line === 8) {
       // 8: with a very large dish, listening at the right time and place, it could be caught far off.
-      badge();
       const ex = W * 0.15, mx = W * 0.85, y = midY;
       ball(ex, y, 10 * dpr, [90, 160, 255]);
       star(mx, y, 5 * dpr, [255, 235, 200]);
@@ -434,7 +436,6 @@ export function createDarkForestStage(canvas, { maxDpr = 2 } = {}) {
       if (t > 4) label(34, w.farEnough, W / 2, low + step, rgba(GOLD, 1), 14, 'center', true);
     } else if (line === 9) {
       // 9: sent once, for under three minutes: the listener must face Earth just as it passes.
-      badge();
       const x0 = W * 0.08, x1 = W * 0.92, y = midY;
       ctx.save(); ctx.strokeStyle = 'rgba(255, 255, 255, 0.25)'; ctx.lineWidth = 1.5 * dpr; ctx.beginPath(); ctx.moveTo(x0, y); ctx.lineTo(x1, y); ctx.stroke(); ctx.restore();
       // The short shell of the message running along the path.
@@ -449,7 +450,6 @@ export function createDarkForestStage(canvas, { maxDpr = 2 } = {}) {
       if (t > 3) label(37, w.mustListen, W / 2, low + step, rgba(GOLD, 1), 14, 'center', true);
     } else if (line === 10) {
       // 10: one channel only: tuned to it, or nothing.
-      badge();
       const x0 = W * 0.1, x1 = W * 0.9, y = midY;
       const lit = 27;
       dial.forEach((i) => {
@@ -465,7 +465,6 @@ export function createDarkForestStage(canvas, { maxDpr = 2 } = {}) {
       if (t > 3) label(39, w.tuned, W / 2, low + step, rgba(GOLD, 1), 14, 'center', true);
     } else if (line === 11) {
       // 11: M13 moves around the galaxy too: in 25,000 years it sits a little off the first aim.
-      badge();
       const cx = W * 0.55, cy = midY;
       ring(cx, cy, 6 * dpr, CYAN, 0.9, [3, 3]);
       label(40, w.aimed, cx, cy - 18 * dpr, rgba(CYAN, 1), 11);
@@ -479,7 +478,6 @@ export function createDarkForestStage(canvas, { maxDpr = 2 } = {}) {
       if (t > 4) label(43, `${w.later}: ${w.shifted}`, W / 2, low + step, rgba(GOLD, 1), 13, 'center', true);
     } else if (line === 12) {
       // 12: leaking TV and radio spread every way and weaken: hard to catch from far off.
-      badge();
       const cx = W / 2, cy = midY, R = Math.min(W * 0.45, bh * 0.5);
       ball(cx, cy, 12 * dpr, [90, 160, 255]);
       for (let i = 0; i < 6; i++) {
@@ -497,7 +495,6 @@ export function createDarkForestStage(canvas, { maxDpr = 2 } = {}) {
       if (t > 3) label(49, w.notReply, W / 2, low + step, rgba(GOLD, 1), 14, 'center', true);
     } else if (line === 14) {
       // 14: in 2008 a snack advert, from a radar in Svalbard, Norway, to a star in Ursa Major, about 46 light years off.
-      badge();
       // The Big Dipper (its seven bright stars, roughly as seen), the target beside it.
       const dip = [[0.18, 0.3], [0.3, 0.28], [0.4, 0.36], [0.5, 0.42], [0.55, 0.6], [0.72, 0.6], [0.74, 0.42]];
       const ox = W * 0.12, oy = by + bh * 0.02, sx = W * 0.78, sy = bh * 0.75;
@@ -518,7 +515,6 @@ export function createDarkForestStage(canvas, { maxDpr = 2 } = {}) {
       label(53, w.y2008, W / 2, low, '#ffffff', 14, 'center', true);
     } else if (line === 15) {
       // 15: a few shouts in the dark forest; even Arecibo's: under three minutes, one channel, one narrow way.
-      badge();
       forest(W, by + bh * 0.15, by + bh, T);
       const k = smooth(from + 1, from + 1.6, T) * (1 - smooth(from + 2.6, from + 3.2, T));
       if (k > 0) {
@@ -529,7 +525,6 @@ export function createDarkForestStage(canvas, { maxDpr = 2 } = {}) {
       if (t > 3.5) label(55, w.shortShout, W / 2, low + step, rgba(GOLD, 1), 13, 'center', true);
     } else if (line === 16) {
       // 16: hardly anyone heard; a reply from M13 would take about 50,000 years.
-      badge();
       const ex = W * 0.14, mx = W * 0.86, y = midY;
       ball(ex, y, 10 * dpr, [90, 160, 255]);
       star(mx, y, 5 * dpr, [255, 235, 200]);

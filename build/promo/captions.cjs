@@ -298,6 +298,7 @@ const MORE_TITLES = {
   exoCount: { ko: '외계 행성 사진\n<em>다 그림</em>이었다?', en: 'Exoplanet Photos:\n<em>All Imagined</em>?', ja: '系外惑星の写真\n<em>全部絵</em>だった？', zh: '系外行星照片\n<em>全是画的</em>？' },
   millerHeat: { ko: '인터스텔라 밀러 행성\n실제라면 <em>900도</em>?', en: "Interstellar's Miller's Planet:\nReally <em>900 °C</em>?", ja: 'インターステラーのミラーの惑星\n本当は<em>900度</em>？', zh: '《星际穿越》米勒星球\n真实会是<em>900度</em>？' },
   millerSight: { ko: '인터스텔라 밀러 행성\n<em>우주선에서 보면</em>?' },
+  marsSpoon: { ko: '화성에서 찍힌 <em>숟가락</em>\n실제 크기는?', en: 'A <em>Spoon</em> on Mars:\nHow Big Is It?', ja: '火星で撮られた<em>スプーン</em>\n本当の大きさは？', zh: '火星上拍到的<em>勺子</em>\n实际有多大？' },
   romanFirst: { ko: '제임스 웹 사진이\n<em>여기선 점 하나?</em>', en: "Webb's Photo\n<em>Just a Speck Here?</em>", ja: 'ウェッブの名写真が\n<em>ここでは点ひとつ？</em>', zh: '韦布的名照\n<em>在这里只是一个点？</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {
@@ -306,6 +307,11 @@ for (const [name, titles] of Object.entries(MORE_TITLES)) {
     TOUR[lang] ??= {};
     TOUR[lang][`${name}-1-1`] = titles[lang];
     lines.slice(0, -1).forEach(([, show], i) => { TOUR[lang][`${name}-1-${i + 2}`] = show; });
+    // (A Short whose joke is the last row of a caption (<name>-lines.json "joke": { line, at }) has
+    // that caption once more without the row, shown till the joke is read: the user, 2026-12-14,
+    // of millerSight's "망원경 말고 책을…" on screen before the words: "millerSight 고쳐".)
+    const joke = JSON.parse(fs.readFileSync(path.join(__dirname, `${name}-lines.json`), 'utf8')).joke;
+    if (joke?.at?.[lang] !== undefined) TOUR[lang][`${name}-1-${joke.line + 1}a`] = lines[joke.line - 1][1].split('\n').slice(0, -1).join('\n');
     TOUR[lang][`end-${name}`] = { ...(TOUR[lang]['end-orbits'] ?? FIRST[lang].end), lead: lines.at(-1)[1], note: '' };
   }
 }

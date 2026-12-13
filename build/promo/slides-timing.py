@@ -42,6 +42,11 @@ def main(name, lang):
         t0 = end
     end_s = round(0.5 + lines[N] + 1.2, 1)
     out = {'films': films, 'spans': [[0.2, TITLE - 0.1]] + spans, 'voice': starts + [round(t0 + 0.5, 2)], 'shot': round(t0 - 0.1, 2), 'end': end_s}
+    # (The joke's row of its caption comes up as the joke is read: spec "joke": { line, at: {lang: s} },
+    # at = seconds into that line's mp3; tour.py shows <name>-1-<line + 1>a.png till then.)
+    joke = spec.get('joke')
+    if joke and lang in joke.get('at', {}):
+        out['joke'] = [joke['line'] + 1, round(starts[joke['line'] - 1] + joke['at'][lang], 2)]
     json.dump(out, open(os.path.join(ROOT, lang, f'{name}-timing.json'), 'w', encoding='utf-8'))
     print(name, lang, f'{t0:.1f} s', films)
     if t0 > 60:

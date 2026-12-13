@@ -1,5 +1,5 @@
 {
- "_": "Short millerSight: seen from the ship, the people on Miller's planet are only a thin streak of light at the black hole's shadow, nearly its own colour, 17 hours to each of their seconds, tens of thousands of times dimmer, their 3 hours leaking out over 23 years. The question of the 우주 상식 course holeSight (src/core/courses.js). The user, 2026-12-13: \"포인트가 달라졌네\", \"이것도 만들고 저것도 만들자\". GPT-checked (sight-check1, 2), then GPT AND Gemini on the logic after the user's \"거의 안 보이는거 아니었음?\" (sight-check3 → 6; the user: \"ㅇㅇ 둘 다 해\"). Read in the 하린 voice. The last line is the end card (not read: tour.py END_CARD = False).",
+ "_": "Short millerSight: seen from the ship, the people on Miller's planet are only a thin streak of light at the black hole's shadow, nearly its own colour, 17 hours to each of their seconds, tens of thousands of times dimmer, their 3 hours leaking out over 23 years. The question of the 우주 상식 course holeSight (src/core/courses.js). The user, 2026-12-13: \"포인트가 달라졌네\", \"이것도 만들고 저것도 만들자\". GPT-checked (sight-check1, 2), then GPT AND Gemini on the logic after the user's \"거의 안 보이는거 아니었음?\" (sight-check3 → 6; the user: \"ㅇㅇ 둘 다 해\"). Read in the 하린 voice. The last line is the end card (not read: tour.py END_CARD = False). Line 8 ends on the one joke, read by 이본 after 0.4 s (the user, 2026-12-14: \"millerSight도 유머 코드 하나 넣어봐\", \"응 그걸로 해\"; GPT and Gemini both chose it, sight-joke1).",
  "ko": [
   [
    "인터스텔라의 밀러 행성. 블랙홀 곁이라, 1시간이 지구의 7년입니다.",
@@ -30,12 +30,18 @@
    "3시간 남짓의 빛이\n<em>23년</em>에 걸쳐"
   ],
   [
-   "결국 사람의 모습은 분간할 수 없습니다. 행성 전체가, 그림자 가장자리의 희미한 빛줄기 하나일 뿐입니다.",
-   "사람은\n<em>분간할 수 없다</em>"
+   "결국 사람의 모습은 분간할 수 없습니다. 행성 전체가, 그림자 가장자리의 희미한 빛줄기 하나일 뿐입니다. 그러니 우주선에 남는 분은, 망원경 말고 두꺼운 책을 챙기세요.",
+   "사람은 <em>분간할 수 없다</em>\n망원경 말고 책을…"
   ],
   [
    "우주 상식은 게임 스페이스 오디티에서 만나 보세요.",
    "게임에서 만나 보세요"
   ]
- ]
+ ],
+ "joke": {
+  "line": 8,
+  "at": {
+   "ko": 7.1
+  }
+ }
 }

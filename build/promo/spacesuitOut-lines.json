@@ -1,5 +1,5 @@
 {
- "_": "우주복 없이 나가면 터질까 (assets/codex/spacesuitShort/check1-2; the user, 2026-12-09: \"그대로 만들어\") Lines shortened to fit 60 s in Japanese, checked by GPT (assets/codex/spacesuitShort/check3-answer.md). 2026-12-11: line 5 shortened and line 6 added, the lungs as an oxygen store that empties in space (the user: \"그 문장 넣어서 다시 만들어\"; GPT check assets/codex/spacesuitShort/check4). Line 4 (no instant freezing) taken out and the LeBlanc line shortened to keep Korean under 50 s (the user: \"4번 빼고 9번 줄여\"). 2026-12-12: lines 4-7 rewritten (the user: \"숨을 다 내쉬고나서도 15초 넘게 버티잖아\"): on Earth the air left after breathing out still holds oxygen; in a vacuum it escapes and the lungs pull oxygen out of the blood; the old breath-holding line back as line 6 (GPT check assets/codex/spacesuitShort/check9). 2026-12-13: line 7 added, the plane that loses pressure and the oxygen mask you put on first (the user asked for a choking example; I said a plane is safer for YouTube and the same cause; \"응 그렇게 해\"); en 2, 4 and ja 2, 8 shortened to keep 60 s. GPT check10.",
+ "_": "우주복 없이 나가면 터질까 (assets/codex/spacesuitShort/check1-2; the user, 2026-12-09: \"그대로 만들어\") Lines shortened to fit 60 s in Japanese, checked by GPT (assets/codex/spacesuitShort/check3-answer.md). 2026-12-11: line 5 shortened and line 6 added, the lungs as an oxygen store that empties in space (the user: \"그 문장 넣어서 다시 만들어\"; GPT check assets/codex/spacesuitShort/check4). Line 4 (no instant freezing) taken out and the LeBlanc line shortened to keep Korean under 50 s (the user: \"4번 빼고 9번 줄여\"). 2026-12-12: lines 4-7 rewritten (the user: \"숨을 다 내쉬고나서도 15초 넘게 버티잖아\"): on Earth the air left after breathing out still holds oxygen; in a vacuum it escapes and the lungs pull oxygen out of the blood; the old breath-holding line back as line 6 (GPT check assets/codex/spacesuitShort/check9). 2026-12-13: line 7 added, the plane that loses pressure and the oxygen mask you put on first (the user asked for a choking example; I said a plane is safer for YouTube and the same cause; \"응 그렇게 해\"); en 2, 4 and ja 2, 8 shortened to keep 60 s. GPT check10. Joke added 2026-12-14 at the end of line 10, read by 이본 (the user: \"유머 코드 하나씩 넣고\", \"유머 코드는 길면 재미없어\"); its caption is unchanged.",
  "ko": [
   [
    "우주복 없이 우주로 나가면, 영화처럼 몸이 터질까요?",
@@ -38,7 +38,7 @@
    "27초 만에\n<em>의식을 되찾다</em>"
   ],
   [
-   "우주에서 무서운 건 폭발이 아니라, 순식간에 닥치는 산소 부족입니다.",
+   "우주에서 무서운 건 폭발이 아니라, 순식간에 닥치는 산소 부족입니다. 그러니 우주에서 숨 참기 대회는 하지 마세요.",
    "무서운 건\n<em>산소 부족</em>"
   ],
   [
@@ -84,7 +84,7 @@
    "Awake Again\n<em>After 27 Seconds</em>"
   ],
   [
-   "What's scary in space isn't exploding. It's how fast the oxygen runs out.",
+   "What's scary in space isn't exploding. It's how fast the oxygen runs out. So, no breath-holding contests in space.",
    "The Danger\n<em>Is No Oxygen</em>"
   ],
   [
@@ -130,7 +130,7 @@
    "27秒で\n<em>意識が戻る</em>"
   ],
   [
-   "宇宙で怖いのは破裂ではなく、あっという間に来る酸素不足です。",
+   "宇宙で怖いのは破裂ではなく、あっという間に来る酸素不足です。だから宇宙で息止め大会はやめましょう。",
    "怖いのは\n<em>酸素不足</em>"
   ],
   [
@@ -176,12 +176,16 @@
    "约27秒后\n<em>恢复意识</em>"
   ],
   [
-   "太空里可怕的不是爆开，而是转眼就来的缺氧。",
+   "太空里可怕的不是爆开，而是转眼就来的缺氧。所以在太空，别比赛憋气。",
    "可怕的是\n<em>缺氧</em>"
   ],
   [
    "宇航服的故事，来游戏《Space Oddity》里看看吧。",
    "来游戏里看看吧"
   ]
- ]
+ ],
+ "joke": {
+  "line": 10,
+  "at": {}
+ }
 }

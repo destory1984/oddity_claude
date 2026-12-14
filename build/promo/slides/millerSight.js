@@ -21,6 +21,9 @@ const WORDS = {
     stay: '행성의 3시간 남짓', leak: '23년에 걸쳐', yearUnit: '년',
     answer: '행성 전체가 희미한 빛줄기 하나',
   },
+  en: { m87: 'M87 black hole · real photo', m87Credit: 'Photo: EHT Collaboration (CC BY 4.0)', drawn: 'Drawing', hour: '1 hour on the planet', years: '7 years on Earth', ship: 'Ship', planet: "Miller's planet", streak: "A streak at the shadow's edge", wound: 'Light wound round several times', reddened: 'Turned red?', same: 'Colour almost the same', second: '1 second on the planet', hours17: '17 hours on the ship', dim: 'Tens of thousands of times dimmer', stay: 'Just over 3 hours on the planet', leak: 'over 23 years', yearUnit: ' yr', answer: 'The whole planet: one faint streak' },
+  ja: { m87: 'M87ブラックホール・本物の写真', m87Credit: '写真：EHT Collaboration（CC BY 4.0）', drawn: 'イラスト', hour: '惑星の1時間', years: '地球の7年', ship: '宇宙船', planet: 'ミラーの惑星', streak: '影のふちの光の筋', wound: '何周も回って出た光', reddened: '赤くなった光？', same: '色はほとんどそのまま', second: '惑星の1秒', hours17: '宇宙船では17時間', dim: '数万分の1の明るさ', stay: '惑星の3時間あまり', leak: '23年かけて', yearUnit: '年', answer: '惑星全体がかすかな光の筋ひとつ' },
+  zh: { m87: 'M87黑洞 · 真实照片', m87Credit: '照片：EHT Collaboration（CC BY 4.0）', drawn: '示意图', hour: '行星上的1小时', years: '地球上的7年', ship: '飞船', planet: '米勒星球', streak: '阴影边缘的细光', wound: '绕了好几圈的光', reddened: '变红的光？', same: '颜色几乎不变', second: '行星上的1秒', hours17: '飞船上的17小时', dim: '暗了几万倍', stay: '行星上3个多小时', leak: '分23年到达', yearUnit: '年', answer: '整颗行星只是一道微弱的光' },
 };
 const w = WORDS[lang] ?? WORDS.ko;
 const T = (str, x, y, o = {}) => text(str, x, y, { ...o, size: (o.size ?? 14) * 1.35 });

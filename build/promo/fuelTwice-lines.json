@@ -1,5 +1,5 @@
 {
- "_": "Short scopeFuel: Webb and Roman left with fuel for ten years and now have fuel for more than twenty (the user, 2026-12-10: \"이본 목소리로 만들어\"), from the space fact scopeFuel (src/render/scopeFuelStage.js); facts from NASA (Webb's fuel, 2021-12-29; Roman's fuel, 2026-09-14), checked by GPT (assets/promo/scopeFuel). Read in the 이본 voice. The last line is the end card, not read.",
+ "_": "Short scopeFuel: Webb and Roman left with fuel for ten years and now have fuel for more than twenty (the user, 2026-12-10: \"이본 목소리로 만들어\"), from the space fact scopeFuel (src/render/scopeFuelStage.js); facts from NASA (Webb's fuel, 2021-12-29; Roman's fuel, 2026-09-14), checked by GPT (assets/promo/scopeFuel). Read in the 이본 voice. The last line is the end card, not read. Joke added 2026-12-14 at the end of line 8, read by 이본 (the user: \"유머 코드 하나씩 넣고\", \"유머 코드는 길면 재미없어\"); its caption is unchanged.",
  "ko": [
   [
    "NASA가 이끄는 망원경 둘이, 10년 쓸 연료를 싣고 가서 20년 넘게 관측할 수 있을 만큼의 연료를 남겼습니다.",
@@ -30,7 +30,7 @@
    "200kg → <em>18kg</em>"
   ],
   [
-   "로먼도 연료로는 22년 넘게 관측할 수 있을 것으로 봅니다. 장비가 버텨 준다면요.",
+   "로먼도 연료로는 22년 넘게 관측할 수 있을 것으로 봅니다. 장비가 버텨 준다면요. 연비의 비결은, 잘 쏘기입니다.",
    "<em>22년</em> 넘게"
   ],
   [
@@ -68,7 +68,7 @@
    "200 kg → <em>18 kg</em>"
   ],
   [
-   "Roman, too, should have fuel for more than twenty-two years of observing, if its instruments hold out.",
+   "Roman, too, should have fuel for more than twenty-two years of observing, if its instruments hold out. The secret to good mileage? A good launch.",
    "More than <em>22 years</em>"
   ],
   [
@@ -106,7 +106,7 @@
    "200キロ → <em>18キロ</em>"
   ],
   [
-   "ローマンも燃料だけなら、22年以上観測できると見られています。機器がもてばの話です。",
+   "ローマンも燃料だけなら、22年以上観測できると見られています。機器がもてばの話です。燃費のコツは、うまく打ち上げること。",
    "<em>22年</em>以上"
   ],
   [
@@ -144,12 +144,16 @@
    "200公斤 → <em>18公斤</em>"
   ],
   [
-   "罗曼光看燃料，也预计能观测二十二年以上。前提是仪器撑得住。",
+   "罗曼光看燃料，也预计能观测二十二年以上。前提是仪器撑得住。省油的秘诀，就是发射得好。",
    "<em>二十二年</em>以上"
   ],
   [
    "更多太空常识，来游戏《Space Oddity》里看看吧。",
    "来游戏里看看吧"
   ]
- ]
+ ],
+ "joke": {
+  "line": 8,
+  "at": {}
+ }
 }

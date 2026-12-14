@@ -1,0 +1,155 @@
+{
+ "_": "Short superMoon: the year's biggest full Moon (2026-12-24 10:28 KST, the closest full Moon of 2026) is only about 7% wider and 15% brighter than an average full Moon, so it can hardly be told apart by eye; side by side with the farthest full Moon it is about 14% wider. The user, 2026-12-12: \"올해 가장 큰 보름달(슈퍼문)는 12/23에 올리자\"; 2026-12-14: \"슈퍼문 쇼츠도 만들어\", \"반전은 a\", \"수퍼문 만들어\". Storyboard checked by GPT and Gemini (assets/codex/superMoon/check1). Read in the 하린 voice; line 8, the joke, in 이본's. The last line is the end card (not read: tour.py END_CARD = False). en/ja/zh translated 2026-12-14 (the user: \"좋아, 대기열에 넣고 나머지 언어도 만들어\"), checked by GPT (tr1); Gemini was out of quota.",
+ "ko": [
+  [
+   "12월 23일과 24일 밤, 올해 가장 큰 보름달이 뜹니다. 슈퍼문입니다.",
+   "올해 가장 큰\n<em>보름달</em>"
+  ],
+  [
+   "달이 지구를 도는 길은 완전한 원이 아니라, 가까울 때와 멀 때가 있습니다. 가장 가까운 무렵에 보름달이 뜨면 슈퍼문이라고 부릅니다.",
+   "가장 가까울 때의\n<em>보름달</em>"
+  ],
+  [
+   "그럼 슈퍼문은 얼마나 클까요?",
+   "그럼\n<em>얼마나 클까</em>?"
+  ],
+  [
+   "일 년 중 가장 먼 보름달과 비교하면, 지름이 약 14% 큽니다.",
+   "가장 먼 보름달보다\n<em>지름 14%</em>"
+  ],
+  [
+   "하지만 보통 보름달과 비교하면 약 7% 클 뿐입니다. 밝기도 15%쯤 더 밝을 뿐입니다.",
+   "보통 보름달보다\n<em>7%</em> 클 뿐"
+  ],
+  [
+   "하늘에는 견줄 달이 하나뿐이라, 이 차이는 맨눈으로 거의 알아볼 수 없습니다. 지평선의 달이 커 보이는 것은 착시입니다.",
+   "맨눈으로는\n<em>거의 모른다</em>"
+  ],
+  [
+   "결국 슈퍼문도 보통 보름달보다 조금 크고 밝을 뿐입니다. 사진을 나란히 놓아야 차이가 보입니다.",
+   "<em>나란히</em> 놓아야\n보이는 차이"
+  ],
+  [
+   "달 입장에서는, 그냥 조금 가까이 왔을 뿐입니다.",
+   "달 입장에서는\n<em>조금 가까이 왔을 뿐</em>"
+  ],
+  [
+   "우주 상식은 게임 스페이스 오디티에서 만나 보세요.",
+   "게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "On the nights of December 23rd and 24th, the biggest full Moon of the year rises. A supermoon.",
+   "The Year's Biggest\n<em>Full Moon</em>"
+  ],
+  [
+   "The Moon's path around the Earth is not a perfect circle, so sometimes it is closer and sometimes farther. A full Moon near its closest point is called a supermoon.",
+   "A Full Moon\n<em>at Its Closest</em>"
+  ],
+  [
+   "So how big is a supermoon?",
+   "So How Big\n<em>Is It</em>?"
+  ],
+  [
+   "Compared with the year's farthest full Moon, it is about 14% wider.",
+   "<em>14% Wider</em> Than\nthe Farthest Full Moon"
+  ],
+  [
+   "But compared with an average full Moon, it is only about 7% bigger, and only about 15% brighter.",
+   "Only <em>7% Wider</em>\nThan Average"
+  ],
+  [
+   "There is only one Moon in the sky to compare it with, so you can hardly tell the difference by eye. A Moon near the horizon looks bigger, but that is an illusion.",
+   "By Eye\n<em>Hard to Tell</em>"
+  ],
+  [
+   "In the end, a supermoon is just a little bigger and brighter than usual. You need photos side by side to see the difference.",
+   "Only <em>Side by Side</em>\nCan You See It"
+  ],
+  [
+   "As far as the Moon is concerned, it just came a little closer.",
+   "For the Moon,\n<em>Just a Bit Closer</em>"
+  ],
+  [
+   "Find more space facts in the game Space Oddity.",
+   "Find more in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "12月23日と24日の夜、今年いちばん大きな満月がのぼります。スーパームーンです。",
+   "今年いちばん大きな\n<em>満月</em>"
+  ],
+  [
+   "月が地球を回る道はまん丸ではなく、近いときと遠いときがあります。いちばん近いころの満月を、スーパームーンと呼びます。",
+   "いちばん近いときの\n<em>満月</em>"
+  ],
+  [
+   "では、スーパームーンはどれくらい大きいのでしょう？",
+   "では\n<em>どれくらい大きい</em>？"
+  ],
+  [
+   "1年でいちばん遠い満月とくらべると、直径が約14%大きくなります。",
+   "いちばん遠い満月より\n<em>直径14%</em>"
+  ],
+  [
+   "でも、ふつうの満月とくらべると、約7%大きいだけ。明るさも15%ほど増すだけです。",
+   "ふつうの満月より\n<em>7%</em>だけ"
+  ],
+  [
+   "空にはくらべる月がひとつしかないので、この差は肉眼ではほとんどわかりません。地平線の月が大きく見えるのは目の錯覚です。",
+   "肉眼では\n<em>ほとんどわからない</em>"
+  ],
+  [
+   "結局スーパームーンも、ふつうの満月より少し大きくて明るいだけ。写真を並べてはじめて、差が見えます。",
+   "<em>並べて</em>はじめて\n見える差"
+  ],
+  [
+   "月にしてみれば、ちょっと近くに来ただけなんです。",
+   "月にしてみれば\n<em>ちょっと近づいただけ</em>"
+  ],
+  [
+   "宇宙の豆知識は、ゲーム『Space Oddity』で確かめてみてください。",
+   "ゲームで見てね"
+  ]
+ ],
+ "zh": [
+  [
+   "12月23日和24日晚上，今年最大的满月就要升起。这就是超级月亮。",
+   "今年最大的\n<em>满月</em>"
+  ],
+  [
+   "月亮绕地球的路线不是正圆，有近的时候，也有远的时候。在最近的时候出现的满月，就叫超级月亮。",
+   "最接近时的\n<em>满月</em>"
+  ],
+  [
+   "那超级月亮到底有多大？",
+   "那到底\n<em>有多大</em>？"
+  ],
+  [
+   "和一年中最远的满月相比，直径大了约14%。",
+   "比最远的满月\n<em>直径大14%</em>"
+  ],
+  [
+   "但和平常的满月相比，只大了约7%，亮度也只多了15%左右。",
+   "比平常的满月\n只大<em>7%</em>"
+  ],
+  [
+   "天上只有一个月亮可以比，所以用肉眼几乎看不出差别。地平线上的月亮看起来更大，那是错觉。",
+   "用肉眼\n<em>几乎看不出</em>"
+  ],
+  [
+   "说到底，超级月亮也只是比平常大一点、亮一点。要把照片并排放，才看得出差别。",
+   "<em>并排</em>放着\n才看得出"
+  ],
+  [
+   "对月亮来说，它只是稍微走近了一点而已。",
+   "对月亮来说\n<em>只是走近了一点</em>"
+  ],
+  [
+   "更多太空常识，来游戏《Space Oddity》里看看吧。",
+   "游戏里见"
+  ]
+ ]
+}

@@ -267,9 +267,9 @@ const MORE_TITLES = {
   // (태양은 노랗지 않다. 흰색이다: build/promo/sunWhite-lines.json; the user, 2026-12-06: "응 만들어".)
   sunWhite: { ko: '우주에서 찍은 태양\n<em>노랗지 않았다</em>', en: 'The Sun from Space\n<em>Isn\'t Yellow</em>', ja: '宇宙で撮った太陽\n<em>黄色くなかった</em>', zh: '从太空拍的太阳\n<em>不是黄色的</em>' },
   // (소원 빈 별똥별, 모래알만 했을 수도: build/promo/meteorSand-lines.json; the user, 2026-12-07: "한국어 쇼츠도 개발해").
-  meteorSand: { ko: '소원 빈 별똥별\n<em>모래알만 한 먼지?</em>', en: 'Your Shooting Star\n<em>Just Space Dust?</em>', ja: '願いをかけた流れ星\n<em>砂粒ほどのちり？</em>', zh: '你许愿的流星\n<em>沙粒大小的尘埃？</em>' },
+  meteorSand: { ko: "소원 빈 별똥별\n<em>실제 크기는?</em>", en: "Your Shooting Star:\n<em>How Big Was It?</em>", ja: "願いをかけた流れ星\n<em>本当の大きさは？</em>", zh: "你许愿的流星\n<em>实际有多大？</em>" },
   // (별은 반짝이지 않는다?: build/promo/twinkleAir-lines.json; the user, 2026-12-08: "쇼츠도 만들어").
-  twinkleAir: { ko: '별은 반짝이지 않는다?\n<em>범인은 공기</em>', en: 'Stars Don\'t Twinkle?\n<em>Blame the Air</em>', ja: '星はまたたかない？\n<em>犯人は空気</em>', zh: '星星不会闪烁？\n<em>罪魁祸首是空气</em>' },
+  twinkleAir: { ko: "별은 정말\n<em>반짝일까?</em>", en: "Do Stars\n<em>Really Twinkle?</em>", ja: "星は本当に\n<em>またたいている？</em>", zh: "星星真的\n<em>会闪烁吗？</em>" },
   // (우주 사진의 색은 진짜일까: build/promo/photoColor-lines.json; the user, 2026-12-09: "우주 사진.. 만들어").
   photoColor: { ko: '우주 사진의 색은\n<em>진짜일까?</em>', en: 'Are Space Photo\nColours <em>Real?</em>', ja: '宇宙写真の色は\n<em>本物？</em>', zh: '太空照片的颜色\n<em>是真的吗？</em>' },
   // (우주복 없이 나가면 터질까, 개기일식의 우연, 토성 고리는 상어보다 젊을까: build/promo/slides.cjs; the user, 2026-12-09: "그대로 만들어").
@@ -295,10 +295,12 @@ const MORE_TITLES = {
   geminids: { ko: '쌍둥이자리 유성우\n<em>부모</em>가 다르다?', en: 'The Geminids Have\n<em>an Odd Parent</em>?', ja: 'ふたご座流星群\n<em>親</em>が違う？', zh: '双子座流星雨\n<em>母体</em>不一样？' },
   christmasStar: { ko: '베들레헴의 별\n2020년에 <em>다시 떴다</em>?', en: "Bethlehem's Star\n<em>Back in 2020</em>?", ja: 'ベツレヘムの星\n2020年に<em>再び</em>？', zh: '伯利恒之星\n2020年<em>重现</em>？' },
   sunSiblings: { ko: '태양의 <em>형제 별</em>은\n어디로 갔을까?' },
-  exoCount: { ko: '외계 행성 사진\n<em>다 그림</em>이었다?', en: 'Exoplanet Photos:\n<em>All Imagined</em>?', ja: '系外惑星の写真\n<em>全部絵</em>だった？', zh: '系外行星照片\n<em>全是画的</em>？' },
+  exoCount: { ko: "외계 행성을\n<em>진짜로 찍으면</em>?", en: "A Real Photo\nof an <em>Exoplanet</em>?", ja: "系外惑星を\n<em>本当に撮ると</em>？", zh: "真正拍到的\n<em>系外行星</em>？" },
   millerHeat: { ko: '인터스텔라 밀러 행성\n실제라면 <em>900도</em>?', en: "Interstellar's Miller's Planet:\nReally <em>900 °C</em>?", ja: 'インターステラーのミラーの惑星\n本当は<em>900度</em>？', zh: '《星际穿越》米勒星球\n真实会是<em>900度</em>？' },
-  millerSight: { ko: '인터스텔라 밀러 행성\n<em>우주선에서 보면</em>?' },
+  millerSight: { ko: '인터스텔라 밀러 행성\n<em>우주선에서 보면</em>?', en: "Miller's Planet in Interstellar:\n<em>Seen from the Ship</em>?", ja: "インターステラーの\nミラーの惑星\n<em>宇宙船から見ると</em>？", zh: "《星际穿越》米勒星球\n<em>从飞船上看</em>？" },
   marsSpoon: { ko: '화성에서 찍힌 <em>숟가락</em>\n실제 크기는?', en: 'A <em>Spoon</em> on Mars:\nHow Big Is It?', ja: '火星で撮られた<em>スプーン</em>\n本当の大きさは？', zh: '火星上拍到的<em>勺子</em>\n实际有多大？' },
+  // (슈퍼문, 맨눈으로 구별될까: build/promo/superMoon-lines.json; the user, 2026-12-14: "반전은 a", "수퍼문 만들어").
+  superMoon: { ko: '올해 가장 큰 보름달\n<em>맨눈으로</em> 구별될까?', en: "The Year's Biggest Full Moon:\nCan You Tell <em>with the Naked Eye</em>?", ja: "今年いちばん大きな満月\n<em>肉眼で</em>わかる？", zh: "今年最大的满月\n<em>肉眼</em>看得出来吗？" },
   romanFirst: { ko: '제임스 웹 사진이\n<em>여기선 점 하나?</em>', en: "Webb's Photo\n<em>Just a Speck Here?</em>", ja: 'ウェッブの名写真が\n<em>ここでは点ひとつ？</em>', zh: '韦布的名照\n<em>在这里只是一个点？</em>' },
 };
 for (const [name, titles] of Object.entries(MORE_TITLES)) {

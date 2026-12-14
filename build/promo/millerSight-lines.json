@@ -1,5 +1,5 @@
 {
- "_": "Short millerSight: seen from the ship, the people on Miller's planet are only a thin streak of light at the black hole's shadow, nearly its own colour, 17 hours to each of their seconds, tens of thousands of times dimmer, their 3 hours leaking out over 23 years. The question of the 우주 상식 course holeSight (src/core/courses.js). The user, 2026-12-13: \"포인트가 달라졌네\", \"이것도 만들고 저것도 만들자\". GPT-checked (sight-check1, 2), then GPT AND Gemini on the logic after the user's \"거의 안 보이는거 아니었음?\" (sight-check3 → 6; the user: \"ㅇㅇ 둘 다 해\"). Read in the 하린 voice. The last line is the end card (not read: tour.py END_CARD = False). Line 8 ends on the one joke, read by 이본 after 0.4 s (the user, 2026-12-14: \"millerSight도 유머 코드 하나 넣어봐\", \"응 그걸로 해\"; GPT and Gemini both chose it, sight-joke1).",
+ "_": "Short millerSight: seen from the ship, the people on Miller's planet are only a thin streak of light at the black hole's shadow, nearly its own colour, 17 hours to each of their seconds, tens of thousands of times dimmer, their 3 hours leaking out over 23 years. The question of the 우주 상식 course holeSight (src/core/courses.js). The user, 2026-12-13: \"포인트가 달라졌네\", \"이것도 만들고 저것도 만들자\". GPT-checked (sight-check1, 2), then GPT AND Gemini on the logic after the user's \"거의 안 보이는거 아니었음?\" (sight-check3 → 6; the user: \"ㅇㅇ 둘 다 해\"). Read in the 하린 voice. The last line is the end card (not read: tour.py END_CARD = False). Line 8 ends on the one joke, read by 이본 after 0.4 s (the user, 2026-12-14: \"millerSight도 유머 코드 하나 넣어봐\", \"응 그걸로 해\"; GPT and Gemini both chose it, sight-joke1). en/ja/zh translated 2026-12-14 (the user: \"millerSight. 나머지 언어도 만들어\"), checked by GPT and Gemini (sight-tr1).",
  "ko": [
   [
    "인터스텔라의 밀러 행성. 블랙홀 곁이라, 1시간이 지구의 7년입니다.",
@@ -41,7 +41,124 @@
  "joke": {
   "line": 8,
   "at": {
-   "ko": 7.1
+   "ko": 7.1,
+   "en": 6.76,
+   "ja": 7.74,
+   "zh": 6.4
   }
- }
+ },
+ "en": [
+  [
+   "Miller's planet from Interstellar. It is right beside a black hole, so one hour there is seven years on Earth.",
+   "Interstellar's\n<em>Miller's Planet</em>"
+  ],
+  [
+   "So how would this planet, and the people who landed on it, look from the ship?",
+   "Seen from\n<em>the Ship</em>?"
+  ],
+  [
+   "You would not see a round planet. Its light loops around the black hole several times and comes out as a thin streak at the edge of the shadow.",
+   "Not a Round Planet,\nbut <em>a Thin Streak</em>"
+  ],
+  [
+   "You might expect light near a black hole to turn red, but surprisingly, its colour stays nearly the same.",
+   "The Colour Stays\n<em>Almost the Same</em>"
+  ],
+  [
+   "Instead, time on the planet runs very slowly. Light that leaves the planet in one second reaches the ship over 17 hours.",
+   "One Second of Light\nover <em>17 Hours</em>"
+  ],
+  [
+   "The same light is spread over a much longer time, so on average it is tens of thousands of times dimmer.",
+   "<em>Tens of Thousands</em>\nof Times Dimmer"
+  ],
+  [
+   "Even the light from just over three hours on the planet reaches the ship over 23 years.",
+   "3+ Hours of Light\nover <em>23 Years</em>"
+  ],
+  [
+   "In the end, you cannot make out the people at all. The whole planet is just one faint streak of light at the edge of the shadow. So if you stay on the ship, bring a thick book, not a telescope.",
+   "<em>No People</em> to Be Seen\nBring a Thick Book…"
+  ],
+  [
+   "Find more space facts in the game Space Oddity.",
+   "Find more in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "インターステラーのミラーの惑星。ブラックホールのすぐそばで、1時間が地球の7年です。",
+   "インターステラーの\n<em>ミラーの惑星</em>"
+  ],
+  [
+   "では、この惑星と、そこに降りた人は、宇宙船からどう見えるでしょう？",
+   "宇宙船から見ると\n<em>どう見える</em>？"
+  ],
+  [
+   "丸い惑星は見えません。惑星の光はブラックホールを何周も回って出てきて、影のふちの細い光の筋になります。",
+   "丸い惑星ではなく\n<em>細い光の筋</em>"
+  ],
+  [
+   "ブラックホールのそばの光は赤くなりそうですが、色は意外にもほとんど変わりません。",
+   "色は意外にも\n<em>ほとんどそのまま</em>"
+  ],
+  [
+   "そのかわり、惑星の時間はとてもゆっくりです。惑星で1秒間に出た光が、宇宙船には17時間かけて届きます。",
+   "1秒の光が\n<em>17時間</em>かけて"
+  ],
+  [
+   "同じ光がそれだけ長い時間に分かれて届くので、平均の明るさは数万分の1です。",
+   "平均の明るさ\n<em>数万分の1</em>"
+  ],
+  [
+   "惑星で3時間あまりのあいだに出た光も、宇宙船には23年かけて届きます。",
+   "3時間あまりの光が\n<em>23年</em>かけて"
+  ],
+  [
+   "結局、人の姿は見分けられません。惑星全体が、影のふちのかすかな光の筋ひとつにすぎないのです。だから宇宙船に残る人は、望遠鏡ではなく、分厚い本を持っていってください。",
+   "人は<em>見分けられない</em>\n望遠鏡ではなく本を…"
+  ],
+  [
+   "宇宙の豆知識は、ゲーム『Space Oddity』で確かめてみてください。",
+   "ゲームで見てね"
+  ]
+ ],
+ "zh": [
+  [
+   "《星际穿越》里的米勒星球。它紧挨着黑洞，那里的1小时等于地球上的7年。",
+   "《星际穿越》的\n<em>米勒星球</em>"
+  ],
+  [
+   "那么，这颗行星和降落在上面的人，从飞船上看会是什么样子？",
+   "从飞船上看\n<em>是什么样</em>？"
+  ],
+  [
+   "你看不到圆圆的行星。行星的光绕着黑洞转好几圈才出来，变成阴影边缘一道细细的光。",
+   "不是圆圆的行星\n而是<em>一道细光</em>"
+  ],
+  [
+   "你也许以为黑洞旁边的光会变红，但颜色出乎意料地几乎不变。",
+   "颜色出乎意料\n<em>几乎不变</em>"
+  ],
+  [
+   "不过，行星上的时间过得非常慢。行星上1秒钟发出的光，要分17个小时才能全部到达飞船。",
+   "1秒的光\n分<em>17小时</em>到达"
+  ],
+  [
+   "同样的光分散在这么长的时间里到达，平均亮度暗了几万倍。",
+   "平均亮度\n<em>只有几万分之一</em>"
+  ],
+  [
+   "行星上3个多小时发出的光，也要分23年才能全部到达飞船。",
+   "3个多小时的光\n分<em>23年</em>到达"
+  ],
+  [
+   "结果，根本分辨不出人的样子。整颗行星，只是阴影边缘一道微弱的光而已。所以留在飞船上的人，别带望远镜，带本厚书吧。",
+   "<em>分辨不出</em>人影\n别带望远镜，带本书…"
+  ],
+  [
+   "更多太空常识，来游戏《Space Oddity》里看看吧。",
+   "游戏里见"
+  ]
+ ]
 }

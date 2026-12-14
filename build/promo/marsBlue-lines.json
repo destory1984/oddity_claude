@@ -1,5 +1,5 @@
 {
- "_": "The Short 화성의 노을은 해 둘레가 파랗다 (build/promo/marsBlue.cjs): [what 하린 reads, its caption]; the last over the end card. Agreed with the user 2026-12-06 (\"응 만들어\") after GPT's fact check, assets/codex/marsSunsetShort/check1-answer.md.",
+ "_": "The Short 화성의 노을은 해 둘레가 파랗다 (build/promo/marsBlue.cjs): [what 하린 reads, its caption]; the last over the end card. Agreed with the user 2026-12-06 (\"응 만들어\") after GPT's fact check, assets/codex/marsSunsetShort/check1-answer.md. Joke added 2026-12-14 at the end of line 8, read by 이본 (the user: \"유머 코드 하나씩 넣고\", \"유머 코드는 길면 재미없어\"); its caption is unchanged.",
  "ko": [
   [
    "지구와 달리, 화성은 낮 하늘이 주황빛이고 노을은 해 둘레가 파랗습니다.",
@@ -30,7 +30,7 @@
    "흩어진 파란빛\n붉은빛보다 <em>덜 꺾인다</em>"
   ],
   [
-   "그래서 해 질 녘에는 해 둘레의 파란빛이 더 뚜렷해집니다.",
+   "그래서 해 질 녘에는 해 둘레의 파란빛이 더 뚜렷해집니다. 화성의 노을 시는, 파란색입니다.",
    "해 질 녘엔\n해 둘레가 <em>더 파랗다</em>"
   ],
   [
@@ -68,7 +68,7 @@
    "Scattered blue light\n<em>bends less</em> than red"
   ],
   [
-   "So at sunset, the blue around the Sun becomes clearer.",
+   "So at sunset, the blue around the Sun becomes clearer. On Mars, sunset poems are blue.",
    "At sunset\n<em>bluer</em> round the Sun"
   ],
   [
@@ -106,7 +106,7 @@
    "散らされた青い光\n赤より<em>それにくい</em>"
   ],
   [
-   "だから日の入りのころ、太陽のまわりの青い光がはっきりします。",
+   "だから日の入りのころ、太陽のまわりの青い光がはっきりします。火星の夕焼けの詩は、青色です。",
    "日の入りには太陽の\nまわりが<em>より青く</em>"
   ],
   [
@@ -144,12 +144,16 @@
    "散射的蓝光\n比红光<em>偏得少</em>"
   ],
   [
-   "所以日落时，太阳周围的蓝光就更明显了。",
+   "所以日落时，太阳周围的蓝光就更明显了。在火星，晚霞的诗是蓝色的。",
    "日落时\n太阳周围<em>更蓝</em>"
   ],
   [
    "火星的蓝色日落，来游戏《Space Oddity》里看看吧。",
    "火星的蓝色日落\n来游戏里看看吧"
   ]
- ]
+ ],
+ "joke": {
+  "line": 8,
+  "at": {}
+ }
 }

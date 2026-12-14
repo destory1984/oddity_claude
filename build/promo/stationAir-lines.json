@@ -1,5 +1,5 @@
 {
- "_": "The Short 우주인이 숨 쉬는 산소, 일부는 오줌에서 왔다 (build/promo/stationAir.cjs): [what 하린 reads, its caption]; the last over the end card. Agreed with the user 2026-12-05 (\"응 만들어\") after GPT's fact check, assets/codex/o2short/check1-answer.md.",
+ "_": "The Short 우주인이 숨 쉬는 산소, 일부는 오줌에서 왔다 (build/promo/stationAir.cjs): [what 하린 reads, its caption]; the last over the end card. Agreed with the user 2026-12-05 (\"응 만들어\") after GPT's fact check, assets/codex/o2short/check1-answer.md. Joke added 2026-12-14 at the end of line 8, read by 이본 (the user: \"유머 코드 하나씩 넣고\", \"유머 코드는 길면 재미없어\"); its caption is unchanged.",
  "ko": [
   [
    "우주인이 숨 쉬는 산소, 그 일부는 땀과 오줌에서 시작됩니다.",
@@ -30,7 +30,7 @@
    "되찾은 물로\n<em>다시 산소를</em>"
   ],
   [
-   "2023년, NASA는 미국 구역의 물 회수율 98% 달성을 발표했습니다.",
+   "2023년, NASA는 미국 구역의 물 회수율 98% 달성을 발표했습니다. 어제의 커피가, 내일의 커피입니다.",
    "물 회수율\n<em>98%</em>"
   ],
   [
@@ -68,7 +68,7 @@
    "Water won back\n<em>makes oxygen again</em>"
   ],
   [
-   "In 2023, NASA announced it now recovers 98% of the water on the U.S. side.",
+   "In 2023, NASA announced it now recovers 98% of the water on the U.S. side. Yesterday's coffee is tomorrow's coffee.",
    "Water recovered\n<em>98%</em>"
   ],
   [
@@ -106,7 +106,7 @@
    "取り戻した水で\n<em>また酸素を</em>"
   ],
   [
-   "2023年、NASAはアメリカ側の水の回収率98%の達成を発表しました。",
+   "2023年、NASAはアメリカ側の水の回収率98%の達成を発表しました。きのうのコーヒーが、あしたのコーヒーです。",
    "水の回収率\n<em>98%</em>"
   ],
   [
@@ -144,12 +144,16 @@
    "回收的水\n<em>再变成氧气</em>"
   ],
   [
-   "2023年，NASA宣布美国舱段的水回收率达到了98%。",
+   "2023年，NASA宣布美国舱段的水回收率达到了98%。昨天的咖啡，就是明天的咖啡。",
    "水回收率\n<em>98%</em>"
   ],
   [
    "空间站的氧气从哪里来？来游戏《Space Oddity》里看看吧。",
    "空间站的氧气\n从哪里来？\n来游戏里看看吧"
   ]
- ]
+ ],
+ "joke": {
+  "line": 8,
+  "at": {}
+ }
 }

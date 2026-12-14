@@ -1,5 +1,5 @@
 {
- "_": "Short christmasStar: the Star of Bethlehem and the 2020 great conjunction of Jupiter and Saturn, posted 2026-12-24 21:00 KST (the user, 2026-12-12: \"베들레헴의 별, 2020년 크리스마스에 다시 떴다\", \"콘티 만들어 와\", \"24일에 올리는게 맞지않나?\", \"베들레헴의 별 쇼츠\"). Read in the 하린 voice. GPT check1 (assets/codex/christmasStar): Matthew 2 gives no brightness or shape, only that the star went before them and stopped; Kepler computed the 7 BC triple conjunction (and himself favoured a nova after it), so line 5 says the theory came from there; 2020-12-21 the closest since 1623 (397 years); about 720 million km apart; the next as close is 2080 (they meet every 20 years). check2: the same lines settled. 2026-12-12 22:07 line 5 (\"박사들이 본 별이 바로 이 만남이었다는 설이 여기서 나왔습니다\") dropped to bring the Korean under 52 s (the user: \"응 빼고 다시 구워\"). 2026-12-13 a greeting line 9 (\"메리 크리스마스!\") over the 2020 photo, before the unread game line (the user: \"그냥 인사만 해\"). 01:22 the greeting taken out again (the user: \"메리 크리스마스 삭제\", the whole part). 2026-12-13 en/ja/zh checked by GPT (check4); ja lines 1, 2, 4, 5, 8 and zh line 8 taken as it proposed.",
+ "_": "Short christmasStar: the Star of Bethlehem and the 2020 great conjunction of Jupiter and Saturn, posted 2026-12-24 21:00 KST (the user, 2026-12-12: \"베들레헴의 별, 2020년 크리스마스에 다시 떴다\", \"콘티 만들어 와\", \"24일에 올리는게 맞지않나?\", \"베들레헴의 별 쇼츠\"). Read in the 하린 voice. GPT check1 (assets/codex/christmasStar): Matthew 2 gives no brightness or shape, only that the star went before them and stopped; Kepler computed the 7 BC triple conjunction (and himself favoured a nova after it), so line 5 says the theory came from there; 2020-12-21 the closest since 1623 (397 years); about 720 million km apart; the next as close is 2080 (they meet every 20 years). check2: the same lines settled. 2026-12-12 22:07 line 5 (\"박사들이 본 별이 바로 이 만남이었다는 설이 여기서 나왔습니다\") dropped to bring the Korean under 52 s (the user: \"응 빼고 다시 구워\"). 2026-12-13 a greeting line 9 (\"메리 크리스마스!\") over the 2020 photo, before the unread game line (the user: \"그냥 인사만 해\"). 01:22 the greeting taken out again (the user: \"메리 크리스마스 삭제\", the whole part). 2026-12-13 en/ja/zh checked by GPT (check4); ja lines 1, 2, 4, 5, 8 and zh line 8 taken as it proposed. Joke added 2026-12-14 at the end of line 8, read by 이본 (the user: \"유머 코드 하나씩 넣고\", \"유머 코드는 길면 재미없어\"); its caption is unchanged.",
  "ko": [
   [
    "크리스마스트리 꼭대기의 별은, 박사들을 아기 예수에게 이끈 베들레헴의 별입니다.",
@@ -30,7 +30,7 @@
    "<em>7억 km</em>\n떨어진 둘"
   ],
   [
-   "정말 이것이었는지는 아무도 모릅니다. 이만큼 가까운 다음 만남은 2080년입니다.",
+   "정말 이것이었는지는 아무도 모릅니다. 이만큼 가까운 다음 만남은 2080년입니다. 2080년, 건강하게 만나요.",
    "다음은\n<em>2080년</em>"
   ],
   [
@@ -68,7 +68,7 @@
    "<em>700 million km</em>\napart"
   ],
   [
-   "Nobody knows if this was really it. The next meeting this close is in 2080.",
+   "Nobody knows if this was really it. The next meeting this close is in 2080. See you in 2080. Stay healthy.",
    "Next:\n<em>2080</em>"
   ],
   [
@@ -106,7 +106,7 @@
    "<em>7億km</em>\n離れた二つ"
   ],
   [
-   "本当にベツレヘムの星だったのか、誰にもわかりません。次の大接近は2080年です。",
+   "本当にベツレヘムの星だったのか、誰にもわかりません。次の大接近は2080年です。2080年に、元気で会いましょう。",
    "次は\n<em>2080年</em>"
   ],
   [
@@ -144,12 +144,16 @@
    "相距\n<em>7亿公里</em>"
   ],
   [
-   "这是否真是伯利恒之星，没有人知道。下一次这么近的相会，在2080年。",
+   "这是否真是伯利恒之星，没有人知道。下一次这么近的相会，在2080年。2080年，健健康康地再见吧。",
    "下一次\n<em>2080年</em>"
   ],
   [
    "更多太空常识，来游戏《Space Oddity》里看看吧。",
    "游戏里见"
   ]
- ]
+ ],
+ "joke": {
+  "line": 8,
+  "at": {}
+ }
 }

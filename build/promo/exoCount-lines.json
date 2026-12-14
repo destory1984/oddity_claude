@@ -1,5 +1,5 @@
 {
- "_": "Short exoCount: the exoplanets in the news are mostly illustrations; real photos show a dot. From the 우주 상식 course exoCount (src/core/courses.js). The user, 2026-12-13: \"쇼츠 콘티 만들어 와\", \"콘티대로 만들어\". Read in the 하린 voice. The last line is the end card (not read: tour.py END_CARD = False).",
+ "_": "Short exoCount: the exoplanets in the news are mostly illustrations; real photos show a dot. From the 우주 상식 course exoCount (src/core/courses.js). The user, 2026-12-13: \"쇼츠 콘티 만들어 와\", \"콘티대로 만들어\". Read in the 하린 voice. The last line is the end card (not read: tour.py END_CARD = False). Joke added 2026-12-14 at the end of line 8, read by 이본 (the user: \"유머 코드 하나씩 넣고\", \"유머 코드는 길면 재미없어\"); its caption is unchanged.",
  "ko": [
   [
    "이게 진짜 외계 행성 사진입니다. 표시된 네 점이 모두 행성입니다.",
@@ -30,7 +30,7 @@
    "별빛이\n<em>살짝 어두워지면</em>"
   ],
   [
-   "행성이 적은 게 아니라, 찾기가 어려운 것입니다.",
+   "행성이 적은 게 아니라, 찾기가 어려운 것입니다. 행성들도 사진은 싫은가 봅니다.",
    "적은 게 아니라\n<em>찾기 어려운 것</em>"
   ],
   [
@@ -68,7 +68,7 @@
    "When Starlight\n<em>Dims a Little</em>"
   ],
   [
-   "It's not that planets are few. They're just hard to find.",
+   "It's not that planets are few. They're just hard to find. Planets don't like photos either.",
    "Not Few,\n<em>Hard to Find</em>"
   ],
   [
@@ -106,7 +106,7 @@
    "星の光が\n<em>わずかに暗くなる</em>"
   ],
   [
-   "惑星が少ないのではなく、見つけるのが難しいのです。",
+   "惑星が少ないのではなく、見つけるのが難しいのです。惑星も、写真は苦手なようです。",
    "少ないのではなく\n<em>見つけにくい</em>"
   ],
   [
@@ -144,12 +144,16 @@
    "星光\n<em>稍稍变暗</em>"
   ],
   [
-   "不是行星少，而是很难找到。",
+   "不是行星少，而是很难找到。看来行星也不爱拍照。",
    "不是少\n<em>是难找</em>"
   ],
   [
    "更多太空常识，来游戏《Space Oddity》里看看吧。",
    "游戏里见"
   ]
- ]
+ ],
+ "joke": {
+  "line": 8,
+  "at": {}
+ }
 }

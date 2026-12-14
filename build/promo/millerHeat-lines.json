@@ -1,5 +1,5 @@
 {
- "_": "Short millerHeat: the cold cosmic background light becomes about 890 C on Miller's planet (Opatrny, Richterek, Bakala 2016). From the 우주 상식 course holeSight (src/core/courses.js). The user, 2026-12-13: \"밀러 행성 쇼츠 콘티 만들어 와\", \"gpt 검수 받고 하린한테 맡겨\", \"응 장면 그려\". Read in the 하린 voice. The last line is the end card (not read: tour.py END_CARD = False).",
+ "_": "Short millerHeat: the cold cosmic background light becomes about 890 C on Miller's planet (Opatrny, Richterek, Bakala 2016). From the 우주 상식 course holeSight (src/core/courses.js). The user, 2026-12-13: \"밀러 행성 쇼츠 콘티 만들어 와\", \"gpt 검수 받고 하린한테 맡겨\", \"응 장면 그려\". Read in the 하린 voice. The last line is the end card (not read: tour.py END_CARD = False). Joke added 2026-12-14 at the end of line 8, read by 이본 (the user: \"유머 코드 하나씩 넣고\", \"유머 코드는 길면 재미없어\"); its caption is unchanged.",
  "ko": [
   [
    "인터스텔라의 밀러 행성. 1시간이 지구의 7년인, 블랙홀 바로 곁의 행성입니다.",
@@ -30,7 +30,7 @@
    "바다는 <em>끓어</em>\n없어진다"
   ],
   [
-   "영화가 그리지 않은 것. 차가운 우주의 빛이, 블랙홀 곁에서는 불이 됩니다.",
+   "영화가 그리지 않은 것. 차가운 우주의 빛이, 블랙홀 곁에서는 불이 됩니다. 서핑은 접어 두세요.",
    "차가운 빛이\n<em>불</em>이 된다"
   ],
   [
@@ -68,7 +68,7 @@
    "The Oceans\n<em>Boil Away</em>"
   ],
   [
-   "What the film didn't show: the cold light of space becomes fire beside a black hole.",
+   "What the film didn't show: the cold light of space becomes fire beside a black hole. Forget the surfing.",
    "Cold Light\nBecomes <em>Fire</em>"
   ],
   [
@@ -106,7 +106,7 @@
    "海は<em>沸騰</em>して\n消える"
   ],
   [
-   "映画が描かなかったこと。宇宙の冷たい光が、ブラックホールのそばでは炎になります。",
+   "映画が描かなかったこと。宇宙の冷たい光が、ブラックホールのそばでは炎になります。サーフィンはあきらめましょう。",
    "冷たい光が\n<em>炎</em>になる"
   ],
   [
@@ -144,12 +144,16 @@
    "海洋会<em>沸腾蒸发</em>"
   ],
   [
-   "电影没有画出来的是：宇宙中冰冷的光，在黑洞旁边会变成火。",
+   "电影没有画出来的是：宇宙中冰冷的光，在黑洞旁边会变成火。冲浪就算了吧。",
    "冰冷的光\n变成<em>火</em>"
   ],
   [
    "更多太空常识，来游戏《Space Oddity》里看看吧。",
    "游戏里见"
   ]
- ]
+ ],
+ "joke": {
+  "line": 8,
+  "at": {}
+ }
 }

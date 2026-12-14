@@ -1,5 +1,5 @@
 {
-  "_": "The Short 소원 빈 별똥별, 사실은 모래알? (build/promo/meteorSand.cjs): [what 하린 reads, its caption]; the last over the end card. The user, 2026-12-07: \"한국어 쇼츠도 개발해\"; GPT's fact check assets/codex/meteorShort/check1-answer.md.",
+  "_": "The Short 소원 빈 별똥별, 사실은 모래알? (build/promo/meteorSand.cjs): [what 하린 reads, its caption]; the last over the end card. The user, 2026-12-07: \"한국어 쇼츠도 개발해\"; GPT's fact check assets/codex/meteorShort/check1-answer.md. Joke added 2026-12-14 at the end of line 7, read by 이본 (the user: \"유머 코드 하나씩 넣고\", \"유머 코드는 길면 재미없어\"); its caption is unchanged.",
   "ko": [
     [
       "별똥별에 소원을 빌어 본 적 있나요? 그 빛을 낸 것은 모래알만 한 알갱이일 수 있습니다.",
@@ -26,7 +26,7 @@
       "하루 <em>수십 톤</em>으로 추정"
     ],
     [
-      "다 타지 않은 아주 작은 알갱이는, 도시 지붕의 빗물받이에서도 발견됐습니다.",
+      "다 타지 않은 아주 작은 알갱이는, 도시 지붕의 빗물받이에서도 발견됐습니다. 그러니 소원은 짧게 비세요.",
       "지붕 빗물받이에서\n<em>우주 먼지</em>"
     ],
     [
@@ -60,7 +60,7 @@
       "An estimated\n<em>tens of tonnes a day</em>"
     ],
     [
-      "Tiny grains that did not burn up all the way have even been found in city roof gutters.",
+      "Tiny grains that did not burn up all the way have even been found in city roof gutters. So keep your wish short.",
       "Space dust\n<em>in roof gutters</em>"
     ],
     [
@@ -94,7 +94,7 @@
       "1日に<em>数十トン</em>と推定"
     ],
     [
-      "燃え尽きなかったごく小さな粒は、都会の屋根の雨どいからも見つかっています。",
+      "燃え尽きなかったごく小さな粒は、都会の屋根の雨どいからも見つかっています。だから願いごとは短めに。",
       "屋根の雨どいに\n<em>宇宙のちり</em>"
     ],
     [
@@ -128,12 +128,16 @@
       "估计每天<em>几十吨</em>"
     ],
     [
-      "没有完全烧掉的微小颗粒，甚至在城市屋顶的雨水槽里也被发现过。",
+      "没有完全烧掉的微小颗粒，甚至在城市屋顶的雨水槽里也被发现过。所以许愿要简短。",
       "屋顶排水槽里的\n<em>宇宙尘埃</em>"
     ],
     [
       "流星的真面目，到游戏《Space Oddity》里去探索吧。",
       "流星的真面目\n到游戏里去探索吧"
     ]
-  ]
+  ],
+  "joke": {
+    "line": 7,
+    "at": {}
+  }
 }

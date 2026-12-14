@@ -1,5 +1,5 @@
 {
- "_": "Short sunSiblings: the Sun was born with sibling stars 4.6 billion years ago, and none has been confirmed yet. From the 우주 상식 course sunSiblings (src/core/courses.js). The user, 2026-12-11: \"은하는 몇 개, 블랙홀, 태양의 형제별은 쇼츠로 만들어\". Read in the 하린 voice. The last line is the end card. 2026-12-12: the meteorite line taken out and the Pleiades line shortened to keep Korean near 50 s (the user: \"응 그렇게 해\").",
+ "_": "Short sunSiblings: the Sun was born with sibling stars 4.6 billion years ago, and none has been confirmed yet. From the 우주 상식 course sunSiblings (src/core/courses.js). The user, 2026-12-11: \"은하는 몇 개, 블랙홀, 태양의 형제별은 쇼츠로 만들어\". Read in the 하린 voice. The last line is the end card. 2026-12-12: the meteorite line taken out and the Pleiades line shortened to keep Korean near 50 s (the user: \"응 그렇게 해\"). Joke added 2026-12-14 at the end of line 7, read by 이본 (the user: \"유머 코드 하나씩 넣고\", \"유머 코드는 길면 재미없어\"); its caption is unchanged.",
  "ko": [
   [
    "별은 이렇게 가스 구름 속에서 무리 지어 태어납니다. 태양도 46억 년 전, 형제 별들과 함께 태어났을 것입니다.",
@@ -26,12 +26,16 @@
    "하지만\n<em>아니었다</em>"
   ],
   [
-   "아직 확정된 형제는 없습니다. 천문학자들은 가이아 위성이 잰 별 수십억 개의 자료로 지금도 찾고 있습니다.",
+   "아직 확정된 형제는 없습니다. 천문학자들은 가이아 위성이 잰 별 수십억 개의 자료로 지금도 찾고 있습니다. 46억 년째 연락 없는 형제들입니다.",
    "아직\n<em>찾는 중</em>"
   ],
   [
    "우주 상식은 게임 스페이스 오디티에서 만나 보세요.",
    "게임에서 만나 보세요"
   ]
- ]
+ ],
+ "joke": {
+  "line": 7,
+  "at": {}
+ }
 }

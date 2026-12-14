@@ -1,5 +1,5 @@
 {
- "_": "토성 고리는 상어보다 젊을까 (assets/codex/ringsShort/check1-2; the user, 2026-12-09: \"그대로 만들어\") Lines shortened to fit 60 s in Japanese, checked by GPT (assets/codex/spacesuitShort/check3-answer.md).",
+ "_": "토성 고리는 상어보다 젊을까 (assets/codex/ringsShort/check1-2; the user, 2026-12-09: \"그대로 만들어\") Lines shortened to fit 60 s in Japanese, checked by GPT (assets/codex/spacesuitShort/check3-answer.md). Joke added 2026-12-14 at the end of line 8, read by 이본 (the user: \"유머 코드 하나씩 넣고\", \"유머 코드는 길면 재미없어\"); its caption is unchanged.",
  "ko": [
   [
    "토성 고리는 토성만큼 오래됐을까요? 어쩌면 상어보다도 젊을지 모릅니다.",
@@ -30,7 +30,7 @@
    "토성에 내리는\n<em>고리 비</em>"
   ],
   [
-   "고리 비가 이어지면, 수억 년 안에 고리는 크게 줄 수 있습니다. 우리는 지금 그 고리를 보고 있습니다.",
+   "고리 비가 이어지면, 수억 년 안에 고리는 크게 줄 수 있습니다. 우리는 지금 그 고리를 보고 있습니다. 공룡은 고리 없는 토성을 봤을 겁니다.",
    "고리는\n<em>사라지는 중</em>"
   ],
   [
@@ -68,7 +68,7 @@
    "Ring Rain\n<em>Falls on Saturn</em>"
   ],
   [
-   "If the ring rain goes on, the rings could shrink a lot within a few hundred million years. We are seeing them now.",
+   "If the ring rain goes on, the rings could shrink a lot within a few hundred million years. We are seeing them now. The dinosaurs saw a Saturn without rings.",
    "The Rings\n<em>Are Vanishing</em>"
   ],
   [
@@ -106,7 +106,7 @@
    "土星に降る\n<em>輪の雨</em>"
   ],
   [
-   "輪の雨が続けば、数億年のうちに輪は大きく減るかもしれません。私たちは今、その輪を見ています。",
+   "輪の雨が続けば、数億年のうちに輪は大きく減るかもしれません。私たちは今、その輪を見ています。恐竜が見ていたのは、輪のない土星でしょう。",
    "輪は\n<em>消えつつある</em>"
   ],
   [
@@ -144,12 +144,16 @@
    "冰粒像雨\n<em>落向土星</em>"
   ],
   [
-   "如果环雨继续下去，几亿年内土星环可能会大大缩小。我们现在正看着它。",
+   "如果环雨继续下去，几亿年内土星环可能会大大缩小。我们现在正看着它。恐龙看到的，应该是没有光环的土星。",
    "土星环\n<em>正在消失</em>"
   ],
   [
    "土星，来游戏《Space Oddity》里亲自飞一飞吧。",
    "来游戏里看看吧"
   ]
- ]
+ ],
+ "joke": {
+  "line": 8,
+  "at": {}
+ }
 }

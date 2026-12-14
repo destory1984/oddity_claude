@@ -1,5 +1,5 @@
 {
- "_": "Short lopsidedHole: Interstellar's black hole was drawn evenly bright on purpose; the computed one, and the real M87 photo, are brighter on one side (Doppler beaming). The user, 2026-12-11: \"1번으로 쇼츠 만들어\". Read in the 하린 voice. The last line is the end card.",
+ "_": "Short lopsidedHole: Interstellar's black hole was drawn evenly bright on purpose; the computed one, and the real M87 photo, are brighter on one side (Doppler beaming). The user, 2026-12-11: \"1번으로 쇼츠 만들어\". Read in the 하린 voice. The last line is the end card. Joke added 2026-12-14 at the end of line 8, read by 이본 (the user: \"유머 코드 하나씩 넣고\", \"유머 코드는 길면 재미없어\"); its caption is unchanged.",
  "ko": [
   [
    "2019년, 처음 공개된 블랙홀 사진입니다. 빛의 고리가 아래쪽이 더 밝습니다.",
@@ -30,7 +30,7 @@
    "관객을 위해\n<em>일부러 뺐다</em>"
   ],
   [
-   "진짜 블랙홀 사진의 한쪽이 더 밝은 것도, 이 효과로 설명할 수 있습니다.",
+   "진짜 블랙홀 사진의 한쪽이 더 밝은 것도, 이 효과로 설명할 수 있습니다. 진짜가 너무 이상해서, 덜 진짜로 그렸습니다.",
    "진짜 사진도\n<em>같은 효과</em>"
   ],
   [
@@ -68,7 +68,7 @@
    "Left out\n<em>on purpose</em>"
   ],
   [
-   "This same effect can also explain why the real photo is brighter on one side.",
+   "This same effect can also explain why the real photo is brighter on one side. The real thing looked too strange, so they made it less real.",
    "The real photo:\n<em>the same effect</em>"
   ],
   [
@@ -106,7 +106,7 @@
    "観客のために\n<em>わざと外した</em>"
   ],
   [
-   "本物のブラックホール写真の片側が明るいのも、この効果で説明できます。",
+   "本物のブラックホール写真の片側が明るいのも、この効果で説明できます。本物が変すぎて、映画では左右対称に描いたのです。",
    "本物の写真も\n<em>同じ効果</em>"
   ],
   [
@@ -144,12 +144,16 @@
    "为了观众\n<em>故意去掉</em>"
   ],
   [
-   "真实黑洞照片一侧更亮，也可以用这个效应来解释。",
+   "真实黑洞照片一侧更亮，也可以用这个效应来解释。真的太奇怪了，所以画得没那么真。",
    "真实照片\n<em>也是同一效应</em>"
   ],
   [
    "更多太空常识，来游戏《Space Oddity》里看看吧。",
    "来游戏里看看吧"
   ]
- ]
+ ],
+ "joke": {
+  "line": 8,
+  "at": {}
+ }
 }

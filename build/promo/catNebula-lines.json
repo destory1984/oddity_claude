@@ -1,5 +1,5 @@
 {
- "_": "Short catNebula: the Cat's Head Nebula in Carina, a dark dust pillar to Hubble, full of hidden stars to Webb (ESA/Webb weic2622, 2026-10-29). The user, 2026-12-11: \"쇼츠로 해\", \"1,2\". Read in the 하린 voice. The last line is the end card.",
+ "_": "Short catNebula: the Cat's Head Nebula in Carina, a dark dust pillar to Hubble, full of hidden stars to Webb (ESA/Webb weic2622, 2026-10-29). The user, 2026-12-11: \"쇼츠로 해\", \"1,2\". Read in the 하린 voice. The last line is the end card. Joke added 2026-12-14 at the end of line 8, read by 이본 (the user: \"유머 코드 하나씩 넣고\", \"유머 코드는 길면 재미없어\"); its caption is unchanged.",
  "ko": [
   [
    "7,500광년 떨어진 용골자리 성운 안, 허블 망원경이 찍은 고양이 머리 성운입니다.",
@@ -30,7 +30,7 @@
    "따뜻한 먼지가\n<em>빛난다</em>"
   ],
   [
-   "이 고양이는 둘레의 무거운 별들이 내뿜는 빛과 바람에 깎여 생긴 모습으로, 언젠가는 흩어질 풍경입니다.",
+   "이 고양이는 둘레의 무거운 별들이 내뿜는 빛과 바람에 깎여 생긴 모습으로, 언젠가는 흩어질 풍경입니다. 고양이라, 오래 앉아 있진 않겠지요.",
    "언젠가는\n<em>흩어질 풍경</em>"
   ],
   [
@@ -68,7 +68,7 @@
    "Warm dust\n<em>glows</em>"
   ],
   [
-   "Light and winds from the massive stars around it carved this cat, and one day it will scatter away.",
+   "Light and winds from the massive stars around it carved this cat, and one day it will scatter away. It's a cat. It won't sit still for long.",
    "A view that will\n<em>one day scatter</em>"
   ],
   [
@@ -106,7 +106,7 @@
    "温かいちりが\n<em>光る</em>"
   ],
   [
-   "この猫は、まわりの大質量の星の光と風に削られてできた姿で、いつかは消えてゆく景色です。",
+   "この猫は、まわりの大質量の星の光と風に削られてできた姿で、いつかは消えてゆく景色です。猫ですから、長くはじっとしていないでしょう。",
    "いつかは\n<em>散ってゆく姿</em>"
   ],
   [
@@ -144,12 +144,16 @@
    "温暖的尘埃\n<em>在发光</em>"
   ],
   [
-   "这只猫是被周围大质量恒星的光和风削出来的，总有一天会散去。",
+   "这只猫是被周围大质量恒星的光和风削出来的，总有一天会散去。毕竟是猫，不会久坐。",
    "总有一天\n<em>会散去</em>"
   ],
   [
    "更多太空常识，来游戏《Space Oddity》里看看吧。",
    "游戏里见"
   ]
- ]
+ ],
+ "joke": {
+  "line": 8,
+  "at": {}
+ }
 }

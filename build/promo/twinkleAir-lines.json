@@ -1,5 +1,5 @@
 {
-  "_": "The Short 별은 반짝이지 않는다? (build/promo/twinkleAir.cjs): [what 하린 reads, its caption]; the last only on screen. The user, 2026-12-08: \"쇼츠도 만들어\"; GPT's fact checks assets/codex/twinkleShort/check1-answer.md, check2-answer.md (the heat-haze line, the laser line cut: the user, 2026-12-08: \"아지랑이 얘기 넣고, 큰 망원경 레이저 얘기는 빼\").",
+  "_": "The Short 별은 반짝이지 않는다? (build/promo/twinkleAir.cjs): [what 하린 reads, its caption]; the last only on screen. The user, 2026-12-08: \"쇼츠도 만들어\"; GPT's fact checks assets/codex/twinkleShort/check1-answer.md, check2-answer.md (the heat-haze line, the laser line cut: the user, 2026-12-08: \"아지랑이 얘기 넣고, 큰 망원경 레이저 얘기는 빼\"). Joke added 2026-12-14 at the end of line 7, read by 이본 (the user: \"유머 코드 하나씩 넣고\", \"유머 코드는 길면 재미없어\"); its caption is unchanged.",
   "ko": [
     [
       "반짝반짝 작은 별. 그런데 우리가 보는 반짝임은, 별이 깜빡이는 것이 아닙니다.",
@@ -26,7 +26,7 @@
       "행성은\n<em>덜 반짝인다</em>"
     ],
     [
-      "지구의 공기 밖, 우주에서는 공기가 만드는 반짝임이 사라집니다.",
+      "지구의 공기 밖, 우주에서는 공기가 만드는 반짝임이 사라집니다. 우주에선 '반짝반짝'이 아니라 '가만가만 작은 별'입니다.",
       "우주에서는\n<em>반짝이지 않는다</em>"
     ],
     [
@@ -60,7 +60,7 @@
       "Planets\n<em>twinkle less</em>"
     ],
     [
-      "Outside the Earth's air, out in space, the twinkling made by the air is gone.",
+      "Outside the Earth's air, out in space, the twinkling made by the air is gone. In space, it's 'Don't twinkle, little star.'",
       "In space,\n<em>no twinkling</em>"
     ],
     [
@@ -94,7 +94,7 @@
       "惑星は\n<em>あまりまたたかない</em>"
     ],
     [
-      "地球の空気の外、宇宙では、空気が生むまたたきは消えます。",
+      "地球の空気の外、宇宙では、空気が生むまたたきは消えます。宇宙では「きらきら星」じゃなく「またたかない星」です。",
       "宇宙では\n<em>またたかない</em>"
     ],
     [
@@ -128,12 +128,16 @@
       "行星\n<em>闪得少</em>"
     ],
     [
-      "到了地球的空气之外，在太空中，空气造成的闪烁就消失了。",
+      "到了地球的空气之外，在太空中，空气造成的闪烁就消失了。在太空，是“不闪烁的小星星”。",
       "在太空中\n<em>星星不闪烁</em>"
     ],
     [
       "星星为什么会闪烁，到 Space Oddity 里去看看吧。",
       "星星为什么会闪烁，\n到 Space Oddity 里去看看吧"
     ]
-  ]
+  ],
+  "joke": {
+    "line": 7,
+    "at": {}
+  }
 }

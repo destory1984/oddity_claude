@@ -988,6 +988,30 @@
     "착시",
     "천체 관측",
     "NASA"
+   ],
+   "en": [
+    "supermoon",
+    "full moon",
+    "Moon",
+    "perigee",
+    "stargazing",
+    "NASA"
+   ],
+   "ja": [
+    "スーパームーン",
+    "満月",
+    "月",
+    "近地点",
+    "天体観測",
+    "NASA"
+   ],
+   "zh": [
+    "超級月亮",
+    "滿月",
+    "月亮",
+    "近地點",
+    "觀星",
+    "NASA"
    ]
   },
   "millerSight": {

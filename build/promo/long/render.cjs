@@ -18,12 +18,18 @@ const { chromium, executablePath } = require('../env.cjs');
 const DEV = process.env.PROMO_DEV || 'http://localhost:4417/oddity_claude/';
 const FPS = 30;
 const FADE = 0.6; // seconds of a cross-fade between scenes
+// OVERLAY=1: frames on a transparent canvas, written as <lang>-overlay.mov (PNG frames with alpha), to lay
+// over a video background with ffmpeg (nightGymnopedie: ISS time-lapses seen through a painted window).
+const OVERLAY = process.env.OVERLAY === '1';
 
 (async () => {
   const [name, lang = 'ko'] = process.argv.slice(2);
   const dir = path.join(__dirname, '..', '..', '..', 'assets', 'promo', 'long', name);
   const timing = JSON.parse(fs.readFileSync(path.join(dir, `${lang}-timing.json`), 'utf8'));
-  const script = fs.readFileSync(path.join(__dirname, `${name}.js`), 'utf8');
+  const script0 = fs.readFileSync(path.join(__dirname, `${name}.js`), 'utf8');
+  // assets/promo/long/<name>/data.js, if there is one, runs first (data made by another tool, kept out of the repo).
+  const dataFile = path.join(dir, 'data.js');
+  const script = (fs.existsSync(dataFile) ? fs.readFileSync(dataFile, 'utf8') + '\n' : '') + script0;
   const trFile = path.join(__dirname, `${name}-i18n.json`); // on-screen words in other languages, keyed by the Korean
   const TR = fs.existsSync(trFile) ? JSON.parse(fs.readFileSync(trFile, 'utf8')) : {};
   const imgs = {};
@@ -35,7 +41,7 @@ const FADE = 0.6; // seconds of a cross-fade between scenes
   try {
     const p = await (await browser.newContext({ viewport: { width: 960, height: 540 } })).newPage();
     await p.goto(`${DEV}fonts/gaegu/400.css`);
-    await p.evaluate(async ([dev, imgs, script, lang, font, timing, FADE, TR]) => {
+    await p.evaluate(async ([dev, imgs, script, lang, font, timing, FADE, TR, overlay]) => {
       document.documentElement.innerHTML = `<head><link rel="stylesheet" href="${dev}fonts/pretendard/pretendardvariable-dynamic-subset.css"><link rel="stylesheet" href="${dev}fonts/gaegu/400.css"><link rel="stylesheet" href="${dev}fonts/jalnan/jalnan.css"></head><body style="margin:0;background:#000"><canvas id="g" width="1920" height="1080"></canvas><canvas id="b" width="1920" height="1080" style="display:none"></canvas></body>`;
       for (const w of ['900', '800', '700', '600', '500']) await document.fonts.load(`${w} 11px 'Pretendard Variable'`).catch(() => {});
       await document.fonts.load("400 11px 'Gaegu'").catch(() => {});
@@ -184,7 +190,7 @@ const FADE = 0.6; // seconds of a cross-fade between scenes
         ctx.restore();
       };
       const draw = (c, i, t) => {
-        ctx = c; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
+        ctx = c; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; if (overlay) ctx.clearRect(0, 0, W, H); else { ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H); }
         const s = SC[i], t0 = starts[i], t1 = i + 1 < SC.length ? starts[i + 1] : timing.total;
         // line(n): that line's start and end, in seconds from the scene's start; k(n): 0 → 1 over line n.
         const line = (n) => ({ s: timing.lines[n - 1].s - t0, e: timing.lines[n - 1].e - t0 });
@@ -201,24 +207,25 @@ const FADE = 0.6; // seconds of a cross-fade between scenes
         ctx = main;
         if (t > timing.total - 1.2) { main.fillStyle = `rgba(0,0,0,${clamp((t - timing.total + 1.2) / 1.0)})`; main.fillRect(0, 0, W, H); }
         subtitle(t);
-        return g.toDataURL('image/jpeg', 0.9);
+        return overlay ? g.toDataURL('image/png') : g.toDataURL('image/jpeg', 0.9);
       };
-    }, [DEV, imgs, script, lang, font, timing, FADE, TR]);
+    }, [DEV, imgs, script, lang, font, timing, FADE, TR, OVERLAY]);
     const total = await p.evaluate(() => window.TOTAL);
     if (process.env.SHOT) {
       const peek = path.join(dir, 'peek');
       fs.mkdirSync(peek, { recursive: true });
       for (const s of process.env.SHOT.split(',').map(Number)) {
         const url = await p.evaluate((t) => window.frame(t), s);
-        fs.writeFileSync(path.join(peek, `${String(s).padStart(6, '0')}.jpg`), Buffer.from(url.split(',')[1], 'base64'));
+        fs.writeFileSync(path.join(peek, `${String(s).padStart(6, '0')}.${OVERLAY ? 'png' : 'jpg'}`), Buffer.from(url.split(',')[1], 'base64'));
       }
       console.log('peek', process.env.SHOT);
       return;
     }
     const from = Number(process.env.FROM || 0), to = Math.min(total, Number(process.env.TO || total));
-    const out = path.join(dir, process.env.FROM || process.env.TO ? `${lang}-video-test.mp4` : `${lang}-video.mp4`);
-    const ff = spawn('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
-      '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+    const out = path.join(dir, OVERLAY ? `${lang}-overlay.mov` : process.env.FROM || process.env.TO ? `${lang}-video-test.mp4` : `${lang}-video.mp4`);
+    const enc = OVERLAY ? ['-c:v', 'png', '-pix_fmt', 'rgba'] : ['-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p'];
+    const ff = spawn('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', OVERLAY ? 'png' : 'mjpeg', '-i', '-',
+      ...enc, out], { stdio: ['pipe', 'inherit', 'inherit'] });
     const n0 = Math.round(from * FPS), n1 = Math.round(to * FPS);
     for (let n = n0; n < n1; n++) {
       const url = await p.evaluate((t) => window.frame(t), n / FPS);

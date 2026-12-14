@@ -96,10 +96,7 @@ window.SCENES = [
       const u = t - run;
       shot(GALLERY[GALLERY.length - 1], 1);
       const c = X(); c.save(); c.fillStyle = `rgba(0,0,0,${0.55 * clamp(u / 3)})`; c.fillRect(0, 0, W, H); c.restore();
-      const a = clamp((u - 1.5) / 2);
-      L.text('Space Oddity', W / 2, H * 0.42, { size: 84, weight: 800, alpha: a });
-      L.text(T('할머니의 수첩'), W / 2, H * 0.53, { size: 56, hand: true, color: GOLD, alpha: a });
-      L.text(T('구글 플레이에서 찾아보세요'), W / 2, H * 0.64, { size: 32, weight: 600, alpha: a });
+      // No game advert at the end (the user, 2026-12-15: "긴 영상에서도 게임 광고는 빼자"): the scene just dims.
     }
   } },
 ];

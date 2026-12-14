@@ -18,53 +18,119 @@ D = os.path.join(HERE, '..', '..', '..', 'assets', 'promo', 'long', NAME)
 XF = 3.0  # seconds of a cross-fade
 # Each pass uses half of what it first did, so the Earth goes by at half the speed (the user, 2026-12-14:
 # "지구가 너무 빨리 지나간다. 속도 절반으로"); the last keeps its second half, which has the sunrise.
+# Then a quarter of that (2026-12-15: "지상 움직이는 속도 25%로 줄여"): each pass keeps the first quarter of
+# its span (the last, its last quarter, the sunrise), the ground track and the place cut to match.
 # clip, source seconds used, seconds on screen (with its fade), crop (w, h, x, y as fractions) and brightness,
 # where the ground track starts and ends ([lat, lon]), the place and the line shown.
 PASSES = [
-    ('sunsetchina_iss_20120413', 4.0, 7.0, 30, None, 0.0, [23, 116], [38.6, 128.7],
-     '중국 남동부 → 동해 · 해넘이', '우주정거장에서는 해가 하루에 열여섯 번쯤 집니다'),
-    ('Europe-at-Night_ISS061_2020-01', 5.5, 31.75, 55, None, 0.0, [52, -1], [46.9, 29.1],
-     '영국 → 유럽 → 흑해 북쪽 · 유럽의 밤', '불빛이 끊긴 어두운 곳은 대개 바다입니다'),
-    ('lightningstorms_iss_20120218', 3.0, 6.5, 25, None, 0.04, [3, 32.5], [-1.6, 35.9],
-     '우간다 → 빅토리아호 동쪽 · 번개', '구름 속에서 번쩍이는 빛은 번개입니다'),
-    ('aurBorealis_ISS_20170928', 4.0, 24.0, 55, None, 0.0, [55, -150], [44.5, -107.2],
-     '알래스카 남쪽 → 미국 서부 · 오로라', '오로라는 태양에서 온 입자가 대기와 부딪혀 빛납니다'),
-    ('SouthernHemisphere_2018-04', 52.5, 97.0, 82, (0.80, 0.80, 0.0, 0.0), 0.0, [-50, 80], [-35, 135],
-     '인도양 남쪽 → 오스트레일리아 · 남극광과 해돋이', '남쪽 하늘에도 오로라가 뜹니다'),
+    ('sunsetchina_iss_20120413', 4.0, 4.75, 30, None, 0.0, [23, 116], [26.9, 119.2],
+     '중국 남동부 · 해넘이', '우주정거장에서는 해가 하루에 열여섯 번쯤 집니다'),
+    ('Europe-at-Night_ISS061_2020-01', 5.5, 12.06, 55, None, 0.0, [52, -1], [50.7, 6.5],
+     '영국 → 서유럽 · 유럽의 밤', '불빛이 끊긴 어두운 곳은 대개 바다입니다'),
+    ('lightningstorms_iss_20120218', 3.0, 3.88, 25, None, 0.04, [3, 32.5], [1.85, 33.35],
+     '우간다 · 번개', '구름 속에서 번쩍이는 빛은 번개입니다'),
+    ('aurBorealis_ISS_20170928', 4.0, 9.0, 55, None, 0.0, [55, -150], [52.4, -139.3],
+     '알래스카 남쪽 바다 · 오로라', '오로라는 태양에서 온 입자가 대기와 부딪혀 빛납니다'),
+    ('SouthernHemisphere_2018-04', 85.9, 97.0, 82, (0.80, 0.80, 0.0, 0.0), 0.0, [-38.8, 121.3], [-35, 135],
+     '오스트레일리아 남쪽 · 남극광과 해돋이', '남쪽 하늘에도 오로라가 뜹니다'),
 ]
 
 
 # 「달과 함께하는 베토벤 월광」 (the user, 2026-12-14: "월광은 좋아.. 저걸로 해"): the same window, the Moon
 # outside, from NASA's ISS moon time-lapses (eol.jsc.nasa.gov, public domain). No ground track: from/to None.
+# The rising-moon clip was taken out: the Moon is a speck that soon hides behind the station's own modules,
+# which fill the top of the frame (the user, 2026-12-15: "이건 뭐야?", "응 빼고 다시 구워").
 MOON = [
-    ('risingmoon_iss_20120506', 4.0, 17.0, 50, None, 0.0, None, None,
-     '태평양 위 · 달이 뜬다', '우주정거장에서는 달도 하루에 여러 번 뜨고 집니다'),
-    ('MoonCompilation', 62.0, 69.5, 70, None, 0.0, None, None,
+    ('still-small', 0.0, 85.0, 85, None, 0.0, None, None,
      '밤하늘의 달', '달빛은 햇빛이 달 표면에 반사된 빛입니다'),
-    ('MoonCompilation', 52.5, 61.0, 70, None, 0.0, None, None,
+    ('still-full', 0.0, 85.0, 85, None, 0.0, None, None,
      '보름달', '달은 늘 같은 얼굴을 지구 쪽으로 향합니다'),
-    ('MoonCompilation', 0.5, 23.0, 60, None, -1, None, None,
+    ('MoonCompilation', 0.5, 23.0, 65, None, -1, None, None,
      '지구 대기 가장자리 · 달이 진다', '달이 대기 너머로 질 때는 납작하게 찌그러져 보입니다'),
-    ('moonset_iss_20120109', 2.5, 24.0, 80, None, -1, None, None,
+    ('moonset_iss_20120109', 2.5, 24.0, 85, None, -1, None, None,
      '대서양 위 · 달이 진다', '대기를 지나는 달빛은 붉게 보이기도 합니다'),
-    ('moonset_iss_20121229', 2.5, 19.0, 70, None, -1, None, None,
+    ('moonset_iss_20121229', 2.5, 19.0, 75, None, -1, None, None,
      '남아메리카 위 · 달이 진다', '달은 해마다 3.8cm씩 지구에서 멀어집니다'),
-    ('moonglow_iss_20140130', 2.0, 9.5, 52, None, -1, None, None,
+    ('moonglow_iss_20140130', 2.0, 9.5, 54, None, -1, None, None,
      '북태평양 위 · 달빛, 그리고 해돋이', '달빛이 구름을 비추고, 곧 해가 뜹니다'),
 ]
+# The compilation's moons are separate photos that jump about, blended into a swimming double moon (the user,
+# 2026-12-15: "달이 너무 빨리 움직여서 불편해.. 어지러움"): those two passes are one photo each, slowly closing in
+# (clips/still-full.mp4, still-small.mp4: MoonCompilation at 55 s (whole frame) and 63.5 s, zoom 1 -> 1.07 over 85 s).
 if NAME == 'moonSonata':
     PASSES = MOON
+
+# 「폭풍의 지구와 함께하는 쇼팽 발라드」 (the user, 2026-12-15: "쇼팽 「발라드」 1번 만들자", the window: "하린 창가
+# 셋째 편"). The piece starts hushed and ends in a storm, so does the window: the Milky Way, night cities,
+# aurora, then typhoons and lightning in the coda, and the Sun that does not set at the end. Slots fit
+# the 8 min 52 s take that follows Olga Scheps (render.py FOLLOW=scheps).
+BALLADE = [
+    ('milkywaystars_iss_20120624', 3.5, 20.0, 40, None, 0.0, None, None,
+     '대서양 위 · 은하수', '도시 불빛이 드문 바다 위에서는 은하수가 또렷이 보입니다'),
+    ('europecitylights_iss_20120414', 2.5, 84.0, 71, None, 0.0, None, None,
+     '유럽의 밤', '밝은 불빛이 모인 곳이 큰 도시입니다'),
+    ('USnight_iss_20111016', 3.0, 29.0, 62, None, 0.0, None, None,
+     '미국의 밤 · 달빛', '달이 밝은 밤에는 구름도 하얗게 보입니다'),
+    ('aurora_iss_20110917', 1.5, 22.5, 67, None, 0.0, None, None,
+     '남쪽 하늘 · 오로라', '오로라의 초록빛은 산소가 내는 빛입니다'),
+    ('borealiscanada_iss_20120202', 3.5, 38.0, 54, None, 0.03, None, None,
+     '캐나다 위 · 오로라', '오로라는 북극과 남극 가까운 하늘에 자주 뜹니다'),
+    ('pacificaurora_iss_20120122', 3.5, 28.0, 54, None, 0.0, None, None,
+     '북태평양 위 · 오로라', '오로라 위쪽의 붉은빛도 산소가 내는 빛입니다'),
+    ('tsdoksuri_iss_20120628', 1.0, 80.0, 58, None, -1, None, None,
+     '열대 폭풍 독수리', '태풍은 따뜻한 바다에서 힘을 얻습니다'),
+    ('irene_iss_20110826', 0.3, 5.6, 36, None, -1, None, None,
+     '대서양 · 허리케인 아이린', '태풍과 허리케인은 부르는 이름만 다른 같은 폭풍입니다'),
+    ('lightningstorms_iss_20120218', 3.0, 10.5, 49, None, 0.04, None, None,
+     '우간다 → 잔지바르 · 번개', '지구에서는 1초에 40번쯤 번개가 칩니다'),
+    ('sun_iss_20130106', 1.0, 57.5, 71, None, -1, None, None,
+     '해가 지지 않는 궤도', '해마다 며칠은 우주정거장이 지구 그림자에 들지 않고 돕니다'),
+]
+if NAME == 'chopinBallade':
+    PASSES = BALLADE
+
+# RIFE=1: the slowed clips get new in-between frames from RIFE (rife-ncnn-vulkan v4.6, MIT, on the GPU) instead
+# of ffmpeg's cross-blending, so a clip slowed many times still flows (the user, 2026-12-15: "DLSS 같은 기능
+# 없니?", "응 RIFE 받아서 써"). The frames go to <video>/rife/<n>/ (kept, keyed by clip and span).
+RIFE = os.environ.get('RIFE') == '1'
+RIFE_EXE = os.path.join(HERE, '..', '..', '..', 'assets', 'codex', 'rife', 'rife-ncnn-vulkan-20221029-windows')
+
+
+def rife_frames(clip, a, b, slot):
+    key = f'{clip}_{a}_{b}_{slot}'
+    out = os.path.join(D, 'rife', key)
+    n = int(round(slot * 30)) + 2
+    if os.path.isdir(out) and len(os.listdir(out)) >= n:
+        return out
+    src = out + '-in'
+    for d in (src, out):
+        os.makedirs(d, exist_ok=True)
+        for x in os.listdir(d): os.remove(os.path.join(d, x))
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-ss', str(a), '-t', str(b - a), '-i',
+                    os.path.join(D, 'clips', clip + '.mp4'), '-fps_mode', 'passthrough', os.path.join(src, '%08d.png')], check=True)
+    subprocess.run([os.path.join(RIFE_EXE, 'rife-ncnn-vulkan.exe'), '-i', src, '-o', out, '-m',
+                    os.path.join(RIFE_EXE, 'rife-v4.6'), '-n', str(n), '-f', 'jpg'], check=True,
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    for x in os.listdir(src): os.remove(os.path.join(src, x))
+    os.rmdir(src)
+    return out
+
 
 def bg():
     ins, parts, t, table = [], [], 0.0, []
     for i, (clip, a, b, slot, crop, bright, p0, p1, place, say) in enumerate(PASSES):
-        ins += ['-ss', str(a), '-t', str(b - a), '-i', os.path.join(D, 'clips', clip + '.mp4')]
         f = []
         if crop:
             f.append(f'crop=iw*{crop[0]}:ih*{crop[1]}:iw*{crop[2]}:ih*{crop[3]}')
-        f += ['scale=1920:1080:force_original_aspect_ratio=increase', 'crop=1920:1080', 'setsar=1',
-              f'setpts={slot / (b - a):.4f}*(PTS-STARTPTS)', 'framerate=fps=30:interp_start=0:interp_end=255:scene=100',
-              f'trim=duration={slot}', 'setpts=PTS-STARTPTS', 'fps=30', 'settb=AVTB', 'format=yuv420p']
+        if RIFE:
+            ins += ['-framerate', '30', '-i', os.path.join(rife_frames(clip, a, b, slot), '%08d.jpg')]
+            f += ['scale=1920:1080:force_original_aspect_ratio=increase', 'crop=1920:1080', 'setsar=1',
+                  f'trim=duration={slot}', 'setpts=PTS-STARTPTS', 'fps=30', 'settb=AVTB', 'format=yuv420p']
+        else:
+            ins += ['-ss', str(a), '-t', str(b - a), '-i', os.path.join(D, 'clips', clip + '.mp4')]
+            f += ['scale=1920:1080:force_original_aspect_ratio=increase', 'crop=1920:1080', 'setsar=1',
+                  f'setpts={slot / (b - a):.4f}*(PTS-STARTPTS)', 'framerate=fps=30:interp_start=0:interp_end=255:scene=100',
+                  f'trim=duration={slot}', 'setpts=PTS-STARTPTS', 'fps=30', 'settb=AVTB', 'format=yuv420p']
         if bright and bright < 0:  # a glaring white limb pressed down (the user, 2026-12-15: "지구 가장자리 밝기 좀 줄여")
             f.insert(-1, 'curves=all=0/0 0.35/0.32 0.65/0.47 1/0.6')
         elif bright:
@@ -119,8 +185,8 @@ def compose(lang='ko'):
     the footage's average colour, blurred over the whole frame, is screened onto the painting."""
     box = json.load(open(os.path.join(D, 'art', 'window-box.json')))  # {"x":..,"y":..,"w":..,"h":..} on 1920x1080
     x, y, w, h = box['x'], box['y'], box['w'], box['h']
-    out = os.path.join(D, f'{lang}-video.mp4')
-    seg = os.environ.get('SEG')  # "start,seconds": a test piece only
+    seg = os.environ.get('SEG')  # "start,seconds": a test piece only, written to <lang>-video-test.mp4
+    out = os.path.join(D, f'{lang}-video-test.mp4' if seg else f'{lang}-video.mp4')
     cut = ['-ss', seg.split(',')[0], '-t', seg.split(',')[1]] if seg else []
     hair = os.path.join(D, 'art', 'window-hair.mov')  # the painting with drifting hair (window-hair.py), looped
     win = ['-stream_loop', '-1', '-i', hair] if os.path.exists(hair) else ['-loop', '1', '-framerate', '30', '-i', os.path.join(D, 'art', 'window.png')]

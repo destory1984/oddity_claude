@@ -299,6 +299,8 @@ const MORE_TITLES = {
   millerHeat: { ko: '인터스텔라 밀러 행성\n실제라면 <em>900도</em>?', en: "Interstellar's Miller's Planet:\nReally <em>900 °C</em>?", ja: 'インターステラーのミラーの惑星\n本当は<em>900度</em>？', zh: '《星际穿越》米勒星球\n真实会是<em>900度</em>？' },
   millerSight: { ko: "인터스텔라 밀러 행성\n<em>사람이 보일까</em>?", en: "Miller's Planet in Interstellar:\n<em>Could You See People</em>?", ja: "インターステラーの\nミラーの惑星\n<em>人は見える</em>？", zh: "《星际穿越》米勒星球\n<em>看得到人吗</em>？" },
   marsSpoon: { ko: '화성에서 찍힌 <em>숟가락</em>\n실제 크기는?', en: 'A <em>Spoon</em> on Mars:\nHow Big Is It?', ja: '火星で撮られた<em>スプーン</em>\n本当の大きさは？', zh: '火星上拍到的<em>勺子</em>\n实际有多大？' },
+  // (달 착륙은 세트장이었을까: build/promo/moonLanding-lines.json; the user, 2026-12-14: "1번 달 착륙 대본 써", "달 착륙 대본으로 진행해").
+  moonLanding: { ko: '달 착륙은 세트장?\n<em>그 자리를 다시 찍었다</em>', en: 'Landing Faked?\n<em>We Looked Again</em>', ja: '月面着陸は\nセット撮影？\n<em>その場所を撮り直した</em>', zh: '登月是摄影棚拍的？\n<em>再拍一次那个地方</em>' },
   // (슈퍼문, 맨눈으로 구별될까: build/promo/superMoon-lines.json; the user, 2026-12-14: "반전은 a", "수퍼문 만들어").
   superMoon: { ko: '올해 가장 큰 보름달\n<em>맨눈으로</em> 구별될까?', en: "Biggest Full Moon\nof the Year:\n<em>Can You Spot It?</em>", ja: "今年いちばん\n大きな満月\n<em>肉眼で</em>わかる？", zh: "今年最大的满月\n<em>肉眼</em>看得出来吗？" },
   romanFirst: { ko: '제임스 웹 사진이\n<em>여기선 점 하나?</em>', en: "Webb's Photo\n<em>Just a Speck Here?</em>", ja: 'ウェッブの名写真が\n<em>ここでは点ひとつ？</em>', zh: '韦布的名照\n<em>在这里只是一个点？</em>' },

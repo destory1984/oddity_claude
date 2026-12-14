@@ -1047,6 +1047,40 @@
     "M87",
     "電影科學"
    ]
+  },
+  "moonLanding": {
+   "ko": [
+    "달 착륙",
+    "아폴로 11호",
+    "음모론",
+    "달 정찰 궤도선",
+    "찬드라얀 2호",
+    "NASA"
+   ],
+   "en": [
+    "Moon landing",
+    "Apollo 11",
+    "moon landing hoax",
+    "Lunar Reconnaissance Orbiter",
+    "Chandrayaan-2",
+    "NASA"
+   ],
+   "ja": [
+    "月面着陸",
+    "アポロ11号",
+    "陰謀論",
+    "月探査機LRO",
+    "チャンドラヤーン2号",
+    "NASA"
+   ],
+   "zh": [
+    "登月",
+    "阿波羅11號",
+    "陰謀論",
+    "月球勘測軌道飛行器",
+    "月船二號",
+    "NASA"
+   ]
   }
  }
 }

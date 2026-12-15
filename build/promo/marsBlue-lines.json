@@ -1,13 +1,13 @@
 {
- "_": "The Short 화성의 노을은 해 둘레가 파랗다 (build/promo/marsBlue.cjs): [what 하린 reads, its caption]; the last over the end card. Agreed with the user 2026-12-06 (\"응 만들어\") after GPT's fact check, assets/codex/marsSunsetShort/check1-answer.md. Joke added 2026-12-14 at the end of line 8, read by 이본 (the user: \"유머 코드 하나씩 넣고\", \"유머 코드는 길면 재미없어\"); its caption is unchanged.",
+ "_": "The Short 화성의 노을은 해 둘레가 파랗다 (build/promo/marsBlue.cjs): [what 하린 reads, its caption]; the last over the end card. Agreed with the user 2026-12-06 (\"응 만들어\") after GPT's fact check, assets/codex/marsSunsetShort/check1-answer.md. Joke added 2026-12-14 at the end of line 8, read by 이본 (the user: \"유머 코드 하나씩 넣고\", \"유머 코드는 길면 재미없어\"); its caption is unchanged. 2026-12-15: answer hidden until line 2 (the user: \"답을 보여주고 시작하는거잖아\"): lines 1-2 new (GPT check assets/codex/marsBlue2/check1-gpt.md; Gemini out of quota) (line 9 stays only as the end-card slot; END_CARD = False in tour.py, so it is never read).",
  "ko": [
   [
-   "지구와 달리, 화성은 낮 하늘이 주황빛이고 노을은 해 둘레가 파랗습니다.",
-   "낮은 <em>주황</em>\n노을은 해 둘레가 <em>파랑</em>"
+   "화성의 낮 하늘은 주황빛입니다. 그럼 해가 질 때는 어떨까요?",
+   "화성의 낮 하늘은 <em>주황</em>\n그럼 노을은?"
   ],
   [
-   "2015년, 큐리오시티가 찍은 화성의 해 질 녘입니다.",
-   "큐리오시티가 찍은\n<em>화성의 노을</em>"
+   "큐리오시티가 2015년에 찍은 화성의 노을입니다. 자세히 보면 해 둘레가 파랗습니다.",
+   "해 둘레가\n<em>파랗다</em>"
   ],
   [
    "지구의 공기는 파란빛을 더 잘 흩뿌려, 낮 하늘이 파랗습니다.",
@@ -40,12 +40,12 @@
  ],
  "en": [
   [
-   "Unlike Earth, Mars has an orange daytime sky, and at sunset the sky around the Sun turns blue.",
-   "<em>Orange</em> days\n<em>Blue</em> round the Sun"
+   "On Mars, the daytime sky is orange. So what happens at sunset?",
+   "Mars by day: <em>orange</em>\nAnd at sunset?"
   ],
   [
-   "This is a Martian sunset, photographed by Curiosity in 2015.",
-   "Curiosity's photo\n<em>a Martian sunset</em>"
+   "This is a Martian sunset, photographed by Curiosity in 2015. Look closely: the sky around the Sun is blue.",
+   "<em>Blue</em>\nround the Sun"
   ],
   [
    "Earth's air scatters blue light more strongly, so the daytime sky is blue.",
@@ -78,12 +78,12 @@
  ],
  "ja": [
   [
-   "地球とちがって、火星は昼の空がオレンジ色で、夕焼けは太陽のまわりが青くなります。",
-   "昼は<em>オレンジ</em>\n夕日のまわりは<em>青</em>"
+   "火星の昼の空はオレンジ色です。では、日が沈むころはどうでしょう？",
+   "火星の昼空は<em>オレンジ</em>\nでは夕焼けは？"
   ],
   [
-   "2015年、キュリオシティが撮った火星の日の入りです。",
-   "キュリオシティの写真\n<em>火星の夕焼け</em>"
+   "キュリオシティが2015年に撮った火星の夕焼けです。よく見ると、太陽のまわりが青いのです。",
+   "太陽のまわりが\n<em>青い</em>"
   ],
   [
    "地球の空気は青い光をよく散らすので、昼の空は青く見えます。",
@@ -116,12 +116,12 @@
  ],
  "zh": [
   [
-   "和地球不同，火星白天的天空是橙色的，日落时太阳周围却是蓝色的。",
-   "白天是<em>橙色</em>\n落日周围<em>发蓝</em>"
+   "火星白天的天空是橙色的。那太阳落山时呢？",
+   "火星白天是<em>橙色</em>\n那日落呢？"
   ],
   [
-   "这是好奇号在2015年拍下的火星日落。",
-   "好奇号拍下的\n<em>火星日落</em>"
+   "这是好奇号在2015年拍下的火星晚霞。仔细看，太阳周围是蓝色的。",
+   "太阳周围\n<em>是蓝色的</em>"
   ],
   [
    "地球的空气更容易散射蓝光，所以白天的天空是蓝色的。",

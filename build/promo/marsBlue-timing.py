@@ -8,7 +8,7 @@ import json, os, subprocess, sys
 
 ROOT = os.path.join(os.path.dirname(__file__), '..', '..', 'assets', 'promo')
 # Which lines (from 0) are read over each part of marsBlue.cjs PARTS (the 9th over the end card).
-PARTS_LINES = [[0, 1], [2], [3], [4], [5], [6], [7]]  # lines 1 and 2 both over Curiosity's sunset (2026-12-09)
+PARTS_LINES = [[0], [1], [2], [3], [4], [5], [6], [7]]  # line 1 over Perseverance's orange noon, line 2 over Curiosity's sunset (2026-12-15: the answer hidden till line 2)
 N = sum(len(p) for p in PARTS_LINES)  # lines over the parts; one more over the end card
 LEAD, GAP, TAIL = 0.25, 0.35, 0.25  # seconds before a part's first line, between lines, after its last (tighter than the others: as the Moon liftoff Short)
 CAPTION_EARLY = 0.25  # a caption comes up this much before its line

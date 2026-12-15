@@ -18,7 +18,10 @@ const DIP = 0.25; // half the seconds of a cross-fade between parts (and of blac
 // The parts, one to each line: the course from caption a to caption b (from 1). down: how far
 // (CSS pixels) the stage is moved down, 60 unless given. film: seconds, from marsBlue-timing.json.
 const PARTS = [
-  { a: 2, b: 2, down: 20 }, // Curiosity's sunset, the Sun ringed: from the first frame, under the title and lines 1 and 2
+  // Perseverance's orange noon sky (2021, assets/promo/shortPhotos/marsDay.jpg) under the title and
+  // line 1, the answer hidden till line 2 (the user, 2026-12-15: "답을 보여주고 시작하는거잖아").
+  { kind: 'photo', src: 'marsDay.jpg', credit: { ko: '퍼서비어런스 · 2021년 2월', en: 'Perseverance · Feb 2021', ja: 'パーサビアランス・2021年2月', zh: '毅力号 · 2021年2月' } },
+  { a: 2, b: 2, down: 20 }, // Curiosity's sunset, the Sun ringed: line 2, the answer
   // (the four tiles of Earth's and Mars's day and sunset opened it until 2026-12-09: the title's
   // blue sunset only came at 8 s; the user: "쇼츠 14번 16번 고쳐")
   { a: 3, b: 3, down: 20 }, // Earth's air scattering blue every way
@@ -28,6 +31,7 @@ const PARTS = [
   { a: 9, b: 9, down: 20 }, // one dust grain: blue kept close to its way
   { a: 10, b: 10, down: 20 }, // Spirit's sunset, the blue glow ringed
 ].map((p) => ({ kind: 'stage', film: 6, ...p }));
+const PHOTOS = path.join(ROOT, 'shortPhotos');
 async function partsFromCourse() {
   const { COURSES } = await import(pathToFileURL(path.join(__dirname, '..', '..', 'src', 'core', 'courses.js')).href);
   const caps = COURSES.find((c) => c.id === 'marsSunset').rail.captions.map((c) => c.at);
@@ -151,7 +155,33 @@ function wordsIn(lang) {
         const fade = prev ? Math.max(0, 1 - s / (2 * DIP)) : 0;
         // What this frame shows: the stage at T, or the photos side by side over it.
         const T = kind === 'stage' ? at(s) : null;
-        const over = 0;
+        const over = kind === 'photo' ? 1 : 0;
+        if (kind === 'photo') await p.evaluate(async ([src, z, credit, font]) => {
+          // The photo full frame, slowly nearer, darkened at the top under the title.
+          const g = document.getElementById('g');
+          const x = g.getContext('2d');
+          if (window.photoSrc !== src) { window.photo = new Image(); window.photo.src = src; await window.photo.decode(); window.photoSrc = src; }
+          const im = window.photo;
+          const w = 1080 * z;
+          const h = (w * im.height) / im.width;
+          x.drawImage(im, (1080 - w) / 2, (1920 - h) / 2, w, h);
+          const top = x.createLinearGradient(0, 0, 0, 760);
+          top.addColorStop(0, 'rgba(8,10,30,0.82)');
+          top.addColorStop(1, 'rgba(8,10,30,0)');
+          x.fillStyle = top;
+          x.fillRect(0, 0, 1080, 760);
+          // Who took it, as the Curiosity sunset's label.
+          x.font = `600 46px ${font}`;
+          const tw = x.measureText(credit).width;
+          x.fillStyle = 'rgba(16,18,30,0.82)';
+          x.beginPath();
+          x.roundRect(540 - tw / 2 - 30, 1145, tw + 60, 76, 38);
+          x.fill();
+          x.fillStyle = '#ffd27a';
+          x.textAlign = 'center';
+          x.textBaseline = 'middle';
+          x.fillText(credit, 540, 1185);
+        }, [`data:image/jpeg;base64,${fs.readFileSync(path.join(PHOTOS, part.src)).toString('base64')}`, 1 + 0.06 * (s / film), part.credit[lang], font]);
         await p.evaluate(([T, over, k, words, font, t, dark, fade]) => {
           if (T != null) window.st.update(T, window.W);
           document.getElementById('g').style.opacity = String(over);

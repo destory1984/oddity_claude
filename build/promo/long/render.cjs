@@ -134,7 +134,9 @@ const OVERLAY = process.env.OVERLAY === '1';
       // A section card's corner tag ("① 용골자리 성운") over the picture.
       L.tag = (s, a = 1) => L.text(s, 60, 70, { size: 34, align: 'left', back: 'rgba(0,0,0,0.55)', alpha: a, color: 'rgb(255,214,120)' });
       L.credit = (s, a = 1) => L.text(s, W - 40, H - 228, { size: 20, weight: 500, align: 'right', color: 'rgba(255,255,255,0.75)', alpha: a });
-      Object.assign(L, { W, H, clamp, ease, lerp, IMG: window.IMG, lang, font, TR, GOLD: 'rgb(255,214,120)', CYAN: 'rgb(140,225,255)', lines: timing.lines });
+      Object.assign(L, { W, H, clamp, ease, lerp, IMG: window.IMG, lang, font, TR, GOLD: 'rgb(255,214,120)', CYAN: 'rgb(140,225,255)', lines: timing.lines, overlay });
+      // L.overlay: true when drawing the transparent overlay (OVERLAY=1), so one scene script can draw both the
+      // background pictures (a plain run) and the words over them (satieGnossienne).
       Object.defineProperty(L, 'ctx', { get: () => ctx });
       window.L = L;
       new Function(script)();

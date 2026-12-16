@@ -86,8 +86,50 @@ BALLADE = [
     ('sun_iss_20130106', 1.0, 57.5, 71, None, -1, None, None,
      '해가 지지 않는 궤도', '해마다 며칠은 우주정거장이 지구 그림자에 들지 않고 돕니다'),
 ]
+# Busoni's 1920s Ampico roll (50047) replaced the computer take: 463 s instead of 533 s, so the slots are
+# shortened to fit, and the Earth turns three times slower (the user, 2026-12-16: "회전 속도만 좀 느리게 해서
+# 굽자"): each pass shows a third of its old source span over its slot.
+BALLADE_SLOW = 3
+BALLADE_SLOTS = [35, 63, 55, 59, 48, 48, 51, 32, 43, 62]
+BALLADE = [(c, a, round(a + (b - a) / BALLADE_SLOW, 2), s, *r)
+           for (c, a, b, _, *r), s in zip(BALLADE, BALLADE_SLOTS)]
 if NAME == 'chopinBallade':
     PASSES = BALLADE
+
+# 「도시의 밤과 함께하는 거슈윈 랩소디 인 블루」 (the user, 2026-12-17: "랩소디 인 블루로 긴 영상 만들자", window
+# "도시의 밤", whole piece). Gershwin's own 1925 Duo-Art roll, in Terry Smythe's own scan of the Play-Rite recut (7094-6872,
+# non-commercial; the Aeolian 70947/68787 scan in the same zip has its middle range a semitone low, the user:
+# "이상한데?") is 862.9 s; with the 1.5 s lead and a short tail the video is 868 s. New York first, where the
+# piece was first played in 1924, then the night flies east over America, Europe, the Nile and India to a
+# sunrise for the finale. The love theme (about 9:00 into the roll) falls on the quiet Mediterranean pass.
+RHAPSODY = [
+    ('eunitedstates_iss_20120129', 3.5, 41.0, 85, None, 0.0, None, None,
+     '멕시코만 → 미국 동부 해안', '해안을 따라 도시 불빛이 줄지어 이어집니다'),
+    ('EastCoast-Night_ISS061_2019-12', 5.5, 40.4, 80, None, 0.04, None, None,
+     '워싱턴 → 뉴욕', '이 곡은 1924년 뉴욕에서 처음 연주되었습니다'),
+    ('eastus_iss_20120412', 3.5, 40.0, 85, None, 0.0, None, None,
+     '시카고 → 오대호 → 뉴욕', '불빛 사이의 넓고 어두운 곳은 오대호입니다'),
+    ('NAatnight_ISS059_2019-05', 3.5, 27.5, 65, None, 0.03, None, None,
+     '멕시코시티 → 휴스턴 → 퀘벡', '크게 빛나는 불빛 덩어리 하나하나가 큰 도시입니다'),
+    ('acrossUS_iss_20111015', 3.5, 16.0, 50, None, 0.0, None, None,
+     '미국 북부 → 캐나다 · 오로라', '구름 사이로 도시 불빛이 비칩니다'),
+    ('USatnight_ISS059_2019-05', 3.5, 10.2, 40, None, 0.0, None, None,
+     '일리노이 → 플로리다', '플로리다반도는 불빛으로 모양이 드러납니다'),
+    ('NightStars_ISS059_2019-05', 3.5, 21.2, 65, None, 0.0, None, None,
+     '태평양 → 북아메리카 · 별', '우주정거장은 지구를 한 바퀴 도는 데 90분쯤 걸립니다'),
+    ('auroraus_iss_20120413', 4.5, 35.0, 80, None, 0.03, None, None,
+     '캐나다 남부 → 오대호 · 오로라', '초록빛 오로라 아래로 도시들이 지나갑니다'),
+    ('Europe-Med-atNight_ISS061_2019-11', 5.5, 44.2, 85, None, 0.04, None, None,
+     '모로코 → 지브롤터 해협 → 이탈리아', '좁은 해협을 사이에 두고 유럽과 아프리카가 마주 봅니다'),
+    ('Nile-at-Night_ISS061_2019-11', 5.5, 46.8, 80, None, 0.04, None, None,
+     '지중해 → 나일강 → 사우디아라비아', '나일강 주변의 불빛이 강줄기의 모양을 드러냅니다'),
+    ('Nightpass-Africa-and-India_ISS061_2019-10', 5.5, 25.5, 75, None, 0.04, None, None,
+     '인도 남부 → 방글라데시', '지평선이 밝아지면 곧 해가 떠오릅니다'),
+    ('solstice_iss_20120606', 3.5, 58.0, 111, None, -1, None, None,
+     '해돋이', '우주정거장에서는 하루에 열여섯 번쯤 해가 뜹니다'),
+]
+if NAME == 'gershwinRhapsody':
+    PASSES = RHAPSODY
 
 # RIFE=1: the slowed clips get new in-between frames from RIFE (rife-ncnn-vulkan v4.6, MIT, on the GPU) instead
 # of ffmpeg's cross-blending, so a clip slowed many times still flows (the user, 2026-12-15: "DLSS 같은 기능
@@ -190,10 +232,14 @@ def compose(lang='ko'):
     cut = ['-ss', seg.split(',')[0], '-t', seg.split(',')[1]] if seg else []
     hair = os.path.join(D, 'art', 'window-hair.mov')  # the painting with drifting hair (window-hair.py), looped
     win = ['-stream_loop', '-1', '-i', hair] if os.path.exists(hair) else ['-loop', '1', '-framerate', '30', '-i', os.path.join(D, 'art', 'window.png')]
+    # The time-lapses get an HDR look; telescope photos (satieGnossienne's screen) are finished pictures and only
+    # get a touch of colour (local contrast would bring up their noise).
+    look = ('eq=saturation=1.08' if NAME == 'satieGnossienne' else
+            'format=yuv444p,bilateral=sigmaS=2:sigmaR=0.06,'
+            'unsharp=13:13:0.9:13:13:0.0,unsharp=13:13:0.5:13:13:0.0,unsharp=5:5:0.4,'  # HDR look: local contrast, then detail
+            'curves=all=0/0 0.06/0.06 0.2/0.25 0.5/0.57 1/1,eq=saturation=1.35')
     graph = (f'[0:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},'
-             f'format=yuv444p,bilateral=sigmaS=2:sigmaR=0.06,'
-             f'unsharp=13:13:0.9:13:13:0.0,unsharp=13:13:0.5:13:13:0.0,unsharp=5:5:0.4,'  # HDR look: local contrast, then detail
-             f'curves=all=0/0 0.06/0.06 0.2/0.25 0.5/0.57 1/1,eq=saturation=1.35,format=gbrp,split[b0][b1];'
+             f'{look},format=gbrp,split[b0][b1];'
              f'[b1]gblur=sigma=24[bl];[b0][bl]blend=all_mode=screen:all_opacity=0.32[b];'
              f'color=c=black:s=1920x1080:r=30[k];[k][b]overlay={x}:{y}:shortest=1,format=gbrp,split[bb][bp];'
              f'[bp]scale=8:4,gblur=sigma=1,scale=1920:1080:flags=bicubic,format=gbrp[plate];'

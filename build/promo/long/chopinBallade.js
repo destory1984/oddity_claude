@@ -3,9 +3,9 @@
 // time-lapses from the International Space Station (Crew Earth Observations, public domain), quiet at first and
 // stormy at the end like the piece, put together by build/promo/long/window.py with WIN=chopinBallade. This script
 // is drawn with OVERLAY=1 on a transparent canvas: the title, the piece, and a place and a line for each clip.
-// Music: Chopin's Ballade No. 1 in G minor, Op. 23, played by the computer from the Mutopia Project score
-// (Klindworth edition, CC BY-SA 4.0) on the Salamander Grand Piano V3 samples (CC BY 3.0)
-// (assets/promo/long/chopinBallade/render.py). assets/codex/chopinBallade/final-ko.md holds one empty line.
+// Music: Chopin's Ballade No. 1 in G minor, Op. 23, played by Ferruccio Busoni on an Ampico piano roll (50047,
+// 1920s; scan by Mick Hamer, distributed by Terry Smythe, non-commercial use only, so the video is not monetised),
+// rendered on the bitKlavier Grand Steinway D samples (CC BY 4.0) by assets/promo/long/chopinBallade/carreno/rollrender.py. assets/codex/chopinBallade/final-ko.md holds one empty line.
 const { W, H, clamp, lerp, GOLD } = L;
 const X = () => L.ctx;
 const T = (s) => (L.TR && L.TR[s] && L.TR[s][L.lang]) || s;
@@ -95,7 +95,7 @@ function musicTag(at, y) {
   const a = clamp(Math.min(at - 2, 12 - at) / 1.2);
   if (a <= 0) return;
   L.text(T('♪ 쇼팽 · 발라드 1번 사단조 Op. 23'), 60, y, { size: 28, weight: 600, align: 'left', back: 'rgba(0,0,0,0.5)', alpha: a });
-  L.text(T('악보 Mutopia (CC BY-SA 4.0) · 피아노 음원 Salamander (CC BY 3.0)'), 60, y + 48, { size: 22, weight: 500, align: 'left', color: 'rgba(255,255,255,0.75)', alpha: a });
+  L.text(T('연주 부소니 · 1920년대 피아노 롤 · 피아노 음원 bitKlavier (CC BY 4.0)'), 60, y + 48, { size: 22, weight: 500, align: 'left', color: 'rgba(255,255,255,0.75)', alpha: a });
 }
 
 window.SCENES = [

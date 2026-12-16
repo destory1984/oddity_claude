@@ -29,6 +29,9 @@ def main(name, lang='ko'):
     for i, ln in enumerate([] if os.environ.get('MIX_NOVOICE') == '1' else timing['lines'], 1):
         f = os.path.join(d, 'voice', f'{name}-{i:03d}-{lang}.mp3')
         if not os.path.exists(f):
+            if os.environ.get('DRAFT') == '1':  # a draft may go out before every voice is in: that line is silent
+                print('draft: no voice yet for line', i)
+                continue
             sys.exit(f'missing voice {f}')
         voices.append((f, ln['s']))
     # Many inputs: mix the voices in a first pass into one track (an ffmpeg filter per voice).
@@ -41,8 +44,9 @@ def main(name, lang='ko'):
     script = os.path.join(d, f'{lang}-voices.txt')
     open(script, 'w', encoding='utf-8').write(';\n'.join(graph))
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', *args, '-/filter_complex', script, '-map', '[a]', '-t', f'{total:.3f}', track], check=True)
-    video = os.path.join(d, f'{lang}-video.mp4')
-    out = os.path.join(d, f'{name}-{lang}.mp4')
+    draft = os.environ.get('DRAFT') == '1'  # the quick review copy from render.cjs DRAFT=1
+    video = os.path.join(d, f'{lang}-video-draft.mp4' if draft else f'{lang}-video.mp4')
+    out = os.path.join(d, f'{name}-{lang}-draft.mp4' if draft else f'{name}-{lang}.mp4')
     music = (f'[2:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.3f},asetpts=PTS-STARTPTS,'
              f'afade=t=in:d=2,afade=t=out:st={total - 4:.3f}:d=4,volume={MUSIC_UNDER_VOICE}[m]')
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', video, '-i', track, '-stream_loop', '-1', '-i', MUSIC,

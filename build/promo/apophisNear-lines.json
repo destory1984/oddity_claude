@@ -1,0 +1,33 @@
+{
+ "_": "Short apophisNear: 99942 Apophis passes Earth on 2029-04-13 (Friday) about 32,000 km above the surface, inside the geostationary ring (about 36,000 km) where broadcast satellites sit. In December 2004 its 2029 impact chance reached 2.7% (Torino 4, the highest ever); now no impact for at least 100 years (radar, 2021). About 340 m across; such a close pass happens about once in thousands of years. Closest approach near 21:46 UTC, night in Europe and Africa, about magnitude 3 (naked eye from dark places). Earth's tides may shake its surface; NASA's OSIRIS-APEX reaches it after the flyby (late April to June 2029). The user, 2026-12-16: \"다음 영상은 이거 만들어보자\" (heraLong's Apophis scene), \"응 쇼츠로 써봐\", \"응 그걸로 검수 받아\", \"응 시작해\". Checked by GPT (assets/codex/apophisNear/answer-gpt1-3) and a Claude reviewer (answer-claude1-2); Gemini quota out until 12-19. Read in the 하린 voice; line 6, the joke, in 이본's. Line 4 shows a small note: 아포피스 = the Egyptian god of chaos. The last line is the end card (not read).",
+ "ko": [
+  [
+   "2004년 말, 한 소행성이 2029년에 지구와 부딪힐 확률이 2.7%라는 발표가 나왔습니다. 그때까지 나온 것 중 가장 높은 숫자였죠.",
+   "2029년 충돌 확률\n<em>2.7%</em>"
+  ],
+  [
+   "다시 재 보니 부딪히진 않습니다. 앞으로 백 년 안에도요. 대신 지구 위 3만 2천 킬로미터를 스쳐 갑니다. 방송 위성보다 안쪽이에요.",
+   "방송 위성보다\n<em>안쪽으로</em>"
+  ],
+  [
+   "지름 300미터가 넘는 소행성이 이만큼 가까이 지나가는 건 수천 년에 한 번 있을까 말까 한 일입니다.",
+   "<em>수천 년에 한 번</em>"
+  ],
+  [
+   "날짜는 2029년 4월 13일, 금요일입니다. 그 시각 밤인 유럽과 아프리카의 어두운 곳에선 맨눈으로도 보여요.",
+   "<em>맨눈으로</em> 보인다"
+  ],
+  [
+   "지구가 당기는 힘에 소행성 표면이 흔들릴 수도 있어서, 아포피스가 지나간 뒤 NASA 탐사선이 뒤쫓아 가 곁에서 살펴봅니다.",
+   "지구가 소행성을\n<em>흔든다</em>"
+  ],
+  [
+   "공포 영화 예고편은 다 찍어 놨는데, 본편에선 그냥 스쳐 지나갑니다.",
+   "공포 영화인 줄 알았는데\n<em>그냥 지나감</em>"
+  ],
+  [
+   "우주 상식은 게임 스페이스 오디티에서 만나 보세요.",
+   "게임에서 만나 보세요"
+  ]
+ ]
+}

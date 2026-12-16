@@ -1,0 +1,123 @@
+{
+ "_": "Short heraCrater: four years after NASA's DART hit Dimorphos (151 m, 2022-09-26), ESA's Hera found one face flattened by a stadium-sized crater spanning the whole asteroid, the moonlet tumbling, and hundreds of unknown boulders around the pair; the orbit had already shrunk by 33 minutes in 2022 (ESA, 2026-11-25). The user, 2026-12-16: \"이걸로 쇼츠\" (the ESA article), \"왜 시작했는지가 빠졌네\", the movie opening without naming the film, \"4년 뒤인 현재 모습\", \"응 만들어\", photo plan 1 (open on the shadow photo, Hera's Dimorphos upscaled beside DART's last full view). Checked by GPT and a Claude reviewer (assets/codex/heraCrater/check1-3, answer-*; Gemini quota out). Read in the 하린 voice; line 6, the joke, in 이본's. The last line is the end card (not read). Line 5 changed 2026-12-16 on the user's word (\"73초로 바꿔서 5번 다시 구워\"): NASA's success bar was 73 s; the first measurement (2022-10-11) was 32 ± 2 min, refined to 33 min in 2023, so the line says \"30분 넘게\" and \"몇 주 만에\" (check4, GPT + Claude reviewer). Shortened 2026-12-16 06:26 to fit 50 s (the user: \"응 그렇게 해\"): lines 1, 2, 5 cut; line 6 fixed (Didymos IS a near-Earth asteroid, so not \"지구 근처엔 오지도 않았는데\") by the Claude reviewer (check5). en/ja/zh translated 2026-12-16 07:00 (the user: \"4개 국어로 다 구워놔\"), checked by GPT (tr-answer-gpt1.md) and a Claude reviewer.",
+ "ko": [
+  [
+   "영화에서처럼 지구로 오는 소행성, 우주선으로 밀어낼 수 있을까요? 그 시험의 4년 뒤 현재 모습입니다.",
+   "우주선으로 들이받은 소행성\n<em>4년 뒤</em>"
+  ],
+  [
+   "2022년, 자판기만 한 NASA 탐사선이 151미터 소행성에 그대로 꽂혔습니다. 지구엔 위험 없는 소행성이었죠.",
+   "2022년, 151m 소행성에\n<em>탐사선을 꽂았다</em>"
+  ],
+  [
+   "2026년, 유럽의 헤라 탐사선이 가 보니 한쪽 면이 구덩이 때문에 납작해져 있었습니다. 경기장만 한 구덩이가 소행성 폭 전체에 걸쳐 있습니다.",
+   "한쪽 면이\n<em>납작해졌다</em>"
+  ],
+  [
+   "게다가 충돌 뒤로 지금까지 마구 뒹굴며 돌고 있어요. 둘레엔 전엔 몰랐던 바위 수백 개도 떠돌고요.",
+   "지금도 <em>마구 뒹군다</em>\n둘레엔 바위 수백 개"
+  ],
+  [
+   "사실 결과는 몇 주 만에 나왔습니다. 작은 소행성이 큰 소행성을 도는 시간이 73초만 줄어도 성공인데, 30분 넘게 줄었거든요.",
+   "성공 기준 73초\n<em>30분 넘게 줄었다</em>"
+  ],
+  [
+   "소행성 입장에선 억울하죠. 지구를 위협하지도 않았는데 연습 상대로 뽑혀 맞았으니까요.",
+   "소행성 입장에선\n<em>억울하죠</em>"
+  ],
+  [
+   "우주 상식은 게임 스페이스 오디티에서 만나 보세요.",
+   "게임에서 만나 보세요"
+  ]
+ ],
+ "en": [
+  [
+   "Like in the movies: an asteroid heading for Earth. Could a spacecraft push it away? This is the test asteroid, four years later.",
+   "We Rammed an Asteroid\n<em>4 Years Later</em>"
+  ],
+  [
+   "In 2022, a NASA probe the size of a vending machine slammed straight into a 151-meter asteroid. One that posed no danger to Earth.",
+   "2022: A Probe\n<em>Slammed Into It</em>"
+  ],
+  [
+   "In 2026, Europe's Hera probe arrived and found one side flattened by the impact. A stadium-sized crater spans the asteroid's entire width.",
+   "One Side\n<em>Flattened</em>"
+  ],
+  [
+   "And ever since the impact, it has been tumbling wildly. Hundreds of previously unknown boulders drift around it, too.",
+   "<em>Still Tumbling</em>\nHundreds of Boulders"
+  ],
+  [
+   "Actually, the result came within weeks. Success meant cutting the little asteroid's lap around the big one by just 73 seconds. The lap got over 30 minutes shorter.",
+   "Goal: 73 Seconds\n<em>Got 30+ Minutes</em>"
+  ],
+  [
+   "Poor asteroid. It never threatened Earth, and still got picked for target practice.",
+   "Poor\n<em>Asteroid</em>"
+  ],
+  [
+   "Find more space facts in the game Space Oddity.",
+   "Find more in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "映画のように地球へ向かってくる小惑星、宇宙船で押しのけられるのでしょうか？これがその実験の、4年後の姿です。",
+   "ぶつけられた小惑星\n<em>4年後</em>"
+  ],
+  [
+   "2022年、自動販売機ほどのNASAの探査機が、151メートルの小惑星に突っ込みました。地球には危険のない小惑星でした。",
+   "2022年、151mの小惑星に\n<em>探査機が突っ込んだ</em>"
+  ],
+  [
+   "2026年、ヨーロッパの探査機ヘラが行ってみると、片側がクレーターで平らになっていました。競技場ほどのクレーターが、小惑星の幅いっぱいに広がっています。",
+   "片側が\n<em>平らになった</em>"
+  ],
+  [
+   "しかも衝突後ずっと、不規則にぐるぐる転がるように回っています。周りには、これまで知られていなかった岩が何百個も漂っています。",
+   "今も<em>ぐるぐる転がる</em>\n周りに岩が何百個"
+  ],
+  [
+   "実は結果は数週間で出ていました。小さい方が大きい方を回る時間が、73秒縮めば成功のところ、30分以上も縮んだんです。",
+   "成功の基準は73秒\n<em>30分以上縮んだ</em>"
+  ],
+  [
+   "小惑星にとっては、とんだとばっちりです。何も悪くないのに、練習台にされたんですから。",
+   "小惑星からすれば\n<em>とんだとばっちり</em>"
+  ],
+  [
+   "宇宙の豆知識は、ゲーム『Space Oddity』で確かめてみてください。",
+   "ゲームで見てね"
+  ]
+ ],
+ "zh": [
+  [
+   "像电影里那样冲向地球的小行星，能用飞船推开吗？这就是那次试验的小行星，四年后的样子。",
+   "被飞船撞过的小行星\n<em>四年后</em>"
+  ],
+  [
+   "2022年，一台自动售货机大小的NASA探测器，一头撞上了151米的小行星。那是一颗对地球没有威胁的小行星。",
+   "2022年\n<em>探测器撞上小行星</em>"
+  ],
+  [
+   "2026年，欧洲的赫拉探测器到达后发现，它有一面被撞击坑削平了。体育场大小的撞击坑，横跨整个小行星。",
+   "一面\n<em>被削平了</em>"
+  ],
+  [
+   "而且从撞击到现在，它一直在剧烈翻滚。周围还漂浮着数百块此前未被发现的岩石。",
+   "至今<em>剧烈翻滚</em>\n周围几百块岩石"
+  ],
+  [
+   "其实结果几周后就出来了。小的那颗绕大的那颗转一圈的时间，只要缩短73秒就算成功，结果缩短了30多分钟。",
+   "成功标准73秒\n<em>缩短30多分钟</em>"
+  ],
+  [
+   "小行星也挺冤的。它根本没有威胁地球，却被选来当练习靶子，挨了一撞。",
+   "小行星\n<em>挺冤的</em>"
+  ],
+  [
+   "更多太空常识，来游戏《Space Oddity》里看看吧。",
+   "游戏里见"
+  ]
+ ]
+}

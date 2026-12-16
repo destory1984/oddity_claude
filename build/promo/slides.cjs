@@ -29,7 +29,11 @@ const DIP = 0.25; // half the seconds of a cross-fade between parts (and of the 
   const font = { ja: "'BIZ UDPGothic', 'Yu Gothic', sans-serif", zh: "'Microsoft YaHei', 'DengXian', sans-serif" }[lang] ?? "'Pretendard Variable', Pretendard, sans-serif";
   const script = fs.readFileSync(path.join(__dirname, 'slides', `${name}.js`), 'utf8');
   const photos = {};
+  // Only the photos this Short's script names (a name, or its stem before trailing digits for
+  // IMG[`heraOrbit${n}`]): sending all of shortPhotos (81 MB by 2026-12-16) into the page crashed it.
   for (const f of fs.readdirSync(path.join(ROOT, 'shortPhotos'))) {
+    const stem = f.slice(0, -4);
+    if (!script.includes(stem) && !script.includes(stem.replace(/\d+$/, ''))) continue;
     if (f.endsWith('.jpg')) photos[f.slice(0, -4)] = `data:image/jpeg;base64,${fs.readFileSync(path.join(ROOT, 'shortPhotos', f)).toString('base64')}`;
   }
   const browser = await chromium.launch({ headless: true, executablePath, args: ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist'] });

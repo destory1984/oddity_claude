@@ -1,0 +1,777 @@
+{
+ "상상도": {
+  "en": "Artist's impression",
+  "ja": "想像図",
+  "zh": "想象图"
+ },
+ "태양계 밖에서 온": {
+  "en": "From beyond the solar system,",
+  "ja": "太陽系の外から来た",
+  "zh": "来自太阳系外的"
+ },
+ "손님 셋": {
+  "en": "three guests",
+  "ja": "お客さん三人",
+  "zh": "三位客人"
+ },
+ "사진: NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA": {
+  "en": "Photo: NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA",
+  "ja": "写真：NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA",
+  "zh": "图片：NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA"
+ },
+ "「외계 문명이 보낸 탐사선이다」": {
+  "en": "\"A probe sent by an alien civilization\"",
+  "ja": "「宇宙人の文明が送った探査機だ」",
+  "zh": "\"外星文明派来的探测器\""
+ },
+ "「니비루를 이끌고 온다」": {
+  "en": "\"It's bringing Nibiru\"",
+  "ja": "「ニビルを連れてくる」",
+  "zh": "\"它会带来尼比鲁\""
+ },
+ "다른 별에서 온 손님": {
+  "en": "Guests from other stars",
+  "ja": "別の星から来たお客さん",
+  "zh": "来自别的恒星的客人"
+ },
+ "지금까지 확인된 것: 셋": {
+  "en": "Confirmed so far: three",
+  "ja": "これまでに確認：三人",
+  "zh": "目前确认：三位"
+ },
+ "태양에 붙잡히지 않는 길": {
+  "en": "Too fast for the Sun to hold",
+  "ja": "太陽の重力にとらえられない道",
+  "zh": "不受太阳引力束缚的路线"
+ },
+ "한 번 스쳐 가고, 다시 오지 않는다": {
+  "en": "One pass, and never again",
+  "ja": "一度通り過ぎたら、二度と来ない",
+  "zh": "擦身而过一次，再也不回来"
+ },
+ "그림: 단순하게 그린 것": {
+  "en": "Illustration: simplified",
+  "ja": "イラスト：簡略図",
+  "zh": "插图：示意图"
+ },
+ "2017년 10월": {
+  "en": "October 2017",
+  "ja": "2017年10月",
+  "zh": "2017年10月"
+ },
+ "하와이 할레아칼라 · 판스타스 망원경": {
+  "en": "Haleakalā, Hawaii · Pan-STARRS telescope",
+  "ja": "ハワイ・ハレアカラ · パンスターズ望遠鏡",
+  "zh": "夏威夷哈雷阿卡拉 · 泛星计划望远镜"
+ },
+ "사진: R. Ratkowski": {
+  "en": "Photo: R. Ratkowski",
+  "ja": "写真：R. Ratkowski",
+  "zh": "图片：R. Ratkowski"
+ },
+ "오우무아무아": {
+  "en": "'Oumuamua",
+  "ja": "オウムアムア",
+  "zh": "奥陌陌"
+ },
+ "하와이 말: 먼 곳에서 온 첫 번째 전령": {
+  "en": "Hawaiian: a messenger from afar arriving first",
+  "ja": "ハワイ語：遠くから来た最初の使者",
+  "zh": "夏威夷语：远方来的第一位信使"
+ },
+ "그림: ESO/M. Kornmesser": {
+  "en": "Illustration: ESO/M. Kornmesser",
+  "ja": "イラスト：ESO/M. Kornmesser",
+  "zh": "插图：ESO/M. Kornmesser"
+ },
+ "찾았을 때: 이미 떠나는 중": {
+  "en": "When found: already leaving",
+  "ja": "見つかったとき：もう去る途中",
+  "zh": "发现时：已在远去"
+ },
+ "실제 사진: 점 하나": {
+  "en": "The real image: a single dot",
+  "ja": "実際の写真：点ひとつ",
+  "zh": "真实照片：一个光点"
+ },
+ "사진: ESO/K. Meech et al.": {
+  "en": "Photo: ESO/K. Meech et al.",
+  "ja": "写真：ESO/K. Meech et al.",
+  "zh": "图片：ESO/K. Meech et al."
+ },
+ "밝기: 몇 시간 사이 열 배 가까이": {
+  "en": "Brightness: nearly ten times in a few hours",
+  "ja": "明るさ：数時間で10倍近く",
+  "zh": "亮度：几小时内相差近十倍"
+ },
+ "옆면이 보이면 밝고, 끝이 보이면 어둡다": {
+  "en": "Side on: bright. End on: dim.",
+  "ja": "横が見えると明るく、端が見えると暗い",
+  "zh": "露出侧面就亮，露出端头就暗"
+ },
+ "길이 : 폭 = 10 : 1?": {
+  "en": "Length : width = 10 : 1?",
+  "ja": "長さ : 幅 = 10 : 1?",
+  "zh": "长 : 宽 = 10 : 1?"
+ },
+ "납작한 팬케이크 모양?": {
+  "en": "A flat pancake?",
+  "ja": "平たいパンケーキ形？",
+  "zh": "扁平的煎饼形？"
+ },
+ "어느 쪽이든 직접 찍은 사람은 없다": {
+  "en": "Either way, no one has photographed it",
+  "ja": "どちらにしても、じかに撮った人はいない",
+  "zh": "无论哪种，都没人直接拍到过"
+ },
+ "오우무아무아: 꼬리 없음": {
+  "en": "'Oumuamua: no tail",
+  "ja": "オウムアムア：尾なし",
+  "zh": "奥陌陌：没有彗尾"
+ },
+ "그런데 조금 더 빨라졌다": {
+  "en": "Yet it sped up a little",
+  "ja": "なのに少し速くなった",
+  "zh": "却多加速了一点"
+ },
+ "보통 혜성: 꼬리 있음": {
+  "en": "A normal comet: a tail",
+  "ja": "普通の彗星：尾あり",
+  "zh": "普通彗星：有彗尾"
+ },
+ "헤일-밥 혜성, 1997": {
+  "en": "Comet Hale-Bopp, 1997",
+  "ja": "ヘール・ボップ彗星、1997年",
+  "zh": "海尔-波普彗星，1997年"
+ },
+ "사진: Philipp Salzgeber (CC BY-SA 2.0 AT) · 그림: 단순하게 그린 것": {
+  "en": "Photo: Philipp Salzgeber (CC BY-SA 2.0 AT) · Illustration: simplified",
+  "ja": "写真：Philipp Salzgeber (CC BY-SA 2.0 AT) · イラスト：簡略図",
+  "zh": "图片：Philipp Salzgeber (CC BY-SA 2.0 AT) · 插图：示意图"
+ },
+ "아비 로브 (하버드대 천문학자)": {
+  "en": "Avi Loeb (Harvard astronomer)",
+  "ja": "アヴィ・ローブ（ハーバード大学の天文学者）",
+  "zh": "阿维·勒布（哈佛大学天文学家）"
+ },
+ "2018 논문: 「태양 빛의 압력이 오우무아무아의 이상한 가속을 설명할 수 있을까?」": {
+  "en": "2018 paper: \"Could Solar Radiation Pressure Explain 'Oumuamua's Peculiar Acceleration?\"",
+  "ja": "2018年の論文：「太陽の放射圧でオウムアムアの奇妙な加速を説明できるか？」",
+  "zh": "2018年论文：《太阳辐射压能否解释奥陌陌的奇特加速？》"
+ },
+ "2021 책 『오무아무아』": {
+  "en": "2021 book: Extraterrestrial",
+  "ja": "2021年の本『オウムアムアは地球人を見たか？』",
+  "zh": "2021年的书《外星人》"
+ },
+ "사진: Christopher Michel (CC BY-SA 4.0) · 표지: 쌤앤파커스": {
+  "en": "Photo: Christopher Michel (CC BY-SA 4.0) · Cover: Sam & Parkers (Korean edition)",
+  "ja": "写真：Christopher Michel (CC BY-SA 4.0) · 表紙：Sam & Parkers（韓国語版）",
+  "zh": "图片：Christopher Michel (CC BY-SA 4.0) · 封面：Sam & Parkers（韩文版）"
+ },
+ "사진: Christopher Michel (CC BY-SA 4.0) · 논문: Bialy & Loeb 2018, ApJL": {
+  "en": "Photo: Christopher Michel (CC BY-SA 4.0) · Paper: Bialy & Loeb 2018, ApJL",
+  "ja": "写真：Christopher Michel (CC BY-SA 4.0) · 論文：Bialy & Loeb 2018, ApJL",
+  "zh": "图片：Christopher Michel (CC BY-SA 4.0) · 论文：Bialy & Loeb 2018, ApJL"
+ },
+ "2023년의 풀이": {
+  "en": "The 2023 explanation",
+  "ja": "2023年の説明",
+  "zh": "2023年的解释"
+ },
+ "얼음 속 수소가 조용히 빠져나와 밀었다?": {
+  "en": "Hydrogen quietly escaping the ice gave it a push?",
+  "ja": "氷の中の水素が静かに抜け出して押した？",
+  "zh": "冰里的氢悄悄逸出，推了它一把？"
+ },
+ "눈에 안 보이는 기체": {
+  "en": "Invisible gas",
+  "ja": "目に見えないガス",
+  "zh": "看不见的气体"
+ },
+ "2019년 8월": {
+  "en": "August 2019",
+  "ja": "2019年8月",
+  "zh": "2019年8月"
+ },
+ "겐나디 보리소프 · 아마추어 천문가": {
+  "en": "Gennady Borisov · amateur astronomer",
+  "ja": "ゲンナジー・ボリソフ · アマチュア天文家",
+  "zh": "根纳季·鲍里索夫 · 业余天文学家"
+ },
+ "손수 만든 망원경으로": {
+  "en": "With a telescope he built himself",
+  "ja": "自作の望遠鏡で",
+  "zh": "用亲手制作的望远镜"
+ },
+ "사진: Topp (위키미디어 공용)": {
+  "en": "Photo: Topp (Wikimedia Commons)",
+  "ja": "写真：Topp (Wikimedia Commons)",
+  "zh": "图片：Topp (Wikimedia Commons)"
+ },
+ "손님들의 이름은 어디서 왔을까": {
+  "en": "Where did the guests' names come from?",
+  "ja": "お客さんの名前はどこから？",
+  "zh": "客人们的名字从哪里来？"
+ },
+ "2I/보리소프": {
+  "en": "2I/Borisov",
+  "ja": "2I/ボリソフ",
+  "zh": "2I/鲍里索夫"
+ },
+ "머리가 뿌옇고, 꼬리가 있다": {
+  "en": "A fuzzy head, and a tail",
+  "ja": "頭がぼんやりして、尾がある",
+  "zh": "头部朦胧，还有彗尾"
+ },
+ "사진: NASA/ESA/D. Jewitt (UCLA)": {
+  "en": "Photo: NASA/ESA/D. Jewitt (UCLA)",
+  "ja": "写真：NASA/ESA/D. Jewitt (UCLA)",
+  "zh": "图片：NASA/ESA/D. Jewitt (UCLA)"
+ },
+ "다른 별에서 온 혜성": {
+  "en": "A comet from another star",
+  "ja": "別の星から来た彗星",
+  "zh": "来自别的恒星的彗星"
+ },
+ "우리 태양계의 혜성": {
+  "en": "A comet of our solar system",
+  "ja": "私たちの太陽系の彗星",
+  "zh": "我们太阳系的彗星"
+ },
+ "보리소프": {
+  "en": "Borisov",
+  "ja": "ボリソフ",
+  "zh": "鲍里索夫"
+ },
+ "일산화탄소가 유난히 많다": {
+  "en": "Unusually rich in carbon monoxide",
+  "ja": "一酸化炭素がずっと多い",
+  "zh": "一氧化碳多得出奇"
+ },
+ "태어난 곳이 훨씬 추웠다는 단서": {
+  "en": "A clue that its birthplace was much colder",
+  "ja": "生まれた場所がずっと寒かった手がかり",
+  "zh": "说明它的诞生地冷得多"
+ },
+ "사진: International Gemini Observatory/NOIRLab/NSF/AURA": {
+  "en": "Photo: International Gemini Observatory/NOIRLab/NSF/AURA",
+  "ja": "写真：International Gemini Observatory/NOIRLab/NSF/AURA",
+  "zh": "图片：International Gemini Observatory/NOIRLab/NSF/AURA"
+ },
+ "소문이 붙지 않은 평범한 혜성": {
+  "en": "An ordinary comet with no rumors",
+  "ja": "噂を呼ばない普通の彗星",
+  "zh": "没有传言的普通彗星"
+ },
+ "맨눈으로는 안 보이는 어두움": {
+  "en": "Too dim for the naked eye",
+  "ja": "肉眼では見えない暗さ",
+  "zh": "暗到肉眼看不见"
+ },
+ "곧 이어진 코로나19 소식": {
+  "en": "Then came the COVID-19 news",
+  "ja": "すぐに続いた新型コロナのニュース",
+  "zh": "紧接着的新冠疫情消息"
+ },
+ "2020년 3월": {
+  "en": "March 2020",
+  "ja": "2020年3月",
+  "zh": "2020年3月"
+ },
+ "떨어져 나간 조각 (허블)": {
+  "en": "A piece breaking off (Hubble)",
+  "ja": "分かれたかけら（ハッブル）",
+  "zh": "脱落的碎片（哈勃）"
+ },
+ "조각": {
+  "en": "Piece",
+  "ja": "かけら",
+  "zh": "碎片"
+ },
+ "가장 때 묻지 않은 혜성?": {
+  "en": "The most pristine comet?",
+  "ja": "いちばん手つかずの彗星？",
+  "zh": "最原始的彗星？"
+ },
+ "유럽남방천문대 연구진, 2021": {
+  "en": "European Southern Observatory team, 2021",
+  "ja": "ヨーロッパ南天天文台の研究チーム、2021年",
+  "zh": "欧洲南方天文台研究团队，2021年"
+ },
+ "사진: ESO/O. Hainaut (CC BY 4.0)": {
+  "en": "Photo: ESO/O. Hainaut (CC BY 4.0)",
+  "ja": "写真：ESO/O. Hainaut (CC BY 4.0)",
+  "zh": "图片：ESO/O. Hainaut (CC BY 4.0)"
+ },
+ "다시는 돌아오지 않는 길": {
+  "en": "A road of no return",
+  "ja": "二度と戻らない道",
+  "zh": "一去不返的路"
+ },
+ "그림: 단순하게 그린 것 (크기와 거리는 실제 비율이 아님)": {
+  "en": "Illustration: simplified (sizes and distances not to scale)",
+  "ja": "イラスト：簡略図（大きさと距離は実際の比率ではありません）",
+  "zh": "插图：示意图（大小和距离未按实际比例）"
+ },
+ "2025년 7월": {
+  "en": "July 2025",
+  "ja": "2025年7月",
+  "zh": "2025年7月"
+ },
+ "칠레 · 소행성 감시 망원경 아틀라스": {
+  "en": "Chile · ATLAS asteroid-watch telescope",
+  "ja": "チリ · 小惑星監視望遠鏡アトラス",
+  "zh": "智利 · 小行星监测望远镜ATLAS"
+ },
+ "3 = 세 번째 · I = Interstellar (성간, 별과 별 사이)": {
+  "en": "3 = third · I = interstellar (between the stars)",
+  "ja": "3 = 三番目 · I = Interstellar（恒星間、星と星のあいだ）",
+  "zh": "3 = 第三个 · I = Interstellar（星际，恒星与恒星之间）"
+ },
+ "사진: ATLAS/University of Hawaii/NASA": {
+  "en": "Photo: ATLAS/University of Hawaii/NASA",
+  "ja": "写真：ATLAS/University of Hawaii/NASA",
+  "zh": "图片：ATLAS/University of Hawaii/NASA"
+ },
+ "초속": {
+  "en": "Per second:",
+  "ja": "秒速",
+  "zh": "秒速"
+ },
+ "서울 → 부산 (약 325 km): 6초쯤": {
+  "en": "Seoul → Busan (about 325 km): about 6 seconds",
+  "ja": "ソウル → 釜山（約325 km）：6秒ほど",
+  "zh": "首尔 → 釜山（约325公里）：约6秒"
+ },
+ "태양계에 들어올 때의 빠르기": {
+  "en": "Speed on entering the solar system",
+  "ja": "太陽系に入ってきたときの速さ",
+  "zh": "进入太阳系时的速度"
+ },
+ "화성": {
+  "en": "Mars",
+  "ja": "火星",
+  "zh": "火星"
+ },
+ "목성": {
+  "en": "Jupiter",
+  "ja": "木星",
+  "zh": "木星"
+ },
+ "행성들": {
+  "en": "Planets",
+  "ja": "惑星たち",
+  "zh": "行星们"
+ },
+ "행성들의 판과 거의 같은 면, 그것도 거꾸로": {
+  "en": "Almost in the planets' plane, and going backward",
+  "ja": "惑星の板とほぼ同じ面を、しかも逆向きに",
+  "zh": "几乎贴着行星的平面，而且方向相反"
+ },
+ "2025년 10월 화성 곁 · 2026년 3월 목성 곁": {
+  "en": "Past Mars, Oct 2025 · past Jupiter, Mar 2026",
+  "ja": "2025年10月 火星のそば · 2026年3月 木星のそば",
+  "zh": "2025年10月 经过火星 · 2026年3月 经过木星"
+ },
+ "아무 방향에서나 온다면, 행성들이 도는 판에 이렇게 붙어 올 확률": {
+  "en": "If it could come from any direction: the chance of hugging the planets' plane like this",
+  "ja": "どの方向からでも来うるなら、惑星の回る板にこれほど沿って来る確率",
+  "zh": "如果可能从任何方向来，像这样贴着行星公转平面而来的概率"
+ },
+ "행성들이 도는 판": {
+  "en": "The planets' plane",
+  "ja": "惑星の回る板",
+  "zh": "行星公转的平面"
+ },
+ "2025년 10월 말: 지구에서 보면 태양 바로 뒤": {
+  "en": "Late October 2025: right behind the Sun, seen from Earth",
+  "ja": "2025年10月末：地球から見て太陽のすぐ向こう",
+  "zh": "2025年10月底：从地球看，正在太阳背后"
+ },
+ "지구": {
+  "en": "Earth",
+  "ja": "地球",
+  "zh": "地球"
+ },
+ "「행성들을 둘러보는 코스로 와서,": {
+  "en": "\"It came on a tour of the planets,",
+  "ja": "「惑星めぐりのコースでやって来て、",
+  "zh": "\"它沿着参观行星的路线而来，"
+ },
+ "가장 중요한 순간엔 태양 뒤에 숨었다」": {
+  "en": "and hid behind the Sun at the key moment\"",
+  "ja": "いちばん大事な瞬間は太陽の後ろに隠れた」",
+  "zh": "在最关键的时刻躲到了太阳背后\""
+ },
+ "하지만 손님을 많이 찾다 보면, 드문 경우도 언젠가는 나온다": {
+  "en": "But find enough guests, and rare cases turn up sooner or later",
+  "ja": "でもお客さんをたくさん見つければ、まれなこともいつかは起こる",
+  "zh": "但客人找得多了，罕见的情况迟早会出现"
+ },
+ "사진: Antonio Ferretti (위키미디어 공용)": {
+  "en": "Photo: Antonio Ferretti (Wikimedia Commons)",
+  "ja": "写真：Antonio Ferretti (Wikimedia Commons)",
+  "zh": "图片：Antonio Ferretti (Wikimedia Commons)"
+ },
+ "허블": {
+  "en": "Hubble",
+  "ja": "ハッブル",
+  "zh": "哈勃"
+ },
+ "제임스 웹": {
+  "en": "James Webb",
+  "ja": "ジェームズ・ウェッブ",
+  "zh": "詹姆斯·韦布"
+ },
+ "화성 궤도선": {
+  "en": "Mars orbiters",
+  "ja": "火星周回探査機",
+  "zh": "火星轨道器"
+ },
+ "찍힌 것: 몸통이 아니라, 감싼 먼지와 기체의 빛": {
+  "en": "What was captured: not the body, but the glow of the dust and gas around it",
+  "ja": "写ったもの：本体ではなく、包むちりとガスの光",
+  "zh": "拍到的：不是本体，而是包裹它的尘埃和气体的光"
+ },
+ "사진: NASA/ESA/D. Jewitt · NASA/ESA/CSA/STScI/M. Cordiner · NASA/JPL-Caltech/University of Arizona": {
+  "en": "Photo: NASA/ESA/D. Jewitt · NASA/ESA/CSA/STScI/M. Cordiner · NASA/JPL-Caltech/University of Arizona",
+  "ja": "写真：NASA/ESA/D. Jewitt · NASA/ESA/CSA/STScI/M. Cordiner · NASA/JPL-Caltech/University of Arizona",
+  "zh": "图片：NASA/ESA/D. Jewitt · NASA/ESA/CSA/STScI/M. Cordiner · NASA/JPL-Caltech/University of Arizona"
+ },
+ "2025 논문: 「성간 천체 3I/ATLAS는 외계 기술인가?」": {
+  "en": "2025 paper: \"Is the Interstellar Object 3I/ATLAS Alien Technology?\"",
+  "ja": "2025年の論文：「恒星間天体3I/ATLASは異星の技術か？」",
+  "zh": "2025年论文：《星际天体3I/ATLAS是外星技术吗？》"
+ },
+ "논문의 결론: 아마 자연 천체, 혜성": {
+  "en": "The paper's own answer: probably a natural object, a comet",
+  "ja": "論文の結論：おそらく自然の天体、彗星",
+  "zh": "论文的结论：大概是自然天体，彗星"
+ },
+ "니비루를 이끌고 온다?": {
+  "en": "Bringing Nibiru?",
+  "ja": "ニビルを連れてくる？",
+  "zh": "带来尼比鲁？"
+ },
+ "인터넷의 소문": {
+  "en": "An online rumor",
+  "ja": "ネットの噂",
+  "zh": "网上的传言"
+ },
+ "사진: International Gemini Observatory/NOIRLab/NSF/AURA/K. Meech": {
+  "en": "Photo: International Gemini Observatory/NOIRLab/NSF/AURA/K. Meech",
+  "ja": "写真：International Gemini Observatory/NOIRLab/NSF/AURA/K. Meech",
+  "zh": "图片：International Gemini Observatory/NOIRLab/NSF/AURA/K. Meech"
+ },
+ "사진: Christopher Michel (CC BY-SA 4.0) · 논문: Hibberd, Crowl & Loeb 2025, arXiv": {
+  "en": "Photo: Christopher Michel (CC BY-SA 4.0) · Paper: Hibberd, Crowl & Loeb 2025, arXiv",
+  "ja": "写真：Christopher Michel (CC BY-SA 4.0) · 論文：Hibberd, Crowl & Loeb 2025, arXiv",
+  "zh": "图片：Christopher Michel (CC BY-SA 4.0) · 论文：Hibberd, Crowl & Loeb 2025, arXiv"
+ },
+ "행성": {
+  "en": "A planet",
+  "ja": "惑星",
+  "zh": "行星"
+ },
+ "3I/ATLAS의 몸통: 지름 몇 km": {
+  "en": "3I/ATLAS's body: a few km across",
+  "ja": "3I/ATLASの本体：直径数km",
+  "zh": "3I/ATLAS的本体：直径几公里"
+ },
+ "돌멩이 하나 끌 힘도 없다": {
+  "en": "Too weak to drag a single pebble",
+  "ja": "小石ひとつ引っぱる力もない",
+  "zh": "连一块小石头都拖不动"
+ },
+ "그림: 단순하게 그린 것 (크기는 실제 비율이 아님)": {
+  "en": "Illustration: simplified (sizes not to scale)",
+  "ja": "イラスト：簡略図（大きさは実際の比率ではありません）",
+  "zh": "插图：示意图（大小未按实际比例）"
+ },
+ "가장 가까웠을 때도: 지구 ↔ 태양 거리의 두 배 가까이": {
+  "en": "Even at its closest: nearly twice the Earth ↔ Sun distance",
+  "ja": "いちばん近いときでも：地球 ↔ 太陽の距離の2倍近く",
+  "zh": "即使最近时：也有地球 ↔ 太阳距离的近两倍"
+ },
+ "이미 떠나는 중": {
+  "en": "Already leaving",
+  "ja": "もう去っていく途中",
+  "zh": "已经在离开"
+ },
+ "태양계 밖으로, 영영": {
+  "en": "Out of the solar system, for good",
+  "ja": "太陽系の外へ、永遠に",
+  "zh": "飞出太阳系，一去不返"
+ },
+ "태양과 지구보다 나이 많은 혜성?": {
+  "en": "A comet older than the Sun and Earth?",
+  "ja": "太陽と地球より年上の彗星？",
+  "zh": "比太阳和地球还老的彗星？"
+ },
+ "날아온 길과 빠르기로 본 추정": {
+  "en": "An estimate from its path and speed",
+  "ja": "飛んできた道と速さからの推定",
+  "zh": "根据来路和速度的推测"
+ },
+ "사진: ESO/O. Hainaut": {
+  "en": "Photo: ESO/O. Hainaut",
+  "ja": "写真：ESO/O. Hainaut",
+  "zh": "图片：ESO/O. Hainaut"
+ },
+ "찾은 해": {
+  "en": "Found",
+  "ja": "発見の年",
+  "zh": "发现年份"
+ },
+ "찾은 곳": {
+  "en": "Found by",
+  "ja": "発見した望遠鏡",
+  "zh": "发现者"
+ },
+ "하와이 판스타스": {
+  "en": "Pan-STARRS, Hawaii",
+  "ja": "ハワイのパンスターズ",
+  "zh": "夏威夷泛星计划"
+ },
+ "아마추어의 망원경": {
+  "en": "An amateur's telescope",
+  "ja": "アマチュアの望遠鏡",
+  "zh": "业余爱好者的望远镜"
+ },
+ "칠레 아틀라스": {
+  "en": "ATLAS, Chile",
+  "ja": "チリのアトラス",
+  "zh": "智利ATLAS"
+ },
+ "크기": {
+  "en": "Size",
+  "ja": "大きさ",
+  "zh": "大小"
+ },
+ "길이 수백 m?": {
+  "en": "Hundreds of m long?",
+  "ja": "長さ数百m？",
+  "zh": "长几百米？"
+ },
+ "지름 1 km 이하": {
+  "en": "Under 1 km across",
+  "ja": "直径1 km以下",
+  "zh": "直径1公里以下"
+ },
+ "지름 몇 km": {
+  "en": "A few km across",
+  "ja": "直径数km",
+  "zh": "直径几公里"
+ },
+ "빠르기": {
+  "en": "Speed",
+  "ja": "速さ",
+  "zh": "速度"
+ },
+ "초속 26 km": {
+  "en": "26 km/s",
+  "ja": "秒速26 km",
+  "zh": "每秒26公里"
+ },
+ "초속 32 km": {
+  "en": "32 km/s",
+  "ja": "秒速32 km",
+  "zh": "每秒32公里"
+ },
+ "초속 58 km": {
+  "en": "58 km/s",
+  "ja": "秒速58 km",
+  "zh": "每秒58公里"
+ },
+ "꼬리": {
+  "en": "Tail",
+  "ja": "尾",
+  "zh": "彗尾"
+ },
+ "없음": {
+  "en": "None",
+  "ja": "なし",
+  "zh": "无"
+ },
+ "있음": {
+  "en": "Yes",
+  "ja": "あり",
+  "zh": "有"
+ },
+ "소문": {
+  "en": "Rumor",
+  "ja": "噂",
+  "zh": "传言"
+ },
+ "외계 빛의 돛?": {
+  "en": "Alien light sail?",
+  "ja": "宇宙人の光の帆？",
+  "zh": "外星光帆？"
+ },
+ "니비루?": {
+  "en": "Nibiru?",
+  "ja": "ニビル？",
+  "zh": "尼比鲁？"
+ },
+ "ESO/M. Kornmesser · NASA/ESA/D. Jewitt · NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA": {
+  "en": "ESO/M. Kornmesser · NASA/ESA/D. Jewitt · NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA",
+  "ja": "ESO/M. Kornmesser · NASA/ESA/D. Jewitt · NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA",
+  "zh": "ESO/M. Kornmesser · NASA/ESA/D. Jewitt · NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA"
+ },
+ "왜 이제야?": {
+  "en": "Why only now?",
+  "ja": "なぜ今になって？",
+  "zh": "为什么现在才有？"
+ },
+ "손님이 늘어난 게 아니라, 우리 눈이 좋아졌다": {
+  "en": "Not more guests, but better eyes",
+  "ja": "お客さんが増えたのではなく、私たちの目がよくなった",
+  "zh": "不是客人变多了，而是我们的眼睛变好了"
+ },
+ "태양 곁을 지날 때만 잠깐 보인다": {
+  "en": "Seen only briefly, while passing the Sun",
+  "ja": "太陽のそばを通るときだけ、ちらっと見える",
+  "zh": "只在经过太阳附近时短暂露面"
+ },
+ "예전의 큰 망원경: 좁은 곳을 오래": {
+  "en": "Big telescopes of the past: a small patch, for a long time",
+  "ja": "昔の大きな望遠鏡：狭いところを長く",
+  "zh": "以前的大望远镜：长时间盯着一小块"
+ },
+ "손님은 어디로 올지 모른다": {
+  "en": "No one knows where a guest will appear",
+  "ja": "お客さんはどこに来るかわからない",
+  "zh": "不知道客人会从哪里来"
+ },
+ "2010년대": {
+  "en": "The 2010s",
+  "ja": "2010年代",
+  "zh": "2010年代"
+ },
+ "소행성 감시망이 밤마다 하늘을 넓게 훑다": {
+  "en": "Asteroid surveys sweep wide skies every night",
+  "ja": "小惑星の監視網が毎晩、空を広く見渡す",
+  "zh": "小行星监测网每晚大范围扫视天空"
+ },
+ "사진: Forest and Kim Starr (CC BY 3.0 US)": {
+  "en": "Photo: Forest and Kim Starr (CC BY 3.0 US)",
+  "ja": "写真：Forest and Kim Starr (CC BY 3.0 US)",
+  "zh": "图片：Forest and Kim Starr (CC BY 3.0 US)"
+ },
+ "어젯밤": {
+  "en": "Last night",
+  "ja": "ゆうべ",
+  "zh": "昨晚"
+ },
+ "오늘 밤": {
+  "en": "Tonight",
+  "ja": "今夜",
+  "zh": "今晚"
+ },
+ "컴퓨터가 움직인 점을 골라낸다": {
+  "en": "A computer picks out the dots that moved",
+  "ja": "コンピューターが動いた点を選び出す",
+  "zh": "电脑挑出移动过的光点"
+ },
+ "판스타스 → 오우무아무아": {
+  "en": "Pan-STARRS → 'Oumuamua",
+  "ja": "パンスターズ → オウムアムア",
+  "zh": "泛星计划 → 奥陌陌"
+ },
+ "아틀라스 → 3I/ATLAS": {
+  "en": "ATLAS → 3I/ATLAS",
+  "ja": "アトラス → 3I/ATLAS",
+  "zh": "ATLAS → 3I/ATLAS"
+ },
+ "못 보고 지나친 손님은 몇이었을까? 아직 모른다": {
+  "en": "How many guests slipped by unseen? We don't know yet",
+  "ja": "見逃したお客さんは何人？ まだわからない",
+  "zh": "错过了几位客人？还不知道"
+ },
+ "사진: R. Ratkowski · ATLAS/University of Hawaii/NASA": {
+  "en": "Photo: R. Ratkowski · ATLAS/University of Hawaii/NASA",
+  "ja": "写真：R. Ratkowski · ATLAS/University of Hawaii/NASA",
+  "zh": "图片：R. Ratkowski · ATLAS/University of Hawaii/NASA"
+ },
+ "베라 루빈 천문대 (칠레)": {
+  "en": "Vera C. Rubin Observatory (Chile)",
+  "ja": "ベラ・ルービン天文台（チリ）",
+  "zh": "薇拉·鲁宾天文台（智利）"
+ },
+ "2026년부터 남쪽 밤하늘 전체를 며칠 간격으로": {
+  "en": "From 2026: the whole southern night sky every few days",
+  "ja": "2026年から南の夜空全体を数日おきに",
+  "zh": "2026年起每隔几天扫一遍整个南天夜空"
+ },
+ "사진: NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA (첫 공개 사진)": {
+  "en": "Photo: NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA (first look image)",
+  "ja": "写真：NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA（最初の公開写真）",
+  "zh": "图片：NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA（首批公开照片）"
+ },
+ "사진: NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA/H. Stockebrand": {
+  "en": "Photo: NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA/H. Stockebrand",
+  "ja": "写真：NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA/H. Stockebrand",
+  "zh": "图片：NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA/H. Stockebrand"
+ },
+ "혜성 요격선": {
+  "en": "A probe that lies in wait",
+  "ja": "コメット・インターセプター",
+  "zh": "彗星拦截器"
+ },
+ "유럽우주국": {
+  "en": "European Space Agency",
+  "ja": "欧州宇宙機関",
+  "zh": "欧洲航天局"
+ },
+ "그림: ESA (CC BY-SA 3.0 IGO)": {
+  "en": "Illustration: ESA (CC BY-SA 3.0 IGO)",
+  "ja": "イラスト：ESA (CC BY-SA 3.0 IGO)",
+  "zh": "插图：ESA (CC BY-SA 3.0 IGO)"
+ },
+ "사진: NASA/ESA/STScI/D. Jewitt (UCLA), J. DePasquale (STScI)": {
+  "en": "Photo: NASA/ESA/STScI/D. Jewitt (UCLA), J. DePasquale (STScI)",
+  "ja": "写真：NASA/ESA/STScI/D. Jewitt (UCLA), J. DePasquale (STScI)",
+  "zh": "图片：NASA/ESA/STScI/D. Jewitt (UCLA), J. DePasquale (STScI)"
+ },
+ "오우무아무아 (상상도)": {
+  "en": "'Oumuamua (artist's impression)",
+  "ja": "オウムアムア（想像図）",
+  "zh": "奥陌陌（想象图）"
+ },
+ "다른 별 곁에서 보낸 편지": {
+  "en": "Letters sent from near other stars",
+  "ja": "別の星のそばから届いた手紙",
+  "zh": "从别的恒星身边寄来的信"
+ },
+ "하와이 말로 지은 이름": {
+  "en": "A Hawaiian name",
+  "ja": "ハワイ語の名前",
+  "zh": "夏威夷语名字"
+ },
+ "찾은 사람의 이름": {
+  "en": "Named after its finder",
+  "ja": "見つけた人の名前",
+  "zh": "发现者的名字"
+ },
+ "찾은 망원경의 이름": {
+  "en": "Named after its telescope",
+  "ja": "見つけた望遠鏡の名前",
+  "zh": "发现它的望远镜的名字"
+ },
+ "작고": {
+  "en": "Small,",
+  "ja": "小さく",
+  "zh": "小、"
+ },
+ "어둡고": {
+  "en": "dim,",
+  "ja": "暗く",
+  "zh": "暗、"
+ },
+ "빠르다": {
+  "en": "fast",
+  "ja": "速い",
+  "zh": "快"
+ }
+}

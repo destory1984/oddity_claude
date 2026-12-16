@@ -16,7 +16,10 @@ const { spawn } = require('child_process');
 const { chromium, executablePath } = require('../env.cjs');
 
 const DEV = process.env.PROMO_DEV || 'http://localhost:4417/oddity_claude/';
-const FPS = 30;
+// DRAFT=1: a quick review copy (the user, 2026-12-17: "작게 구우면 속도가 좀 빠른가"): 15 frames a second at
+// 960 x 540, written as <lang>-video-draft.mp4 (mix.py with DRAFT=1 makes <name>-<lang>-draft.mp4).
+const DRAFT = process.env.DRAFT === '1';
+const FPS = DRAFT ? 15 : 30;
 const FADE = 0.6; // seconds of a cross-fade between scenes
 // OVERLAY=1: frames on a transparent canvas, written as <lang>-overlay.mov (PNG frames with alpha), to lay
 // over a video background with ffmpeg (nightGymnopedie: ISS time-lapses seen through a painted window).
@@ -170,7 +173,7 @@ const OVERLAY = process.env.OVERLAY === '1';
         // share of the letters.
         let rows = wrap(ln.text, 1560);
         if (rows.length > 2) {
-          const sents = ln.text.match(/[^.?!。？！]+[.?!。？！]*\s*/g) || [ln.text], pages = [];
+          const sents = ln.text.match(/(?:[^.?!。？！]|\.(?=\d))+[.?!。？！]*["'”’」』)]*\s*/g) || [ln.text], pages = [];
           let cur = '';
           for (const s of sents) {
             const tryIt = cur + s;
@@ -178,7 +181,18 @@ const OVERLAY = process.env.OVERLAY === '1';
           }
           if (cur.trim()) pages.push(cur.trim());
           const split = [];
-          for (const pg of pages) { const r = wrap(pg, 1560); for (let i = 0; i < r.length; i += 2) split.push(r.slice(i, i + 2)); }
+          // A sentence too long for two rows is cut at its commas (、，,) into pages of two rows, so a page
+          // never ends mid-word (heraLong ja line 28 ended a page on 「回っていまし」 and showed 「た。」 alone).
+          const byComma = (pg) => {
+            const parts = pg.match(/[^、，,]+[、，,]*\s*/g) || [pg], out = [];
+            let cur = '';
+            for (const p of parts) { const tr = cur + p; if (!cur || wrap(tr.trim(), 1560).length <= 2) cur = tr; else { out.push(cur.trim()); cur = p; } }
+            if (cur.trim()) out.push(cur.trim());
+            return out;
+          };
+          for (const pg of pages) {
+            for (const sp of wrap(pg, 1560).length > 2 ? byComma(pg) : [pg]) { const r = wrap(sp, 1560); for (let i = 0; i < r.length; i += 2) split.push(r.slice(i, i + 2)); }
+          }
           const sizes = split.map((r) => r.join('').length), all = sizes.reduce((a, c) => a + c, 0);
           let acc = 0, at = split.length - 1;
           for (let i = 0; i < split.length; i++) { acc += sizes[i]; if (t < ln.s + (ln.e - ln.s) * acc / all) { at = i; break; } }
@@ -209,6 +223,11 @@ const OVERLAY = process.env.OVERLAY === '1';
         ctx = main;
         if (t > timing.total - 1.2) { main.fillStyle = `rgba(0,0,0,${clamp((t - timing.total + 1.2) / 1.0)})`; main.fillRect(0, 0, W, H); }
         subtitle(t);
+        if (window.DRAFT) {
+          const sm = window.small || (window.small = Object.assign(document.createElement('canvas'), { width: 960, height: 540 }));
+          sm.getContext('2d').drawImage(g, 0, 0, 960, 540);
+          return sm.toDataURL('image/jpeg', 0.8);
+        }
         return overlay ? g.toDataURL('image/png') : g.toDataURL('image/jpeg', 0.9);
       };
     }, [DEV, imgs, script, lang, font, timing, FADE, TR, OVERLAY]);
@@ -224,8 +243,9 @@ const OVERLAY = process.env.OVERLAY === '1';
       return;
     }
     const from = Number(process.env.FROM || 0), to = Math.min(total, Number(process.env.TO || total));
-    const out = path.join(dir, OVERLAY ? `${lang}-overlay.mov` : process.env.FROM || process.env.TO ? `${lang}-video-test.mp4` : `${lang}-video.mp4`);
-    const enc = OVERLAY ? ['-c:v', 'png', '-pix_fmt', 'rgba'] : ['-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p'];
+    const out = path.join(dir, OVERLAY ? `${lang}-overlay.mov` : process.env.FROM || process.env.TO ? `${lang}-video-test.mp4` : DRAFT ? `${lang}-video-draft.mp4` : `${lang}-video.mp4`);
+    if (DRAFT) await p.evaluate(() => { window.DRAFT = true; });
+    const enc = OVERLAY ? ['-c:v', 'png', '-pix_fmt', 'rgba'] : ['-c:v', 'libx264', '-preset', 'medium', '-crf', DRAFT ? '30' : '19', '-pix_fmt', 'yuv420p'] // a draft stays under the 30 MB the phone app takes;
     const ff = spawn('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', OVERLAY ? 'png' : 'mjpeg', '-i', '-',
       ...enc, out], { stdio: ['pipe', 'inherit', 'inherit'] });
     const n0 = Math.round(from * FPS), n1 = Math.round(to * FPS);

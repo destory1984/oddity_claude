@@ -301,6 +301,12 @@ const MORE_TITLES = {
   marsSpoon: { ko: '화성에서 찍힌 <em>숟가락</em>\n실제 크기는?', en: 'A <em>Spoon</em> on Mars:\nHow Big Is It?', ja: '火星で撮られた<em>スプーン</em>\n本当の大きさは？', zh: '火星上拍到的<em>勺子</em>\n实际有多大？' },
   // (달 착륙은 세트장이었을까: build/promo/moonLanding-lines.json; the user, 2026-12-14: "1번 달 착륙 대본 써", "달 착륙 대본으로 진행해").
   moonLanding: { ko: '달 착륙은 세트장?\n<em>그 자리를 다시 찍었다</em>', en: 'Landing Faked?\n<em>We Looked Again</em>', ja: '月面着陸は\nセット撮影？\n<em>その場所を撮り直した</em>', zh: '登月是摄影棚拍的？\n<em>再拍一次那个地方</em>' },
+  // (4년 뒤의 디모르포스: build/promo/heraCrater-lines.json; the user, 2026-12-16: "이걸로 쇼츠", "응 만들어"; Korean only so far).
+  heraCrater: { ko: '우주선으로 들이받은 소행성\n<em>4년 뒤 가 보니</em>', en: 'We Rammed an Asteroid\n<em>4 Years Later</em>', ja: 'ぶつけられた小惑星\n<em>4年後の姿</em>', zh: '被飞船撞过的小行星\n<em>四年后的样子</em>' },
+  // (아포피스 2029년 근접 통과: build/promo/apophisNear-lines.json; the user, 2026-12-16: "응 쇼츠로 써봐", "응 그대로 그려"; Korean first).
+  apophisNear: { ko: '방송 위성보다\n<em>가까이 오는 소행성</em>' },
+  // (지구 근일점은 한겨울: build/promo/perihelionWinter-lines.json; the user, 2026-12-16: "1번 지구 근일점 쇼츠도 만들어보자", "응 그대로 그려"; Korean first).
+  perihelionWinter: { ko: '태양에 가장 가까운 날이\n<em>한겨울이다</em>' },
   // (슈퍼문, 맨눈으로 구별될까: build/promo/superMoon-lines.json; the user, 2026-12-14: "반전은 a", "수퍼문 만들어").
   superMoon: { ko: '올해 가장 큰 보름달\n<em>맨눈으로</em> 구별될까?', en: "Biggest Full Moon\nof the Year:\n<em>Can You Spot It?</em>", ja: "今年いちばん\n大きな満月\n<em>肉眼で</em>わかる？", zh: "今年最大的满月\n<em>肉眼</em>看得出来吗？" },
   romanFirst: { ko: '제임스 웹 사진이\n<em>여기선 점 하나?</em>', en: "Webb's Photo\n<em>Just a Speck Here?</em>", ja: 'ウェッブの名写真が\n<em>ここでは点ひとつ？</em>', zh: '韦布的名照\n<em>在这里只是一个点？</em>' },

@@ -1,0 +1,547 @@
+{
+ "(음료수는 안 나옴)": {
+  "en": "(no drinks, though)",
+  "ja": "（飲み物は出ません）",
+  "zh": "（不卖饮料）"
+ },
+ "11시간 55분 → 11시간 22분": {
+  "en": "11 h 55 min → 11 h 22 min",
+  "ja": "11時間55分 → 11時間22分",
+  "zh": "11小时55分 → 11小时22分"
+ },
+ "13일의 금요일": {
+  "en": "Friday the 13th",
+  "ja": "13日の金曜日",
+  "zh": "13号星期五"
+ },
+ "151m · 과녁": {
+  "en": "151 m · the target",
+  "ja": "151m · 標的",
+  "zh": "151米 · 目标"
+ },
+ "1998년 · 영화 「딥 임팩트」": {
+  "en": "1998 · the film \"Deep Impact\"",
+  "ja": "1998年 · 映画『ディープ・インパクト』",
+  "zh": "1998年 · 电影《彗星撞地球》"
+ },
+ "1998년 「딥 임팩트」 · 「아마겟돈」": {
+  "en": "1998: \"Deep Impact\" · \"Armageddon\"",
+  "ja": "1998年『ディープ・インパクト』·『アルマゲドン』",
+  "zh": "1998年《彗星撞地球》·《世界末日》"
+ },
+ "2005년 · NASA 탐사선 「딥 임팩트」 · 템펠 1 혜성": {
+  "en": "2005 · NASA's Deep Impact probe · comet Tempel 1",
+  "ja": "2005年 · NASA探査機ディープ・インパクト · テンペル第1彗星",
+  "zh": "2005年 · NASA深度撞击号 · 坦普尔1号彗星"
+ },
+ "2021년 11월 · 미국 캘리포니아": {
+  "en": "November 2021 · California, USA",
+  "ja": "2021年11月 · アメリカ・カリフォルニア",
+  "zh": "2021年11月 · 美国加州"
+ },
+ "2022년 9월 27일 08:14": {
+  "en": "Sept 26, 2022 · 7:14 p.m.",
+  "ja": "2022年9月27日 8:14",
+  "zh": "2022年9月27日 7:14"
+ },
+ "2022년 충돌 전 · DART": {
+  "en": "2022, before impact · DART",
+  "ja": "2022年 衝突前 · DART",
+  "zh": "2022年 撞击前 · DART"
+ },
+ "2026년 11월 · 충돌 4년 뒤 · 헤라": {
+  "en": "November 2026 · 4 years after impact · Hera",
+  "ja": "2026年11月 · 衝突から4年後 · ヘラ",
+  "zh": "2026年11月 · 撞击四年后 · 赫拉"
+ },
+ "2026년 · 헤라": {
+  "en": "2026 · Hera",
+  "ja": "2026年 · ヘラ",
+  "zh": "2026年 · 赫拉"
+ },
+ "2027년 1월": {
+  "en": "January 2027",
+  "ja": "2027年1月",
+  "zh": "2027年1月"
+ },
+ "2029년 4월 13일": {
+  "en": "April 13, 2029",
+  "ja": "2029年4月13日",
+  "zh": "2029年4月13日"
+ },
+ "24년 뒤, 2022년": {
+  "en": "24 years later: 2022",
+  "ja": "24年後、2022年",
+  "zh": "24年后，2022年"
+ },
+ "30분 넘게": {
+  "en": "30+ minutes",
+  "ja": "30分以上",
+  "zh": "30多分钟"
+ },
+ "33분": {
+  "en": "33 minutes",
+  "ja": "33分",
+  "zh": "33分钟"
+ },
+ "3만 2천 km": {
+  "en": "32,000 km",
+  "ja": "3万2000km",
+  "zh": "3万2千公里"
+ },
+ "3배 넘게": {
+  "en": "Over 3×",
+  "ja": "3倍以上",
+  "zh": "3倍多"
+ },
+ "6600만 년 전, 공룡을 없앤 소행성": {
+  "en": "66 million years ago: the asteroid that ended the dinosaurs",
+  "ja": "6600万年前、恐竜を滅ぼした小惑星",
+  "zh": "6600万年前，灭绝恐龙的小行星"
+ },
+ "73초": {
+  "en": "73 seconds",
+  "ja": "73秒",
+  "zh": "73秒"
+ },
+ "DART의 카메라 · 1초에 한 장": {
+  "en": "DART's camera · one image a second",
+  "ja": "DARTのカメラ · 1秒に1枚",
+  "zh": "DART的相机 · 每秒一张"
+ },
+ "결과": {
+  "en": "The result",
+  "ja": "結果",
+  "zh": "结果"
+ },
+ "경기장만 한 구덩이가 폭 전체에": {
+  "en": "A stadium-sized crater across its whole width",
+  "ja": "競技場ほどのクレーターが幅いっぱいに",
+  "zh": "体育场大的撞击坑横跨整个宽度"
+ },
+ "고등학생이 찾은 혜성": {
+  "en": "A comet found by a high-school student",
+  "ja": "高校生が見つけた彗星",
+  "zh": "高中生发现的彗星"
+ },
+ "그림: NASA (Don Davis)": {
+  "en": "Painting: NASA (Don Davis)",
+  "ja": "絵：NASA (Don Davis)",
+  "zh": "绘图：NASA (Don Davis)"
+ },
+ "그림: NASA/Johns Hopkins APL": {
+  "en": "Illustration: NASA/Johns Hopkins APL",
+  "ja": "イラスト：NASA/Johns Hopkins APL",
+  "zh": "插图：NASA/Johns Hopkins APL"
+ },
+ "날짜는 소행성이 골랐다": {
+  "en": "The asteroid picked the date",
+  "ja": "日付は小惑星が選んだ",
+  "zh": "日子是小行星选的"
+ },
+ "납작해진 면": {
+  "en": "Flattened side",
+  "ja": "平らになった面",
+  "zh": "被削平的一面"
+ },
+ "둘 다 지구에 위험 없음": {
+  "en": "Neither is a danger to Earth",
+  "ja": "どちらも地球に危険なし",
+  "zh": "两颗都对地球没有威胁"
+ },
+ "둘레의 몇 m짜리 바위 수백 개 (점과 줄)": {
+  "en": "Hundreds of boulders a few meters wide (dots and streaks)",
+  "ja": "周りの数メートルの岩が何百個も（点と線）",
+  "zh": "周围几百块几米大的岩石（点和线）"
+ },
+ "뒤로 뿜어진 흙과 돌": {
+  "en": "Soil and rock blasted backward",
+  "ja": "後ろへ噴き出した土と岩",
+  "zh": "向后喷出的泥土和石块"
+ },
+ "디디모스": {
+  "en": "Didymos",
+  "ja": "ディディモス",
+  "zh": "迪迪莫斯"
+ },
+ "디모르포스": {
+  "en": "Dimorphos",
+  "ja": "ディモルフォス",
+  "zh": "迪莫弗斯"
+ },
+ "디모르포스의 그림자": {
+  "en": "Dimorphos's shadow",
+  "ja": "ディモルフォスの影",
+  "zh": "迪莫弗斯的影子"
+ },
+ "레이더 사진: NASA/JPL-Caltech": {
+  "en": "Radar image: NASA/JPL-Caltech",
+  "ja": "レーダー画像：NASA/JPL-Caltech",
+  "zh": "雷达图像：NASA/JPL-Caltech"
+ },
+ "레이더로 본 아포피스": {
+  "en": "Apophis seen by radar",
+  "ja": "レーダーで見たアポフィス",
+  "zh": "雷达看到的阿波菲斯"
+ },
+ "리시아큐브 (이탈리아) · 충돌 약 3분 뒤": {
+  "en": "LICIACube (Italy) · about 3 min after impact",
+  "ja": "リシアキューブ（イタリア）· 衝突の約3分後",
+  "zh": "LICIACube（意大利）· 撞击约3分钟后"
+ },
+ "마지막 몇 시간은 DART 혼자 과녁을 찾음": {
+  "en": "In the last hours, DART found the target on its own",
+  "ja": "最後の数時間はDARTが自分で標的を探した",
+  "zh": "最后几个小时，DART自己寻找目标"
+ },
+ "몇 년 앞서 아주 조금": {
+  "en": "A tiny push, years ahead",
+  "ja": "何年も前に、ほんの少し",
+  "zh": "提前几年，推一点点"
+ },
+ "몸통은 자판기만 한 크기": {
+  "en": "About the size of a vending machine",
+  "ja": "本体は自動販売機ほどの大きさ",
+  "zh": "机身只有自动售货机那么大"
+ },
+ "밀어서 길을 바꾸자": {
+  "en": "Push it onto a new path",
+  "ja": "押して進路を変えよう",
+  "zh": "推一下，改变路线"
+ },
+ "반동까지 더해 밀린 힘": {
+  "en": "Push, including the recoil",
+  "ja": "反動も加わった押す力",
+  "zh": "加上反冲后的推力"
+ },
+ "방송 위성 (3만 6천 km)": {
+  "en": "TV satellites (36,000 km)",
+  "ja": "放送衛星（3万6000km）",
+  "zh": "广播卫星（3万6千公里）"
+ },
+ "부수면? 조각이 어디로 갈지 모른다": {
+  "en": "Break it? Nobody knows where the pieces go",
+  "ja": "砕いたら？破片がどこへ行くか分からない",
+  "zh": "炸碎？碎块会飞去哪里没人知道"
+ },
+ "사진: ASI/NASA": {
+  "en": "Image: ASI/NASA",
+  "ja": "写真：ASI/NASA",
+  "zh": "图片：ASI/NASA"
+ },
+ "사진: CTIO/NOIRLab/SOAR/NSF/AURA": {
+  "en": "Image: CTIO/NOIRLab/SOAR/NSF/AURA",
+  "ja": "写真：CTIO/NOIRLab/SOAR/NSF/AURA",
+  "zh": "图片：CTIO/NOIRLab/SOAR/NSF/AURA"
+ },
+ "사진: ESA (헤라)": {
+  "en": "Image: ESA (Hera)",
+  "ja": "写真：ESA（ヘラ）",
+  "zh": "图片：ESA（赫拉）"
+ },
+ "사진: ESA (헤라, 2026)": {
+  "en": "Image: ESA (Hera, 2026)",
+  "ja": "写真：ESA（ヘラ、2026年）",
+  "zh": "图片：ESA（赫拉，2026年）"
+ },
+ "사진: ESA (헤라, 2026년 11월 13일)": {
+  "en": "Image: ESA (Hera, Nov 13, 2026)",
+  "ja": "写真：ESA（ヘラ、2026年11月13日）",
+  "zh": "图片：ESA（赫拉，2026年11月13日）"
+ },
+ "사진: NASA/JPL-Caltech/UMD": {
+  "en": "Image: NASA/JPL-Caltech/UMD",
+  "ja": "写真：NASA/JPL-Caltech/UMD",
+  "zh": "图片：NASA/JPL-Caltech/UMD"
+ },
+ "사진: NASA/Johns Hopkins APL": {
+  "en": "Image: NASA/Johns Hopkins APL",
+  "ja": "写真：NASA/Johns Hopkins APL",
+  "zh": "图片：NASA/Johns Hopkins APL"
+ },
+ "사진: NASA/Johns Hopkins APL · ESA": {
+  "en": "Images: NASA/Johns Hopkins APL · ESA",
+  "ja": "写真：NASA/Johns Hopkins APL · ESA",
+  "zh": "图片：NASA/Johns Hopkins APL · ESA"
+ },
+ "서로 가릴 때마다 살짝 어두워짐": {
+  "en": "Dims a little each time one hides the other",
+  "ja": "互いを隠すたびに少し暗くなる",
+  "zh": "每次互相遮挡就稍稍变暗"
+ },
+ "성공 기준": {
+  "en": "Success bar",
+  "ja": "成功の基準",
+  "zh": "成功标准"
+ },
+ "시속 2만 2천 km": {
+  "en": "22,000 km/h",
+  "ja": "時速2万2000km",
+  "zh": "时速2万2千公里"
+ },
+ "신발 상자만 한 작은 위성 둘 · 하나는 레이더로 속을 들여다봄": {
+  "en": "Two shoebox-sized satellites · one looks inside with radar",
+  "ja": "靴箱ほどの小さな衛星2機 · 1機はレーダーで内部を見る",
+  "zh": "两颗鞋盒大小的卫星 · 一颗用雷达看内部"
+ },
+ "신호가 오가는 데 1분 넘게": {
+  "en": "Over a minute for a signal to go and return",
+  "ja": "信号の往復に1分以上",
+  "zh": "信号往返要一分多钟"
+ },
+ "실제": {
+  "en": "Actual",
+  "ja": "実際",
+  "zh": "实际"
+ },
+ "실제로 일어난 충돌: 1994년, 목성": {
+  "en": "A real impact: Jupiter, 1994",
+  "ja": "本当に起きた衝突：1994年、木星",
+  "zh": "真实发生的撞击：1994年，木星"
+ },
+ "쌍소행성 궤도 변경 실험": {
+  "en": "Double Asteroid Redirection Test",
+  "ja": "二重小惑星進路変更実験",
+  "zh": "双小行星重定向测试"
+ },
+ "아포피스 (지름 300m 넘음)": {
+  "en": "Apophis (over 300 m wide)",
+  "ja": "アポフィス（直径300m以上）",
+  "zh": "阿波菲斯（直径超过300米）"
+ },
+ "약 12시간에 한 바퀴": {
+  "en": "One lap in about 12 hours",
+  "ja": "約12時間で一周",
+  "zh": "大约12小时转一圈"
+ },
+ "영화 「딥 임팩트」처럼": {
+  "en": "Like the Movie \"Deep Impact\"",
+  "ja": "映画『ディープ・インパクト』のように",
+  "zh": "像电影《彗星撞地球》那样"
+ },
+ "우주선 「메시아」 · 핵폭탄": {
+  "en": "The ship \"Messiah\" · nuclear bombs",
+  "ja": "宇宙船「メサイア号」· 核爆弾",
+  "zh": "太空船\"弥赛亚号\" · 核弹"
+ },
+ "우주선이 민 힘": {
+  "en": "The spacecraft's push",
+  "ja": "宇宙船が押した力",
+  "zh": "飞船的推力"
+ },
+ "유럽 · 아프리카에서 맨눈으로": {
+  "en": "Naked-eye view from Europe and Africa",
+  "ja": "ヨーロッパ・アフリカでは肉眼で",
+  "zh": "欧洲、非洲可用肉眼看到"
+ },
+ "유럽에서는 13일의 금요일 밤": {
+  "en": "In Europe, the night of Friday the 13th",
+  "ja": "ヨーロッパでは13日の金曜日の夜",
+  "zh": "在欧洲是13号星期五的晚上"
+ },
+ "유럽우주국(ESA)의 탐사선": {
+  "en": "The European Space Agency's probe",
+  "ja": "欧州宇宙機関（ESA）の探査機",
+  "zh": "欧洲空间局（ESA）的探测器"
+ },
+ "작은 차이가 해마다 쌓인다": {
+  "en": "A small change adds up year after year",
+  "ja": "小さな差が年々積み重なる",
+  "zh": "小小的差别年年累积"
+ },
+ "정말 막을 수 있을까?": {
+  "en": "Could we really stop it?",
+  "ja": "本当に止められるのか？",
+  "zh": "真的挡得住吗？"
+ },
+ "지구": {
+  "en": "Earth",
+  "ja": "地球",
+  "zh": "地球"
+ },
+ "지구에서 약 1,100만 km": {
+  "en": "About 11 million km from Earth",
+  "ja": "地球から約1100万km",
+  "zh": "离地球约1100万公里"
+ },
+ "지구의 망원경으로 잰다": {
+  "en": "Measured by telescopes on Earth",
+  "ja": "地球の望遠鏡で測る",
+  "zh": "用地球上的望远镜测量"
+ },
+ "지금도 마구 뒹굴며 돈다": {
+  "en": "Still tumbling wildly",
+  "ja": "今も不規則に転がるように回る",
+  "zh": "至今仍在乱翻乱滚"
+ },
+ "지름 약 10km": {
+  "en": "About 10 km across",
+  "ja": "直径約10km",
+  "zh": "直径约10公里"
+ },
+ "처음으로 실제 실험": {
+  "en": "The first real experiment",
+  "ja": "初めての本物の実験",
+  "zh": "第一次真正的实验"
+ },
+ "총알보다 몇 배 빠른 충돌": {
+  "en": "Several times faster than a bullet",
+  "ja": "弾丸の何倍も速い衝突",
+  "zh": "比子弹快好几倍的撞击"
+ },
+ "충돌 2초 전 · 마지막 온전한 사진": {
+  "en": "2 s before impact · the last complete image",
+  "ja": "衝突2秒前 · 最後の完全な写真",
+  "zh": "撞击前2秒 · 最后一张完整照片"
+ },
+ "충돌 이틀 뒤 · 1만 km 넘는 꼬리": {
+  "en": "Two days after impact · a tail over 10,000 km",
+  "ja": "衝突の2日後 · 1万km以上の尾",
+  "zh": "撞击两天后 · 一万多公里的尾巴"
+ },
+ "한 바퀴가 73초만 짧아져도 성공": {
+  "en": "Success if a lap got just 73 seconds shorter",
+  "ja": "一周が73秒縮むだけで成功",
+  "zh": "转一圈只要缩短73秒就算成功"
+ },
+ "한국 시각": {
+  "en": "U.S. Eastern Time",
+  "ja": "日本時間",
+  "zh": "台湾时间"
+ },
+ "허블 · 두 갈래로 갈라진 꼬리": {
+  "en": "Hubble · the tail split in two",
+  "ja": "ハッブル · 二つに分かれた尾",
+  "zh": "哈勃 · 一分为二的尾巴"
+ },
+ "헤라": {
+  "en": "Hera",
+  "ja": "ヘラ",
+  "zh": "赫拉"
+ },
+ "혜성 조각들이 남긴 지구만 한 자국": {
+  "en": "Earth-sized scars left by the comet's pieces",
+  "ja": "彗星の破片が残した地球ほどの跡",
+  "zh": "彗星碎块留下的地球大小的痕迹"
+ },
+ "소행성을 ": {
+  "en": "They ",
+  "ja": "小惑星に",
+  "zh": "真的"
+ },
+ "진짜로": {
+  "en": "Rammed",
+  "ja": "本当に",
+  "zh": "撞上了"
+ },
+ " 들이받았다": {
+  "en": " an Asteroid",
+  "ja": "ぶつけた",
+  "zh": "小行星"
+ },
+ "리브 타일러 · 2003년": {
+  "en": "Liv Tyler · 2003",
+  "ja": "リヴ・タイラー · 2003年",
+  "zh": "丽芙·泰勒 · 2003年"
+ },
+ "사진: lichtmaedel2 (CC BY-SA 3.0)": {
+  "en": "Photo: lichtmaedel2 (CC BY-SA 3.0)",
+  "ja": "写真：lichtmaedel2 (CC BY-SA 3.0)",
+  "zh": "图片：lichtmaedel2 (CC BY-SA 3.0)"
+ },
+ "사진: NASA/Bill Ingalls (니오와이즈 혜성, 2020)": {
+  "en": "Image: NASA/Bill Ingalls (comet NEOWISE, 2020)",
+  "ja": "写真：NASA/Bill Ingalls（ネオワイズ彗星、2020年）",
+  "zh": "图片：NASA/Bill Ingalls（新智彗星，2020年）"
+ },
+ "사진: Philipp Salzgeber (헤일-밥 혜성, 1997, CC BY-SA 2.0 AT)": {
+  "en": "Image: Philipp Salzgeber (comet Hale-Bopp, 1997, CC BY-SA 2.0 AT)",
+  "ja": "写真：Philipp Salzgeber（ヘール・ボップ彗星、1997年、CC BY-SA 2.0 AT）",
+  "zh": "图片：Philipp Salzgeber（海尔-波普彗星，1997年，CC BY-SA 2.0 AT）"
+ },
+ "사진: NASA 허블 (슈메이커-레비 9 혜성)": {
+  "en": "Image: NASA Hubble (comet Shoemaker-Levy 9)",
+  "ja": "写真：NASA ハッブル（シューメーカー・レヴィ第9彗星）",
+  "zh": "图片：NASA 哈勃（舒梅克-列维9号彗星）"
+ },
+ "사진: NASA/Bill Ingalls": {
+  "en": "Image: NASA/Bill Ingalls",
+  "ja": "写真：NASA/Bill Ingalls",
+  "zh": "图片：NASA/Bill Ingalls"
+ },
+ "2024년 10월 발사 · 2025년 3월 화성 곁을 지남": {
+  "en": "Launched Oct 2024 · past Mars in March 2025",
+  "ja": "2024年10月打ち上げ · 2025年3月 火星のそばを通過",
+  "zh": "2024年10月发射 · 2025年3月掠过火星"
+ },
+ "화성과 위성 데이모스": {
+  "en": "Mars and its moon Deimos",
+  "ja": "火星と衛星ダイモス",
+  "zh": "火星和卫星火卫二"
+ },
+ "사진: ESA, 색 처리 Andrea Luck (CC BY 2.0)": {
+  "en": "Image: ESA, colour by Andrea Luck (CC BY 2.0)",
+  "ja": "写真：ESA、色処理 Andrea Luck (CC BY 2.0)",
+  "zh": "图片：ESA，上色 Andrea Luck (CC BY 2.0)"
+ },
+ "그림: ESA (CC BY-SA 3.0 IGO)": {
+  "en": "Illustration: ESA (CC BY-SA 3.0 IGO)",
+  "ja": "イラスト：ESA (CC BY-SA 3.0 IGO)",
+  "zh": "插图：ESA (CC BY-SA 3.0 IGO)"
+ },
+ "사진: NASA, ESA, Jian-Yang Li (PSI), Joseph DePasquale (STScI)": {
+  "en": "Image: NASA, ESA, Jian-Yang Li (PSI), Joseph DePasquale (STScI)",
+  "ja": "写真：NASA, ESA, Jian-Yang Li (PSI), Joseph DePasquale (STScI)",
+  "zh": "图片：NASA, ESA, Jian-Yang Li (PSI), Joseph DePasquale (STScI)"
+ },
+ "태양": {
+  "en": "Sun",
+  "ja": "太陽",
+  "zh": "太阳"
+ },
+ "지구 공전 궤도 (태양에서 1억 5천만 km)": {
+  "en": "Earth's orbit (150 million km from the Sun)",
+  "ja": "地球の公転軌道（太陽から1億5千万km）",
+  "zh": "地球公转轨道（距太阳1.5亿公里）"
+ },
+ "DART (지구에서 1,100만 km)": {
+  "en": "DART (11 million km from Earth)",
+  "ja": "DART（地球から1,100万km）",
+  "zh": "DART（距地球1100万公里）"
+ },
+ "지구 곁을 크게 본 것": {
+  "en": "Close-up around Earth",
+  "ja": "地球のまわりを拡大",
+  "zh": "地球附近放大图"
+ },
+ "달 (38만 km)": {
+  "en": "Moon (384,000 km)",
+  "ja": "月（38万km）",
+  "zh": "月球（38万公里）"
+ },
+ "DART는 달보다 약 29배 멀리": {
+  "en": "DART was about 29 times farther than the Moon",
+  "ja": "DARTは月より約29倍遠く",
+  "zh": "DART比月球远约29倍"
+ },
+ "신호가 오가는 데 1분 넘게 · 마지막 몇 시간은 DART 혼자 과녁을 찾음": {
+  "en": "A signal round trip took over a minute · DART found its target alone in the last hours",
+  "ja": "信号の往復に1分以上 · 最後の数時間はDARTが自分で狙いを定めた",
+  "zh": "信号往返要一分多钟 · 最后几个小时DART自己寻找目标"
+ },
+ "디모르포스 · 폭 151m": {
+  "en": "Dimorphos · 151 m across",
+  "ja": "ディモルフォス · 幅151m",
+  "zh": "迪莫弗斯 · 宽151米"
+ },
+ "축구장 길이의 약 1.4배": {
+  "en": "About 1.4 football pitches long",
+  "ja": "サッカー場の長さの約1.4倍",
+  "zh": "约为足球场长度的1.4倍"
+ },
+ "사진: NASA/Johns Hopkins APL (DART, 충돌 직전)": {
+  "en": "Image: NASA/Johns Hopkins APL (DART, just before impact)",
+  "ja": "写真：NASA/Johns Hopkins APL（DART、衝突直前）",
+  "zh": "图片：NASA/Johns Hopkins APL（DART，撞击前一刻）"
+ }
+}

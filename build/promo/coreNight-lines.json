@@ -34,6 +34,108 @@
    "게임에서 만나 보세요"
   ]
  ],
+ "en": [
+  [
+   "This is an infrared photo of the area near the black hole at the heart of the Milky Way, taken by the James Webb Space Telescope.",
+   "No night at\nthe galactic <em>center</em>?"
+  ],
+  [
+   "The nearest star to the Sun is 4.2 light-years away. Near the galactic center, stars are packed about ten million times denser.",
+   "Stars <em>10 million</em>\ntimes denser"
+  ],
+  [
+   "Stars there are about 0.03 light-years apart, over a hundred times closer than in our neighborhood.",
+   "Just <em>0.03 light-years</em>\nbetween stars"
+  ],
+  [
+   "From a planet there, one star like the Sun could shine as bright as a half-moon. Thousands of stars could outshine Venus.",
+   "Neighbor star:\n<em>half-moon bright</em>"
+  ],
+  [
+   "Add up all that starlight, and it outshines dozens of full moons. Even after sunset, the sky would be far brighter than a full-moon night.",
+   "Even after sunset,\n<em>a bright sky</em>"
+  ],
+  [
+   "At the center is a black hole. A star called S2 orbits it about every 16 years. At its closest, it reaches almost 3% of light speed.",
+   "S2: almost\n<em>3% light speed</em>"
+  ],
+  [
+   "Our night sky is so dark because the Sun lives in a quiet country corner of the galaxy. For stargazing, the country can't be beat.",
+   "The Sun lives\nin the <em>country</em>"
+  ],
+  [
+   "Find more space facts in the game Space Oddity.",
+   "Find more in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "天の川銀河の真ん中、ブラックホールの近くを、ジェームズ・ウェッブ望遠鏡が赤外線で撮った写真です。",
+   "銀河の中心に\n<em>夜はない</em>？"
+  ],
+  [
+   "太陽に最も近い星まで4.2光年。銀河の中心では、星が約1000万倍も密集しています。",
+   "星の密度は\n<em>約1000万倍</em>"
+  ],
+  [
+   "星の間は0.03光年ほど。太陽の近所より100倍以上近い距離です。",
+   "星の間は\n<em>0.03光年</em>"
+  ],
+  [
+   "そこにある惑星では、太陽のような星が半月ほど明るく見え、金星より明るい星も数千あります。",
+   "隣の星が\n<em>半月ほど明るい</em>"
+  ],
+  [
+   "星の光は満月数十個より明るく、日没後も満月の夜よりずっと明るいでしょう。",
+   "日が沈んでも\n<em>明るい空</em>"
+  ],
+  [
+   "中心にはブラックホールがあり、S2という星が約16年ごとに回ります。最接近時の速さは光速の約3％です。",
+   "S2の速さは\n<em>光速の約3％</em>"
+  ],
+  [
+   "夜空がこんなに暗いのは、太陽が銀河の静かな田舎に住んでいるから。星を見るなら、やっぱり田舎が一番です。",
+   "太陽は銀河の\n<em>田舎暮らし</em>"
+  ],
+  [
+   "宇宙の豆知識は『Space Oddity』で。",
+   "ゲームで見てね"
+  ]
+ ],
+ "zh": [
+  [
+   "这是詹姆斯·韦布太空望远镜用红外线拍摄的照片，展现银河系中心黑洞附近的区域。",
+   "银河系中心\n<em>没有夜晚</em>？"
+  ],
+  [
+   "离太阳最近的恒星有4.2光年远。银河系中心的恒星密集约1000万倍。",
+   "恒星密集\n<em>约1000万倍</em>"
+  ],
+  [
+   "那里的恒星之间约相隔0.03光年，比太阳附近近上百倍。",
+   "恒星之间\n<em>相隔0.03光年</em>"
+  ],
+  [
+   "那里的行星上，一颗像太阳的恒星可能亮如半月，比金星亮的恒星也有数千颗。",
+   "邻近恒星\n<em>亮如半月</em>"
+  ],
+  [
+   "把星光加起来，比几十个满月还亮。日落后天空也会比满月夜明亮得多。",
+   "日落后\n<em>天空依然明亮</em>"
+  ],
+  [
+   "中心有黑洞，名叫S2的恒星约每16年绕它一周。最近时速度接近光速的3%。",
+   "S2速度接近\n<em>光速的3%</em>"
+  ],
+  [
+   "夜空这么暗，是因为太阳住在银河系安静的乡下。想看星星，乡下最棒。",
+   "太阳住在银河系的\n<em>乡下</em>"
+  ],
+  [
+   "更多太空常识，来游戏《Space Oddity》里看看吧。",
+   "游戏里见"
+  ]
+ ],
  "joke": {
   "line": 7,
   "at": {}

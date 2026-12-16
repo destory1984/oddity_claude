@@ -290,11 +290,11 @@ const MORE_TITLES = {
   coreWater: { ko: '블랙홀 바로 옆에서\n<em>물</em>이 발견됐다?' },
   // (우주에 은하는 몇 개일까 / 블랙홀 곁의 시간 / 태양의 형제 별: build/promo/<name>-lines.json; the user, 2026-12-11: "은하는 몇 개, 블랙홀, 태양의 형제별은 쇼츠로 만들어").
   galaxyCount: { ko: '우주에 은하는\n<em>몇 개</em>일까?' },
-  coreNight: { ko: '은하 중심엔\n<em>밤이 없다</em>?' },
+  coreNight: { ko: '은하 중심엔\n<em>밤이 없다</em>?', en: 'No night at the\n<em>galactic center</em>?', ja: '銀河の中心に\n<em>夜はない</em>？', zh: '银河系中心\n<em>没有夜晚</em>？' },
   holeTime: { ko: '블랙홀 곁의 1시간이\n지구의 <em>7년</em>?' },
   geminids: { ko: '쌍둥이자리 유성우\n<em>부모</em>가 다르다?', en: 'The Geminids Have\n<em>an Odd Parent</em>?', ja: 'ふたご座流星群\n<em>親</em>が違う？', zh: '双子座流星雨\n<em>母体</em>不一样？' },
   christmasStar: { ko: '베들레헴의 별\n2020년에 <em>다시 떴다</em>?', en: "Bethlehem's Star\n<em>Back in 2020</em>?", ja: 'ベツレヘムの星\n2020年に<em>再び</em>？', zh: '伯利恒之星\n2020年<em>重现</em>？' },
-  sunSiblings: { ko: '태양의 <em>형제 별</em>은\n어디로 갔을까?' },
+  sunSiblings: { ko: '태양의 <em>형제 별</em>은\n어디로 갔을까?', en: 'Where Did the Sun\'s\n<em>Sibling Stars</em> Go?', ja: '太陽の<em>兄弟星</em>は\nどこへ行った？', zh: '太阳的<em>兄弟恒星</em>\n去了哪里？' },
   exoCount: { ko: "뉴스 속 외계 행성 사진\n<em>진짜는 따로</em> 있다?", en: "Exoplanet Pictures in the News:\n<em>Which Ones Are Real</em>?", ja: "ニュースの系外惑星\n<em>本物は別</em>にある？", zh: "新闻里的系外行星照片\n<em>哪些才是真的</em>？" },
   millerHeat: { ko: '인터스텔라 밀러 행성\n실제라면 <em>900도</em>?', en: "Interstellar's Miller's Planet:\nReally <em>900 °C</em>?", ja: 'インターステラーのミラーの惑星\n本当は<em>900度</em>？', zh: '《星际穿越》米勒星球\n真实会是<em>900度</em>？' },
   millerSight: { ko: "인터스텔라 밀러 행성\n<em>사람이 보일까</em>?", en: "Miller's Planet in Interstellar:\n<em>Could You See People</em>?", ja: "インターステラーの\nミラーの惑星\n<em>人は見える</em>？", zh: "《星际穿越》米勒星球\n<em>看得到人吗</em>？" },

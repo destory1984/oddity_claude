@@ -34,6 +34,108 @@
    "게임에서 만나 보세요"
   ]
  ],
+ "en": [
+  [
+   "Stars are born in groups inside clouds of gas. The Sun was likely born with sibling stars 4.6 billion years ago.",
+   "The Sun had\n<em>sibling stars</em>?"
+  ],
+  [
+   "Some star groups, like the Pleiades, are still together.",
+   "Still together:\n<em>siblings</em>"
+  ],
+  [
+   "But star groups drift apart over time. In 4.6 billion years, the Sun has gone around the galaxy about 20 times, and its siblings have scattered.",
+   "In 4.6 billion years,\n<em>20 galactic orbits</em>"
+  ],
+  [
+   "How do you find siblings among hundreds of billions of stars? Their makeup and age must match, and so must the paths they took.",
+   "Composition, age,\n<em>their past paths</em>"
+  ],
+  [
+   "In 2014, the star HD 162826 in Hercules was named a sibling candidate. You can see it with binoculars.",
+   "Sibling candidate:\n<em>HD 162826</em>"
+  ],
+  [
+   "But later research found that this star's motion did not fit the sibling criteria.",
+   "But it\n<em>wasn't a match</em>"
+  ],
+  [
+   "No siblings have been confirmed yet. Astronomers still search data on billions of stars measured by Gaia. Siblings who've been out of touch for 4.6 billion years.",
+   "Still\n<em>searching</em>"
+  ],
+  [
+   "Find more space facts in the game Space Oddity.",
+   "Find more in the game"
+  ]
+ ],
+ "ja": [
+  [
+   "星はガス雲の中で群れになって生まれます。太陽も46億年前、兄弟星と生まれたのでしょう。",
+   "太陽にも\n<em>兄弟星</em>が？"
+  ],
+  [
+   "プレアデスのように、今も集まる星団もあります。",
+   "今も一緒にいる\n<em>兄弟たち</em>"
+  ],
+  [
+   "でも星団は時とともに散ります。46億年で太陽は銀河を約20周し、兄弟たちは離れました。",
+   "46億年で\n銀河を<em>約20周</em>"
+  ],
+  [
+   "何千億もの星から兄弟をどう探すのでしょう。成分と年齢が似ていて、たどった道も近いはずです。",
+   "成分、年齢、\n<em>たどった道</em>"
+  ],
+  [
+   "2014年、ヘルクレス座のHD 162826が兄弟候補と発表されました。双眼鏡で見える星です。",
+   "兄弟候補\n<em>HD 162826</em>"
+  ],
+  [
+   "でも後の研究で、この星の動きは兄弟の条件に合わないとわかりました。",
+   "でも\n<em>違いました</em>"
+  ],
+  [
+   "確定した兄弟星はまだいません。ガイアが測った数十億の星のデータから、天文学者が今も探しています。46億年も連絡のない兄弟たちです。",
+   "まだ\n<em>捜索中</em>"
+  ],
+  [
+   "宇宙の豆知識は『Space Oddity』で。",
+   "ゲームで見てね"
+  ]
+ ],
+ "zh": [
+  [
+   "恒星在气体云中成群诞生。太阳大概也在46亿年前和兄弟恒星一起出生。",
+   "太阳也有\n<em>兄弟恒星</em>？"
+  ],
+  [
+   "还有像昴星团这样，至今仍聚在一起的星团。",
+   "至今仍聚在一起的\n<em>兄弟们</em>"
+  ],
+  [
+   "不过，星团会随着时间逐渐散开。46亿年来，太阳绕银河系约20圈，兄弟们也散开了。",
+   "46亿年来\n绕银河系<em>约20圈</em>"
+  ],
+  [
+   "在数千亿颗恒星中，怎么找到兄弟？成分和年龄要相似，走过的路也要接近。",
+   "成分、年龄，\n<em>走过的路</em>"
+  ],
+  [
+   "2014年，武仙座的恒星HD 162826被公布为兄弟候选星。用双筒望远镜就看得到。",
+   "兄弟候选星\n<em>HD 162826</em>"
+  ],
+  [
+   "但后来的研究认为，这颗恒星的运动不符合兄弟星的条件。",
+   "但它\n<em>并不符合</em>"
+  ],
+  [
+   "目前还没有确认的兄弟星。天文学家仍在查找盖亚卫星测得的数十亿颗恒星数据。失联了46亿年的兄弟们。",
+   "仍在\n<em>寻找中</em>"
+  ],
+  [
+   "更多太空常识，来游戏《Space Oddity》里看看吧。",
+   "游戏里见"
+  ]
+ ],
  "joke": {
   "line": 7,
   "at": {}

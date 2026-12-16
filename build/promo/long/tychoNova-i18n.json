@@ -1,0 +1,642 @@
+{
+ "상상도": {
+  "en": "Artist's impression",
+  "ja": "想像図",
+  "zh": "想象图"
+ },
+ "450년 전 터진 별이": {
+  "en": "A star that exploded 450 years ago",
+  "ja": "450年前に爆発した星が",
+  "zh": "450年前爆炸的星"
+ },
+ "지금도 커진다": {
+  "en": "is still growing",
+  "ja": "いまも広がっている",
+  "zh": "至今仍在扩大"
+ },
+ "실제 관측 영상 · 1990 → 2009": {
+  "en": "Real observations · 1990 → 2009",
+  "ja": "実際の観測映像 · 1990 → 2009",
+  "zh": "真实观测影像 · 1990 → 2009"
+ },
+ "450년 전에 터진 별": {
+  "en": "A star that exploded 450 years ago",
+  "ja": "450年前に爆発した星",
+  "zh": "450年前爆炸的星"
+ },
+ "지금도 커지는 중": {
+  "en": "still growing",
+  "ja": "いまも広がり中",
+  "zh": "至今仍在扩大"
+ },
+ "2026 → 1572": {
+  "en": "2026 → 1572",
+  "ja": "2026 → 1572",
+  "zh": "2026 → 1572"
+ },
+ "1572년 11월 11일 · 덴마크": {
+  "en": "November 11, 1572 · Denmark",
+  "ja": "1572年11月11日 · デンマーク",
+  "zh": "1572年11月11日 · 丹麦"
+ },
+ "카시오페이아자리": {
+  "en": "Cassiopeia",
+  "ja": "カシオペヤ座",
+  "zh": "仙后座"
+ },
+ "처음 보는 별": {
+  "en": "A star never seen before",
+  "ja": "見たことのない星",
+  "zh": "从没见过的星"
+ },
+ "「저 별, 보이나?」": {
+  "en": "\"Can you see that star?\"",
+  "ja": "「あの星、見えるか？」",
+  "zh": "“那颗星，看得见吗？”"
+ },
+ "하인들에게 · 지나가던 농부들에게": {
+  "en": "His servants · passing farmers",
+  "ja": "召使いたちに · 通りがかった農夫たちに",
+  "zh": "问仆人 · 问路过的农夫"
+ },
+ "모두: 「보입니다」": {
+  "en": "All: \"We see it.\"",
+  "ja": "みんな：「見えます」",
+  "zh": "大家：“看得见”"
+ },
+ "그림: 카미유 플라마리옹 『대중 천문학』(1880)": {
+  "en": "Illustration: Camille Flammarion, Astronomie populaire (1880)",
+  "ja": "図：カミーユ・フラマリオン『一般天文学』(1880)",
+  "zh": "插图：卡米伊·弗拉马利翁《大众天文学》(1880)"
+ },
+ "튀코 브라헤": {
+  "en": "Tycho Brahe",
+  "ja": "ティコ・ブラーエ",
+  "zh": "第谷·布拉赫"
+ },
+ "그때 스물다섯 살": {
+  "en": "Twenty-five at the time",
+  "ja": "当時25歳",
+  "zh": "当时25岁"
+ },
+ "결투로 잃은 코 → 금속 코": {
+  "en": "Nose lost in a duel → a metal nose",
+  "ja": "決闘で失った鼻 → 金属の鼻",
+  "zh": "决斗中失去鼻子 → 金属鼻"
+ },
+ "그림: 1596년 초상, 스코클로스테르 성": {
+  "en": "Painting: portrait of 1596, Skokloster Castle",
+  "ja": "絵：1596年の肖像、スコークロステル城",
+  "zh": "画：1596年肖像，斯科克洛斯特城堡"
+ },
+ "아리스토텔레스": {
+  "en": "Aristotle",
+  "ja": "アリストテレス",
+  "zh": "亚里士多德"
+ },
+ "기원전 4세기 · 그리스의 철학자": {
+  "en": "4th century BC · Greek philosopher",
+  "ja": "紀元前4世紀 · ギリシャの哲学者",
+  "zh": "公元前4世纪 · 希腊哲学家"
+ },
+ "1572년보다 2천 년 가까이 앞선 사람": {
+  "en": "Lived almost 2,000 years before 1572",
+  "ja": "1572年より2000年近く前の人",
+  "zh": "比1572年早将近两千年"
+ },
+ "사진: Jastrow, 알템프스 궁전, 로마 (퍼블릭 도메인)": {
+  "en": "Photo: Jastrow, Palazzo Altemps, Rome (public domain)",
+  "ja": "写真：Jastrow、アルテンプス宮、ローマ（パブリックドメイン）",
+  "zh": "图片：Jastrow，阿尔滕普斯宫，罗马（公有领域）"
+ },
+ "아리스토텔레스의 우주": {
+  "en": "Aristotle's universe",
+  "ja": "アリストテレスの宇宙",
+  "zh": "亚里士多德的宇宙"
+ },
+ "달 아래": {
+  "en": "Below the Moon",
+  "ja": "月の下",
+  "zh": "月亮之下"
+ },
+ "흙 · 물 · 공기 · 불": {
+  "en": "Earth · water · air · fire",
+  "ja": "土 · 水 · 空気 · 火",
+  "zh": "土 · 水 · 气 · 火"
+ },
+ "생겨나고 → 변하고 → 사라진다": {
+  "en": "Comes into being → changes → passes away",
+  "ja": "生まれ → 変わり → 消える",
+  "zh": "产生 → 变化 → 消失"
+ },
+ "그림: 단순하게 그린 것": {
+  "en": "Illustration: simplified",
+  "ja": "図：簡略図",
+  "zh": "示意图：简化绘制"
+ },
+ "달 너머": {
+  "en": "Beyond the Moon",
+  "ja": "月の向こう",
+  "zh": "月亮之外"
+ },
+ "에테르로 된 완전한 세상": {
+  "en": "A perfect world of aether",
+  "ja": "エーテルでできた完全な世界",
+  "zh": "由以太构成的完美世界"
+ },
+ "영원히 같은 원을 돈다": {
+  "en": "Circling the same path forever",
+  "ja": "永遠に同じ円を回る",
+  "zh": "永远绕着同样的圆转"
+ },
+ "새로 생기지도, 사라지지도 않는다": {
+  "en": "Nothing new is born, nothing vanishes",
+  "ja": "新しく生まれず、消えもしない",
+  "zh": "既不新生，也不消失"
+ },
+ "혜성도 달 아래의 일": {
+  "en": "Even comets belong below the Moon",
+  "ja": "彗星も月の下のできごと",
+  "zh": "彗星也属于月亮之下"
+ },
+ "공기 속에서 생기는 「하늘의 날씨」": {
+  "en": "\"Weather in the sky\", formed in the air",
+  "ja": "空気の中で生まれる「空の天気」",
+  "zh": "在空气中产生的“天上的天气”"
+ },
+ "13세기 무렵부터 유럽의 대학에서": {
+  "en": "From the 13th century, in Europe's universities",
+  "ja": "13世紀ごろからヨーロッパの大学で",
+  "zh": "约13世纪起，在欧洲的大学"
+ },
+ "튀코의 시대에도": {
+  "en": "Still in Tycho's day",
+  "ja": "ティコの時代にも",
+  "zh": "到了第谷的时代"
+ },
+ "하늘을 보는 기본 틀": {
+  "en": "the basic way of seeing the sky",
+  "ja": "空を見る基本の枠組み",
+  "zh": "仍是看待天空的基本框架"
+ },
+ "그림: 바르톨로메우 벨류, 「천체의 모습」(1568), 프랑스 국립도서관": {
+  "en": "Illustration: Bartolomeu Velho, Figura dos corpos celestes (1568), Bibliothèque nationale de France",
+  "ja": "図：バルトロメウ・ヴェーリョ『天体の図』(1568)、フランス国立図書館",
+  "zh": "插图：巴尔托洛梅乌·韦柳《天体图》(1568)，法国国家图书馆"
+ },
+ "가까운 것은 보는 자리에 따라 별들 사이에서 어긋나 보인다": {
+  "en": "Nearby things seem to shift against the stars as you move",
+  "ja": "近いものは、見る場所によって星々のあいだでずれて見える",
+  "zh": "近处的东西，换个地方看，会在群星间错开"
+ },
+ "달": {
+  "en": "Moon",
+  "ja": "月",
+  "zh": "月亮"
+ },
+ "새 별": {
+  "en": "new star",
+  "ja": "新しい星",
+  "zh": "新星"
+ },
+ "어긋난다": {
+  "en": "Shifts",
+  "ja": "ずれる",
+  "zh": "会错开"
+ },
+ "꼼짝 않는다": {
+  "en": "Doesn't budge",
+  "ja": "動かない",
+  "zh": "纹丝不动"
+ },
+ "→ 달보다 훨씬 멀다": {
+  "en": "→ far beyond the Moon",
+  "ja": "→ 月よりずっと遠い",
+  "zh": "→ 比月亮远得多"
+ },
+ "「새 별에 대하여」 · 1573": {
+  "en": "\"On the New Star\" · 1573",
+  "ja": "『新星について』 · 1573",
+  "zh": "《论新星》 · 1573"
+ },
+ "→ 이런 별을 부르는 이름": {
+  "en": "→ became the name for such stars",
+  "ja": "→ こうした星を呼ぶ名前に",
+  "zh": "→ 成了这类星的名称"
+ },
+ "I = 새 별": {
+  "en": "I = the new star",
+  "ja": "I = 新しい星",
+  "zh": "I = 新星"
+ },
+ "그림: 튀코 브라헤, 1573 (덴마크 왕립도서관)": {
+  "en": "Illustration: Tycho Brahe, 1573 (Royal Danish Library)",
+  "ja": "図：ティコ・ブラーエ、1573（デンマーク王立図書館）",
+  "zh": "插图：第谷·布拉赫，1573（丹麦皇家图书馆）"
+ },
+ "벤 섬의 우라니보르그": {
+  "en": "Uraniborg on the island of Hven",
+  "ja": "ヴェン島のウラニボリ",
+  "zh": "汶岛上的天堡"
+ },
+ "왕에게 받은 섬에 지은 천문대": {
+  "en": "An observatory on an island from the King",
+  "ja": "王から授かった島に建てた天文台",
+  "zh": "建在国王所赐岛上的天文台"
+ },
+ "그림: 블라외 『대아틀라스』 (스코틀랜드 국립도서관)": {
+  "en": "Illustration: Blaeu, Atlas Maior (National Library of Scotland)",
+  "ja": "図：ブラウ『大地図帳』（スコットランド国立図書館）",
+  "zh": "插图：布劳《大地图集》（苏格兰国家图书馆）"
+ },
+ "선조수정실록": {
+  "en": "Revised Annals of King Seonjo",
+  "ja": "宣祖修正実録",
+  "zh": "宣祖修正实录"
+ },
+ "선조 5년 (1572) 10월": {
+  "en": "Year 5 of King Seonjo (1572), 10th month",
+  "ja": "宣祖5年（1572）10月",
+  "zh": "宣祖五年（1572）十月"
+ },
+ "사진: 문화재청, 조선왕조실록 태백산사고본 (공공누리 제1유형)": {
+  "en": "Photo: Cultural Heritage Administration of Korea, Annals of the Joseon Dynasty, Taebaeksan copy (KOGL Type 1)",
+  "ja": "写真：韓国文化財庁、朝鮮王朝実録 太白山史庫本（KOGL 第1類型）",
+  "zh": "图片：韩国文化财厅，朝鲜王朝实录 太白山史库本（KOGL 第一类）"
+ },
+ "사진: 국사편찬위원회, 선조수정실록 권6 (공공누리 제1유형)": {
+  "en": "Photo: National Institute of Korean History, Revised Annals of King Seonjo, vol. 6 (KOGL Type 1)",
+  "ja": "写真：韓国国史編纂委員会、宣祖修正実録 巻6（KOGL 第1類型）",
+  "zh": "图片：韩国国史编纂委员会，宣祖修正实录 卷六（KOGL 第一类）"
+ },
+ "객성이 책성 곁에 나타났는데, 금성보다 크다": {
+  "en": "A guest star appeared beside Cexing, larger than Venus",
+  "ja": "客星が策星のそばに現れた。金星より大きい",
+  "zh": "客星见于策星之侧，大于金星"
+ },
+ "책성 언저리": {
+  "en": "Around Cexing (策星)",
+  "ja": "策星のあたり",
+  "zh": "策星一带"
+ },
+ "객성 (손님 별)": {
+  "en": "Guest star",
+  "ja": "客星（お客さんの星）",
+  "zh": "客星"
+ },
+ "율곡 이이의 일기 『석담일기』": {
+  "en": "Yi I's diary, Seokdam Ilgi",
+  "ja": "李珥の日記『石潭日記』",
+  "zh": "李珥的日记《石潭日记》"
+ },
+ "「客星見於策星之側」": {
+  "en": "「客星見於策星之側」",
+  "ja": "「客星見於策星之側」",
+  "zh": "「客星見於策星之側」"
+ },
+ "명나라 기록": {
+  "en": "Ming dynasty records",
+  "ja": "明の記録",
+  "zh": "明朝的记录"
+ },
+ "「낮에도 보였다」": {
+  "en": "\"Seen even in daytime\"",
+  "ja": "「昼間でも見えた」",
+  "zh": "“白天也看得见”"
+ },
+ "사진: 국립중앙도서관, 석담일기 필사본 (퍼블릭 도메인)": {
+  "en": "Photo: National Library of Korea, Seokdam Ilgi manuscript (public domain)",
+  "ja": "写真：韓国国立中央図書館、石潭日記 写本（パブリックドメイン）",
+  "zh": "图片：韩国国立中央图书馆，石潭日记 抄本（公有领域）"
+ },
+ "금성만큼": {
+  "en": "As bright as Venus",
+  "ja": "金星ほど",
+  "zh": "像金星一样亮"
+ },
+ "맨눈으로 볼 수 있는 끝": {
+  "en": "Limit of the naked eye",
+  "ja": "肉眼で見える限界",
+  "zh": "肉眼可见的极限"
+ },
+ "봄": {
+  "en": "spring",
+  "ja": "春",
+  "zh": "春"
+ },
+ "새 별의 밝기": {
+  "en": "Brightness of the new star",
+  "ja": "新しい星の明るさ",
+  "zh": "新星的亮度"
+ },
+ "초신성": {
+  "en": "Supernova",
+  "ja": "超新星",
+  "zh": "超新星"
+ },
+ "새로 태어난 별 ✕  ·  죽으면서 터진 별 ○": {
+  "en": "A newborn star ✕  ·  A star exploding as it dies ○",
+  "ja": "新しく生まれた星 ✕  ·  死ぬときに爆発した星 ○",
+  "zh": "新诞生的星 ✕  ·  死亡时爆炸的星 ○"
+ },
+ "그림: ESO": {
+  "en": "Illustration: ESO",
+  "ja": "図：ESO",
+  "zh": "插图：ESO"
+ },
+ "백색왜성": {
+  "en": "White dwarf",
+  "ja": "白色矮星",
+  "zh": "白矮星"
+ },
+ "지구": {
+  "en": "Earth",
+  "ja": "地球",
+  "zh": "地球"
+ },
+ "크기는 지구만 · 무게는 태양만": {
+  "en": "Size of the Earth · mass of the Sun",
+  "ja": "大きさは地球ほど · 重さは太陽ほど",
+  "zh": "大小如地球 · 质量如太阳"
+ },
+ "곁의 별에서 물질을 빨아들여 무거워지다가": {
+  "en": "Pulling in matter from a companion, it grows heavier",
+  "ja": "となりの星から物質を吸い込んで重くなり",
+  "zh": "从伴星吸积物质，越来越重"
+ },
+ "어느 선을 넘으면, 통째로 펑": {
+  "en": "Past a certain limit: the whole star goes bang",
+  "ja": "ある限界をこえると、まるごとドカン",
+  "zh": "一旦超过界限，整颗星轰然炸开"
+ },
+ "남는 알맹이도 없다": {
+  "en": "Not even a core is left",
+  "ja": "芯も残らない",
+  "zh": "连核心都不留"
+ },
+ "2008년": {
+  "en": "2008",
+  "ja": "2008年",
+  "zh": "2008年"
+ },
+ "436년 뒤, 그날의 빛을 다시 보다": {
+  "en": "436 years later, the light of that night seen again",
+  "ja": "436年後、あの夜の光をもう一度見る",
+  "zh": "436年后，再次看到那一夜的光"
+ },
+ "하와이의 스바루 망원경": {
+  "en": "Subaru Telescope, Hawaii",
+  "ja": "ハワイのすばる望遠鏡",
+  "zh": "夏威夷的昴星团望远镜"
+ },
+ "사진: NOIRLab/NSF/AURA/T. Matsopoulos (CC BY 4.0)": {
+  "en": "Photo: NOIRLab/NSF/AURA/T. Matsopoulos (CC BY 4.0)",
+  "ja": "写真：NOIRLab/NSF/AURA/T. Matsopoulos (CC BY 4.0)",
+  "zh": "图片：NOIRLab/NSF/AURA/T. Matsopoulos (CC BY 4.0)"
+ },
+ "1572 폭발": {
+  "en": "1572 explosion",
+  "ja": "1572年の爆発",
+  "zh": "1572年爆炸"
+ },
+ "먼지 구름": {
+  "en": "Dust cloud",
+  "ja": "ちりの雲",
+  "zh": "尘埃云"
+ },
+ "곧장 온 빛: 1572년": {
+  "en": "Direct light: 1572",
+  "ja": "まっすぐ来た光：1572年",
+  "zh": "直接到达的光：1572年"
+ },
+ "돌아온 빛: 2008년": {
+  "en": "Echoed light: 2008",
+  "ja": "はね返った光：2008年",
+  "zh": "反射回来的光：2008年"
+ },
+ "빛을 무지개처럼 나눠 보니 → 백색왜성의 폭발": {
+  "en": "Split into a rainbow → a white dwarf explosion",
+  "ja": "光を虹のように分けると → 白色矮星の爆発",
+  "zh": "把光像彩虹一样分开 → 白矮星爆炸"
+ },
+ "그림: 단순하게 그린 것 (크기와 거리는 실제 비율이 아님)": {
+  "en": "Illustration: simplified (sizes and distances not to scale)",
+  "ja": "図：簡略図（大きさと距離は実際の比率ではない）",
+  "zh": "示意图：简化绘制（大小和距离未按比例）"
+ },
+ "튀코 초신성의 잔해": {
+  "en": "Remnant of Tycho's supernova",
+  "ja": "ティコの超新星の残骸",
+  "zh": "第谷超新星遗迹"
+ },
+ "카시오페이아 쪽 · 약 9천 광년 (추정)": {
+  "en": "Toward Cassiopeia · about 9,000 light-years (estimated)",
+  "ja": "カシオペヤ座の方向 · 約9000光年（推定）",
+  "zh": "仙后座方向 · 约9000光年（估计）"
+ },
+ "엑스선으로 본 모습": {
+  "en": "Seen in X-rays",
+  "ja": "X線で見た姿",
+  "zh": "X射线下的样子"
+ },
+ "수백만 도로 달궈진 가스": {
+  "en": "Gas heated to millions of degrees",
+  "ja": "数百万度に熱せられたガス",
+  "zh": "被加热到几百万度的气体"
+ },
+ "처음에 보신 그 영상": {
+  "en": "The footage you saw at the start",
+  "ja": "最初にご覧いただいた映像",
+  "zh": "一开始看到的影像"
+ },
+ "나사 찬드라 · 2026년 11월 공개": {
+  "en": "NASA Chandra · released November 2026",
+  "ja": "NASAチャンドラ · 2026年11月公開",
+  "zh": "NASA钱德拉 · 2026年11月公开"
+ },
+ "잔해의 가장자리 (실제 관측 · 1990 → 2009)": {
+  "en": "Edge of the remnant (real observations · 1990 → 2009)",
+  "ja": "残骸の縁（実際の観測 · 1990 → 2009）",
+  "zh": "遗迹的边缘（真实观测 · 1990 → 2009）"
+ },
+ "450년 전에 터진 별이": {
+  "en": "A star that exploded 450 years ago",
+  "ja": "450年前に爆発した星が",
+  "zh": "450年前爆炸的星"
+ },
+ "지금도 커지고 있다": {
+  "en": "is still growing",
+  "ja": "いまも広がっている",
+  "zh": "至今仍在扩大"
+ },
+ "시속 수백만 km": {
+  "en": "Several million km an hour",
+  "ja": "時速数百万km",
+  "zh": "时速几百万公里"
+ },
+ "잔해의 가장자리": {
+  "en": "Edge of the remnant",
+  "ja": "残骸の縁",
+  "zh": "遗迹的边缘"
+ },
+ "서울": {
+  "en": "London",
+  "ja": "東京",
+  "zh": "台北"
+ },
+ "부산": {
+  "en": "Paris",
+  "ja": "名古屋",
+  "zh": "高雄"
+ },
+ "1초도 안 걸린다": {
+  "en": "Under a second",
+  "ja": "1秒もかからない",
+  "zh": "不到1秒"
+ },
+ "곁의 별은 어디로?": {
+  "en": "Where did the companion go?",
+  "ja": "となりの星はどこへ？",
+  "zh": "伴星去哪儿了？"
+ },
+ "살아남아 튕겨 나가는 짝?": {
+  "en": "A surviving partner, flung away?",
+  "ja": "生き残って飛び出した相棒？",
+  "zh": "幸存并被甩出的伴星？"
+ },
+ "2004년": {
+  "en": "2004",
+  "ja": "2004年",
+  "zh": "2004年"
+ },
+ "유난히 빠른 별 하나: 살아남은 짝?": {
+  "en": "One unusually fast star: the survivor?",
+  "ja": "ひときわ速い星：生き残った相棒？",
+  "zh": "一颗特别快的星：幸存的伴星？"
+ },
+ " · 위치는 대략": {
+  "en": " · position approximate",
+  "ja": " · 位置はおおよそ",
+  "zh": " · 位置为大概"
+ },
+ "다시 재어 보니: 해석이 엇갈린다": {
+  "en": "Measured again: readings differ",
+  "ja": "測りなおすと：解釈が分かれる",
+  "zh": "重新测量：解读出现分歧"
+ },
+ "아직 결론 없음": {
+  "en": "Still no answer",
+  "ja": "まだ結論なし",
+  "zh": "尚无定论"
+ },
+ "또 하나의 생각: 백색왜성 둘이 합쳐졌다면": {
+  "en": "Another idea: two white dwarfs merging",
+  "ja": "もうひとつの考え：白色矮星が二つ合体したなら",
+  "zh": "另一种想法：两颗白矮星合并"
+ },
+ "→ 살아남을 별이 없다": {
+  "en": "→ no star left to survive",
+  "ja": "→ 生き残る星はない",
+  "zh": "→ 没有能活下来的星"
+ },
+ "범인은?": {
+  "en": "The culprit?",
+  "ja": "犯人は？",
+  "zh": "凶手是？"
+ },
+ "450년째 수사 중": {
+  "en": "Under investigation for 450 years",
+  "ja": "450年目の捜査中",
+  "zh": "调查已持续450年"
+ },
+ "1604년 케플러의 초신성": {
+  "en": "Kepler's supernova, 1604",
+  "ja": "1604年 ケプラーの超新星",
+  "zh": "1604年 开普勒超新星"
+ },
+ "우리 은하에서 맨눈으로 보았다고 기록된 마지막": {
+  "en": "The last one in our galaxy recorded by the naked eye",
+  "ja": "天の川銀河で肉眼で見たと記録された最後",
+  "zh": "银河系中有记载肉眼可见的最后一颗"
+ },
+ "사진: X선 NASA/CXC/SAO · 광학 Pan-STARRS": {
+  "en": "Image: X-ray NASA/CXC/SAO · optical Pan-STARRS",
+  "ja": "画像：X線 NASA/CXC/SAO · 可視光 Pan-STARRS",
+  "zh": "图片：X射线 NASA/CXC/SAO · 光学 Pan-STARRS"
+ },
+ "베텔게우스": {
+  "en": "Betelgeuse",
+  "ja": "ベテルギウス",
+  "zh": "参宿四"
+ },
+ "오리온자리의 붉은 어깨별": {
+  "en": "The red star on Orion's shoulder",
+  "ja": "オリオン座の肩の赤い星",
+  "zh": "猎户座肩上的红星"
+ },
+ "사진: Mouser (CC BY-SA 3.0, 위키미디어 공용)": {
+  "en": "Photo: Mouser (CC BY-SA 3.0, Wikimedia Commons)",
+  "ja": "写真：Mouser（CC BY-SA 3.0、ウィキメディア・コモンズ）",
+  "zh": "图片：Mouser（CC BY-SA 3.0，维基共享资源）"
+ },
+ "언젠가는 터진다": {
+  "en": "It will explode one day",
+  "ja": "いつかは爆発する",
+  "zh": "总有一天会爆炸"
+ },
+ "내일? 10만 년 뒤?": {
+  "en": "Tomorrow? In 100,000 years?",
+  "ja": "明日？ 10万年後？",
+  "zh": "明天？10万年后？"
+ },
+ "2019 → 2020, 갑자기 어두워졌던 베텔게우스": {
+  "en": "2019 → 2020, when Betelgeuse suddenly dimmed",
+  "ja": "2019 → 2020、急に暗くなったベテルギウス",
+  "zh": "2019 → 2020，突然变暗的参宿四"
+ },
+ "사진: ESO/M. Montargès 외 (CC BY 4.0)": {
+  "en": "Photo: ESO/M. Montargès et al. (CC BY 4.0)",
+  "ja": "写真：ESO/M. Montargès ほか (CC BY 4.0)",
+  "zh": "图片：ESO/M. Montargès 等 (CC BY 4.0)"
+ },
+ "낮에도 보이는 별": {
+  "en": "A star visible in daytime",
+  "ja": "昼間でも見える星",
+  "zh": "白天也能看见的星"
+ },
+ "위험한 거리: 수십 광년": {
+  "en": "Dangerous range: a few dozen light-years",
+  "ja": "危険な距離：数十光年",
+  "zh": "危险距离：几十光年"
+ },
+ "수백 광년": {
+  "en": "Several hundred light-years",
+  "ja": "数百光年",
+  "zh": "几百光年"
+ },
+ "피해보다는, 아주 밝은 구경거리": {
+  "en": "Not a danger, but a very bright show",
+  "ja": "害よりも、とても明るい見もの",
+  "zh": "与其说是危害，不如说是明亮的奇观"
+ },
+ "그림: 단순하게 그린 것 (거리는 실제 비율이 아님)": {
+  "en": "Illustration: simplified (distances not to scale)",
+  "ja": "図：簡略図（距離は実際の比率ではない）",
+  "zh": "示意图：简化绘制（距离未按比例）"
+ },
+ "오늘 밤, 오리온자리": {
+  "en": "Tonight, Orion",
+  "ja": "今夜、オリオン座",
+  "zh": "今晚，猎户座"
+ },
+ "영상: X선 NASA/CXC/SAO · 광학 NSF/NOIRLab/Mayall/MDM/WIYN/KPNO/Gemini North · 처리 NASA/CXC/SAO/A. Jubett": {
+  "en": "Video: X-ray NASA/CXC/SAO · optical NSF/NOIRLab/Mayall/MDM/WIYN/KPNO/Gemini North · processing NASA/CXC/SAO/A. Jubett",
+  "ja": "映像：X線 NASA/CXC/SAO · 可視光 NSF/NOIRLab/Mayall/MDM/WIYN/KPNO/Gemini North · 処理 NASA/CXC/SAO/A. Jubett",
+  "zh": "影像：X射线 NASA/CXC/SAO · 光学 NSF/NOIRLab/Mayall/MDM/WIYN/KPNO/Gemini North · 处理 NASA/CXC/SAO/A. Jubett"
+ },
+ "사진: X선 NASA/CXC/SAO · 광학 NSF/NOIRLab/WIYN · 전파 NSF/NRAO/VLA": {
+  "en": "Image: X-ray NASA/CXC/SAO · optical NSF/NOIRLab/WIYN · radio NSF/NRAO/VLA",
+  "ja": "画像：X線 NASA/CXC/SAO · 可視光 NSF/NOIRLab/WIYN · 電波 NSF/NRAO/VLA",
+  "zh": "图片：X射线 NASA/CXC/SAO · 光学 NSF/NOIRLab/WIYN · 射电 NSF/NRAO/VLA"
+ }
+}

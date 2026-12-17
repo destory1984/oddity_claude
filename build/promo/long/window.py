@@ -232,9 +232,9 @@ def compose(lang='ko'):
     cut = ['-ss', seg.split(',')[0], '-t', seg.split(',')[1]] if seg else []
     hair = os.path.join(D, 'art', 'window-hair.mov')  # the painting with drifting hair (window-hair.py), looped
     win = ['-stream_loop', '-1', '-i', hair] if os.path.exists(hair) else ['-loop', '1', '-framerate', '30', '-i', os.path.join(D, 'art', 'window.png')]
-    # The time-lapses get an HDR look; telescope photos (satieGnossienne's screen) are finished pictures and only
+    # The time-lapses get an HDR look; telescope photos (satieGnossienne's and rachmaninoffElegie's screen) are finished pictures and only
     # get a touch of colour (local contrast would bring up their noise).
-    look = ('eq=saturation=1.08' if NAME == 'satieGnossienne' else
+    look = ('eq=saturation=1.08' if NAME in ('satieGnossienne', 'rachmaninoffElegie', 'rachmaninoffBarcarolle') else
             'format=yuv444p,bilateral=sigmaS=2:sigmaR=0.06,'
             'unsharp=13:13:0.9:13:13:0.0,unsharp=13:13:0.5:13:13:0.0,unsharp=5:5:0.4,'  # HDR look: local contrast, then detail
             'curves=all=0/0 0.06/0.06 0.2/0.25 0.5/0.57 1/1,eq=saturation=1.35')

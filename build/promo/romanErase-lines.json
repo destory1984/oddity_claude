@@ -1,0 +1,110 @@
+{
+ "_": "Short romanErase: NASA's Roman Space Telescope released its first images in December 2026; one was a test of its Coronagraph Instrument on the bright star Beta Carinae (about 113 light-years), chosen because it is bright and has no known planets or dusty disk; software and active optics removed the starlight, showing the parts work in space (NASA first-images page). Planets around other stars are hundreds of millions of times fainter than their stars. Video credit: NASA, JPL, Caltech/IPAC, STScI. The user: \"로먼도\", \"ㅇㅇ 둘 다 진행해\". Read in the 하린 voice; line 6, the joke, in 이본's.",
+ "ko": [
+  [
+   "NASA의 새 우주망원경 로먼이 12월에 공개한 영상입니다. 밝은 별 하나를 찍었는데, 별이 점점 지워지더니 화면이 거의 깜깜해져요.",
+   "결과는\n<em>깜깜한 화면</em>"
+  ],
+  [
+   "실패가 아닙니다. 이 별, 용골자리 베타는 알려진 행성이 없어서, 시험용으로 일부러 고른 별이거든요.",
+   "실패가 아니라\n<em>일부러</em>"
+  ],
+  [
+   "로먼엔 별빛만 가리는 장치가 있습니다. 행성 없는 별이니, 별빛을 지운 뒤 남는 빛이 적을수록 장치가 잘 돈다는 뜻이죠.",
+   "깜깜할수록\n<em>성공</em>"
+  ],
+  [
+   "진짜 목표는 다른 별 곁의 행성입니다. 별보다 천만 배 넘게 어두워서, 등대 바로 옆 반딧불이를 찾는 셈이에요. 로먼은 먼저 목성만 한 행성에 도전합니다.",
+   "등대 옆\n<em>반딧불이</em>"
+  ],
+  [
+   "오늘의 깜깜한 화면은, 언젠가 그 반딧불이를 찍기 위한 첫 시험이었습니다.",
+   "깜깜한 화면은\n<em>첫 시험</em>"
+  ],
+  [
+   "(end card, never read: tour.py END_CARD = False)",
+   ""
+  ]
+ ],
+ "_dropped_joke": "Line 6 (이본 joke '별 입장에선, 데뷔 영상부터 조명이 꺼진 셈입니다.') removed 2026-12-18, the user: '농담 없이 해'.",
+ "_v2": "Rewritten 2026-12-18 17:16 around the twist 'nothing seen = success' (the user: '로먼은 반전이 없어서 재미가 좀 떨어지네', then 'ㅇㅇ 그 짜임으로 고쳐'); no joke ('농담 없이 해'). Old lines in assets/codex/romanErase/lines-v1.json.",
+ "_checks": "v2 checked 2026-12-18 by GPT (answer-gpt3.md) and a Claude reviewer (Gemini quota out): '아무것도 안 남아야' → '남는 빛이 적을수록'; '수억 배' → '천만 배 넘게' (Roman's requirement 1e-7); Jupiter-size first; title no longer claims nothing was recorded.",
+ "en": [
+  [
+   "NASA released this video from its new Roman Space Telescope in December. Roman imaged a bright star, then the star was gradually erased until the screen went almost dark.",
+   "The result:\n<em>almost dark</em>"
+  ],
+  [
+   "It's not a failure. This star, Beta Carinae, has no known planets, so it was picked for the test on purpose.",
+   "It's not a failure\n<em>it's on purpose</em>"
+  ],
+  [
+   "Roman has a device that blocks just the starlight. Since this star has no planets, the less light left over after blocking it, the better the device is working.",
+   "Darker means\n<em>it worked</em>"
+  ],
+  [
+   "The real target is a planet orbiting another star. It’s over ten million times dimmer than the star, like spotting a firefly right beside a lighthouse. Roman will first try for Jupiter-sized planets.",
+   "A firefly\n<em>by a lighthouse</em>"
+  ],
+  [
+   "Today’s dark screen was the first test for someday photographing that firefly.",
+   "A dark screen\n<em>the first test</em>"
+  ],
+  [
+   "(end card, never read: tour.py END_CARD = False)",
+   ""
+  ]
+ ],
+ "ja": [
+  [
+   "NASAが12月に公開した、新しいローマン宇宙望遠鏡の映像です。明るい星を撮ると、星が少しずつ消され、画面はほぼ真っ暗になります。",
+   "結果は\n<em>ほぼ真っ暗</em>"
+  ],
+  [
+   "失敗ではありません。りゅうこつ座ベータ星には既知の惑星がないので、試験用にわざと選んだ星なんです。",
+   "失敗ではなく\n<em>わざとです</em>"
+  ],
+  [
+   "ローマンには星の光だけを隠す装置があります。惑星のない星なので、光を隠した後に残る光が少ないほど、装置がうまく働いた証拠です。",
+   "暗いほど\n<em>成功</em>"
+  ],
+  [
+   "本当の目標は別の星の惑星です。星より一千万倍以上暗く、灯台のすぐそばのホタルを探すようなもの。まず木星ほどの惑星に挑みます。",
+   "灯台のそばの\n<em>ホタル</em>"
+  ],
+  [
+   "今日の真っ暗な画面は、いつかそのホタルを撮るための最初の試験でした。",
+   "真っ暗な画面は\n<em>最初の試験</em>"
+  ],
+  [
+   "(end card, never read: tour.py END_CARD = False)",
+   ""
+  ]
+ ],
+ "zh": [
+  [
+   "这是NASA在12月公布的视频，来自新的罗曼太空望远镜。它拍下一颗明亮的恒星，恒星逐渐被抹去，画面几乎变黑。",
+   "结果是\n<em>几乎一片漆黑</em>"
+  ],
+  [
+   "这不是失败。船底座β星没有已知行星，所以特意选来做测试。",
+   "这不是失败\n<em>而是故意的</em>"
+  ],
+  [
+   "罗曼有个装置能遮住星光。这颗恒星没有行星，因此遮住星光后剩下的光越少，就说明装置运作得越好。",
+   "越黑\n<em>越成功</em>"
+  ],
+  [
+   "真正的目标是另一颗恒星旁的行星。它比恒星暗一千多万倍，就像在灯塔旁找萤火虫。罗曼会先挑战木星大小的行星。",
+   "灯塔旁的\n<em>萤火虫</em>"
+  ],
+  [
+   "今天这片漆黑，是为了有一天拍下那只萤火虫而做的第一次测试。",
+   "漆黑画面\n<em>第一次测试</em>"
+  ],
+  [
+   "(end card, never read: tour.py END_CARD = False)",
+   ""
+  ]
+ ]
+}

@@ -305,6 +305,9 @@ const MORE_TITLES = {
   heraCrater: { ko: '우주선으로 들이받은 소행성\n<em>4년 뒤 가 보니</em>', en: 'We Rammed an Asteroid\n<em>4 Years Later</em>', ja: 'ぶつけられた小惑星\n<em>4年後の姿</em>', zh: '被飞船撞过的小行星\n<em>四年后的样子</em>' },
   // (아포피스 2029년 근접 통과: build/promo/apophisNear-lines.json; the user, 2026-12-16: "응 쇼츠로 써봐", "응 그대로 그려"; Korean first).
   apophisNear: { ko: '방송 위성보다\n<em>가까이 오는 소행성</em>' },
+  // (중국 톈원 2호의 카모오알레와 시료, 로먼 코로나그래프 시험: build/promo/kamoMoon-lines.json, romanErase-lines.json; the user, 2026-12-18: "ㅇㅇ 둘 다 진행해", "ㅇㅇ 맡겨").
+  kamoMoon: { ko: '중국이 가져올 소행성 흙\n<em>달 조각일까?</em>', en: 'China\'s asteroid soil\n<em>From the Moon?</em>', ja: '小惑星の土は\n<em>月のかけら？</em>', zh: '小行星土壤\n<em>是月球碎片吗？</em>' },
+  romanErase: { ko: '별이 사라졌는데\n<em>성공이라고?</em>', en: 'A star vanished\n<em>A success?</em>', ja: '星が消えたのに\n<em>成功なの？</em>', zh: '恒星消失了\n<em>这也算成功？</em>' },
   // (지구 근일점은 한겨울: build/promo/perihelionWinter-lines.json; the user, 2026-12-16: "1번 지구 근일점 쇼츠도 만들어보자", "응 그대로 그려"; Korean first).
   perihelionWinter: { ko: '태양에 가장 가까운 날이\n<em>한겨울이다</em>' },
   // (슈퍼문, 맨눈으로 구별될까: build/promo/superMoon-lines.json; the user, 2026-12-14: "반전은 a", "수퍼문 만들어").

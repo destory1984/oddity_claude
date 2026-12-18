@@ -1,0 +1,123 @@
+{
+ "_": "Short kamoMoon: China's Tianwen-2 touched down on near-Earth asteroid 469219 Kamo'oalewa (2016 HO3) on 2026-12-05 and collected its first sample by touch-and-go (CNSA; Planetary Society 12-08). About 20 m long (Tianwen-2 images). Quasi-satellite: it orbits the Sun but stays near Earth. Its reflected-light colour matches lunar rock (2021), and a 2024 study proposed it was knocked off the Moon (Giordano Bruno crater); not proven. Sample due on Earth by the end of 2027. From the news of 2026-12-18; the user: \"중국 소행성 시료로 쇼츠 콘티 짜줘\", \"ㅇㅇ 둘 다 진행해\". Read in the 하린 voice; line 6, the joke, in 이본's.",
+ "ko": [
+  [
+   "2026년 12월, 중국 탐사선 톈원 2호가 한 소행성에 내려앉아 흙을 떴습니다.",
+   "중국 탐사선이\n<em>소행성 흙을 떴다</em>"
+  ],
+  [
+   "이름은 카모오알레와. 크기는 이삼십 미터, 건물 한 채만 한 작은 돌이에요.",
+   "크기 20-30m\n<em>작은 돌</em>"
+  ],
+  [
+   "이 돌은 해를 돌지만, 지구와 거의 나란히 돌아서 오랫동안 지구 곁에 머물고 있습니다.",
+   "지구 곁을\n<em>나란히 돈다</em>"
+  ],
+  [
+   "그런데 망원경으로 본 빛깔이 달의 돌과 닮았습니다. 옛날 달에 운석이 떨어질 때 튀어 나간 조각일 수 있다는 거예요. 아직 확인되진 않았지만요.",
+   "혹시\n<em>달 조각?</em>"
+  ],
+  [
+   "흙은 2027년 말쯤 지구에 도착해요. 정말 달 조각인지는 그 흙이 알려 줄 겁니다.",
+   "달 조각인지는\n<em>흙이 알려 준다</em>"
+  ],
+  [
+   "달에서 왔을지도 모를 돌멩이가, 돌고 돌아 옆집 지구로 택배 오는 셈입니다.",
+   "달에서 온\n<em>지구행 택배?</em>"
+  ],
+  [
+   "(end card, never read: tour.py END_CARD = False)",
+   ""
+  ]
+ ],
+ "en": [
+  [
+   "In December 2026, China's Tianwen-2 probe touched down on an asteroid and scooped up some soil.",
+   "China scoops up\n<em>asteroid soil</em>"
+  ],
+  [
+   "It’s called Kamo'oalewa. It’s just 20 to 30 meters across, about the size of a building.",
+   "20–30 meters\n<em>a small rock</em>"
+  ],
+  [
+   "It orbits the Sun, but travels almost alongside Earth, staying near us for a long time.",
+   "Circling the Sun\n<em>right beside Earth</em>"
+  ],
+  [
+   "But its color, seen through telescopes, looks like lunar rock. It might be a piece blasted off the Moon by an ancient impact. That’s still unconfirmed, though.",
+   "Could it be\n<em>moon rock?</em>"
+  ],
+  [
+   "The soil should reach Earth around the end of 2027. It’ll tell us if it really came from the Moon.",
+   "From the Moon?\n<em>The soil will tell</em>"
+  ],
+  [
+   "So a pebble that may have come from the Moon is being shipped, the long way round, to its next-door neighbor: Earth.",
+   "Special delivery\n<em>from the Moon?</em>"
+  ],
+  [
+   "(end card, never read: tour.py END_CARD = False)",
+   ""
+  ]
+ ],
+ "ja": [
+  [
+   "2026年12月、中国の探査機「天問2号」が小惑星に着陸し、土を採りました。",
+   "中国の探査機が\n<em>小惑星の土を採取</em>"
+  ],
+  [
+   "名前はカモオアレワ。大きさは20〜30メートル、ビル一棟ほどの小さな岩です。",
+   "大きさ20〜30m\n<em>小さな岩</em>"
+  ],
+  [
+   "太陽を回りますが、地球とほぼ並んで回り、長い間そばにいます。",
+   "地球のそばで\n<em>並んで回る</em>"
+  ],
+  [
+   "でも望遠鏡で見た色は月の岩に似ています。昔、月に隕石がぶつかった時に飛び出した破片かもしれません。まだ未確認ですが。",
+   "もしかして\n<em>月のかけら？</em>"
+  ],
+  [
+   "土は2027年末ごろ地球に届きます。本当に月の破片なのか、土が教えてくれます。",
+   "月の破片かどうか\n<em>土が教えてくれる</em>"
+  ],
+  [
+   "月から来たかもしれない小石が、ぐるっと回って、お隣の地球へ宅配便で届くというわけです。",
+   "月から地球へ\n<em>宅配便？</em>"
+  ],
+  [
+   "(end card, never read: tour.py END_CARD = False)",
+   ""
+  ]
+ ],
+ "zh": [
+  [
+   "2026年12月，中国的天问二号探测器在一颗小行星上着陆，采集了土壤。",
+   "中国探测器采集\n<em>小行星土壤</em>"
+  ],
+  [
+   "它叫卡莫奥阿莱瓦，直径20到30米，差不多有一栋楼那么大。",
+   "直径20–30米\n<em>一块小石头</em>"
+  ],
+  [
+   "它绕太阳运行，却几乎和地球并肩绕行，长时间待在地球附近。",
+   "长期待在地球旁\n<em>并肩绕太阳</em>"
+  ],
+  [
+   "不过，望远镜看到的颜色很像月球岩石。它可能是远古陨石撞月时飞出的碎片，但还没有证实。",
+   "会不会是\n<em>月球碎片？</em>"
+  ],
+  [
+   "土壤预计在2027年底左右抵达地球。它会告诉我们，这到底是不是月球碎片。",
+   "是不是月球碎片\n<em>土壤会揭晓</em>"
+  ],
+  [
+   "这块可能来自月球的小石头，兜兜转转，相当于给隔壁的地球寄了个快递。",
+   "月球来的石头\n<em>快递到地球？</em>"
+  ],
+  [
+   "(end card, never read: tour.py END_CARD = False)",
+   ""
+  ]
+ ]
+}

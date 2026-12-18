@@ -46,8 +46,9 @@ function stamp(s, x, y, k, rot = -0.18, size = 64) {
   const c = X(), z = 1 + 0.6 * (1 - ease(clamp(k * 2)));
   c.save(); c.globalAlpha = clamp(k * 3); c.translate(x, y); c.rotate(rot); c.scale(z, z);
   c.font = `900 ${size}px ${L.font}`; const w = c.measureText(s).width + size * 0.6, h = size * 1.4;
-  c.strokeStyle = RED; c.lineWidth = 6; c.strokeRect(-w / 2, -h / 2, w, h);
-  c.fillStyle = RED; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(s, 0, 4);
+  c.fillStyle = 'rgba(12,10,14,0.82)'; c.fillRect(-w / 2, -h / 2, w, h);
+  c.strokeStyle = '#ff5b52'; c.lineWidth = 7; c.strokeRect(-w / 2, -h / 2, w, h);
+  c.fillStyle = '#ff5b52'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(s, 0, 4);
   c.restore();
 }
 function strike(x0, x1, y, k, color = RED, w = 6) {
@@ -74,8 +75,8 @@ function thumbCard(a) {
       x += c.measureText(t).width;
     }
   };
-  say([[T('세상이 끝난다던 날'), '#fff']], 190, 120);
-  say([[T('전부 빗나감'), '#ffd400']], 380, 170);
+  say([[T('혜성 꼬리에'), '#fff']], 190, 120);
+  say([[T('맹독 가스?'), '#ffd400']], 380, 170);
   c.restore();
 }
 // Split light: a rainbow band with dark lines (what Yerkes looked at), the cyanogen lines marked.
@@ -197,8 +198,9 @@ window.SCENES = [
     const c = X(); c.save(); c.globalAlpha = k * 0.9; c.fillStyle = 'rgba(5,5,10,0.92)'; c.beginPath(); c.arc(W * 0.7, H * 0.38, r, 0, 7); c.fill();
     c.strokeStyle = 'rgba(255,120,90,0.6)'; c.setLineDash([10, 10]); c.lineWidth = 3; c.stroke(); c.restore();
     L.text('?', W * 0.7, H * 0.38, { size: 160, color: RED, alpha: k });
-    box(T('보이지 않는 거대한 행성 「니비루」'), W * 0.3, H * 0.3, fade(t, 2), 40, RED);
-    note(T('→ 곧 지구와 부딪친다?'), W * 0.3, H * 0.42, fade(t, 4), 38);
+    box(T('보이지 않는 거대한 행성 「니비루」'), W * 0.3, H * 0.3, fade(t, 6), 40, RED);
+    note(T('→ 곧 지구와 부딪친다?'), W * 0.3, H * 0.42, fade(t, 8), 38);
+    note(T('출처: 「외계인이 머릿속 장치로 알려 줬다」'), W * 0.3, H * 0.56, fade(t, 3), 32, GOLD);
     L.credit(T(NASA + ' (국제우주정거장에서 본 은하수)'));
   } },
   // 11: first 2003; nothing, then 2012, then 2017.
@@ -274,14 +276,15 @@ window.SCENES = [
   // 17: ten days before, NASA posted a video, "Why the World Didn't End Yesterday", as if told on 22 December.
   { at: 17, draw({ t }) {
     L.sky(1, t);
-    const c = X(), x = W * 0.2, y = H * 0.14, w = W * 0.6, h = H * 0.46, k = fade(t, 0);
-    c.save(); c.globalAlpha = k; c.fillStyle = 'rgba(10,12,20,0.95)'; c.fillRect(x, y, w, h);
-    c.strokeStyle = 'rgba(255,255,255,0.7)'; c.lineWidth = 3; c.strokeRect(x, y, w, h);
-    c.fillStyle = 'rgba(255,255,255,0.85)'; c.beginPath(); c.moveTo(W / 2 - 40, y + h / 2 - 50); c.lineTo(W / 2 + 55, y + h / 2); c.lineTo(W / 2 - 40, y + h / 2 + 50); c.closePath(); c.fill(); c.restore();
-    note(T('NASA 영상 · 2012년 12월 11일 공개'), W / 2, H * 0.08, k, 32, CYAN);
-    box(T('「세상이 어제 끝나지 않은 이유」'), W / 2, H * 0.66, fade(t, 1.5), 48);
-    note(T('12월 22일에 말하는 것처럼'), W / 2, H * 0.76, fade(t, 4), 34, GOLD);
-    drawn();
+    const k = fade(t, 0), box0 = [W * 0.17, H * 0.13, W * 0.66, H * 0.48];
+    if (has('nasaVideo1')) {
+      framed('nasaVideo0', box0, k * (1 - fade(t, 3, 0.6)));
+      framed('nasaVideo1', box0, fade(t, 3, 0.6));
+    }
+    note(T('NASA 영상 · 2012년 12월 11일 공개'), W / 2, H * 0.07, k, 32, CYAN);
+    box(T('「세상이 어제 끝나지 않은 이유」'), W / 2, H * 0.68, fade(t, 1.5), 48);
+    note(T('12월 22일에 말하는 것처럼'), W / 2, H * 0.78, fade(t, 4), 34, GOLD);
+    L.credit(T('영상: NASA Science@NASA (ScienceCasts, 2012)'));
   } },
   // 18: and 22 December really came.
   { at: 18, draw({ t }) {
@@ -326,7 +329,7 @@ window.SCENES = [
     box(T('저자, 1982년 전에 예측을 거둬들임'), W / 2, H * 0.08, fade(t, 0.3), 40);
     [['1982', 0.35, 3], ['2000', 0.65, 4.5]].forEach(([d, fx, at]) => {
       L.text(d, W * fx, H * 0.24, { size: 72, alpha: fade(t, at), back: 'rgba(0,0,0,0.5)' });
-      stamp(T('아무 일 없음'), W * fx, H * 0.36, clamp((t - at - 0.8) / 0.5), -0.12, 36);
+      stamp(T('아무 일 없음'), W * fx, H * 0.38, clamp((t - at - 0.8) / 0.5), -0.12, 54);
     });
     L.credit(T('사진: Dave Jones Photography' + COMMONS + ' (CC BY 4.0), ESO 라시야 천문대'));
   } },
@@ -398,7 +401,7 @@ window.SCENES = [
   // 28: a rehearsal: in 2022 NASA hit a small asteroid on purpose and changed its path.
   { at: 28, draw({ t }) {
     if (t < 3.5) cover('dartLaunch1', { k: t / 8 });
-    else if (t < 8) cover('dimorphos1', { k: (t - 3.5) / 8 });
+    else if (t < 8) { L.sky(1, t); const z = 0.9 + 0.1 * clamp((t - 3.5) / 4.5); framed('dimorphos1', [W * (0.5 - 0.16 * z), H * (0.52 - 0.28 * z), W * 0.32 * z, H * 0.56 * z], fade(t, 3.5, 0.5)); }
     else cover('didymosOrbit1', { k: (t - 8) / 10 });
     topShade(0.7, 0.35);
     L.tag(T('2022 · 다트(DART)'), fade(t, 0));
@@ -450,11 +453,15 @@ window.SCENES = [
   // 33: next time someone says the world will end, ask for the date: it will change anyway. Fade.
   { at: 33, draw({ t, dur }) {
     const out = clamp((dur - t) / 2.5);
-    cover('earth1', { k: 0.5 + t / 12, alpha: out });
-    shade(0.45 * out);
-    note(T('누가 세상이 끝난다고 하면'), W / 2, H * 0.2, fade(t, 0.5) * out, 44);
-    L.text(T('「그게 언제예요?」'), W / 2, H * 0.36, { size: 84, color: GOLD, alpha: fade(t, 2) * out });
-    note(T('어차피 또 바뀔 테니까'), W / 2, H * 0.52, fade(t, 4.5) * out, 40, CYAN);
+    L.sky(out, t);
+    if (has('earth1')) {
+      const d = H * (0.66 + 0.035 * clamp(t / 10)), cx = W / 2, cy = H * 0.64, c = X();
+      c.save(); c.beginPath(); c.arc(cx, cy, d * 0.43, 0, 7); c.clip();
+      L.fit(IMG.earth1, { box: [cx - d / 2, cy - d / 2, d, d], cover: true, alpha: out }); c.restore();
+    }
+    note(T('누가 세상이 끝난다고 하면'), W / 2, H * 0.08, fade(t, 0.5) * out, 44);
+    L.text(T('「그게 언제예요?」'), W / 2, H * 0.18, { size: 84, color: GOLD, alpha: fade(t, 2) * out });
+    note(T('어차피 또 바뀔 테니까'), W / 2, H * 0.28, fade(t, 4.5) * out, 40, CYAN);
     L.credit(T(NASA + '/GSFC'), out);
   } },
 ];

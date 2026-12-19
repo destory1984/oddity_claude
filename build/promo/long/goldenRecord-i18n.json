@@ -1,0 +1,922 @@
+{
+ "(저작권 때문에 여기서는 보여 드리지 않습니다)": {
+  "en": "(not shown here for copyright reasons)",
+  "ja": "(著作権上、ここでは非表示)",
+  "zh": "(因版权原因不在此显示)"
+ },
+ "0. 제출": {
+  "en": "0. Submission",
+  "ja": "0. 提出",
+  "zh": "0. 提交申请"
+ },
+ "1. 작성자들": {
+  "en": "1. Authors",
+  "ja": "1. 作成者",
+  "zh": "1. 撰写者"
+ },
+ "10억 년 넘게": {
+  "en": "More than a billion years",
+  "ja": "10億年以上",
+  "zh": "十亿年以上"
+ },
+ "10호: 처음으로 소행성대를 건너 목성으로 · 11호: 목성 지나 처음으로 토성으로": {
+  "en": "Pioneer 10: first across asteroid belt to Jupiter · 11: first past Jupiter to Saturn",
+  "ja": "10号：初めて小惑星帯を越え木星へ · 11号：木星を越え初めて土星へ",
+  "zh": "10号：首次穿越小行星带抵达木星 · 11号：经过木星后首次抵达土星"
+ },
+ "1977년 6월 1일": {
+  "en": "June 1, 1977",
+  "ja": "1977年6月1日",
+  "zh": "1977年6月1日"
+ },
+ "1977년 여름": {
+  "en": "Summer 1977",
+  "ja": "1977年の夏",
+  "zh": "1977年夏天"
+ },
+ "1977년의 인류": {
+  "en": "Humanity in 1977",
+  "ja": "1977年の人類",
+  "zh": "1977年的人类"
+ },
+ "1978년 미국 코미디 프로그램": {
+  "en": "A 1978 American comedy show",
+  "ja": "1978年のアメリカのコメディ番組",
+  "zh": "1978年美国喜剧节目"
+ },
+ "1981년 결혼": {
+  "en": "Married in 1981",
+  "ja": "1981年に結婚",
+  "zh": "1981年结婚"
+ },
+ "1986년: 자서전에서 빠진 발칸 반도 근무": {
+  "en": "1986: Balkan service omitted from his autobiography",
+  "ja": "1986年：自伝から省かれたバルカン半島での勤務",
+  "zh": "1986年：自传漏写的巴尔干半岛任职经历"
+ },
+ "1998년에 10호보다 멀리": {
+  "en": "Farther than Pioneer 10 by 1998",
+  "ja": "1998年、パイオニア10号より遠くへ",
+  "zh": "1998年飞得比先驱者10号更远"
+ },
+ "2. 증명사진": {
+  "en": "2. Portrait",
+  "ja": "2. 証明写真",
+  "zh": "2. 证件照"
+ },
+ "2026년 11월": {
+  "en": "November 2026",
+  "ja": "2026年11月",
+  "zh": "2026年11月"
+ },
+ "27곡 · 1시간 반": {
+  "en": "27 pieces · 1½ hours",
+  "ja": "27曲 · 1時間半",
+  "zh": "27首 · 一个半小时"
+ },
+ "3. 인사말": {
+  "en": "3. Greetings",
+  "ja": "3. あいさつ",
+  "zh": "3. 问候语"
+ },
+ "4. 특기": {
+  "en": "4. Skills",
+  "ja": "4. 特技",
+  "zh": "4. 特长"
+ },
+ "5. 경력 사항": {
+  "en": "5. Work history",
+  "ja": "5. 経歴",
+  "zh": "5. 履历"
+ },
+ "55개 언어": {
+  "en": "55 languages",
+  "ja": "55言語",
+  "zh": "55种语言"
+ },
+ "6. 추천인": {
+  "en": "6. References",
+  "ja": "6. 推薦人",
+  "zh": "6. 推荐人"
+ },
+ "7. 개인사": {
+  "en": "7. Personal details",
+  "ja": "7. 個人情報",
+  "zh": "7. 个人经历"
+ },
+ "8. 합격 발표": {
+  "en": "8. The decision",
+  "ja": "8. 合格発表",
+  "zh": "8. 录取通知"
+ },
+ "9. 맺음": {
+  "en": "9. Closing",
+  "ja": "9. 結び",
+  "zh": "9. 结语"
+ },
+ "= 되고 싶은 모습": {
+  "en": "= Who we want to become",
+  "ja": "= なりたい自分",
+  "zh": "= 想成为的样子"
+ },
+ "Aubrey Gemignani / Commons (퍼블릭 도메인)": {
+  "en": "Aubrey Gemignani / Commons (public domain)",
+  "ja": "Aubrey Gemignani / Commons (パブリックドメイン)",
+  "zh": "Aubrey Gemignani / Commons (公有领域)"
+ },
+ "Bernard Gotfryd / Commons (퍼블릭 도메인)": {
+  "en": "Bernard Gotfryd / Commons (public domain)",
+  "ja": "Bernard Gotfryd / Commons (パブリックドメイン)",
+  "zh": "Bernard Gotfryd / Commons (公有领域)"
+ },
+ "Elias Gottlob Haussmann / Commons (퍼블릭 도메인)": {
+  "en": "Elias Gottlob Haussmann / Commons (public domain)",
+  "ja": "Elias Gottlob Haussmann / Commons (パブリックドメイン)",
+  "zh": "Elias Gottlob Haussmann / Commons (公有领域)"
+ },
+ "Joseph Karl Stieler / Commons (퍼블릭 도메인)": {
+  "en": "Joseph Karl Stieler / Commons (public domain)",
+  "ja": "Joseph Karl Stieler / Commons (パブリックドメイン)",
+  "zh": "Joseph Karl Stieler / Commons (公有领域)"
+ },
+ "LP 같은 레코드 · 1분에 16⅔바퀴 · 바늘로 튼다": {
+  "en": "Like an LP · 16⅔ rpm · played with a needle",
+  "ja": "LP盤のようなレコード · 毎分16⅔回転 · 針で再生",
+  "zh": "像黑胶唱片 · 每分钟16⅔转 · 用唱针播放"
+ },
+ "NASA: 이 사진은 뺀다": {
+  "en": "NASA: remove this photo",
+  "ja": "NASA：この写真を外す",
+  "zh": "NASA：删掉这张照片"
+ },
+ "NASA가 뺀": {
+  "en": "Removed by NASA",
+  "ja": "NASAが外した",
+  "zh": "NASA删掉的"
+ },
+ "→ 1분 남짓으로 줄여 실음": {
+  "en": "→ shortened to just over a minute",
+  "ja": "→ 1分あまりに短縮して収録",
+  "zh": "→ 缩短到一分钟左右后收录"
+ },
+ "♪ 브란덴부르크 협주곡 2번 1악장 (피아노로 옮김)": {
+  "en": "♪ Brandenburg Concerto No. 2, first movement (transcribed for piano)",
+  "ja": "♪ ブランデンブルク協奏曲第2番 第1楽章（ピアノ編曲）",
+  "zh": "♪《勃兰登堡协奏曲》第二号第一乐章（钢琴改编）"
+ },
+ "「모든 세계, 모든 시대의 음악가들에게」": {
+  "en": "\"To the makers of music — all worlds, all times\"",
+  "ja": "「あらゆる世界、あらゆる時代の音楽家たちへ」",
+  "zh": "“献给所有世界、所有时代的音乐创作者”"
+ },
+ "「밥은 드셨어요?」": {
+  "en": "\"Have you eaten?\"",
+  "ja": "「ご飯は食べましたか？」",
+  "zh": "“吃过饭了吗？”"
+ },
+ "「서양 고전을 줄이고 민속 음악을」": {
+  "en": "\"Less Western classical, more folk music\"",
+  "ja": "「西洋クラシックを減らし、民俗音楽を」",
+  "zh": "“少收西方古典，多收民间音乐”"
+ },
+ "「세금으로 우주에 외설물을?」": {
+  "en": "\"Pornography in space at taxpayers’ expense?\"",
+  "ja": "「税金で宇宙にわいせつ物を？」",
+  "zh": "“用纳税人的钱把色情内容送进太空？”"
+ },
+ "「스타 트렉: 더 모션 픽처」 (1979)": {
+  "en": "\"Star Trek: The Motion Picture\" (1979)",
+  "ja": "「スター・トレック：ザ・モーション・ピクチャー」（1979年）",
+  "zh": "《星际迷航：无限太空》（1979年）"
+ },
+ "「스타맨」 (1984)": {
+  "en": "\"Starman\" (1984)",
+  "ja": "「スターマン」（1984年）",
+  "zh": "《星际旅行者》（1984年）"
+ },
+ "「안녕하세요.」": {
+  "en": "\"Hello.\"",
+  "ja": "「こんにちは。お元気ですか？」",
+  "zh": "“各位都好吧？”"
+ },
+ "「안녕하세요」": {
+  "en": "\"Hello\"",
+  "ja": "「こんにちは」",
+  "zh": "“你好”"
+ },
+ "「안녕하세요」 한마디": {
+  "en": "Just one word: \"Hello\"",
+  "ja": "「こんにちは。お元気ですか？」のひと言",
+  "zh": "就是这几句问候"
+ },
+ "「이 병을 우주의 바다에 띄운다는 것 자체가」": {
+  "en": "\"The very act of launching this bottle into the cosmic ocean\"",
+  "ja": "「この瓶を宇宙の海に浮かべること自体が」",
+  "zh": "“把这只瓶子放进宇宙之海这件事本身”"
+ },
+ "「척 베리를 더 보내 주세요.」": {
+  "en": "\"Send more Chuck Berry.\"",
+  "ja": "「チャック・ベリーをもっと送ってください」",
+  "zh": "“再多寄一些查克·贝里来。”"
+ },
+ "「희망적인 것을 말해 준다」": {
+  "en": "\"Says something very hopeful\"",
+  "ja": "「とても希望に満ちたことを語る」",
+  "zh": "“表达了充满希望的意味”"
+ },
+ "『코스모스』 (1980)": {
+  "en": "\"Cosmos\" (1980)",
+  "ja": "『コスモス』（1980年）",
+  "zh": "《宇宙》（1980年）"
+ },
+ "가장 멀리 간 것: 보이저 1호": {
+  "en": "Farthest away: Voyager 1",
+  "ja": "最も遠くにいる：ボイジャー1号",
+  "zh": "飞得最远：旅行者1号"
+ },
+ "가장 멀리 간 물체에 실린 한국어": {
+  "en": "Korean aboard the farthest human-made object",
+  "ja": "最も遠い人工物に載った日本語",
+  "zh": "载在最远人造物上的普通话"
+ },
+ "가장 솔직한 사진": {
+  "en": "The most candid photograph",
+  "ja": "最も率直な写真",
+  "zh": "最坦率的照片"
+ },
+ "가장 좋은 얼굴만 담은 자화상": {
+  "en": "A self-portrait showing only Earth’s best face",
+  "ja": "地球のよい面だけを写した自画像",
+  "zh": "只展现地球最好一面的自画像"
+ },
+ "개인사": {
+  "en": "Personal details",
+  "ja": "個人情報",
+  "zh": "个人经历"
+ },
+ "거짓말일까?": {
+  "en": "Is it a lie?",
+  "ja": "うそでしょうか？",
+  "zh": "这是在说谎吗？"
+ },
+ "계획에 없던 손글씨 → 빈 판으로?": {
+  "en": "Unplanned handwriting → almost replaced by a blank disc?",
+  "ja": "予定になかった手書きの言葉 → 空の盤に？",
+  "zh": "设计外的手写字 → 差点换成空白唱片？"
+ },
+ "고금 곡 「흐르는 물」을 찾았다는 전화": {
+  "en": "A call: found the guqin piece \"Flowing Water\"",
+  "ja": "古琴曲「流水」が見つかったという電話",
+  "zh": "电话告知：找到古琴曲《流水》"
+ },
+ "고르고 고른 것": {
+  "en": "Carefully chosen",
+  "ja": "選び抜かれたもの",
+  "zh": "精心挑选"
+ },
+ "골든 레코드에 실린 사진 (NASA/JPL 갤러리)": {
+  "en": "Photos on the Golden Record (NASA/JPL gallery)",
+  "ja": "ゴールデンレコードの写真（NASA/JPLギャラリー）",
+  "zh": "金唱片上的照片（NASA/JPL图库）"
+ },
+ "공작자리 쪽으로": {
+  "en": "Toward Pavo",
+  "ja": "くじゃく座の方向へ",
+  "zh": "飞向孔雀座方向"
+ },
+ "그 자리에 들어간 그림": {
+  "en": "The picture placed there",
+  "ja": "そこに入った絵",
+  "zh": "放在那里的图像"
+ },
+ "그래도 2광년 가까이 떨어진 곳": {
+  "en": "Still nearly 2 light-years away",
+  "ja": "それでも約2光年離れている",
+  "zh": "距离仍接近2光年"
+ },
+ "그리고, 한국어": {
+  "en": "And then, Korean",
+  "ja": "そして、日本語",
+  "zh": "还有，普通话"
+ },
+ "그림: 단순하게 그린 것 (거리는 비율대로, 방향은 대강) · 거리는 2026년 11월 무렵 (파이어니어는 계산값)": {
+  "en": "Illustration: simplified (distances to scale, directions approximate) · distances as of November 2026 (Pioneer estimated)",
+  "ja": "イラスト：簡略図（距離は縮尺どおり、方向は概略） · 距離は2026年11月時点（パイオニアは推定）",
+  "zh": "插图：简化示意（距离按比例，方向为大致方向） · 距离截至2026年11月（先驱者为估算）"
+ },
+ "그림: 린다 살츠먼 세이건": {
+  "en": "Illustration: Linda Salzman Sagan",
+  "ja": "イラスト：リンダ・ザルツマン・セーガン",
+  "zh": "插图：琳达·萨尔兹曼·萨根"
+ },
+ "금을 입힌 구리판": {
+  "en": "Gold-plated copper disc",
+  "ja": "金メッキした銅板",
+  "zh": "镀金铜盘"
+ },
+ "기호 · 행성 · 사람 · 지구의 삶": {
+  "en": "Symbols · planets · people · life on Earth",
+  "ja": "記号 · 惑星 · 人間 · 地球の暮らし",
+  "zh": "符号 · 行星 · 人类 · 地球生活"
+ },
+ "나머지는 그대로": {
+  "en": "Everything else stayed",
+  "ja": "ほかはそのまま",
+  "zh": "其他内容照旧"
+ },
+ "남은 과학 장비: 2개": {
+  "en": "Science instruments left: 2",
+  "ja": "残る科学機器：2台",
+  "zh": "剩下的科学仪器：2台"
+ },
+ "너무 길었다": {
+  "en": "Too long",
+  "ja": "長すぎた",
+  "zh": "太长了"
+ },
+ "뉴욕은 금빛 불로 축하했다": {
+  "en": "New York celebrated with golden fire",
+  "ja": "ニューヨークは金色の花火で祝った",
+  "zh": "纽约燃放金色烟火庆祝"
+ },
+ "답장을 상상하다": {
+  "en": "Imagining a reply",
+  "ja": "返事を想像する",
+  "zh": "想象回信"
+ },
+ "독수리자리 쪽으로": {
+  "en": "Toward Aquila",
+  "ja": "わし座の方向へ",
+  "zh": "飞向天鹰座方向"
+ },
+ "두 선배는 지금 어디에": {
+  "en": "Where are the two predecessors now?",
+  "ja": "先輩の2機は今どこに",
+  "zh": "两位前辈如今在哪里"
+ },
+ "드레이크 · 린다 · 앤 드루얀 · 티모시 페리스 · 존 롬버그": {
+  "en": "Drake · Linda · Ann Druyan · Timothy Ferris · Jon Lomberg",
+  "ja": "ドレイク · リンダ · アン・ドルーヤン · ティモシー・フェリス · ジョン・ロンバーグ",
+  "zh": "德雷克 · 琳达 · 安·德鲁扬 · 蒂莫西·费里斯 · 乔恩·隆伯格"
+ },
+ "드레이크: 「레코드로 하자」": {
+  "en": "Drake: \"Let’s use a record\"",
+  "ja": "ドレイク：「レコードにしよう」",
+  "zh": "德雷克：“用唱片吧”"
+ },
+ "딱 한 줄의 솔직한 고백": {
+  "en": "One honest confession",
+  "ja": "たった一行の率直な告白",
+  "zh": "一句坦率的告白"
+ },
+ "레코드를 받고 찾아온 외계인": {
+  "en": "An alien who got the record and came to visit",
+  "ja": "レコードを受け取り地球に来た宇宙人",
+  "zh": "收到唱片后真的来到地球的外星人"
+ },
+ "로맥스: 「로큰롤은 유치하다」": {
+  "en": "Lomax: \"Rock and roll is juvenile\"",
+  "ja": "ロマックス：「ロックンロールは幼稚だ」",
+  "zh": "洛马克斯：“摇滚乐太幼稚”"
+ },
+ "마감: 반년 남짓": {
+  "en": "Deadline: just over six months",
+  "ja": "締め切り：半年ほど",
+  "zh": "截止日期：半年左右"
+ },
+ "마지막 곡: 베토벤 「카바티나」": {
+  "en": "Last piece: Beethoven’s \"Cavatina\"",
+  "ja": "最後の曲：ベートーベン「カヴァティーナ」",
+  "zh": "最后一曲：贝多芬《卡瓦蒂娜》"
+ },
+ "목성": {
+  "en": "Jupiter",
+  "ja": "木星",
+  "zh": "木星"
+ },
+ "목성의 힘을 빌려 태양계 밖으로": {
+  "en": "Jupiter’s gravity set it on course out of the solar system",
+  "ja": "木星の力を借りて太陽系を離れる",
+  "zh": "借助木星引力飞出太阳系"
+ },
+ "무엇을 쓰고 무엇을 뺄지 고르는 손길": {
+  "en": "Choosing what to include and leave out",
+  "ja": "何を書くか、何を省くか選ぶ手",
+  "zh": "选择写什么、删去什么"
+ },
+ "민속음악학자 앨런 로맥스": {
+  "en": "Folk-music scholar Alan Lomax",
+  "ja": "民俗音楽研究者アラン・ロマックス",
+  "zh": "民间音乐学者艾伦·洛马克斯"
+ },
+ "바흐와 베토벤 사이에 로큰롤 한 곡": {
+  "en": "One rock song between Bach and Beethoven",
+  "ja": "バッハとベートーベンの間にロックが一曲",
+  "zh": "巴赫与贝多芬之间的一首摇滚乐"
+ },
+ "받는 곳: 미정": {
+  "en": "Recipient: unknown",
+  "ja": "宛先：未定",
+  "zh": "收件人：未定"
+ },
+ "배 속의 아기": {
+  "en": "A baby in the womb",
+  "ja": "おなかの中の赤ちゃん",
+  "zh": "腹中的婴儿"
+ },
+ "뱀주인자리 쪽으로": {
+  "en": "Toward Ophiuchus",
+  "ja": "へびつかい座の方向へ",
+  "zh": "飞向蛇夫座方向"
+ },
+ "벌거벗은 남자와, 아기를 가진 여자": {
+  "en": "A naked man and a pregnant woman",
+  "ja": "裸の男性と妊娠中の女性",
+  "zh": "裸体男子与怀孕女子"
+ },
+ "베토벤 · 모차르트 「밤의 여왕」 · 스트라빈스키 「봄의 제전」": {
+  "en": "Beethoven · Mozart’s \"Queen of the Night\" · Stravinsky’s \"Rite of Spring\"",
+  "ja": "ベートーベン · モーツァルト「夜の女王」 · ストラヴィンスキー「春の祭典」",
+  "zh": "贝多芬 · 莫扎特《夜后咏叹调》 · 斯特拉文斯基《春之祭》"
+ },
+ "보이저 1호": {
+  "en": "Voyager 1",
+  "ja": "ボイジャー1号",
+  "zh": "旅行者1号"
+ },
+ "보이저 1호 · 9월 5일": {
+  "en": "Voyager 1 · September 5",
+  "ja": "ボイジャー1号 · 9月5日",
+  "zh": "旅行者1号 · 9月5日"
+ },
+ "보이저 2호": {
+  "en": "Voyager 2",
+  "ja": "ボイジャー2号",
+  "zh": "旅行者2号"
+ },
+ "보이저 2호 · 1977년 8월 20일": {
+  "en": "Voyager 2 · August 20, 1977",
+  "ja": "ボイジャー2号 · 1977年8月20日",
+  "zh": "旅行者2号 · 1977年8月20日"
+ },
+ "보이저는 지금 어디에": {
+  "en": "Where is Voyager now?",
+  "ja": "ボイジャーは今どこに",
+  "zh": "旅行者如今在哪里"
+ },
+ "보이저의 선배 둘 · 파이어니어 10호 (1972) · 11호 (1973)": {
+  "en": "Voyager’s two predecessors · Pioneer 10 (1972) · 11 (1973)",
+  "ja": "ボイジャーの先輩2機 · パイオニア10号（1972年） · 11号（1973年）",
+  "zh": "旅行者的两位前辈 · 先驱者10号（1972年） · 11号（1973年）"
+ },
+ "비저 (V'Ger)": {
+  "en": "V’Ger",
+  "ja": "ヴィジャー（V’Ger）",
+  "zh": "维杰（V’Ger）"
+ },
+ "빛으로 하루": {
+  "en": "One day at the speed of light",
+  "ja": "光で丸一日",
+  "zh": "光走整整一天"
+ },
+ "사람이 만든 물체 가운데 가장 멀리": {
+  "en": "The most distant human-made object",
+  "ja": "人類が作った物の中で最も遠い",
+  "zh": "人类制造的物体中飞得最远"
+ },
+ "사랑 고백, 그리고 결혼 약속": {
+  "en": "A love confession and a promise to marry",
+  "ja": "愛の告白、そして結婚の約束",
+  "zh": "爱的告白与结婚约定"
+ },
+ "사랑에 빠진 지 이틀 된 사람의 소리": {
+  "en": "The sound of someone two days into falling in love",
+  "ja": "恋に落ちて2日目の人の音",
+  "zh": "坠入爱河两天后的身体声音"
+ },
+ "사진 115장도 소리처럼 홈에 새겼다": {
+  "en": "115 photographs etched into grooves like sound",
+  "ja": "115枚の写真も音と同じ溝に刻まれた",
+  "zh": "115张照片也像声音一样刻进沟槽"
+ },
+ "사진 · 소리 · 음악": {
+  "en": "Photos · sounds · music",
+  "ja": "写真 · 音 · 音楽",
+  "zh": "照片 · 声音 · 音乐"
+ },
+ "사진 한 장": {
+  "en": "One photograph",
+  "ja": "写真一枚",
+  "zh": "一张照片"
+ },
+ "사진: ": {
+  "en": "Photo: ",
+  "ja": "写真: ",
+  "zh": "图片: "
+ },
+ "사진: NASA/Bill Ingalls · 지도: 단순하게 그린 것 (거리는 비율대로)": {
+  "en": "Photo: NASA/Bill Ingalls · map: simplified (distances to scale)",
+  "ja": "写真：NASA/Bill Ingalls · 地図：簡略図（距離は縮尺どおり）",
+  "zh": "图片：NASA/Bill Ingalls · 地图：简化示意（距离按比例）"
+ },
+ "세이건 + 프랭크 드레이크 → 금속판": {
+  "en": "Sagan + Frank Drake → metal plaques",
+  "ja": "セーガン + フランク・ドレイク → 金属板",
+  "zh": "萨根 + 弗兰克·德雷克 → 金属牌"
+ },
+ "세이건: 「지구에는 청소년이 아주 많습니다」": {
+  "en": "Sagan: \"There are a lot of teenagers on Earth\"",
+  "ja": "セーガン：「地球には10代の若者がたくさんいます」",
+  "zh": "萨根：“地球上的青少年可不少”"
+ },
+ "세이건의 승리": {
+  "en": "Sagan’s win",
+  "ja": "セーガンの勝利",
+  "zh": "萨根赢了"
+ },
+ "세이건이 NASA 수뇌부를 설득": {
+  "en": "Sagan persuades NASA leadership",
+  "ja": "セーガンがNASA幹部を説得",
+  "zh": "萨根说服NASA高层"
+ },
+ "수메르어부터 그때 가장 많이 쓰던 말까지": {
+  "en": "From Sumerian to the most widely spoken languages of the time",
+  "ja": "シュメール語から当時最も広く話された言語まで",
+  "zh": "从苏美尔语到当时使用最广的语言"
+ },
+ "신순희": {
+  "en": "Shin Soon-hee (Korean order)",
+  "ja": "話し手の名前：記載なし",
+  "zh": "说话者姓名：未记载"
+ },
+ "신호 끊김 · 1995년": {
+  "en": "Signal lost · 1995",
+  "ja": "通信終了 · 1995年",
+  "zh": "信号中断 · 1995年"
+ },
+ "신호 끊김 · 2003년": {
+  "en": "Signal lost · 2003",
+  "ja": "通信終了 · 2003年",
+  "zh": "信号中断 · 2003年"
+ },
+ "실제 녹음 · NASA": {
+  "en": "Actual recording · NASA",
+  "ja": "実際の録音 · NASA",
+  "zh": "实际录音 · NASA"
+ },
+ "실패 · 다툼 · 부끄러운 일": {
+  "en": "Failures · arguments · embarrassing moments",
+  "ja": "失敗 · もめごと · 恥ずかしいこと",
+  "zh": "失败 · 争吵 · 难堪的事"
+ },
+ "아모이 말 (중국 남부)": {
+  "en": "Amoy (southern China)",
+  "ja": "アモイ語（中国南部）",
+  "zh": "厦门话（中国南方）"
+ },
+ "안녕하세요,": {
+  "en": "Hello,",
+  "ja": "こんにちは、",
+  "zh": "你好，"
+ },
+ "약 177억 km": {
+  "en": "About 17.7 billion km",
+  "ja": "約177億km",
+  "zh": "约177亿公里"
+ },
+ "약 213억 km": {
+  "en": "About 21.3 billion km",
+  "ja": "約213億km",
+  "zh": "约213亿公里"
+ },
+ "약 216억 km": {
+  "en": "About 21.6 billion km",
+  "ja": "約216億km",
+  "zh": "约216亿公里"
+ },
+ "약 4만 년 뒤 · 글리제 445": {
+  "en": "In about 40,000 years · Gliese 445",
+  "ja": "約4万年後 · グリーゼ445",
+  "zh": "约4万年后 · 格利泽445"
+ },
+ "어떤 사람이었는지는 알려지지 않았다": {
+  "en": "We do not know who she was",
+  "ja": "NASAの一覧に名前はない",
+  "zh": "NASA名单上没有她的名字"
+ },
+ "없음": {
+  "en": "None",
+  "ja": "なし",
+  "zh": "无"
+ },
+ "영어: 6살 닉 세이건": {
+  "en": "English: Nick Sagan, age 6",
+  "ja": "英語：6歳のニック・セーガン",
+  "zh": "英语：6岁的尼克·萨根"
+ },
+ "외계인 여러분": {
+  "en": "Aliens",
+  "ja": "宇宙人のみなさん",
+  "zh": "外星朋友们"
+ },
+ "외계인에게": {
+  "en": "To aliens",
+  "ja": "宇宙人へ",
+  "zh": "致外星人"
+ },
+ "외계인에게 보낸 첫 편지 = 이 그림 한 장": {
+  "en": "The first letter to aliens = this one picture",
+  "ja": "宇宙人への最初の手紙 = この一枚の絵",
+  "zh": "寄给外星人的第一封信 = 这张图"
+ },
+ "외계인에게 편지를 써 본 사람": {
+  "en": "Someone who has tried writing to aliens",
+  "ja": "宇宙人に手紙を書いたことのある人",
+  "zh": "写过信给外星人的人"
+ },
+ "외계인의 첫 메시지": {
+  "en": "The aliens’ first message",
+  "ja": "宇宙人からの最初のメッセージ",
+  "zh": "外星人的第一条消息"
+ },
+ "웨인 밀러의 사진": {
+  "en": "Wayne Miller’s photograph",
+  "ja": "ウェイン・ミラーの写真",
+  "zh": "韦恩·米勒拍摄的照片"
+ },
+ "이름만 남은 사람의 한국어 인사": {
+  "en": "A Korean greeting from someone known only by name",
+  "ja": "名前も分からない人の日本語のあいさつ",
+  "zh": "一句连名字都没留下的普通话问候"
+ },
+ "이틀 뒤: 뇌파와 심장 소리 1시간": {
+  "en": "Two days later: an hour of brain waves and heartbeat",
+  "ja": "2日後：脳波と心拍を1時間録音",
+  "zh": "两天后：录下1小时脑电波和心跳"
+ },
+ "인류가 외계인에게 낸": {
+  "en": "Sent by humanity to the aliens:",
+  "ja": "人類が宇宙人に提出した",
+  "zh": "人类交给外星人的"
+ },
+ "인류의": {
+  "en": "Humanity’s",
+  "ja": "人類の",
+  "zh": "人类的"
+ },
+ "인류의 자기소개서": {
+  "en": "A résumé for humanity",
+  "ja": "人類の履歴書",
+  "zh": "人类的自我介绍信"
+ },
+ "일부러 감춘 것": {
+  "en": "Things deliberately left out",
+  "ja": "あえて隠したもの",
+  "zh": "刻意藏起的内容"
+ },
+ "읽힐 가능성: 아주 낮다": {
+  "en": "Chance of being read: very low",
+  "ja": "読まれる可能性：とても低い",
+  "zh": "被读到的可能性：极低"
+ },
+ "자기소개서": {
+  "en": "Résumé",
+  "ja": "履歴書",
+  "zh": "自我介绍信"
+ },
+ "자기소개서는 쓰는 사람을 바꾼다": {
+  "en": "A résumé changes the person who writes it",
+  "ja": "履歴書は書く人を変える",
+  "zh": "自我介绍信改变写信的人"
+ },
+ "자기소개서에 안 쓰는 것": {
+  "en": "What résumés leave out",
+  "ja": "履歴書に書かないこと",
+  "zh": "自我介绍信里不写的事"
+ },
+ "자기소개서일까?": {
+  "en": "Is it a résumé?",
+  "ja": "履歴書でしょうか？",
+  "zh": "这算自我介绍信吗？"
+ },
+ "자기장을 재는 장치 · 주변 가스의 떨림을 듣는 장치": {
+  "en": "A magnetic-field sensor · an instrument to hear vibrations in surrounding gas",
+  "ja": "磁場を測る装置 · 周囲のガスの振動を聞く装置",
+  "zh": "测量磁场的仪器 · 探测周围气体振动的仪器"
+ },
+ "전쟁 · 굶주림 · 병": {
+  "en": "War · hunger · illness",
+  "ja": "戦争 · 飢え · 病気",
+  "zh": "战争 · 饥饿 · 疾病"
+ },
+ "전쟁범죄 가담 증거는 나오지 않았다": {
+  "en": "No evidence of involvement in war crimes",
+  "ja": "戦争犯罪への関与を示す証拠は見つかっていない",
+  "zh": "没有发现他参与战争罪行的证据"
+ },
+ "전쟁은 위협으로 읽힐 수 있다": {
+  "en": "War can be read as a threat",
+  "ja": "戦争は脅威と受け取られるかもしれない",
+  "zh": "战争可能会被理解为威胁"
+ },
+ "존 롬버그의 실루엣": {
+  "en": "Jon Lomberg’s silhouette",
+  "ja": "ジョン・ロンバーグのシルエット",
+  "zh": "乔恩·隆伯格绘制的剪影"
+ },
+ "증명사진을 조금 손본 셈": {
+  "en": "A lightly retouched portrait",
+  "ja": "証明写真を少し整えたようなもの",
+  "zh": "相当于稍微修整了证件照"
+ },
+ "지구에서 먼저 모자이크": {
+  "en": "First censored on Earth",
+  "ja": "まず地球でモザイク処理",
+  "zh": "先在地球上被打了马赛克"
+ },
+ "지구에서 약 259억 km · 빛으로 하루": {
+  "en": "About 25.9 billion km from Earth · one day at light speed",
+  "ja": "地球から約259億km · 光で丸一日",
+  "zh": "距地球约259亿公里 · 光走整整一天"
+ },
+ "지금도 지구의 첫인사": {
+  "en": "Still Earth’s first greeting",
+  "ja": "今も地球からの最初のあいさつ",
+  "zh": "至今仍是地球发出的第一声问候"
+ },
+ "지원자: 인류 전체": {
+  "en": "Applicant: all of humanity",
+  "ja": "応募者：人類全体",
+  "zh": "申请者：全人类"
+ },
+ "처음 계획: 유엔 대표들의 인사": {
+  "en": "Original plan: greetings from UN representatives",
+  "ja": "当初の計画：国連代表のあいさつ",
+  "zh": "最初计划：联合国代表录制问候"
+ },
+ "척 베리 「조니 B. 구드」": {
+  "en": "Chuck Berry’s \"Johnny B. Goode\"",
+  "ja": "チャック・ベリー「ジョニー・B・グッド」",
+  "zh": "查克·贝里的《约翰尼·B·古德》"
+ },
+ "천왕성": {
+  "en": "Uranus",
+  "ja": "天王星",
+  "zh": "天王星"
+ },
+ "첫 곡: 바흐": {
+  "en": "First piece: Bach",
+  "ja": "最初の曲：バッハ",
+  "zh": "第一首：巴赫"
+ },
+ "추천인 · 레코드의 첫 음성": {
+  "en": "Reference · the record’s first voice",
+  "ja": "推薦人 · レコードの最初の声",
+  "zh": "推荐人 · 唱片中的第一段人声"
+ },
+ "칼 세이건 · 코넬 대학교 천문학자": {
+  "en": "Carl Sagan · Cornell University astronomer",
+  "ja": "カール・セーガン · コーネル大学の天文学者",
+  "zh": "卡尔·萨根 · 康奈尔大学天文学家"
+ },
+ "코넬 대학교 사람들이 새로 녹음": {
+  "en": "Newly recorded by people at Cornell",
+  "ja": "コーネル大学の人々が録音し直した",
+  "zh": "由康奈尔大学的人重新录制"
+ },
+ "쿠르트 발트하임 · 유엔 사무총장": {
+  "en": "Kurt Waldheim · UN Secretary-General",
+  "ja": "クルト・ヴァルトハイム · 国連事務総長",
+  "zh": "库尔特·瓦尔德海姆 · 联合国秘书长"
+ },
+ "태양": {
+  "en": "The Sun",
+  "ja": "太陽",
+  "zh": "太阳"
+ },
+ "태양계, 벌거벗은 남녀": {
+  "en": "The solar system, a naked man and woman",
+  "ja": "太陽系と裸の男女",
+  "zh": "太阳系与裸体男女"
+ },
+ "태양풍이 닿는 끝": {
+  "en": "The edge of the solar wind",
+  "ja": "太陽風が届く端",
+  "zh": "太阳风抵达的边缘"
+ },
+ "토성": {
+  "en": "Saturn",
+  "ja": "土星",
+  "zh": "土星"
+ },
+ "특기: 음악": {
+  "en": "Skill: music",
+  "ja": "特技：音楽",
+  "zh": "特长：音乐"
+ },
+ "파이어니어 10호": {
+  "en": "Pioneer 10",
+  "ja": "パイオニア10号",
+  "zh": "先驱者10号"
+ },
+ "파이어니어 11호": {
+  "en": "Pioneer 11",
+  "ja": "パイオニア11号",
+  "zh": "先驱者11号"
+ },
+ "펄서 14개로 표시한 태양의 자리": {
+  "en": "Sun’s position marked by 14 pulsars",
+  "ja": "パルサー14個で示した太陽の位置",
+  "zh": "用14颗脉冲星标出太阳的位置"
+ },
+ "프랑스 대표는 보들레르의 시": {
+  "en": "French representative read Baudelaire",
+  "ja": "フランス代表はボードレールの詩を朗読",
+  "zh": "法国代表朗诵了波德莱尔的诗"
+ },
+ "한 시간 넘게 담을 수 있다": {
+  "en": "Can hold more than an hour",
+  "ja": "1時間以上収録できる",
+  "zh": "可收录一个多小时"
+ },
+ "합격 발표": {
+  "en": "Decision",
+  "ja": "合格発表",
+  "zh": "录取通知"
+ },
+ "해왕성": {
+  "en": "Neptune",
+  "ja": "海王星",
+  "zh": "海王星"
+ },
+ "황소자리 알데바란 쪽으로": {
+  "en": "Toward Aldebaran in Taurus",
+  "ja": "おうし座のアルデバランの方向へ",
+  "zh": "飞向金牛座毕宿五方向"
+ },
+ "흔적: 사진 한 장": {
+  "en": "A trace: one photograph",
+  "ja": "残されたもの：写真一枚",
+  "zh": "留下的痕迹：一张照片"
+ },
+ "Bain News Service / Library of Congress (퍼블릭 도메인)": {
+  "en": "Bain News Service / Library of Congress (public domain)",
+  "ja": "Bain News Service / Library of Congress (パブリックドメイン)",
+  "zh": "Bain News Service / Library of Congress (公有领域)"
+ },
+ "Cal Zecca / Commons (퍼블릭 도메인)": {
+  "en": "Cal Zecca / Commons (public domain)",
+  "ja": "Cal Zecca / Commons (パブリックドメイン)",
+  "zh": "Cal Zecca / Commons (公有领域)"
+ },
+ "Columbia Records / Commons (퍼블릭 도메인)": {
+  "en": "Columbia Records / Commons (public domain)",
+  "ja": "Columbia Records / Commons (パブリックドメイン)",
+  "zh": "Columbia Records / Commons (公有领域)"
+ },
+ "Ferdinand Georg Waldmüller / Commons (퍼블릭 도메인)": {
+  "en": "Ferdinand Georg Waldmüller / Commons (public domain)",
+  "ja": "Ferdinand Georg Waldmüller / Commons (パブリックドメイン)",
+  "zh": "Ferdinand Georg Waldmüller / Commons (公有领域)"
+ },
+ "Johann Nepomuk della Croce / Commons (퍼블릭 도메인)": {
+  "en": "Johann Nepomuk della Croce / Commons (public domain)",
+  "ja": "Johann Nepomuk della Croce / Commons (パブリックドメイン)",
+  "zh": "Johann Nepomuk della Croce / Commons (公有领域)"
+ },
+ "Library of Congress / Commons (퍼블릭 도메인)": {
+  "en": "Library of Congress / Commons (public domain)",
+  "ja": "Library of Congress / Commons (パブリックドメイン)",
+  "zh": "Library of Congress / Commons (公有领域)"
+ },
+ "Lombroso / Commons (퍼블릭 도메인)": {
+  "en": "Lombroso / Commons (public domain)",
+  "ja": "Lombroso / Commons (パブリックドメイン)",
+  "zh": "Lombroso / Commons (公有领域)"
+ },
+ "NASA Ames (Carl Sagan, Frank Drake, Linda Salzman Sagan) / Commons (퍼블릭 도메인)": {
+  "en": "NASA Ames (Carl Sagan, Frank Drake, Linda Salzman Sagan) / Commons (public domain)",
+  "ja": "NASA Ames (Carl Sagan, Frank Drake, Linda Salzman Sagan) / Commons (パブリックドメイン)",
+  "zh": "NASA Ames (Carl Sagan, Frank Drake, Linda Salzman Sagan) / Commons (公有领域)"
+ },
+ "Oona Räisänen (Mysid), Carl Sagan, Frank Drake, Linda Salzman Sagan / Commons (퍼블릭 도메인)": {
+  "en": "Oona Räisänen (Mysid), Carl Sagan, Frank Drake, Linda Salzman Sagan / Commons (public domain)",
+  "ja": "Oona Räisänen (Mysid), Carl Sagan, Frank Drake, Linda Salzman Sagan / Commons (パブリックドメイン)",
+  "zh": "Oona Räisänen (Mysid), Carl Sagan, Frank Drake, Linda Salzman Sagan / Commons (公有领域)"
+ },
+ "Tarourashima / Commons (퍼블릭 도메인)": {
+  "en": "Tarourashima / Commons (public domain)",
+  "ja": "Tarourashima / Commons (パブリックドメイン)",
+  "zh": "Tarourashima / Commons (公有领域)"
+ },
+ "Universal Attractions / Commons (퍼블릭 도메인)": {
+  "en": "Universal Attractions / Commons (public domain)",
+  "ja": "Universal Attractions / Commons (パブリックドメイン)",
+  "zh": "Universal Attractions / Commons (公有领域)"
+ },
+ "Soon Hee Shin": {
+  "en": "Soon Hee Shin",
+  "ja": "日本語のあいさつ",
+  "zh": "普通话问候"
+ }
+}

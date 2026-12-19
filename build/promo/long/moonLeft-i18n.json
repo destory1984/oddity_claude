@@ -1,697 +1,837 @@
 {
- "그림: 단순하게 그린 것": {
-  "en": "Illustration: simplified",
-  "ja": "イラスト: 簡略化",
-  "zh": "示意图: 简化绘制"
+ "(추정 · 일부러 부딪힌 로켓 포함)": {
+  "en": "(estimate · incl. crashed rockets)",
+  "ja": "(推定 · わざとぶつけたロケット込み)",
+  "zh": "(估计 · 含故意撞月的火箭)"
+ },
+ "+ 베트남 전쟁": {
+  "en": "+ the Vietnam War",
+  "ja": "+ ベトナム戦争",
+  "zh": "+ 越南战争"
+ },
+ "0. 퇴실 날": {
+  "en": "0. Moving Out",
+  "ja": "0. 退去の日",
+  "zh": "0. 搬走那天"
+ },
+ "1. 이사 간 이유": {
+  "en": "1. Why They Moved",
+  "ja": "1. 引っ越した理由",
+  "zh": "1. 搬家的理由"
+ },
+ "10. 연락 두절": {
+  "en": "10. Out of Touch",
+  "ja": "10. 音信不通",
+  "zh": "10. 断了联系"
+ },
+ "11. 다시 이사 가는 이유": {
+  "en": "11. Why Move Again",
+  "ja": "11. また引っ越す理由",
+  "zh": "11. 再次搬家的理由"
+ },
+ "1960년대 대부분의 조사에서 절반 아래": {
+  "en": "Under half in most 1960s polls",
+  "ja": "1960年代の調査の多くで半数以下",
+  "zh": "1960年代多数调查中不到一半"
+ },
+ "1961년 4월 · 가가린, 첫 우주 비행": {
+  "en": "April 1961 · Gagarin, first in space",
+  "ja": "1961年4月 · ガガーリン、初の宇宙飛行",
+  "zh": "1961年4月 · 加加林首次太空飞行"
+ },
+ "1966년 NASA 59억 달러": {
+  "en": "NASA, 1966: $5.9 billion",
+  "ja": "1966年 NASA 59億ドル",
+  "zh": "1966年 NASA 59亿美元"
+ },
+ "1966년 한국 GDP 약 39억 달러": {
+  "en": "South Korea's 1966 GDP: about $3.9B",
+  "ja": "1966年 韓国のGDP 約39億ドル",
+  "zh": "1966年 韩国GDP 约39亿美元"
+ },
+ "1967년 우주 조약 8조": {
+  "en": "1967 Outer Space Treaty, Art. 8",
+  "ja": "1967年 宇宙条約 第8条",
+  "zh": "1967年《外层空间条约》第8条"
+ },
+ "1970년 4월 13일 · 아폴로 13호": {
+  "en": "April 13, 1970 · Apollo 13",
+  "ja": "1970年4月13日 · アポロ13号",
+  "zh": "1970年4月13日 · 阿波罗13号"
+ },
+ "1977년 9월 30일 · 수신 중단": {
+  "en": "Sept 30, 1977 · stopped listening",
+  "ja": "1977年9月30日 · 受信停止",
+  "zh": "1977年9月30日 · 停止接收"
+ },
+ "1989년에야 달 계획을 인정": {
+  "en": "Admitted the Moon plan only in 1989",
+  "ja": "1989年にやっと月計画を認めた",
+  "zh": "直到1989年才承认登月计划"
+ },
+ "2. 짐 목록": {
+  "en": "2. The Inventory",
+  "ja": "2. 荷物リスト",
+  "zh": "2. 行李清单"
+ },
+ "2020년 미국 법": {
+  "en": "2020 US law",
+  "ja": "2020年 アメリカの法律",
+  "zh": "2020年 美国法律"
+ },
+ "2023년 봄 · 한국 달 탐사선 다누리": {
+  "en": "Spring 2023 · Korea's lunar orbiter Danuri",
+  "ja": "2023年春 · 韓国の月探査機ダヌリ",
+  "zh": "2023年春 · 韩国月球探测器“达努里”号"
+ },
+ "2025년 한국 국방비 61.2조 원": {
+  "en": "Just over 4% of the US federal budget",
+  "ja": "アメリカ連邦予算の4%あまり",
+  "zh": "占美国联邦预算的4%多"
+ },
+ "3. 두고 간 가구": {
+  "en": "3. Furniture Left Behind",
+  "ja": "3. 置いてきた家具",
+  "zh": "3. 留下的家具"
+ },
+ "3대 방송사: 생중계 안 함": {
+  "en": "Big 3 networks: no live broadcast",
+  "ja": "3大テレビ局: 生中継せず",
+  "zh": "三大电视网: 都没直播"
+ },
+ "4. 문패": {
+  "en": "4. The Nameplate",
+  "ja": "4. 表札",
+  "zh": "4. 门牌"
+ },
+ "4대 3,800만 달러 (1971)": {
+  "en": "4 rovers: $38 million (1971)",
+  "ja": "4台 3,800万ドル (1971)",
+  "zh": "4辆 3,800万美元 (1971)"
+ },
+ "5. 놀다 간 흔적": {
+  "en": "5. Signs of Play",
+  "ja": "5. 遊んだ跡",
+  "zh": "5. 玩过的痕迹"
+ },
+ "5월 · 케네디 「10년 안에 달로」": {
+  "en": "May · Kennedy: \"The Moon within 10 years\"",
+  "ja": "5月 · ケネディ「10年以内に月へ」",
+  "zh": "5月 · 肯尼迪「10年内登月」"
+ },
+ "6. 두고 간 편지": {
+  "en": "6. Letters Left Behind",
+  "ja": "6. 置いてきた手紙",
+  "zh": "6. 留下的信"
+ },
+ "7. 쓰레기봉투": {
+  "en": "7. The Trash Bags",
+  "ja": "7. ゴミ袋",
+  "zh": "7. 垃圾袋"
+ },
+ "73개국 가운데 한국": {
+  "en": "None had reached the Moon",
+  "ja": "73か国の中に日本も",
+  "zh": "都没登过月"
+ },
+ "73개국 지도자의 인사": {
+  "en": "Greetings from 73 leaders",
+  "ja": "73か国の指導者のあいさつ",
+  "zh": "73国领导人的问候"
+ },
+ "75 m 안으로 들어가지 말 것 · 2 km 안에 내리지 말 것": {
+  "en": "Stay 75 m away · don't land within 2 km",
+  "ja": "75 m以内に入らない · 2 km以内に着陸しない",
+  "zh": "75 m内勿进入 · 2 km内勿降落"
+ },
+ "8. 쓰레기에서 유적으로": {
+  "en": "8. From Trash to Heritage",
+  "ja": "8. ゴミから遺跡へ",
+  "zh": "8. 从垃圾到遗址"
+ },
+ "9. 집주인": {
+  "en": "9. The Landlord",
+  "ja": "9. 大家",
+  "zh": "9. 房东"
+ },
+ "< NASA 한 해 예산": {
+  "en": "< NASA's budget for one year",
+  "ja": "< NASAの1年分の予算",
+  "zh": "< NASA一年的预算"
+ },
+ "Arto Jousi / Commons (퍼블릭 도메인)": {
+  "en": "Arto Jousi (public domain)",
+  "ja": "Arto Jousi (パブリックドメイン)",
+  "zh": "Arto Jousi (公有领域)"
+ },
+ "Heritage Auctions / Commons (퍼블릭 도메인)": {
+  "en": "Heritage Auctions (public domain)",
+  "ja": "Heritage Auctions (パブリックドメイン)",
+  "zh": "Heritage Auctions (公有领域)"
+ },
+ "NASA → 미국 국무부 → 각 나라": {
+  "en": "NASA → US State Department → each country",
+  "ja": "NASA → 米国務省 → 各国",
+  "zh": "NASA → 美国国务院 → 各国"
+ },
+ "NASA 권고 (2011)": {
+  "en": "NASA's request (2011)",
+  "ja": "NASAのお願い (2011)",
+  "zh": "NASA的请求 (2011)"
+ },
+ "NASA 목록: 63개": {
+  "en": "NASA list: 63 items",
+  "ja": "NASAのリスト: 63個",
+  "zh": "NASA清单: 63个"
+ },
+ "NASA가 2012년에 낸 짐 목록": {
+  "en": "NASA's 2012 inventory",
+  "ja": "NASAが2012年に出した荷物リスト",
+  "zh": "NASA 2012年公布的行李清单"
+ },
+ "NASA와 일하는 회사는 지키기로 약속": {
+  "en": "Companies working with NASA must promise to comply",
+  "ja": "NASAと組む企業は守ると約束",
+  "zh": "与NASA合作的公司须承诺遵守"
+ },
+ "→ 지금 돈 약 84조 원": {
+  "en": "→ over $50 billion today",
+  "ja": "→ 今のお金で7兆円超",
+  "zh": "→ 按今天的钱超500亿美元"
+ },
+ "「단, 유적이니 조심해서」": {
+  "en": "\"Gently, though: it's a historic site\"",
+  "ja": "「ただし遺跡につき、取り扱い注意」",
+  "zh": "「注意：文物，轻拿轻放」"
+ },
+ "「몇 마일이고 날아간다」": {
+  "en": "\"Miles and miles and miles\"",
+  "ja": "「何マイルも飛んでいくぞ」",
+  "zh": "「飞出去好几英里啦」"
+ },
+ "「반세기 묵은 쓰레기봉투 회수」": {
+  "en": "\"Take out the trash, 50 years overdue\"",
+  "ja": "「半世紀もののゴミ袋、回収」",
+  "zh": "「回收放了半个世纪的垃圾袋」"
+ },
+ "「쓰러진 우주인」 · 숨진 14명의 이름": {
+  "en": "\"Fallen Astronaut\" · names of 14 who died",
+  "ja": "「倒れた宇宙飛行士」 · 亡くなった14人の名前",
+  "zh": "「陨落的宇航员」 · 14名遇难者的名字"
+ },
+ "「아폴로는 돈 값을 한다」": {
+  "en": "\"Apollo is worth the money\"",
+  "ja": "「アポロは費用に見合う」",
+  "zh": "「阿波罗值这个钱」"
+ },
+ "「우리는 모든 인류를 위해 평화롭게 왔다」": {
+  "en": "\"We came in peace for all mankind\"",
+  "ja": "「我々は全人類のために、平和のうちにやって来た」",
+  "zh": "「我们为全人类和平而来」"
+ },
+ "가가린 · 코마로프": {
+  "en": "Gagarin · Komarov",
+  "ja": "ガガーリン · コマロフ",
+  "zh": "加加林 · 科马罗夫"
+ },
+ "가져온 것: 0.38톤": {
+  "en": "Brought back: 0.38 tonnes",
+  "ja": "持ち帰った物: 0.38トン",
+  "zh": "带回: 0.38吨"
+ },
+ "가져온 것: 월석 382 kg": {
+  "en": "Brought back: 382 kg of Moon rock",
+  "ja": "持ち帰った物: 月の石 382 kg",
+  "zh": "带回: 月岩 382 kg"
+ },
+ "갔다": {
+  "en": "to win",
+  "ja": "行った",
+  "zh": "才去的"
+ },
+ "같은 아폴로 15호": {
+  "en": "The same Apollo 15",
+  "ja": "同じアポロ15号",
+  "zh": "同一艘阿波罗15号"
+ },
+ "궤도선 사진 · 다누리 · 중국 관측소": {
+  "en": "Orbiters · Danuri · a Chinese observatory",
+  "ja": "周回機の写真 · ダヌリ · 中国の観測所",
+  "zh": "轨道器照片 · “达努里”号 · 中国观测站"
+ },
+ "그림자로 확인된 깃발 (12 · 16 · 17호)": {
+  "en": "Flags seen by their shadows (12 · 16 · 17)",
+  "ja": "影で確認された旗 (12 · 16 · 17号)",
+  "zh": "靠影子确认的旗子 (12 · 16 · 17号)"
+ },
+ "깃발을 꽂고": {
+  "en": "Plant a flag,",
+  "ja": "旗を立て",
+  "zh": "插上旗子"
+ },
+ "까닭: 예산": {
+  "en": "Reason: the budget",
+  "ja": "理由: 予算",
+  "zh": "原因: 预算"
+ },
+ "남긴 것: 약 100톤": {
+  "en": "Left behind: about 100 tonnes",
+  "ja": "残した物: 約100トン",
+  "zh": "留下: 约100吨"
+ },
+ "남은 새턴 V는 박물관에": {
+  "en": "Leftover Saturn Vs: in museums",
+  "ja": "残ったサターンVは博物館に",
+  "zh": "剩下的土星5号进了博物馆"
+ },
+ "누가 보라고 하는 이사": {
+  "en": "A move made to be watched",
+  "ja": "見せるための引っ越し",
+  "zh": "做给人看的搬家"
+ },
+ "다시 올 생각이 없었구나": {
+  "en": "They didn't plan to come back",
+  "ja": "もう戻るつもりはなかったんだな",
+  "zh": "原来没打算回来"
+ },
+ "다시 이사 가는 이유": {
+  "en": "Why move again",
+  "ja": "また引っ越す理由",
+  "zh": "再次搬家的理由"
+ },
+ "다시 찾아갈 만큼 급하지 않았을 뿐": {
+  "en": "Going back just wasn't urgent",
+  "ja": "また訪ねるほど急がなかっただけ",
+  "zh": "只是没急着再回去"
+ },
+ "달 땅은 어느 나라 것도 될 수 없다": {
+  "en": "No country can own the Moon's land",
+  "ja": "月の土地はどの国のものにもならない",
+  "zh": "月球土地不归任何国家"
  },
  "달에 두고 온": {
   "en": "Left on the Moon:",
   "ja": "月に置いてきた",
   "zh": "留在月球上的"
  },
- "똥 96봉지": {
-  "en": "96 bags of poop",
-  "ja": "うんち96袋",
-  "zh": "96袋便便"
- },
- "1969 → 1972 · 달 위를 걸은 사람 12명": {
-  "en": "1969 → 1972 · 12 people walked on the Moon",
-  "ja": "1969 → 1972 · 月面を歩いた12人",
-  "zh": "1969 → 1972 · 12人在月面行走"
- },
- "가져온 달의 돌 382 kg": {
-  "en": "382 kg of Moon rock brought home",
-  "ja": "持ち帰った月の石 382 kg",
-  "zh": "带回的月岩 382 kg"
- },
- "사진: NASA (아폴로 11호, 올드린의 발자국)": {
-  "en": "Photo: NASA (Apollo 11, Aldrin's footprint)",
-  "ja": "写真: NASA (アポロ11号、オルドリンの足跡)",
-  "zh": "图片: NASA (阿波罗11号，奥尔德林的脚印)"
- },
- "지구로 날아오른 것은 착륙선의 윗부분뿐": {
-  "en": "Only the lander's top half flew home",
-  "ja": "地球へ飛び立ったのは着陸船の上半分だけ",
-  "zh": "飞回地球的只有登月舱上半部分"
- },
- "나머지는 달에": {
-  "en": "The rest stayed on the Moon",
-  "ja": "残りは月に",
-  "zh": "其余留在月球"
- },
- "사진: NASA (아폴로 11호 상승단, 뒤로 지구)": {
-  "en": "Photo: NASA (Apollo 11 ascent stage, Earth behind)",
-  "ja": "写真: NASA (アポロ11号の上昇段、奥に地球)",
-  "zh": "图片: NASA (阿波罗11号上升级，背景是地球)"
- },
- "과학자들이 다시 가져오고 싶은 것 하나": {
-  "en": "One thing scientists want back",
-  "ja": "科学者が取り戻したいもの、一つ",
-  "zh": "科学家想带回的一样东西"
- },
- "아폴로 12호 착륙지": {
-  "en": "Apollo 12 landing site",
-  "ja": "アポロ12号着陸地",
-  "zh": "阿波罗12号着陆点"
- },
- "아폴로 17호 착륙지": {
-  "en": "Apollo 17 landing site",
-  "ja": "アポロ17号着陸地",
-  "zh": "阿波罗17号着陆点"
- },
- "달 궤도 탐사선 LRO · 2009 →": {
-  "en": "Lunar orbiter LRO · 2009 →",
-  "ja": "月周回探査機LRO · 2009 →",
-  "zh": "月球轨道探测器LRO · 2009 →"
- },
- "↖ 발자국 길": {
-  "en": "↖ Footprint trail",
-  "ja": "↖ 足跡の道",
-  "zh": "↖ 脚印小路"
- },
- "사진: NASA/GSFC/Arizona State University (LRO)": {
-  "en": "Photo: NASA/GSFC/Arizona State University (LRO)",
-  "ja": "写真: NASA/GSFC/Arizona State University (LRO)",
-  "zh": "图片: NASA/GSFC/Arizona State University (LRO)"
- },
- "↑ 월면차 바퀴 자국": {
-  "en": "↑ Rover tracks",
-  "ja": "↑ 月面車のわだち",
-  "zh": "↑ 月球车车辙"
- },
- "바람 없음": {
-  "en": "No wind",
-  "ja": "風なし",
-  "zh": "没有风"
- },
- "비 없음": {
-  "en": "No rain",
-  "ja": "雨なし",
-  "zh": "没有雨"
- },
- "→ 50년 전 자국 그대로": {
-  "en": "→ 50-year-old tracks intact",
-  "ja": "→ 50年前の跡がそのまま",
-  "zh": "→ 50年前的痕迹原样保留"
- },
- "아폴로 15호 착륙지": {
-  "en": "Apollo 15 landing site",
-  "ja": "アポロ15号着陸地",
-  "zh": "阿波罗15号着陆点"
- },
- "월면차 3대 · 아폴로 15 · 16 · 17호": {
-  "en": "3 rovers · Apollo 15 · 16 · 17",
-  "ja": "月面車3台 · アポロ15 · 16 · 17号",
-  "zh": "3辆月球车 · 阿波罗15 · 16 · 17号"
- },
- "사진: NASA (아폴로 15호 월면차)": {
-  "en": "Photo: NASA (Apollo 15 rover)",
-  "ja": "写真: NASA (アポロ15号の月面車)",
-  "zh": "图片: NASA (阿波罗15号月球车)"
- },
- "필름만 지구로": {
-  "en": "Only the film came home",
-  "ja": "フィルムだけ地球へ",
-  "zh": "只有胶卷回到地球"
- },
- "카메라 몸체는 달에 · 약 12대": {
-  "en": "Camera bodies left behind · about 12",
-  "ja": "カメラ本体は月に · 約12台",
-  "zh": "机身留在月球 · 约12台"
- },
- "스웨덴 핫셀블라드 · 지금도 손꼽히는 비싼 카메라": {
-  "en": "Hasselblad, Sweden · still a top-end camera",
-  "ja": "スウェーデン製ハッセルブラッド · 今も指折りの高級機",
-  "zh": "瑞典哈苏 · 至今仍是顶级昂贵相机"
- },
- "사진: NASA (아폴로 12호, 가슴에 단 핫셀블라드 카메라)": {
-  "en": "Photo: NASA (Apollo 12, chest-mounted Hasselblad)",
-  "ja": "写真: NASA (アポロ12号、胸に付けたハッセルブラッド)",
-  "zh": "图片: NASA (阿波罗12号，挂在胸前的哈苏相机)"
- },
- "성조기 6개": {
-  "en": "6 US flags",
-  "ja": "星条旗6本",
-  "zh": "6面美国国旗"
- },
- "사진: NASA (아폴로 11호)": {
-  "en": "Photo: NASA (Apollo 11)",
-  "ja": "写真: NASA (アポロ11号)",
-  "zh": "图片: NASA (阿波罗11号)"
- },
- "아폴로 11호 깃발: 이륙할 때 엔진 바람에 쓰러짐": {
-  "en": "Apollo 11 flag: blown over at liftoff",
-  "ja": "アポロ11号の旗: 離陸の噴射で倒れる",
-  "zh": "阿波罗11号旗帜：起飞时被气流吹倒"
- },
- "올드린의 증언": {
-  "en": "Aldrin's account",
-  "ja": "オルドリンの証言",
-  "zh": "奥尔德林的证词"
- },
- "사진: NASA (아폴로 14호가 이륙하며 찍은 깃발, 엔진 바람에 날림)": {
-  "en": "Photo: NASA (flag filmed by Apollo 14 at liftoff, blown by the blast)",
-  "ja": "写真: NASA (アポロ14号が離陸時に撮った旗、噴射であおられる)",
-  "zh": "图片: NASA (阿波罗14号起飞时拍下的旗帜，被气流吹动)"
- },
- "깃발과 그림자": {
-  "en": "Flag and shadow",
-  "ja": "旗と影",
-  "zh": "旗帜和影子"
- },
- "아폴로 16호 · 네모 안은 4배 확대": {
-  "en": "Apollo 16 · box zoomed 4×",
-  "ja": "アポロ16号 · 枠内は4倍に拡大",
-  "zh": "阿波罗16号 · 框内放大4倍"
- },
- "아폴로 17호 · 네모 안은 4배 확대": {
-  "en": "Apollo 17 · box zoomed 4×",
-  "ja": "アポロ17号 · 枠内は4倍に拡大",
-  "zh": "阿波罗17号 · 框内放大4倍"
- },
- "깃발 그림자 → 아직 서 있다 (12 · 16 · 17호)": {
-  "en": "Flag shadows → still standing (12 · 16 · 17)",
-  "ja": "旗の影 → まだ立っている (12 · 16 · 17号)",
-  "zh": "旗帜影子 → 仍然立着 (12 · 16 · 17号)"
- },
- "추정: 색이 바랬을지도": {
-  "en": "Guess: the colors may have faded",
-  "ja": "推定: 色あせたかも",
-  "zh": "推测：可能已经褪色"
- },
- "사진: NASA · 색이 빠지는 모습은 꾸민 것": {
-  "en": "Photo: NASA · fading effect added",
-  "ja": "写真: NASA · 色あせは演出",
-  "zh": "图片: NASA · 褪色效果为后期加工"
- },
- "앨런 셰퍼드": {
-  "en": "Alan Shepard",
-  "ja": "アラン・シェパード",
-  "zh": "艾伦·谢泼德"
- },
- "아폴로 14호 · 1971": {
-  "en": "Apollo 14 · 1971",
-  "ja": "アポロ14号 · 1971",
-  "zh": "阿波罗14号 · 1971"
- },
- "몰래 챙긴 골프공 2개": {
-  "en": "2 smuggled golf balls",
-  "ja": "こっそり持ち込んだゴルフボール2個",
-  "zh": "偷偷带上的2个高尔夫球"
- },
- "장비 손잡이 + 골프채 머리": {
-  "en": "Tool handle + club head",
-  "ja": "道具の柄 + クラブヘッド",
-  "zh": "工具手柄 + 球杆头"
- },
- "사진: NASA": {
-  "en": "Photo: NASA",
-  "ja": "写真: NASA",
-  "zh": "图片: NASA"
- },
- "「몇 마일이고 날아간다!」": {
-  "en": "“Miles and miles!”",
-  "ja": "「何マイルも飛んでいくぞ！」",
-  "zh": "“飞了好几英里！”"
- },
- "사진: NASA (지구로 보낸 TV 화면을 찍은 사진)": {
-  "en": "Photo: NASA (photo of the TV feed sent to Earth)",
-  "ja": "写真: NASA (地球へ送ったテレビ画面を撮影)",
-  "zh": "图片: NASA (翻拍传回地球的电视画面)"
- },
- "2021년, 사진을 다시 분석": {
-  "en": "2021: the photos reanalyzed",
-  "ja": "2021年、写真を再分析",
-  "zh": "2021年，重新分析照片"
- },
- "「몇 마일」 (1마일 = 약 1,600 m)": {
-  "en": "“Miles” (1 mile = about 1,600 m)",
-  "ja": "「何マイル」 (1マイル = 約1,600 m)",
-  "zh": "“好几英里” (1英里 = 约1,600 m)"
- },
- "약 37 m": {
-  "en": "About 37 m",
-  "ja": "約37 m",
-  "zh": "约37 m"
- },
- "두 번째 공": {
-  "en": "Second ball",
-  "ja": "2球目",
-  "zh": "第二个球"
- },
- "분석: Andy Saunders, USGA (2021) · 그림: 단순하게 그린 것 (37 m 막대는 세 배로 키움)": {
-  "en": "Analysis: Andy Saunders, USGA (2021) · Illustration: simplified (37 m bar enlarged 3×)",
-  "ja": "分析: Andy Saunders, USGA (2021) · イラスト: 簡略化 (37 mの棒は3倍に拡大)",
-  "zh": "分析: Andy Saunders, USGA (2021) · 示意图: 简化绘制 (37 m线段放大3倍)"
- },
- "달에서 친 처음이자 아직 유일한 골프공": {
-  "en": "The first and still only golf balls hit on the Moon",
-  "ja": "月で打たれた最初で、今も唯一のゴルフボール",
-  "zh": "月球上第一批、至今仅有的高尔夫球"
- },
- "공은 이 사진 어딘가에 (너무 작아 거의 안 보임)": {
-  "en": "The ball is somewhere in this photo (almost too small to see)",
-  "ja": "ボールはこの写真のどこかに (小さすぎてほぼ見えない)",
-  "zh": "球就在这张照片某处 (太小，几乎看不见)"
- },
- "사진: NASA (아폴로 14호)": {
-  "en": "Photo: NASA (Apollo 14)",
-  "ja": "写真: NASA (アポロ14号)",
-  "zh": "图片: NASA (阿波罗14号)"
- },
- "찰리 듀크 · 아폴로 16호 · 1972": {
-  "en": "Charlie Duke · Apollo 16 · 1972",
-  "ja": "チャーリー・デューク · アポロ16号 · 1972",
-  "zh": "查理·杜克 · 阿波罗16号 · 1972"
- },
- "「지구라는 행성에서 온": {
-  "en": "“This is the family of",
-  "ja": "「地球という惑星から来た",
-  "zh": "“来自地球这颗行星的"
- },
- "우주비행사 듀크의 가족": {
-  "en": "Astronaut Duke from Planet Earth.",
-  "ja": "宇宙飛行士デュークの家族",
-  "zh": "宇航员杜克的一家"
- },
- "1972년 4월, 달에 내리다」": {
-  "en": "Landed on the Moon, April 1972.”",
-  "ja": "1972年4月、月に降り立つ」",
-  "zh": "1972年4月，登上月球”"
- },
- "사진 뒷면의 글": {
-  "en": "Written on the back",
-  "ja": "写真の裏に書かれた言葉",
-  "zh": "照片背面的字"
- },
- "조각상": {
-  "en": "Statue",
-  "ja": "小さな像",
-  "zh": "雕像"
- },
- "「추락한 우주인」 · 아폴로 15호 · 높이 약 9 cm": {
-  "en": "“Fallen Astronaut” · Apollo 15 · about 9 cm tall",
-  "ja": "「倒れた宇宙飛行士」 · アポロ15号 · 高さ約9 cm",
-  "zh": "《陨落的宇航员》 · 阿波罗15号 · 高约9 cm"
- },
- "목숨을 잃은 14명: 미국 8명 · 소련 6명": {
-  "en": "14 who died: 8 American · 6 Soviet",
-  "ja": "命を落とした14人: アメリカ8人 · ソ連6人",
-  "zh": "牺牲的14人：美国8人 · 苏联6人"
- },
- "달에 가장 많이 두고 온 것은?": {
-  "en": "What did they leave the most of?",
-  "ja": "月にいちばん多く置いてきたものは？",
-  "zh": "留在月球上最多的是什么？"
- },
- "깃발 ✕ · 카메라 ✕": {
-  "en": "Flags ✕ · Cameras ✕",
-  "ja": "旗 ✕ · カメラ ✕",
-  "zh": "旗帜 ✕ · 相机 ✕"
- },
- "봉지 · 여섯 착륙지 모두 합쳐 (흔히 인용되는 수)": {
-  "en": "bags · all six sites combined (often-cited figure)",
-  "ja": "袋 · 着陸地6か所の合計 (よく引用される数)",
-  "zh": "袋 · 六个着陆点合计 (常被引用的数字)"
- },
- "대변 · 소변 · 토한 것": {
-  "en": "Feces · urine · vomit",
-  "ja": "大便 · 小便 · 吐いたもの",
-  "zh": "大便 · 小便 · 呕吐物"
- },
- "아폴로 때의 배설물 봉지": {
-  "en": "An Apollo-era waste bag",
-  "ja": "アポロ時代の排せつ物袋",
-  "zh": "阿波罗时代的排泄物袋"
- },
- "사진: NASA SP-368 (1975)": {
-  "en": "Photo: NASA SP-368 (1975)",
-  "ja": "写真: NASA SP-368 (1975)",
-  "zh": "图片: NASA SP-368 (1975)"
- },
- "두고 감": {
-  "en": "Left behind",
-  "ja": "置いていく",
-  "zh": "留下"
- },
- "싣고 옴": {
-  "en": "Brought home",
-  "ja": "持ち帰る",
-  "zh": "带回"
- },
- "1그램이라도 돌을 더": {
-  "en": "Every gram for more rock",
-  "ja": "1グラムでも石を多く",
-  "zh": "哪怕一克，也要多装岩石"
- },
- "다시 가져오자 · NASA 연구자의 제안": {
-  "en": "Bring them back · a NASA researcher's proposal",
-  "ja": "取り戻そう · NASA研究者の提案",
-  "zh": "把它们带回来 · NASA研究人员的提议"
- },
- "진공": {
-  "en": "Vacuum",
-  "ja": "真空",
-  "zh": "真空"
- },
- "영하 170 °C의 밤": {
-  "en": "Nights at −170 °C",
-  "ja": "マイナス170 °Cの夜",
-  "zh": "零下170 °C的夜晚"
- },
- "걸러지지 않은 햇빛": {
-  "en": "Unfiltered sunlight",
-  "ja": "遮られない日光",
-  "zh": "未经过滤的阳光"
- },
- "50년 넘게 살아남았을까?": {
-  "en": "Alive after 50+ years?",
-  "ja": "50年以上生き延びた？",
-  "zh": "撑过了50多年吗？"
- },
- "저절로 이루어진 실험": {
-  "en": "An experiment that ran itself",
-  "ja": "ひとりでに行われた実験",
-  "zh": "自然完成的实验"
- },
- "살아남았다면 → 화성에 갈 때 더 조심해야": {
-  "en": "If they survived → more care going to Mars",
-  "ja": "生き延びていたら → 火星へはもっと慎重に",
-  "zh": "如果活下来了 → 去火星要更小心"
- },
- "사진: NASA (화성)": {
-  "en": "Photo: NASA (Mars)",
-  "ja": "写真: NASA (火星)",
-  "zh": "图片: NASA (火星)"
- },
- "서베이어 3호 · 1967년 착륙": {
-  "en": "Surveyor 3 · landed 1967",
-  "ja": "サーベイヤー3号 · 1967年着陸",
-  "zh": "勘测者3号 · 1967年着陆"
- },
- "아폴로 12호가 찾아감 · 1969년": {
-  "en": "Visited by Apollo 12 · 1969",
-  "ja": "アポロ12号が訪問 · 1969年",
-  "zh": "阿波罗12号来访 · 1969年"
- },
- "사진: NASA (피트 콘래드와 서베이어 3호, 촬영 앨런 빈)": {
-  "en": "Photo: NASA (Pete Conrad and Surveyor 3, taken by Alan Bean)",
-  "ja": "写真: NASA (ピート・コンラッドとサーベイヤー3号、撮影アラン・ビーン)",
-  "zh": "图片: NASA (皮特·康拉德与勘测者3号，艾伦·比恩摄)"
- },
- "떼어 온 카메라 속에서 입속 세균이 자라남": {
-  "en": "Mouth germs grew inside the retrieved camera",
-  "ja": "持ち帰ったカメラの中で口の細菌が育つ",
-  "zh": "带回的相机里长出了口腔细菌"
- },
- "「달에서 살아남은 세균!」": {
-  "en": "“Germs survived on the Moon!”",
-  "ja": "「月で生き延びた細菌！」",
-  "zh": "“在月球上活下来的细菌！”"
- },
- "사진: NASA (아폴로 12호)": {
-  "en": "Photo: NASA (Apollo 12)",
-  "ja": "写真: NASA (アポロ12号)",
-  "zh": "图片: NASA (阿波罗12号)"
- },
- "검사할 때 지구 세균이 들어갔을 가능성이 더 크다": {
-  "en": "More likely: Earth germs got in during testing",
-  "ja": "検査中に地球の細菌が入った可能性の方が高い",
-  "zh": "更可能是检测时混入了地球细菌"
- },
- "답은 아직 봉지 속에": {
-  "en": "The answer is still in the bags",
-  "ja": "答えはまだ袋の中",
-  "zh": "答案还在袋子里"
- },
- "상승단: 착륙선의 윗부분": {
-  "en": "Ascent stage: the lander's top half",
-  "ja": "上昇段: 着陸船の上の部分",
-  "zh": "上升级：登月舱的上半部分"
- },
- "사진: NASA (아폴로 11호 상승단)": {
-  "en": "Photo: NASA (Apollo 11 ascent stage)",
-  "ja": "写真: NASA (アポロ11号の上昇段)",
-  "zh": "图片: NASA (阿波罗11号上升级)"
- },
- "빈 상승단을 일부러 떨어뜨림": {
-  "en": "Empty ascent stage crashed on purpose",
-  "ja": "空の上昇段をわざと落とす",
-  "zh": "故意让空的上升级撞向月球"
- },
- "놓고 온 지진계로 재기 위해": {
-  "en": "To measure with the seismometer left behind",
-  "ja": "置いてきた地震計で測るため",
-  "zh": "为了用留下的地震仪测量"
- },
- "사진: NASA (아폴로 12호 지진계)": {
-  "en": "Photo: NASA (Apollo 12 seismometer)",
-  "ja": "写真: NASA (アポロ12号の地震計)",
-  "zh": "图片: NASA (阿波罗12号地震仪)"
- },
- "한 시간 가까이": {
-  "en": "Nearly an hour",
-  "ja": "1時間近く",
-  "zh": "将近一个小时"
- },
- "종처럼 울린 달": {
-  "en": "The Moon rang like a bell",
-  "ja": "鐘のように鳴った月",
-  "zh": "像钟一样鸣响的月球"
- },
- "사진: NASA (아폴로 12호 상승단 충돌 지진 기록)": {
-  "en": "Photo: NASA (seismic record of the Apollo 12 ascent stage impact)",
-  "ja": "写真: NASA (アポロ12号上昇段の衝突の地震記録)",
-  "zh": "图片: NASA (阿波罗12号上升级撞击的地震记录)"
- },
- "지구": {
-  "en": "Earth",
-  "ja": "地球",
-  "zh": "地球"
- },
- "달": {
-  "en": "Moon",
-  "ja": "月",
-  "zh": "月球"
- },
- "0분": {
-  "en": "0 min",
-  "ja": "0分",
-  "zh": "0分钟"
- },
- "약 1시간": {
-  "en": "About 1 hour",
-  "ja": "約1時間",
-  "zh": "约1小时"
- },
- "달 속은 지구와 아주 다르다": {
-  "en": "Inside, the Moon is very different from Earth",
-  "ja": "月の中は地球とまったく違う",
-  "zh": "月球内部和地球截然不同"
- },
- "그림: 단순하게 그린 것 (실제 기록이 아님)": {
-  "en": "Illustration: simplified (not the actual record)",
-  "ja": "イラスト: 簡略化 (実際の記録ではない)",
-  "zh": "示意图: 简化绘制 (并非真实记录)"
- },
- "?": {
-  "en": "?",
-  "ja": "?",
-  "zh": "?"
- },
- "「달은 속이 빈 외계인 우주선」": {
-  "en": "“The Moon is a hollow alien spaceship”",
-  "ja": "「月は中が空っぽの宇宙人の宇宙船」",
-  "zh": "“月球是空心的外星飞船”"
- },
- "과학자들의 설명": {
-  "en": "What scientists say",
-  "ja": "科学者の説明",
-  "zh": "科学家的解释"
- },
- "물기 없이 바싹 마르고 잘게 금이 간 돌": {
-  "en": "Bone-dry rock full of tiny cracks",
-  "ja": "水気がなく乾ききった、細かくひび割れた岩",
-  "zh": "毫无水分、干透且布满细小裂缝的岩石"
- },
- "→ 흔들림이 쉽게 사그라들지 않는다": {
-  "en": "→ the shaking doesn't easily fade",
-  "ja": "→ 揺れがなかなか収まらない",
-  "zh": "→ 震动不容易消退"
- },
- "레이저 반사경 · 아폴로 11 · 14 · 15호": {
-  "en": "Laser reflectors · Apollo 11 · 14 · 15",
-  "ja": "レーザー反射鏡 · アポロ11 · 14 · 15号",
-  "zh": "激光反射镜 · 阿波罗11 · 14 · 15号"
- },
- "사진: NASA (아폴로 11호 반사경)": {
-  "en": "Photo: NASA (Apollo 11 reflector)",
-  "ja": "写真: NASA (アポロ11号の反射鏡)",
-  "zh": "图片: NASA (阿波罗11号反射镜)"
- },
- "지구에서 쏜 레이저 → 달의 거울 → 다시 지구": {
-  "en": "Laser from Earth → mirror on the Moon → back to Earth",
-  "ja": "地球からのレーザー → 月の鏡 → 再び地球へ",
-  "zh": "地球发出的激光 → 月球上的镜子 → 返回地球"
- },
- "걸린 시간 → 달까지의 거리": {
-  "en": "Travel time → distance to the Moon",
-  "ja": "かかった時間 → 月までの距離",
-  "zh": "所用时间 → 到月球的距离"
- },
- "사진: NASA (고다드 우주비행센터에서 달로 쏜 레이저)": {
-  "en": "Photo: NASA (laser fired at the Moon from Goddard Space Flight Center)",
-  "ja": "写真: NASA (ゴダード宇宙飛行センターから月へ撃ったレーザー)",
-  "zh": "图片: NASA (从戈达德太空飞行中心射向月球的激光)"
- },
- "유리 조각마다 세 면이 직각으로": {
-  "en": "Each piece: 3 faces at right angles",
-  "ja": "ガラス片ごとに3つの面が直角に",
-  "zh": "每块玻璃的三个面互成直角"
- },
- "비스듬히 들어와도 → 온 방향으로": {
-  "en": "Even at a slant → back the way it came",
-  "ja": "斜めに入っても → 来た方向へ",
-  "zh": "即使斜着射入 → 也沿原方向返回"
- },
- "= 자전거 뒤 반사판의 원리": {
-  "en": "= the same idea as a bike reflector",
-  "ja": "= 自転車の反射板と同じ仕組み",
-  "zh": "= 自行车后反光片的原理"
- },
- "해마다 3.8 cm": {
-  "en": "3.8 cm a year",
-  "ja": "毎年3.8 cm",
-  "zh": "每年3.8 cm"
- },
- "지구에서 멀어지는 달": {
-  "en": "The Moon drifting away from Earth",
-  "ja": "地球から遠ざかる月",
-  "zh": "正在远离地球的月球"
- },
- "손톱이 자라는 빠르기쯤": {
-  "en": "About as fast as fingernails grow",
-  "ja": "爪が伸びる速さくらい",
-  "zh": "和指甲生长速度差不多"
- },
- "그림: 단순하게 그린 것 (크기와 거리는 실제 비율이 아님)": {
-  "en": "Illustration: simplified (sizes and distances not to scale)",
-  "ja": "イラスト: 簡略化 (大きさと距離は実際の比率ではない)",
-  "zh": "示意图: 简化绘制 (大小和距离未按实际比例)"
- },
- "달 할 일 목록": {
-  "en": "Moon to-do list",
-  "ja": "月でやることリスト",
-  "zh": "月球待办清单"
- },
- "□ 깃발 다시 세우기": {
-  "en": "□ Put the flags back up",
-  "ja": "□ 旗を立て直す",
-  "zh": "□ 重新竖起旗帜"
- },
- "□ 골프공 찾기": {
-  "en": "□ Find the golf balls",
-  "ja": "□ ゴルフボールを探す",
-  "zh": "□ 找到高尔夫球"
- },
- "□ 거울 닦기": {
-  "en": "□ Clean the mirrors",
-  "ja": "□ 鏡をふく",
-  "zh": "□ 擦镜子"
- },
- "□ 50년 묵은 똥 봉지 회수": {
-  "en": "□ Pick up our 50-year-old poop bags",
-  "ja": "□ 50年もののうんち袋を回収",
-  "zh": "□ 回收50年的陈年便便袋"
- },
- "아폴로 11호": {
-  "en": "Apollo 11",
-  "ja": "アポロ11号",
-  "zh": "阿波罗11号"
- },
- "아폴로 12호": {
-  "en": "Apollo 12",
-  "ja": "アポロ12号",
-  "zh": "阿波罗12号"
- },
- "아폴로 14호": {
-  "en": "Apollo 14",
-  "ja": "アポロ14号",
-  "zh": "阿波罗14号"
- },
- "아폴로 15호": {
-  "en": "Apollo 15",
-  "ja": "アポロ15号",
-  "zh": "阿波罗15号"
- },
- "아폴로 16호": {
-  "en": "Apollo 16",
-  "ja": "アポロ16号",
-  "zh": "阿波罗16号"
- },
- "아폴로 17호": {
-  "en": "Apollo 17",
-  "ja": "アポロ17号",
-  "zh": "阿波罗17号"
- },
- "닐 암스트롱 · 버즈 올드린": {
-  "en": "Neil Armstrong · Buzz Aldrin",
-  "ja": "ニール・アームストロング · バズ・オルドリン",
-  "zh": "尼尔·阿姆斯特朗 · 巴兹·奥尔德林"
- },
- "피트 콘래드 · 앨런 빈": {
-  "en": "Pete Conrad · Alan Bean",
-  "ja": "ピート・コンラッド · アラン・ビーン",
-  "zh": "皮特·康拉德 · 艾伦·比恩"
- },
- "앨런 셰퍼드 · 에드거 미첼": {
-  "en": "Alan Shepard · Edgar Mitchell",
-  "ja": "アラン・シェパード · エドガー・ミッチェル",
-  "zh": "艾伦·谢泼德 · 埃德加·米切尔"
- },
- "데이비드 스콧 · 제임스 어윈": {
-  "en": "David Scott · James Irwin",
-  "ja": "デビッド・スコット · ジェームズ・アーウィン",
-  "zh": "大卫·斯科特 · 詹姆斯·欧文"
- },
- "존 영 · 찰리 듀크": {
-  "en": "John Young · Charlie Duke",
-  "ja": "ジョン・ヤング · チャーリー・デューク",
-  "zh": "约翰·杨 · 查理·杜克"
- },
- "유진 서넌 · 해리슨 슈미트": {
-  "en": "Eugene Cernan · Harrison Schmitt",
-  "ja": "ユージン・サーナン · ハリソン・シュミット",
-  "zh": "尤金·塞尔南 · 哈里森·施密特"
- },
- "착륙선 아랫부분": {
-  "en": "Lander base",
-  "ja": "着陸船の下の部分",
-  "zh": "登月舱下半部分"
- },
- "서베이어 3호": {
-  "en": "Surveyor 3",
-  "ja": "サーベイヤー3号",
-  "zh": "勘测者3号"
- },
- "실험 장비": {
-  "en": "Experiments",
-  "ja": "実験装置",
-  "zh": "实验设备"
- },
- "월면차": {
-  "en": "Rover",
-  "ja": "月面車",
-  "zh": "月球车"
- },
- "사진: NASA (아르테미스 2호 발사, 2026)": {
-  "en": "Photo: NASA (Artemis II launch, 2026)",
-  "ja": "写真: NASA (アルテミス2号の打ち上げ、2026)",
-  "zh": "图片: NASA (阿尔忒弥斯2号发射，2026)"
- },
- "사진: NASA (아폴로 8호, 지구돋이)": {
-  "en": "Photo: NASA (Apollo 8, Earthrise)",
-  "ja": "写真: NASA (アポロ8号、地球の出)",
-  "zh": "图片: NASA (阿波罗8号，地出)"
+ "달에 두고 온 이삿짐": {
+  "en": "The Belongings Left on the Moon",
+  "ja": "月に置いてきた引っ越しの荷物",
+  "zh": "留在月球上的搬家行李"
+ },
+ "달에 버리고 온": {
+  "en": "Dumped on the Moon:",
+  "ja": "月に捨ててきた",
+  "zh": "扔在月球上的"
+ },
+ "달은 해마다 약 3.8 cm 멀어진다": {
+  "en": "The Moon drifts about 3.8 cm farther away each year",
+  "ja": "月は毎年約3.8 cm遠ざかる",
+  "zh": "月球每年远离约3.8 cm"
+ },
+ "달의 빈집": {
+  "en": "Empty houses on the Moon",
+  "ja": "月の空き家",
+  "zh": "月球上的空房子"
+ },
+ "데이브 스콧 · 망치와 깃털": {
+  "en": "Dave Scott · hammer and feather",
+  "ja": "デイブ・スコット · ハンマーと羽根",
+  "zh": "戴夫·斯科特 · 锤子和羽毛"
+ },
+ "돌 하나라도 더": {
+  "en": "One more rock",
+  "ja": "石を一つでも多く",
+  "zh": "多装一块石头"
+ },
+ "돌아오는 배는 작았다": {
+  "en": "The return craft was small",
+  "ja": "帰りの船は小さかった",
+  "zh": "回程的船很小"
+ },
+ "두 사람의 아내 → 프랭크 보먼": {
+  "en": "Their widows → Frank Borman",
+  "ja": "2人の未亡人 → フランク・ボーマン",
+  "zh": "两位遗孀 → 弗兰克·博尔曼"
+ },
+ "땅은 주인이 없고": {
+  "en": "The land has no owner;",
+  "ja": "土地に持ち主はなく",
+  "zh": "土地没有主人"
+ },
+ "똑같이 떨어졌다": {
+  "en": "They fell together",
+  "ja": "同時に落ちた",
+  "zh": "同时落地"
+ },
+ "똥 · 오줌 · 토한 것": {
+  "en": "Poop · urine · vomit",
+  "ja": "大便 · 尿 · 吐いたもの",
+  "zh": "大便 · 尿 · 呕吐物"
+ },
+ "똥 봉투 속 살균제": {
+  "en": "Disinfectant in the poop bags",
+  "ja": "うんち袋の中の殺菌剤",
+  "zh": "粪便袋里的杀菌剂"
+ },
+ "똥 봉투까지 미국 것": {
+  "en": "Even the poop bags are American",
+  "ja": "うんち袋までアメリカのもの",
+  "zh": "连粪便袋都归美国"
+ },
+ "똥 봉투도": {
+  "en": "Even poop bags",
+  "ja": "うんち袋も",
+  "zh": "粪便袋也"
+ },
+ "마지막 세 번은 과학 중심": {
+  "en": "Last three: science first",
+  "ja": "最後の3回は科学が中心",
+  "zh": "最后三次以科学为主"
+ },
+ "모든 인류를 위해": {
+  "en": "For all mankind",
+  "ja": "全人類のために",
+  "zh": "为全人类"
+ },
+ "목적 달성": {
+  "en": "Mission accomplished",
+  "ja": "目的達成",
+  "zh": "目的达成"
+ },
+ "목표: 소련보다 먼저": {
+  "en": "Goal: beat the Soviets",
+  "ja": "目標: ソ連より先に",
+  "zh": "目标: 抢在苏联前面"
+ },
+ "무사히 돌아온다": {
+  "en": "return safely",
+  "ja": "無事に帰る",
+  "zh": "平安回来"
+ },
+ "문패": {
+  "en": "The nameplate",
+  "ja": "表札",
+  "zh": "门牌"
+ },
+ "문패는 미국이 · 이웃들의 인사는 발치에": {
+  "en": "US nameplate · neighbors' greetings below",
+  "ja": "表札はアメリカ · ご近所のあいさつは足元に",
+  "zh": "门牌归美国 · 邻居的问候在脚边"
+ },
+ "미국 국가정찰국 / Commons (퍼블릭 도메인)": {
+  "en": "US National Reconnaissance Office (public domain)",
+  "ja": "米国家偵察局 (パブリックドメイン)",
+  "zh": "美国国家侦察局 (公有领域)"
+ },
+ "미국: 중국보다 먼저": {
+  "en": "US: beat China",
+  "ja": "アメリカ: 中国より先に",
+  "zh": "美国: 抢在中国前面"
+ },
+ "반세기 넘게": {
+  "en": "For over half a century,",
+  "ja": "半世紀以上",
+  "zh": "半个多世纪"
+ },
+ "반세기 동안 내리지 않았다": {
+  "en": "no landing for half a century",
+  "ja": "半世紀、降りなかった",
+  "zh": "半个世纪没再登月"
+ },
+ "반세기를 버틴 세균?": {
+  "en": "Bacteria alive after 50 years?",
+  "ja": "半世紀を生き延びた細菌?",
+  "zh": "撑过半个世纪的细菌?"
+ },
+ "배낭과 덧신까지 문밖으로": {
+  "en": "Even backpacks and overshoes went out",
+  "ja": "背負子もオーバーシューズも外へ",
+  "zh": "背包和鞋套也扔出门外"
+ },
+ "백기?": {
+  "en": "A white flag?",
+  "ja": "白旗?",
+  "zh": "白旗?"
+ },
+ "보낸 물건은 보낸 나라 것": {
+  "en": "Objects stay the sender's",
+  "ja": "送った物は送った国のもの",
+  "zh": "物品归发射国"
+ },
+ "복제품 950개 · 개당 750달러 광고": {
+  "en": "950 replicas · advertised at $750 each",
+  "ja": "複製品950個 · 1個750ドルで広告",
+  "zh": "950个复制品 · 广告价每个750美元"
+ },
+ "사람은 사람을 기억하는 짐을 챙겼다": {
+  "en": "People packed things to remember others by",
+  "ja": "人を偲ぶ品も荷物に詰めた",
+  "zh": "人们也带上了纪念他人的物品"
+ },
+ "사람이 떠난 지 반세기": {
+  "en": "Empty for half a century",
+  "ja": "人が去って半世紀",
+  "zh": "人走了半个世纪"
+ },
+ "사진: ": {
+  "en": "Photo: ",
+  "ja": "写真: ",
+  "zh": "图片: "
+ },
+ "사진: 비슷한 장면 (아폴로 14호 이륙)": {
+  "en": "Photo: a similar scene (Apollo 14 liftoff)",
+  "ja": "写真: 似た場面 (アポロ14号の離陸)",
+  "zh": "图片: 类似场景 (阿波罗14号起飞)"
+ },
+ "살려고 간 것이 아니었다": {
+  "en": "Not to live there",
+  "ja": "住むためではなかった",
+  "zh": "不是为了生活"
+ },
+ "살아 있다면 → 화성 갈 때 더 조심": {
+  "en": "If alive → more care going to Mars",
+  "ja": "生きていたら → 火星へはもっと用心",
+  "zh": "若还活着 → 去火星要更小心"
+ },
+ "새 착륙지: 달의 남극": {
+  "en": "New landing site: the lunar south pole",
+  "ja": "新しい着陸地: 月の南極",
+  "zh": "新着陆点: 月球南极"
+ },
+ "색은 하얗게 바랬을 것 (추정)": {
+  "en": "Probably faded white (estimate)",
+  "ja": "白く色あせたはず (推定)",
+  "zh": "应已褪成白色 (推测)"
+ },
+ "서명: 암스트롱 · 콜린스 · 올드린 · 닉슨": {
+  "en": "Signed: Armstrong · Collins · Aldrin · Nixon",
+  "ja": "署名: アームストロング · コリンズ · オルドリン · ニクソン",
+  "zh": "签名: 阿姆斯特朗 · 柯林斯 · 奥尔德林 · 尼克松"
+ },
+ "세 번의 임무, 세 대 모두 두고 왔다": {
+  "en": "Three missions, all three left behind",
+  "ja": "3回の任務、3台とも置いてきた",
+  "zh": "三次任务，三辆都留下了"
+ },
+ "셋 다 다시 우주에 못 갔다": {
+  "en": "None of them flew in space again",
+  "ja": "3人とも二度と宇宙へ行けず",
+  "zh": "三人都没再上太空"
+ },
+ "소련 달 로켓 N1 · 4번 쏘아 4번 실패": {
+  "en": "Soviet Moon rocket N1 · 4 launches, 4 failures",
+  "ja": "ソ連の月ロケットN1 · 4回打ち上げ4回失敗",
+  "zh": "苏联登月火箭N1 · 发射4次失败4次"
+ },
+ "손가락만 한 알루미늄 인형": {
+  "en": "A finger-sized aluminum figurine",
+  "ja": "指ほどのアルミの人形",
+  "zh": "手指大小的铝制小人像"
+ },
+ "수백 배": {
+  "en": "Hundreds of times more",
+  "ja": "数百倍",
+  "zh": "几百倍"
+ },
+ "스콧 · 워든 · 어윈": {
+  "en": "Scott · Worden · Irwin",
+  "ja": "スコット · ウォーデン · アーウィン",
+  "zh": "斯科特 · 沃登 · 欧文"
+ },
+ "실리콘 원판 · 지름 약 4 cm": {
+  "en": "Silicon disc · about 4 cm across",
+  "ja": "シリコンの円盤 · 直径約4 cm",
+  "zh": "硅片 · 直径约4 cm"
+ },
+ "실제: 약 22 m · 약 37 m": {
+  "en": "Actual: about 22 m · about 37 m",
+  "ja": "実際: 約22 m · 約37 m",
+  "zh": "实际: 约22 m · 约37 m"
+ },
+ "쓰레기 → 유적": {
+  "en": "Trash → heritage",
+  "ja": "ゴミ → 遺跡",
+  "zh": "垃圾 → 遗址"
+ },
+ "쓰레기는 주인이 있다": {
+  "en": "the trash has an owner",
+  "ja": "ゴミには持ち主がいる",
+  "zh": "垃圾却有主人"
+ },
+ "아르테미스 2호 · 2026년 4월": {
+  "en": "Artemis II · April 2026",
+  "ja": "アルテミス2号 · 2026年4月",
+  "zh": "阿尔忒弥斯2号 · 2026年4月"
+ },
+ "아르테미스 약정 · 한국 2021년, 10번째 서명": {
+  "en": "Artemis Accords · signed by dozens of countries",
+  "ja": "アルテミス合意 · 日本は2020年、最初の8か国",
+  "zh": "《阿尔忒弥斯协定》 · 几十个国家签署"
+ },
+ "아무도 내리지 않았다": {
+  "en": "nobody landed",
+  "ja": "誰も降りなかった",
+  "zh": "没有人登月"
+ },
+ "아직 일하는 거울": {
+  "en": "Mirrors still at work",
+  "ja": "まだ働く鏡",
+  "zh": "还在干活的镜子"
+ },
+ "아폴로 11호 자리 · 아폴로 17호 자리": {
+  "en": "Apollo 11 site · Apollo 17 site",
+  "ja": "アポロ11号の場所 · アポロ17号の場所",
+  "zh": "阿波罗11号旧址 · 阿波罗17号旧址"
+ },
+ "아폴로 11호 착륙선 · 아폴로 17호 이륙 (TV 화면)": {
+  "en": "Apollo 11 lander · Apollo 17 liftoff (TV)",
+  "ja": "アポロ11号の着陸船 · アポロ17号の離陸 (TV画面)",
+  "zh": "阿波罗11号登月舱 · 阿波罗17号起飞 (电视画面)"
+ },
+ "아폴로 18 · 19 · 20호 취소": {
+  "en": "Apollo 18 · 19 · 20 canceled",
+  "ja": "アポロ18 · 19 · 20号 中止",
+  "zh": "阿波罗18 · 19 · 20号取消"
+ },
+ "아폴로 1호 · 훈련 중 화재로 숨진 세 사람": {
+  "en": "Apollo 1 · three killed in a training fire",
+  "ja": "アポロ1号 · 訓練中の火災で亡くなった3人",
+  "zh": "阿波罗1号 · 训练中火灾遇难的三人"
+ },
+ "아폴로 옛집과 멀다": {
+  "en": "Far from Apollo's old houses",
+  "ja": "アポロの古い家から遠い",
+  "zh": "离阿波罗老房子很远"
+ },
+ "앨런 셰퍼드 · 아폴로 14호": {
+  "en": "Alan Shepard · Apollo 14",
+  "ja": "アラン・シェパード · アポロ14号",
+  "zh": "艾伦·谢泼德 · 阿波罗14号"
+ },
+ "약 9분 뒤 사고": {
+  "en": "About 9 minutes later: the accident",
+  "ja": "約9分後に事故",
+  "zh": "约9分钟后出事"
+ },
+ "엔진 바람에 쓰러진 첫 깃발": {
+  "en": "First flag, blown over by the engine",
+  "ja": "エンジンの噴射で倒れた最初の旗",
+  "zh": "被发动机气流吹倒的第一面旗"
+ },
+ "열어 보자는 제안": {
+  "en": "A proposal to open them",
+  "ja": "開けてみようという提案",
+  "zh": "打开看看的提议"
+ },
+ "예비 승무원에서 빠짐 · 징계 · 비공개 청문회": {
+  "en": "Dropped as backups · disciplined · closed hearing",
+  "ja": "予備クルーから外れ · 処分 · 非公開の聴聞会",
+  "zh": "撤出后备乘组 · 处分 · 闭门听证会"
+ },
+ "우리가 한 이사": {
+  "en": "The move we made",
+  "ja": "私たちがした引っ越し",
+  "zh": "我们搬的家"
+ },
+ "우주 조약 2조": {
+  "en": "Outer Space Treaty, Art. 2",
+  "ja": "宇宙条約 第2条",
+  "zh": "《外层空间条约》第2条"
+ },
+ "월면차 · 접어서 싣고 간 전기차": {
+  "en": "Lunar rover · a folding electric car",
+  "ja": "月面車 · 折りたたんで積んだ電気自動車",
+  "zh": "月球车 · 折叠起来带去的电动车"
+ },
+ "윗부분은 타고 돌아오고 · 아랫부분은 달에": {
+  "en": "Upper stage flew home · lower stage stayed",
+  "ja": "上の部分は帰還 · 下の部分は月に",
+  "zh": "上半部分返航 · 下半部分留在月球"
+ },
+ "유적입니다": {
+  "en": "are a historic site",
+  "ja": "遺跡です",
+  "zh": "是遗址"
+ },
+ "이 봉투들은 이제 보호를 받는다": {
+  "en": "These bags are now protected",
+  "ja": "この袋は今、保護されている",
+  "zh": "这些袋子现在受保护"
+ },
+ "이 원판 안에, 눈에 안 보이는 글씨로": {
+  "en": "On this disc, in print too small to see",
+  "ja": "この円盤に、見えないほど小さな文字で",
+  "zh": "这张圆片上，用看不见的小字"
+ },
+ "이기려고": {
+  "en": "We went",
+  "ja": "勝つために",
+  "zh": "为了赢"
+ },
+ "이기려고 갔고": {
+  "en": "We went to win,",
+  "ja": "勝つために行き",
+  "zh": "为了赢而去"
+ },
+ "이름은 미국": {
+  "en": "Names: Americans",
+  "ja": "名前はアメリカ人",
+  "zh": "名字属于美国人"
+ },
+ "이사 간 이유": {
+  "en": "Why they moved",
+  "ja": "引っ越した理由",
+  "zh": "搬家的理由"
+ },
+ "이사는 진짜였다": {
+  "en": "The move was real",
+  "ja": "引っ越しは本物だった",
+  "zh": "搬家是真的"
+ },
+ "이삿짐": {
+  "en": "Our belongings",
+  "ja": "引っ越しの荷物",
+  "zh": "搬家行李"
+ },
+ "이웃이 생겼다": {
+  "en": "There are neighbors now",
+  "ja": "ご近所ができた",
+  "zh": "有了邻居"
+ },
+ "일부러 두고 와서 일을 시킨 짐": {
+  "en": "Left behind on purpose, to work",
+  "ja": "わざと置いて仕事をさせた荷物",
+  "zh": "故意留下来干活的行李"
+ },
+ "장사는 지구에서": {
+  "en": "the business, on Earth",
+  "ja": "商売は地球で",
+  "zh": "生意在地球"
+ },
+ "적힌 것만 800가지 가까이": {
+  "en": "Nearly 800 items listed",
+  "ja": "記載されたものだけで800件近く",
+  "zh": "光记下的就近800件"
+ },
+ "정확한 봉지 수: 아무도 모름": {
+  "en": "Exact bag count: nobody knows",
+  "ja": "正確な袋の数: 誰も知らない",
+  "zh": "确切袋数: 没人知道"
+ },
+ "중국: 2030년까지 달에 사람을": {
+  "en": "China: people on the Moon by 2030",
+  "ja": "中国: 2030年までに月に人を",
+  "zh": "中国: 2030年前载人登月"
+ },
+ "증거를 챙겨": {
+  "en": "bring back proof,",
+  "ja": "証拠を持ち",
+  "zh": "带回证据"
+ },
+ "지진계 · 측정 장비": {
+  "en": "Seismometers · instruments",
+  "ja": "地震計 · 観測装置",
+  "zh": "地震仪 · 测量仪器"
+ },
+ "지질학자 해리슨 슈미트 · 아폴로 17호": {
+  "en": "Geologist Harrison Schmitt · Apollo 17",
+  "ja": "地質学者ハリソン・シュミット · アポロ17号",
+  "zh": "地质学家哈里森·施密特 · 阿波罗17号"
+ },
+ "지키자 vs 열어 보자": {
+  "en": "Protect vs open",
+  "ja": "守ろう vs 開けよう",
+  "zh": "保护 vs 打开"
+ },
+ "짐 100톤": {
+  "en": "100 tonnes of stuff",
+  "ja": "荷物100トン",
+  "zh": "100吨行李"
+ },
+ "짐을 두고 떠났고": {
+  "en": "left our belongings behind,",
+  "ja": "荷物を置いて去り",
+  "zh": "留下行李就走"
+ },
+ "차 · 문패 · 가족사진 · 쓰레기봉투": {
+  "en": "Car · nameplate · family photo · trash bags",
+  "ja": "車 · 表札 · 家族写真 · ゴミ袋",
+  "zh": "车 · 门牌 · 全家福 · 垃圾袋"
+ },
+ "착륙 조작설?": {
+  "en": "Landing faked?",
+  "ja": "月着陸ねつ造説?",
+  "zh": "登月造假说?"
+ },
+ "찰리 듀크의 가족사진 · 아폴로 16호": {
+  "en": "Charlie Duke's family photo · Apollo 16",
+  "ja": "チャーリー・デュークの家族写真 · アポロ16号",
+  "zh": "查理·杜克的全家福 · 阿波罗16号"
+ },
+ "철회 전 한 점 팔림": {
+  "en": "One sold before withdrawal",
+  "ja": "取り下げ前に1つ売れた",
+  "zh": "撤回前已卖出一件"
+ },
+ "첫 착륙 목표: 2028년": {
+  "en": "First landing target: 2028",
+  "ja": "最初の着陸目標: 2028年",
+  "zh": "首次登月目标: 2028年"
+ },
+ "추모는 달에": {
+  "en": "The memorial, on the Moon;",
+  "ja": "追悼は月に",
+  "zh": "纪念在月球"
+ },
+ "카메라 앞의 실험": {
+  "en": "An experiment for the camera",
+  "ja": "カメラの前の実験",
+  "zh": "镜头前的实验"
+ },
+ "카메라는 달에": {
+  "en": "Cameras stayed on the Moon",
+  "ja": "カメラは月に",
+  "zh": "相机留在月球"
+ },
+ "편을 가르지 않은 추모": {
+  "en": "A memorial that took no sides",
+  "ja": "敵味方を分けない追悼",
+  "zh": "不分敌我的纪念"
+ },
+ "필름만 가져왔다": {
+  "en": "Only the film came back",
+  "ja": "フィルムだけ持ち帰った",
+  "zh": "只带回了胶卷"
+ },
+ "한국에서 보낸 인사": {
+  "en": "Greetings from 73 countries",
+  "ja": "日本から送ったあいさつ",
+  "zh": "73个国家的问候"
+ },
+ "한국의 인사가 먼저 달에": {
+  "en": "Their greetings went to the Moon",
+  "ja": "日本のあいさつは月へ",
+  "zh": "他们的问候去了月球"
+ },
+ "할 일 목록": {
+  "en": "To-do list",
+  "ja": "やることリスト",
+  "zh": "待办清单"
+ },
+ "허락 없는 봉투 약 400장": {
+  "en": "About 400 unapproved envelopes",
+  "ja": "許可のない封筒 約400枚",
+  "zh": "未经许可的信封约400个"
+ },
+ "허락받은 골프공 두 개": {
+  "en": "Two approved golf balls",
+  "ja": "許可を得たゴルフボール2個",
+  "zh": "获准带去的两个高尔夫球"
+ },
+ "흔히 96봉지": {
+  "en": "Often said: 96 bags",
+  "ja": "よく言われる96袋",
+  "zh": "常说96袋"
  }
 }

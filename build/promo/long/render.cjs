@@ -39,6 +39,11 @@ const OVERLAY = process.env.OVERLAY === '1';
   for (const f of fs.readdirSync(path.join(dir, 'img'))) {
     if (f.endsWith('.jpg')) imgs[f.slice(0, -4)] = `data:image/jpeg;base64,${fs.readFileSync(path.join(dir, 'img', f)).toString('base64')}`;
   }
+  // img-<lang>/: copies of pictures with words drawn into them (moonLeft's lander labels), used in place of img/.
+  const langImg = path.join(dir, `img-${lang}`);
+  if (lang !== 'ko' && fs.existsSync(langImg)) for (const f of fs.readdirSync(langImg)) {
+    if (f.endsWith('.jpg')) imgs[f.slice(0, -4)] = `data:image/jpeg;base64,${fs.readFileSync(path.join(langImg, f)).toString('base64')}`;
+  }
   const font = { ja: "'BIZ UDPGothic', 'Yu Gothic', sans-serif", zh: "'Microsoft YaHei', 'DengXian', sans-serif" }[lang] ?? "'Pretendard Variable', Pretendard, sans-serif";
   const browser = await chromium.launch({ headless: true, executablePath, args: ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist'] });
   try {

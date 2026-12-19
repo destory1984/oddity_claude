@@ -27,7 +27,9 @@ def length(path):
 
 
 def main(name, lang='ko'):
-    text = open(os.path.join(ROOT, 'assets', 'codex', name, f'final-{lang}.md'), encoding='utf-8').read()
+    # LONG_SCRIPT=<file name in assets/codex/<name>/> and LONG_VOICE=<folder> pick another version of a video
+    # (goldenRecord v2: LONG_SCRIPT=draft-ko-v2-cynical.md LONG_VOICE=voice-v2); the defaults are final-<lang>.md and voice/.
+    text = open(os.path.join(ROOT, 'assets', 'codex', name, os.environ.get('LONG_SCRIPT', f'final-{lang}.md')), encoding='utf-8').read()
     lines, opens, pending = [], set(), False
     for row in text.splitlines():
         if row.startswith('['):
@@ -40,7 +42,7 @@ def main(name, lang='ko'):
             lines.append(m.group(2))
     hp = os.path.join(HERE, f'{name}-hold.json')
     hold = {int(k): v for k, v in json.load(open(hp)).items()} if os.path.exists(hp) else {}
-    folder = os.path.join(ROOT, 'assets', 'promo', 'long', name, 'voice')
+    folder = os.path.join(ROOT, 'assets', 'promo', 'long', name, os.environ.get('LONG_VOICE', 'voice'))
     out, t, guessed = [], LEAD, 0
     for i, said in enumerate(lines):
         if i and i in opens:

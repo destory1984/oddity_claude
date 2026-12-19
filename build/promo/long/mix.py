@@ -27,7 +27,7 @@ def main(name, lang='ko'):
     # MIX_NOVOICE=1: no voices at all (a music video whose lines are only read on screen); the music
     # is then the whole sound.
     for i, ln in enumerate([] if os.environ.get('MIX_NOVOICE') == '1' else timing['lines'], 1):
-        f = os.path.join(d, 'voice', f'{name}-{i:03d}-{lang}.mp3')
+        f = os.path.join(d, os.environ.get('LONG_VOICE', 'voice'), f'{name}-{i:03d}-{lang}.mp3')  # LONG_VOICE: see timing.py
         if not os.path.exists(f):
             if os.environ.get('DRAFT') == '1':  # a draft may go out before every voice is in: that line is silent
                 print('draft: no voice yet for line', i)
